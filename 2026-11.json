@@ -1,0 +1,2541 @@
+{
+  "metadata": {
+    "month": "2026-11",
+    "entries": 90,
+    "days": 30,
+    "sequential_ids": true,
+    "three_per_day": true,
+    "issue_counts": {
+      "exercise_solution_not_in_source": 90
+    },
+    "review_scope": "automated structural validation; manual legal and translation validation outstanding",
+    "items_requiring_attention": [],
+    "editorial_observations": [
+      "Review recurring governance and management terminology across months.",
+      "Decision paper and decision-making authority are context-dependent translations.",
+      "Exercise answer keys are not present in the source and must be authored and reviewed."
+    ]
+  },
+  "entries": [
+    {
+      "id": "VOC-2026-913",
+      "number": 913,
+      "day": 305,
+      "date": "2026-11-01",
+      "topic": "Compliance-Grundlagen",
+      "de": "das Compliance-Management",
+      "en": "compliance management",
+      "el": "διαχείριση συμμόρφωσης",
+      "meaning_de": "Die systematische Steuerung der Einhaltung relevanter Anforderungen.",
+      "examples": {
+        "de": "Ein wirksames Compliance-Management unterstützt die Einhaltung gesetzlicher und interner Anforderungen.",
+        "en": "Effective compliance management supports compliance with legal and internal requirements.",
+        "el": "Η αποτελεσματική διαχείριση συμμόρφωσης υποστηρίζει την τήρηση νομικών και εσωτερικών απαιτήσεων."
+      },
+      "phrase": {
+        "de": "Compliance steuern",
+        "en": "manage compliance",
+        "el": "διαχειρίζομαι τη συμμόρφωση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein CMS ist mehr als eine Sammlung von Richtlinien. Entscheidend sind die tatsächliche Umsetzung, Verantwortlichkeiten und Wirksamkeit.",
+      "exercise_de": "„Unser Compliance-Managementsystem muss die Einhaltung relevanter Anforderungen unterstützen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-914",
+      "number": 914,
+      "day": 305,
+      "date": "2026-11-01",
+      "topic": "Compliance-Grundlagen",
+      "de": "das Compliance-Managementsystem",
+      "en": "compliance management system (CMS)",
+      "el": "σύστημα διαχείρισης συμμόρφωσης",
+      "meaning_de": "Ein organisatorischer Rahmen aus Prozessen, Verantwortlichkeiten und Maßnahmen zur Steuerung von Compliance.",
+      "examples": {
+        "de": "Unser Compliance-Managementsystem soll die systematische Identifizierung relevanter Verpflichtungen unterstützen.",
+        "en": "Our compliance management system is intended to support the systematic identification of relevant obligations.",
+        "el": "Το σύστημα διαχείρισης συμμόρφωσης μας αποσκοπεί στην υποστήριξη του συστηματικού εντοπισμού σχετικών υποχρεώσεων."
+      },
+      "phrase": {
+        "de": "CMS weiterentwickeln",
+        "en": "develop the CMS further",
+        "el": "αναπτύσσω περαιτέρω το σύστημα διαχείρισης συμμόρφωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein CMS ist mehr als eine Sammlung von Richtlinien. Entscheidend sind die tatsächliche Umsetzung, Verantwortlichkeiten und Wirksamkeit.",
+      "exercise_de": "„Unser Compliance-Managementsystem muss die Einhaltung relevanter Anforderungen unterstützen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-915",
+      "number": 915,
+      "day": 305,
+      "date": "2026-11-01",
+      "topic": "Compliance-Grundlagen",
+      "de": "die Compliance-Kultur",
+      "en": "compliance culture",
+      "el": "κουλτούρα συμμόρφωσης",
+      "meaning_de": "Gemeinsame Einstellungen und Verhaltensweisen, die die Einhaltung von Anforderungen unterstützen.",
+      "examples": {
+        "de": "Eine starke Compliance-Kultur fördert den verantwortungsvollen Umgang mit Risiken.",
+        "en": "A strong compliance culture promotes responsible risk management.",
+        "el": "Μια ισχυρή κουλτούρα συμμόρφωσης προωθεί την υπεύθυνη διαχείριση κινδύνων."
+      },
+      "phrase": {
+        "de": "Compliance-Kultur stärken",
+        "en": "strengthen compliance culture",
+        "el": "ενισχύω την κουλτούρα συμμόρφωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein CMS ist mehr als eine Sammlung von Richtlinien. Entscheidend sind die tatsächliche Umsetzung, Verantwortlichkeiten und Wirksamkeit.",
+      "exercise_de": "„Unser Compliance-Managementsystem muss die Einhaltung relevanter Anforderungen unterstützen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-916",
+      "number": 916,
+      "day": 306,
+      "date": "2026-11-02",
+      "topic": "Anforderungen identifizieren",
+      "de": "die Anforderungsidentifikation",
+      "en": "requirements identification",
+      "el": "εντοπισμός απαιτήσεων",
+      "meaning_de": "Die systematische Ermittlung relevanter Anforderungen.",
+      "examples": {
+        "de": "Die Anforderungsidentifikation bildet die Grundlage unseres Compliance-Managements.",
+        "en": "Requirements identification provides the basis for our compliance management.",
+        "el": "Ο εντοπισμός απαιτήσεων αποτελεί τη βάση της διαχείρισης συμμόρφωσής μας."
+      },
+      "phrase": {
+        "de": "Anforderungen identifizieren",
+        "en": "identify requirements",
+        "el": "εντοπίζω απαιτήσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine identifizierte Anforderung ist nicht automatisch anwendbar. Die Anwendbarkeit muss gesondert geprüft werden.",
+      "exercise_de": "„Wir müssen die relevanten Anforderungen identifizieren und ihre Quellen dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-917",
+      "number": 917,
+      "day": 306,
+      "date": "2026-11-02",
+      "topic": "Anforderungen identifizieren",
+      "de": "die Anforderungsquelle",
+      "en": "source of requirements",
+      "el": "πηγή απαιτήσεων",
+      "meaning_de": "Der Ursprung einer Anforderung, beispielsweise ein Gesetz, eine Norm oder ein Vertrag.",
+      "examples": {
+        "de": "Für jede relevante Anforderung muss die Anforderungsquelle nachvollziehbar sein.",
+        "en": "The source of requirements must be traceable for each relevant requirement.",
+        "el": "Η πηγή απαιτήσεων πρέπει να είναι ιχνηλάσιμη για κάθε σχετική απαίτηση."
+      },
+      "phrase": {
+        "de": "Anforderungsquelle dokumentieren",
+        "en": "document the source of requirements",
+        "el": "τεκμηριώνω την πηγή απαιτήσεων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine identifizierte Anforderung ist nicht automatisch anwendbar. Die Anwendbarkeit muss gesondert geprüft werden.",
+      "exercise_de": "„Wir müssen die relevanten Anforderungen identifizieren und ihre Quellen dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-918",
+      "number": 918,
+      "day": 306,
+      "date": "2026-11-02",
+      "topic": "Anforderungen identifizieren",
+      "de": "die Anforderungsübersicht",
+      "en": "requirements overview",
+      "el": "επισκόπηση απαιτήσεων",
+      "meaning_de": "Eine strukturierte Zusammenstellung relevanter Anforderungen.",
+      "examples": {
+        "de": "Die Anforderungsübersicht zeigt, welche Anforderungen für unsere Managementsysteme relevant sind.",
+        "en": "The requirements overview shows which requirements are relevant to our management systems.",
+        "el": "Η επισκόπηση απαιτήσεων δείχνει ποιες απαιτήσεις είναι σχετικές με τα συστήματα διαχείρισής μας."
+      },
+      "phrase": {
+        "de": "Anforderungsübersicht erstellen",
+        "en": "prepare a requirements overview",
+        "el": "καταρτίζω επισκόπηση απαιτήσεων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine identifizierte Anforderung ist nicht automatisch anwendbar. Die Anwendbarkeit muss gesondert geprüft werden.",
+      "exercise_de": "„Wir müssen die relevanten Anforderungen identifizieren und ihre Quellen dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-919",
+      "number": 919,
+      "day": 307,
+      "date": "2026-11-03",
+      "topic": "Anwendbarkeit von Anforderungen",
+      "de": "die Anwendbarkeitsprüfung",
+      "en": "applicability assessment",
+      "el": "αξιολόγηση εφαρμοσιμότητας",
+      "meaning_de": "Die Prüfung, ob eine bestimmte Anforderung für die Organisation gilt.",
+      "examples": {
+        "de": "Vor der Umsetzung führen wir eine Anwendbarkeitsprüfung der regulatorischen Anforderungen durch.",
+        "en": "We conduct an applicability assessment of regulatory requirements before implementation.",
+        "el": "Πραγματοποιούμε αξιολόγηση εφαρμοσιμότητας των κανονιστικών απαιτήσεων πριν από την εφαρμογή."
+      },
+      "phrase": {
+        "de": "Anwendbarkeit prüfen",
+        "en": "assess applicability",
+        "el": "αξιολογώ την εφαρμοσιμότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Anforderung darf nicht allein deshalb als „nicht anwendbar“ eingestuft werden, weil ihre Umsetzung aufwendig wäre.",
+      "exercise_de": "„Wir müssen begründen, warum diese regulatorische Anforderung für unser Unternehmen anwendbar ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-920",
+      "number": 920,
+      "day": 307,
+      "date": "2026-11-03",
+      "topic": "Anwendbarkeit von Anforderungen",
+      "de": "der Verpflichtungsumfang",
+      "en": "scope of obligations",
+      "el": "εύρος υποχρεώσεων",
+      "meaning_de": "Die Gesamtheit der Verpflichtungen, die für einen bestimmten Sachverhalt gelten.",
+      "examples": {
+        "de": "Der Verpflichtungsumfang hängt von den anwendbaren gesetzlichen und vertraglichen Anforderungen ab.",
+        "en": "The scope of obligations depends on the applicable legal and contractual requirements.",
+        "el": "Το εύρος υποχρεώσεων εξαρτάται από τις ισχύουσες νομικές και συμβατικές απαιτήσεις."
+      },
+      "phrase": {
+        "de": "Verpflichtungsumfang bestimmen",
+        "en": "determine the scope of obligations",
+        "el": "καθορίζω το εύρος υποχρεώσεων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Anforderung darf nicht allein deshalb als „nicht anwendbar“ eingestuft werden, weil ihre Umsetzung aufwendig wäre.",
+      "exercise_de": "„Wir müssen begründen, warum diese regulatorische Anforderung für unser Unternehmen anwendbar ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-921",
+      "number": 921,
+      "day": 307,
+      "date": "2026-11-03",
+      "topic": "Anwendbarkeit von Anforderungen",
+      "de": "die Anwendbarkeitsbegründung",
+      "en": "applicability justification",
+      "el": "αιτιολόγηση εφαρμοσιμότητας",
+      "meaning_de": "Die nachvollziehbare Erklärung, warum eine Anforderung gilt oder nicht gilt.",
+      "examples": {
+        "de": "Die Anwendbarkeitsbegründung muss auf den tatsächlichen Geschäftsaktivitäten beruhen.",
+        "en": "The applicability justification must be based on the actual business activities.",
+        "el": "Η αιτιολόγηση εφαρμοσιμότητας πρέπει να βασίζεται στις πραγματικές επιχειρησιακές δραστηριότητες."
+      },
+      "phrase": {
+        "de": "Anwendbarkeit begründen",
+        "en": "justify applicability",
+        "el": "αιτιολογώ την εφαρμοσιμότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Anforderung darf nicht allein deshalb als „nicht anwendbar“ eingestuft werden, weil ihre Umsetzung aufwendig wäre.",
+      "exercise_de": "„Wir müssen begründen, warum diese regulatorische Anforderung für unser Unternehmen anwendbar ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-922",
+      "number": 922,
+      "day": 308,
+      "date": "2026-11-04",
+      "topic": "Anforderungsabdeckung",
+      "de": "die Anforderungsabdeckung",
+      "en": "requirements coverage",
+      "el": "κάλυψη απαιτήσεων",
+      "meaning_de": "Das Ausmaß, in dem relevante Anforderungen durch bestehende Regelungen, Prozesse oder Kontrollen berücksichtigt werden.",
+      "examples": {
+        "de": "Die Anforderungsabdeckung unserer IMS-Dokumentation muss überprüft werden.",
+        "en": "The requirements coverage of our IMS documentation must be reviewed.",
+        "el": "Η κάλυψη απαιτήσεων της τεκμηρίωσης του IMS πρέπει να επανεξεταστεί."
+      },
+      "phrase": {
+        "de": "Anforderungsabdeckung prüfen",
+        "en": "review requirements coverage",
+        "el": "ελέγχω την κάλυψη απαιτήσεων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine dokumentierte Anforderungsabdeckung ist kein automatischer Nachweis für die operative Erfüllung. Dokumentenabdeckung und tatsächliche Compliance müssen getrennt bewertet werden.",
+      "exercise_de": "„Wir müssen nachvollziehen können, welche Anforderungen durch welche IMS-Dokumente abgedeckt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-923",
+      "number": 923,
+      "day": 308,
+      "date": "2026-11-04",
+      "topic": "Anforderungsabdeckung",
+      "de": "die Anforderungszuordnung",
+      "en": "requirements mapping",
+      "el": "αντιστοίχιση απαιτήσεων",
+      "meaning_de": "Die systematische Zuordnung von Anforderungen zu Dokumenten, Prozessen oder Kontrollen.",
+      "examples": {
+        "de": "Die Anforderungszuordnung zeigt, welches Dokument welche Normanforderung behandelt.",
+        "en": "Requirements mapping shows which document addresses each standard requirement.",
+        "el": "Η αντιστοίχιση απαιτήσεων δείχνει ποιο έγγραφο καλύπτει κάθε απαίτηση προτύπου."
+      },
+      "phrase": {
+        "de": "Anforderungen zuordnen",
+        "en": "map requirements",
+        "el": "αντιστοιχίζω απαιτήσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine dokumentierte Anforderungsabdeckung ist kein automatischer Nachweis für die operative Erfüllung. Dokumentenabdeckung und tatsächliche Compliance müssen getrennt bewertet werden.",
+      "exercise_de": "„Wir müssen nachvollziehen können, welche Anforderungen durch welche IMS-Dokumente abgedeckt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-924",
+      "number": 924,
+      "day": 308,
+      "date": "2026-11-04",
+      "topic": "Anforderungsabdeckung",
+      "de": "die Abdeckungsmatrix",
+      "en": "coverage matrix / requirements mapping matrix",
+      "el": "πίνακας αντιστοίχισης απαιτήσεων",
+      "meaning_de": "Eine tabellarische Darstellung der Zuordnung von Anforderungen zu bestehenden Regelungen oder Kontrollen.",
+      "examples": {
+        "de": "Die Abdeckungsmatrix erleichtert die Identifizierung fehlender Anforderungen.",
+        "en": "The requirements mapping matrix makes it easier to identify missing requirements.",
+        "el": "Ο πίνακας αντιστοίχισης απαιτήσεων διευκολύνει τον εντοπισμό απαιτήσεων που δεν καλύπτονται."
+      },
+      "phrase": {
+        "de": "Abdeckungsmatrix erstellen",
+        "en": "create a requirements mapping matrix",
+        "el": "δημιουργώ πίνακα αντιστοίχισης απαιτήσεων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine dokumentierte Anforderungsabdeckung ist kein automatischer Nachweis für die operative Erfüllung. Dokumentenabdeckung und tatsächliche Compliance müssen getrennt bewertet werden.",
+      "exercise_de": "„Wir müssen nachvollziehen können, welche Anforderungen durch welche IMS-Dokumente abgedeckt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-925",
+      "number": 925,
+      "day": 309,
+      "date": "2026-11-05",
+      "topic": "Compliance-Lücken",
+      "de": "die Compliance-Lücke",
+      "en": "compliance gap",
+      "el": "κενό συμμόρφωσης",
+      "meaning_de": "Eine fehlende oder unzureichende Erfüllung einer relevanten Compliance-Anforderung.",
+      "examples": {
+        "de": "Die Compliance-Lücke muss bewertet und angemessen behandelt werden.",
+        "en": "The compliance gap must be assessed and appropriately addressed.",
+        "el": "Το κενό συμμόρφωσης πρέπει να αξιολογείται και να αντιμετωπίζεται κατάλληλα."
+      },
+      "phrase": {
+        "de": "Compliance-Lücken identifizieren",
+        "en": "identify compliance gaps",
+        "el": "εντοπίζω κενά συμμόρφωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Dokumentationslücke ist automatisch eine Compliance-Verletzung. Entscheidend ist, welche konkrete Anforderung betroffen ist und ob sie tatsächlich nicht erfüllt wird.",
+      "exercise_de": "„Wir müssen die identifizierten Compliance-Lücken priorisieren und geeignete Maßnahmen festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-926",
+      "number": 926,
+      "day": 309,
+      "date": "2026-11-05",
+      "topic": "Compliance-Lücken",
+      "de": "die Lückenanalyse",
+      "en": "gap analysis",
+      "el": "ανάλυση κενών",
+      "meaning_de": "Der systematische Vergleich zwischen einem bestehenden und einem erforderlichen Zustand.",
+      "examples": {
+        "de": "Die Lückenanalyse zeigt, welche Anforderungen noch nicht vollständig erfüllt werden.",
+        "en": "The gap analysis shows which requirements have not yet been fully met.",
+        "el": "Η ανάλυση κενών δείχνει ποιες απαιτήσεις δεν έχουν ακόμη εκπληρωθεί πλήρως."
+      },
+      "phrase": {
+        "de": "Lückenanalyse durchführen",
+        "en": "conduct a gap analysis",
+        "el": "διενεργώ ανάλυση κενών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Dokumentationslücke ist automatisch eine Compliance-Verletzung. Entscheidend ist, welche konkrete Anforderung betroffen ist und ob sie tatsächlich nicht erfüllt wird.",
+      "exercise_de": "„Wir müssen die identifizierten Compliance-Lücken priorisieren und geeignete Maßnahmen festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-927",
+      "number": 927,
+      "day": 309,
+      "date": "2026-11-05",
+      "topic": "Compliance-Lücken",
+      "de": "die Lückenschließung",
+      "en": "gap remediation / gap closure",
+      "el": "κάλυψη κενών",
+      "meaning_de": "Die Umsetzung von Maßnahmen zur Beseitigung identifizierter Lücken.",
+      "examples": {
+        "de": "Für die Lückenschließung müssen geeignete Maßnahmen und Verantwortlichkeiten festgelegt werden.",
+        "en": "Appropriate actions and responsibilities must be defined for gap remediation.",
+        "el": "Πρέπει να καθοριστούν κατάλληλες ενέργειες και αρμοδιότητες για την κάλυψη των κενών."
+      },
+      "phrase": {
+        "de": "Lücken schließen",
+        "en": "close gaps",
+        "el": "καλύπτω κενά"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Dokumentationslücke ist automatisch eine Compliance-Verletzung. Entscheidend ist, welche konkrete Anforderung betroffen ist und ob sie tatsächlich nicht erfüllt wird.",
+      "exercise_de": "„Wir müssen die identifizierten Compliance-Lücken priorisieren und geeignete Maßnahmen festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-928",
+      "number": 928,
+      "day": 310,
+      "date": "2026-11-06",
+      "topic": "Regulatorische Änderungen",
+      "de": "die regulatorische Änderung",
+      "en": "regulatory change",
+      "el": "κανονιστική αλλαγή",
+      "meaning_de": "Eine Veränderung verbindlicher regulatorischer Anforderungen.",
+      "examples": {
+        "de": "Eine regulatorische Änderung kann Anpassungen unserer internen Prozesse erforderlich machen.",
+        "en": "A regulatory change may require adjustments to our internal processes.",
+        "el": "Μια κανονιστική αλλαγή μπορεί να απαιτεί προσαρμογές στις εσωτερικές διαδικασίες μας."
+      },
+      "phrase": {
+        "de": "regulatorische Änderungen überwachen",
+        "en": "monitor regulatory changes",
+        "el": "παρακολουθώ κανονιστικές αλλαγές"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede neue regulatorische Veröffentlichung führt automatisch zu einer neuen Verpflichtung für das Unternehmen. Zunächst müssen Anwendbarkeit, Inkrafttreten und konkrete Anforderungen geprüft werden.",
+      "exercise_de": "„Wir müssen regulatorische Änderungen überwachen und ihre Auswirkungen auf unser Unternehmen bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-929",
+      "number": 929,
+      "day": 310,
+      "date": "2026-11-06",
+      "topic": "Regulatorische Änderungen",
+      "de": "die Rechtsbeobachtung",
+      "en": "legal monitoring / regulatory monitoring",
+      "el": "παρακολούθηση νομοθεσίας",
+      "meaning_de": "Die systematische Beobachtung relevanter rechtlicher Entwicklungen.",
+      "examples": {
+        "de": "Die Rechtsbeobachtung hilft uns, neue Verpflichtungen frühzeitig zu erkennen.",
+        "en": "Legal monitoring helps us identify new obligations at an early stage.",
+        "el": "Η παρακολούθηση νομοθεσίας μας βοηθά να εντοπίζουμε έγκαιρα νέες υποχρεώσεις."
+      },
+      "phrase": {
+        "de": "Rechtsentwicklungen verfolgen",
+        "en": "monitor legal developments",
+        "el": "παρακολουθώ νομοθετικές εξελίξεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede neue regulatorische Veröffentlichung führt automatisch zu einer neuen Verpflichtung für das Unternehmen. Zunächst müssen Anwendbarkeit, Inkrafttreten und konkrete Anforderungen geprüft werden.",
+      "exercise_de": "„Wir müssen regulatorische Änderungen überwachen und ihre Auswirkungen auf unser Unternehmen bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-930",
+      "number": 930,
+      "day": 310,
+      "date": "2026-11-06",
+      "topic": "Regulatorische Änderungen",
+      "de": "die Änderungsrelevanz",
+      "en": "relevance of a change",
+      "el": "σημασία μιας αλλαγής",
+      "meaning_de": "Die Bedeutung einer Veränderung für die Organisation.",
+      "examples": {
+        "de": "Wir müssen die Änderungsrelevanz für unsere Managementsysteme bewerten.",
+        "en": "We must assess the relevance of the change to our management systems.",
+        "el": "Πρέπει να αξιολογήσουμε τη σημασία της αλλαγής για τα συστήματα διαχείρισής μας."
+      },
+      "phrase": {
+        "de": "Änderungsrelevanz bewerten",
+        "en": "assess the relevance of a change",
+        "el": "αξιολογώ τη σημασία μιας αλλαγής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede neue regulatorische Veröffentlichung führt automatisch zu einer neuen Verpflichtung für das Unternehmen. Zunächst müssen Anwendbarkeit, Inkrafttreten und konkrete Anforderungen geprüft werden.",
+      "exercise_de": "„Wir müssen regulatorische Änderungen überwachen und ihre Auswirkungen auf unser Unternehmen bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-931",
+      "number": 931,
+      "day": 311,
+      "date": "2026-11-07",
+      "topic": "Compliance-Risiken",
+      "de": "das Compliance-Risiko",
+      "en": "compliance risk",
+      "el": "κίνδυνος μη συμμόρφωσης",
+      "meaning_de": "Ein Risiko, das durch die mögliche Nichterfüllung relevanter Compliance-Verpflichtungen entsteht.",
+      "examples": {
+        "de": "Eine unzureichende Umsetzung gesetzlicher Anforderungen kann ein Compliance-Risiko darstellen.",
+        "en": "Inadequate implementation of legal requirements can represent a compliance risk.",
+        "el": "Η ανεπαρκής εφαρμογή νομικών απαιτήσεων μπορεί να αποτελεί κίνδυνο μη συμμόρφωσης."
+      },
+      "phrase": {
+        "de": "Compliance-Risiken bewerten",
+        "en": "assess compliance risks",
+        "el": "αξιολογώ κινδύνους μη συμμόρφωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Akzeptanz eines Compliance-Risikos macht einen bestehenden Rechtsverstoß nicht zulässig. Gesetzliche Verpflichtungen bleiben verbindlich.",
+      "exercise_de": "„Wir müssen die Compliance-Risiken bewerten und geeignete Maßnahmen zur Erfüllung der Anforderungen festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-932",
+      "number": 932,
+      "day": 311,
+      "date": "2026-11-07",
+      "topic": "Compliance-Risiken",
+      "de": "die Compliance-Risikobewertung",
+      "en": "compliance risk assessment",
+      "el": "αξιολόγηση κινδύνων συμμόρφωσης",
+      "meaning_de": "Die systematische Bewertung möglicher Auswirkungen aus der Nichterfüllung relevanter Verpflichtungen.",
+      "examples": {
+        "de": "Die Compliance-Risikobewertung berücksichtigt mögliche rechtliche und geschäftliche Auswirkungen.",
+        "en": "The compliance risk assessment considers potential legal and business impacts.",
+        "el": "Η αξιολόγηση κινδύνων συμμόρφωσης λαμβάνει υπόψη πιθανές νομικές και επιχειρησιακές επιπτώσεις."
+      },
+      "phrase": {
+        "de": "Compliance-Risikobewertung durchführen",
+        "en": "conduct a compliance risk assessment",
+        "el": "διενεργώ αξιολόγηση κινδύνων συμμόρφωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Akzeptanz eines Compliance-Risikos macht einen bestehenden Rechtsverstoß nicht zulässig. Gesetzliche Verpflichtungen bleiben verbindlich.",
+      "exercise_de": "„Wir müssen die Compliance-Risiken bewerten und geeignete Maßnahmen zur Erfüllung der Anforderungen festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-933",
+      "number": 933,
+      "day": 311,
+      "date": "2026-11-07",
+      "topic": "Compliance-Risiken",
+      "de": "die Compliance-Risikobehandlung",
+      "en": "compliance risk treatment",
+      "el": "αντιμετώπιση κινδύνων συμμόρφωσης",
+      "meaning_de": "Die Auswahl und Umsetzung geeigneter Maßnahmen zur Behandlung von Compliance-Risiken.",
+      "examples": {
+        "de": "Die Compliance-Risikobehandlung muss die zugrunde liegenden Verpflichtungen berücksichtigen.",
+        "en": "Compliance risk treatment must consider the underlying obligations.",
+        "el": "Η αντιμετώπιση κινδύνων συμμόρφωσης πρέπει να λαμβάνει υπόψη τις υποκείμενες υποχρεώσεις."
+      },
+      "phrase": {
+        "de": "Compliance-Risiken behandeln",
+        "en": "treat compliance risks",
+        "el": "αντιμετωπίζω κινδύνους συμμόρφωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Akzeptanz eines Compliance-Risikos macht einen bestehenden Rechtsverstoß nicht zulässig. Gesetzliche Verpflichtungen bleiben verbindlich.",
+      "exercise_de": "„Wir müssen die Compliance-Risiken bewerten und geeignete Maßnahmen zur Erfüllung der Anforderungen festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-934",
+      "number": 934,
+      "day": 312,
+      "date": "2026-11-08",
+      "topic": "IMS-Grundlagen",
+      "de": "das integrierte Managementsystem",
+      "en": "integrated management system (IMS)",
+      "el": "ενοποιημένο σύστημα διαχείρισης",
+      "meaning_de": "Ein Managementsystem, das Anforderungen und Prozesse verschiedener Managementsysteme miteinander verbindet.",
+      "examples": {
+        "de": "Unser integriertes Managementsystem verbindet gemeinsame Anforderungen aus mehreren Managementsystemnormen.",
+        "en": "Our integrated management system combines common requirements from several management system standards.",
+        "el": "Το ενοποιημένο σύστημα διαχείρισης μας συνδυάζει κοινές απαιτήσεις από διάφορα πρότυπα συστημάτων διαχείρισης."
+      },
+      "phrase": {
+        "de": "IMS weiterentwickeln",
+        "en": "develop the IMS further",
+        "el": "αναπτύσσω περαιτέρω το IMS"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Integration bedeutet nicht, dass alle Normanforderungen identisch sind. Gemeinsame Prozesse können integriert werden, während spezifische Anforderungen weiterhin berücksichtigt werden müssen.",
+      "exercise_de": "„Wir möchten gemeinsame Anforderungen in unserem IMS zusammenführen und unnötige Doppelungen vermeiden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-935",
+      "number": 935,
+      "day": 312,
+      "date": "2026-11-08",
+      "topic": "IMS-Grundlagen",
+      "de": "die Managementsystemanforderung",
+      "en": "management system requirement",
+      "el": "απαίτηση συστήματος διαχείρισης",
+      "meaning_de": "Eine Anforderung an die Gestaltung oder den Betrieb eines Managementsystems.",
+      "examples": {
+        "de": "Die Managementsystemanforderungen müssen systematisch berücksichtigt werden.",
+        "en": "The management system requirements must be addressed systematically.",
+        "el": "Οι απαιτήσεις συστημάτων διαχείρισης πρέπει να αντιμετωπίζονται συστηματικά."
+      },
+      "phrase": {
+        "de": "Anforderungen integrieren",
+        "en": "integrate requirements",
+        "el": "ενσωματώνω απαιτήσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Integration bedeutet nicht, dass alle Normanforderungen identisch sind. Gemeinsame Prozesse können integriert werden, während spezifische Anforderungen weiterhin berücksichtigt werden müssen.",
+      "exercise_de": "„Wir möchten gemeinsame Anforderungen in unserem IMS zusammenführen und unnötige Doppelungen vermeiden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-936",
+      "number": 936,
+      "day": 312,
+      "date": "2026-11-08",
+      "topic": "IMS-Grundlagen",
+      "de": "die gemeinsame Anforderung",
+      "en": "common requirement / shared requirement",
+      "el": "κοινή απαίτηση",
+      "meaning_de": "Eine Anforderung, die in mehreren Managementsystemen in ähnlicher Form vorkommt.",
+      "examples": {
+        "de": "Die Dokumentenlenkung ist ein Beispiel für eine gemeinsame Anforderung mehrerer Managementsysteme.",
+        "en": "Document control is an example of a common requirement across several management systems.",
+        "el": "Ο έλεγχος εγγράφων αποτελεί παράδειγμα κοινής απαίτησης σε διάφορα συστήματα διαχείρισης."
+      },
+      "phrase": {
+        "de": "gemeinsame Anforderungen identifizieren",
+        "en": "identify common requirements",
+        "el": "εντοπίζω κοινές απαιτήσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Integration bedeutet nicht, dass alle Normanforderungen identisch sind. Gemeinsame Prozesse können integriert werden, während spezifische Anforderungen weiterhin berücksichtigt werden müssen.",
+      "exercise_de": "„Wir möchten gemeinsame Anforderungen in unserem IMS zusammenführen und unnötige Doppelungen vermeiden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-937",
+      "number": 937,
+      "day": 313,
+      "date": "2026-11-09",
+      "topic": "IMS-Struktur",
+      "de": "die IMS-Struktur",
+      "en": "IMS structure",
+      "el": "δομή ενοποιημένου συστήματος διαχείρισης",
+      "meaning_de": "Die organisatorische und dokumentarische Struktur eines integrierten Managementsystems.",
+      "examples": {
+        "de": "Die IMS-Struktur muss für alle beteiligten Fachbereiche verständlich sein.",
+        "en": "The IMS structure must be understandable to all departments involved.",
+        "el": "Η δομή του ενοποιημένου συστήματος διαχείρισης πρέπει να είναι κατανοητή σε όλα τα εμπλεκόμενα τμήματα."
+      },
+      "phrase": {
+        "de": "IMS-Struktur definieren",
+        "en": "define the IMS structure",
+        "el": "καθορίζω τη δομή του IMS"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine übersichtliche Prozesslandschaft ist hilfreich, ersetzt aber keine erforderliche Beschreibung der tatsächlich relevanten Prozesse.",
+      "exercise_de": "„Unsere IMS-Struktur muss die wesentlichen Prozesse und ihre Schnittstellen verständlich darstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-938",
+      "number": 938,
+      "day": 313,
+      "date": "2026-11-09",
+      "topic": "IMS-Struktur",
+      "de": "die Prozesslandschaft",
+      "en": "process landscape",
+      "el": "χάρτης διαδικασιών",
+      "meaning_de": "Eine strukturierte Übersicht über die wesentlichen Prozesse einer Organisation.",
+      "examples": {
+        "de": "Die Prozesslandschaft zeigt die Zusammenhänge zwischen unseren Management- und Geschäftsprozessen.",
+        "en": "The process landscape shows the relationships between our management and business processes.",
+        "el": "Ο χάρτης διαδικασιών δείχνει τις σχέσεις μεταξύ των διαδικασιών διαχείρισης και των επιχειρησιακών διαδικασιών μας."
+      },
+      "phrase": {
+        "de": "Prozesslandschaft erstellen",
+        "en": "develop a process landscape",
+        "el": "δημιουργώ χάρτη διαδικασιών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine übersichtliche Prozesslandschaft ist hilfreich, ersetzt aber keine erforderliche Beschreibung der tatsächlich relevanten Prozesse.",
+      "exercise_de": "„Unsere IMS-Struktur muss die wesentlichen Prozesse und ihre Schnittstellen verständlich darstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-939",
+      "number": 939,
+      "day": 313,
+      "date": "2026-11-09",
+      "topic": "IMS-Struktur",
+      "de": "die Prozessverknüpfung",
+      "en": "process interconnection / process linkage",
+      "el": "διασύνδεση διαδικασιών",
+      "meaning_de": "Die Verbindung zwischen verschiedenen Prozessen.",
+      "examples": {
+        "de": "Die Prozessverknüpfung muss relevante Übergaben und Verantwortlichkeiten berücksichtigen.",
+        "en": "Process interconnections must consider relevant handovers and responsibilities.",
+        "el": "Οι διασυνδέσεις διαδικασιών πρέπει να λαμβάνουν υπόψη τις σχετικές παραδόσεις και αρμοδιότητες."
+      },
+      "phrase": {
+        "de": "Prozesse miteinander verknüpfen",
+        "en": "link processes",
+        "el": "διασυνδέω διαδικασίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine übersichtliche Prozesslandschaft ist hilfreich, ersetzt aber keine erforderliche Beschreibung der tatsächlich relevanten Prozesse.",
+      "exercise_de": "„Unsere IMS-Struktur muss die wesentlichen Prozesse und ihre Schnittstellen verständlich darstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-940",
+      "number": 940,
+      "day": 314,
+      "date": "2026-11-10",
+      "topic": "Gemeinsame Prozesse",
+      "de": "der gemeinsame Managementprozess",
+      "en": "shared management process",
+      "el": "κοινή διαδικασία διαχείρισης",
+      "meaning_de": "Ein Prozess, der Anforderungen mehrerer Managementsysteme unterstützt.",
+      "examples": {
+        "de": "Die Managementbewertung kann als gemeinsamer Managementprozess gestaltet werden.",
+        "en": "Management review can be designed as a shared management process.",
+        "el": "Η ανασκόπηση από τη διοίκηση μπορεί να σχεδιαστεί ως κοινή διαδικασία διαχείρισης."
+      },
+      "phrase": {
+        "de": "Managementprozesse integrieren",
+        "en": "integrate management processes",
+        "el": "ενοποιώ διαδικασίες διαχείρισης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jeder Prozess sollte vollständig standardisiert werden. Unterschiedliche operative Anforderungen können bereichsspezifische Lösungen erforderlich machen.",
+      "exercise_de": "„Wir möchten gemeinsame Managementprozesse harmonisieren, ohne die operativen Besonderheiten der Fachbereiche zu ignorieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-941",
+      "number": 941,
+      "day": 314,
+      "date": "2026-11-10",
+      "topic": "Gemeinsame Prozesse",
+      "de": "die Prozessharmonisierung",
+      "en": "process harmonization",
+      "el": "εναρμόνιση διαδικασιών",
+      "meaning_de": "Die Abstimmung ähnlicher Prozesse zur Reduzierung unnötiger Unterschiede.",
+      "examples": {
+        "de": "Die Prozessharmonisierung kann Doppelarbeit zwischen den Managementsystemen reduzieren.",
+        "en": "Process harmonization can reduce duplicated work across management systems.",
+        "el": "Η εναρμόνιση διαδικασιών μπορεί να μειώσει τη διπλή εργασία μεταξύ των συστημάτων διαχείρισης."
+      },
+      "phrase": {
+        "de": "Prozesse harmonisieren",
+        "en": "harmonize processes",
+        "el": "εναρμονίζω διαδικασίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jeder Prozess sollte vollständig standardisiert werden. Unterschiedliche operative Anforderungen können bereichsspezifische Lösungen erforderlich machen.",
+      "exercise_de": "„Wir möchten gemeinsame Managementprozesse harmonisieren, ohne die operativen Besonderheiten der Fachbereiche zu ignorieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-942",
+      "number": 942,
+      "day": 314,
+      "date": "2026-11-10",
+      "topic": "Gemeinsame Prozesse",
+      "de": "die Prozessstandardisierung",
+      "en": "process standardization",
+      "el": "τυποποίηση διαδικασιών",
+      "meaning_de": "Die Festlegung einheitlicher Vorgehensweisen für vergleichbare Tätigkeiten.",
+      "examples": {
+        "de": "Die Prozessstandardisierung soll die Qualität und Nachvollziehbarkeit verbessern.",
+        "en": "Process standardization is intended to improve quality and traceability.",
+        "el": "Η τυποποίηση διαδικασιών αποσκοπεί στη βελτίωση της ποιότητας και της ιχνηλασιμότητας."
+      },
+      "phrase": {
+        "de": "Prozesse standardisieren",
+        "en": "standardize processes",
+        "el": "τυποποιώ διαδικασίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jeder Prozess sollte vollständig standardisiert werden. Unterschiedliche operative Anforderungen können bereichsspezifische Lösungen erforderlich machen.",
+      "exercise_de": "„Wir möchten gemeinsame Managementprozesse harmonisieren, ohne die operativen Besonderheiten der Fachbereiche zu ignorieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-943",
+      "number": 943,
+      "day": 315,
+      "date": "2026-11-11",
+      "topic": "IMS-Dokumentation",
+      "de": "die IMS-Dokumentation",
+      "en": "IMS documentation",
+      "el": "τεκμηρίωση ενοποιημένου συστήματος διαχείρισης",
+      "meaning_de": "Die Gesamtheit der dokumentierten Informationen eines integrierten Managementsystems.",
+      "examples": {
+        "de": "Die IMS-Dokumentation muss aktuelle und freigegebene Anforderungen enthalten.",
+        "en": "The IMS documentation must contain current and approved requirements.",
+        "el": "Η τεκμηρίωση του ενοποιημένου συστήματος διαχείρισης πρέπει να περιλαμβάνει ισχύουσες και εγκεκριμένες απαιτήσεις."
+      },
+      "phrase": {
+        "de": "IMS-Dokumentation aktualisieren",
+        "en": "update IMS documentation",
+        "el": "επικαιροποιώ την τεκμηρίωση του IMS"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Dokumentenkonsolidierung darf nicht dazu führen, dass spezifische Anforderungen verloren gehen oder Verantwortlichkeiten unklar werden.",
+      "exercise_de": "„Wir müssen unsere IMS-Dokumentation konsolidieren und unnötige Doppelungen vermeiden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-944",
+      "number": 944,
+      "day": 315,
+      "date": "2026-11-11",
+      "topic": "IMS-Dokumentation",
+      "de": "die Dokumentenkonsolidierung",
+      "en": "document consolidation",
+      "el": "ενοποίηση εγγράφων",
+      "meaning_de": "Die Zusammenführung ähnlicher oder zusammengehöriger Dokumenteninhalte.",
+      "examples": {
+        "de": "Die Dokumentenkonsolidierung soll unnötige Wiederholungen reduzieren.",
+        "en": "Document consolidation is intended to reduce unnecessary duplication.",
+        "el": "Η ενοποίηση εγγράφων αποσκοπεί στη μείωση περιττών επαναλήψεων."
+      },
+      "phrase": {
+        "de": "Dokumente konsolidieren",
+        "en": "consolidate documents",
+        "el": "ενοποιώ έγγραφα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Dokumentenkonsolidierung darf nicht dazu führen, dass spezifische Anforderungen verloren gehen oder Verantwortlichkeiten unklar werden.",
+      "exercise_de": "„Wir müssen unsere IMS-Dokumentation konsolidieren und unnötige Doppelungen vermeiden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-945",
+      "number": 945,
+      "day": 315,
+      "date": "2026-11-11",
+      "topic": "IMS-Dokumentation",
+      "de": "die Dokumentenredundanz",
+      "en": "document redundancy / duplicated documentation",
+      "el": "πλεονασμός τεκμηρίωσης",
+      "meaning_de": "Die unnötige Wiederholung gleicher Informationen in mehreren Dokumenten.",
+      "examples": {
+        "de": "Eine hohe Dokumentenredundanz erhöht den Aufwand für die Aktualisierung.",
+        "en": "Excessive document redundancy increases the effort required for updates.",
+        "el": "Ο υπερβολικός πλεονασμός τεκμηρίωσης αυξάνει την προσπάθεια που απαιτείται για τις επικαιροποιήσεις."
+      },
+      "phrase": {
+        "de": "Doppelungen vermeiden",
+        "en": "avoid duplication",
+        "el": "αποφεύγω διπλές καταχωρίσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Dokumentenkonsolidierung darf nicht dazu führen, dass spezifische Anforderungen verloren gehen oder Verantwortlichkeiten unklar werden.",
+      "exercise_de": "„Wir müssen unsere IMS-Dokumentation konsolidieren und unnötige Doppelungen vermeiden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-946",
+      "number": 946,
+      "day": 316,
+      "date": "2026-11-12",
+      "topic": "Dokumentenarchitektur",
+      "de": "die Dokumentenarchitektur",
+      "en": "document architecture",
+      "el": "αρχιτεκτονική εγγράφων",
+      "meaning_de": "Die strukturierte Gestaltung und Organisation von Dokumenten.",
+      "examples": {
+        "de": "Eine klare Dokumentenarchitektur erleichtert die Suche nach relevanten Informationen.",
+        "en": "A clear document architecture makes it easier to find relevant information.",
+        "el": "Μια σαφής αρχιτεκτονική εγγράφων διευκολύνει την αναζήτηση σχετικών πληροφοριών."
+      },
+      "phrase": {
+        "de": "Dokumentenarchitektur entwickeln",
+        "en": "develop a document architecture",
+        "el": "αναπτύσσω αρχιτεκτονική εγγράφων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine neue Ordnerstruktur allein löst nicht automatisch Probleme mit veralteten Dokumenten. Dokumentenstatus, Verantwortlichkeiten und Pflegeprozesse müssen ebenfalls berücksichtigt werden.",
+      "exercise_de": "„Unsere Informationsarchitektur muss sicherstellen, dass aktuelle und freigegebene Dokumente schnell gefunden werden können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-947",
+      "number": 947,
+      "day": 316,
+      "date": "2026-11-12",
+      "topic": "Dokumentenarchitektur",
+      "de": "die Informationsarchitektur",
+      "en": "information architecture",
+      "el": "αρχιτεκτονική πληροφοριών",
+      "meaning_de": "Die strukturierte Organisation von Informationen zur Unterstützung ihrer Nutzung und Auffindbarkeit.",
+      "examples": {
+        "de": "Die Informationsarchitektur unseres SharePoints soll die zuverlässige Informationssuche unterstützen.",
+        "en": "The information architecture of our SharePoint environment is intended to support reliable information retrieval.",
+        "el": "Η αρχιτεκτονική πληροφοριών του περιβάλλοντος SharePoint μας αποσκοπεί στην υποστήριξη αξιόπιστης αναζήτησης πληροφοριών."
+      },
+      "phrase": {
+        "de": "Informationsarchitektur gestalten",
+        "en": "design information architecture",
+        "el": "σχεδιάζω αρχιτεκτονική πληροφοριών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine neue Ordnerstruktur allein löst nicht automatisch Probleme mit veralteten Dokumenten. Dokumentenstatus, Verantwortlichkeiten und Pflegeprozesse müssen ebenfalls berücksichtigt werden.",
+      "exercise_de": "„Unsere Informationsarchitektur muss sicherstellen, dass aktuelle und freigegebene Dokumente schnell gefunden werden können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-948",
+      "number": 948,
+      "day": 316,
+      "date": "2026-11-12",
+      "topic": "Dokumentenarchitektur",
+      "de": "die Informationsauffindbarkeit",
+      "en": "information findability",
+      "el": "ευκολία εντοπισμού πληροφοριών",
+      "meaning_de": "Die Eigenschaft, dass benötigte Informationen schnell und zuverlässig gefunden werden können.",
+      "examples": {
+        "de": "Eine logische Ablagestruktur verbessert die Informationsauffindbarkeit.",
+        "en": "A logical filing structure improves information findability.",
+        "el": "Μια λογική δομή αρχειοθέτησης βελτιώνει την ευκολία εντοπισμού πληροφοριών."
+      },
+      "phrase": {
+        "de": "Informationen schnell finden",
+        "en": "find information quickly",
+        "el": "βρίσκω πληροφορίες γρήγορα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine neue Ordnerstruktur allein löst nicht automatisch Probleme mit veralteten Dokumenten. Dokumentenstatus, Verantwortlichkeiten und Pflegeprozesse müssen ebenfalls berücksichtigt werden.",
+      "exercise_de": "„Unsere Informationsarchitektur muss sicherstellen, dass aktuelle und freigegebene Dokumente schnell gefunden werden können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-949",
+      "number": 949,
+      "day": 317,
+      "date": "2026-11-13",
+      "topic": "Dokumentenqualität",
+      "de": "die Dokumentenqualität",
+      "en": "document quality",
+      "el": "ποιότητα εγγράφων",
+      "meaning_de": "Die Eignung eines Dokuments hinsichtlich Richtigkeit, Verständlichkeit und Zweckmäßigkeit.",
+      "examples": {
+        "de": "Die Dokumentenqualität beeinflusst die praktische Umsetzung unserer Anforderungen.",
+        "en": "Document quality influences the practical implementation of our requirements.",
+        "el": "Η ποιότητα εγγράφων επηρεάζει την πρακτική εφαρμογή των απαιτήσεών μας."
+      },
+      "phrase": {
+        "de": "Dokumentenqualität verbessern",
+        "en": "improve document quality",
+        "el": "βελτιώνω την ποιότητα εγγράφων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein formal korrektes Dokument ist nicht automatisch praktisch geeignet. Entscheidend ist, ob die Zielgruppe die Anforderungen versteht und anwenden kann.",
+      "exercise_de": "„Unsere Verfahren müssen fachlich korrekt, verständlich und praktisch anwendbar sein.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-950",
+      "number": 950,
+      "day": 317,
+      "date": "2026-11-13",
+      "topic": "Dokumentenqualität",
+      "de": "die Dokumentenverständlichkeit",
+      "en": "document clarity / readability",
+      "el": "σαφήνεια εγγράφου",
+      "meaning_de": "Die Eigenschaft, dass Dokumenteninhalte leicht verstanden werden können.",
+      "examples": {
+        "de": "Eine hohe Dokumentenverständlichkeit erleichtert die Umsetzung durch die Fachbereiche.",
+        "en": "Clear and readable documents make implementation easier for departments.",
+        "el": "Τα σαφή και ευανάγνωστα έγγραφα διευκολύνουν την εφαρμογή από τα τμήματα."
+      },
+      "phrase": {
+        "de": "Dokumente verständlich formulieren",
+        "en": "write documents clearly",
+        "el": "διατυπώνω έγγραφα με σαφήνεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein formal korrektes Dokument ist nicht automatisch praktisch geeignet. Entscheidend ist, ob die Zielgruppe die Anforderungen versteht und anwenden kann.",
+      "exercise_de": "„Unsere Verfahren müssen fachlich korrekt, verständlich und praktisch anwendbar sein.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-951",
+      "number": 951,
+      "day": 317,
+      "date": "2026-11-13",
+      "topic": "Dokumentenqualität",
+      "de": "die Dokumenteneignung",
+      "en": "document suitability",
+      "el": "καταλληλότητα εγγράφου",
+      "meaning_de": "Die Eignung eines Dokuments für seinen vorgesehenen Zweck.",
+      "examples": {
+        "de": "Die Dokumenteneignung muss vor der Freigabe bewertet werden.",
+        "en": "Document suitability must be assessed before approval.",
+        "el": "Η καταλληλότητα εγγράφου πρέπει να αξιολογείται πριν από την έγκριση."
+      },
+      "phrase": {
+        "de": "Eignung prüfen",
+        "en": "assess suitability",
+        "el": "αξιολογώ την καταλληλότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein formal korrektes Dokument ist nicht automatisch praktisch geeignet. Entscheidend ist, ob die Zielgruppe die Anforderungen versteht und anwenden kann.",
+      "exercise_de": "„Unsere Verfahren müssen fachlich korrekt, verständlich und praktisch anwendbar sein.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-952",
+      "number": 952,
+      "day": 318,
+      "date": "2026-11-14",
+      "topic": "Prozessdokumentation",
+      "de": "die Prozessdokumentation",
+      "en": "process documentation",
+      "el": "τεκμηρίωση διαδικασιών",
+      "meaning_de": "Die strukturierte Beschreibung eines Prozesses und seiner relevanten Informationen.",
+      "examples": {
+        "de": "Die Prozessdokumentation beschreibt die wesentlichen Tätigkeiten und Verantwortlichkeiten.",
+        "en": "Process documentation describes the key activities and responsibilities.",
+        "el": "Η τεκμηρίωση διαδικασιών περιγράφει τις βασικές δραστηριότητες και αρμοδιότητες."
+      },
+      "phrase": {
+        "de": "Prozesse dokumentieren",
+        "en": "document processes",
+        "el": "τεκμηριώνω διαδικασίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Prozessbeschreibung sollte nicht nur Tätigkeiten aufzählen. Auch Zweck, Verantwortlichkeiten, Schnittstellen und erwartete Ergebnisse können relevant sein.",
+      "exercise_de": "„Wir müssen den Prozess so beschreiben, dass Verantwortlichkeiten und Ergebnisse eindeutig sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-953",
+      "number": 953,
+      "day": 318,
+      "date": "2026-11-14",
+      "topic": "Prozessdokumentation",
+      "de": "die Prozessbeschreibung",
+      "en": "process description",
+      "el": "περιγραφή διαδικασίας",
+      "meaning_de": "Eine verständliche Darstellung des Zwecks, Ablaufs und Ergebnisses eines Prozesses.",
+      "examples": {
+        "de": "Die Prozessbeschreibung muss die relevanten Schnittstellen berücksichtigen.",
+        "en": "The process description must consider the relevant interfaces.",
+        "el": "Η περιγραφή διαδικασίας πρέπει να λαμβάνει υπόψη τα σχετικά σημεία διασύνδεσης."
+      },
+      "phrase": {
+        "de": "Prozess beschreiben",
+        "en": "describe a process",
+        "el": "περιγράφω μια διαδικασία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Prozessbeschreibung sollte nicht nur Tätigkeiten aufzählen. Auch Zweck, Verantwortlichkeiten, Schnittstellen und erwartete Ergebnisse können relevant sein.",
+      "exercise_de": "„Wir müssen den Prozess so beschreiben, dass Verantwortlichkeiten und Ergebnisse eindeutig sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-954",
+      "number": 954,
+      "day": 318,
+      "date": "2026-11-14",
+      "topic": "Prozessdokumentation",
+      "de": "das Prozessergebnis",
+      "en": "process output",
+      "el": "αποτέλεσμα διαδικασίας",
+      "meaning_de": "Das Ergebnis, das durch einen Prozess erzeugt wird.",
+      "examples": {
+        "de": "Das Prozessergebnis muss den festgelegten Anforderungen entsprechen.",
+        "en": "The process output must meet the defined requirements.",
+        "el": "Το αποτέλεσμα διαδικασίας πρέπει να πληροί τις καθορισμένες απαιτήσεις."
+      },
+      "phrase": {
+        "de": "Prozessergebnisse definieren",
+        "en": "define process outputs",
+        "el": "καθορίζω αποτελέσματα διαδικασιών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Prozessbeschreibung sollte nicht nur Tätigkeiten aufzählen. Auch Zweck, Verantwortlichkeiten, Schnittstellen und erwartete Ergebnisse können relevant sein.",
+      "exercise_de": "„Wir müssen den Prozess so beschreiben, dass Verantwortlichkeiten und Ergebnisse eindeutig sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-955",
+      "number": 955,
+      "day": 319,
+      "date": "2026-11-15",
+      "topic": "Governance-Strukturen",
+      "de": "die Governance-Struktur",
+      "en": "governance structure",
+      "el": "δομή διακυβέρνησης",
+      "meaning_de": "Die organisatorische Verteilung von Entscheidungsbefugnissen, Verantwortlichkeiten und Aufsichtsfunktionen.",
+      "examples": {
+        "de": "Eine klare Governance-Struktur unterstützt nachvollziehbare Managemententscheidungen.",
+        "en": "A clear governance structure supports transparent and traceable management decisions.",
+        "el": "Μια σαφής δομή διακυβέρνησης υποστηρίζει διαφανείς και ιχνηλάσιμες αποφάσεις της διοίκησης."
+      },
+      "phrase": {
+        "de": "Governance-Struktur definieren",
+        "en": "define a governance structure",
+        "el": "καθορίζω δομή διακυβέρνησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein zusätzliches Gremium verbessert Governance nicht automatisch. Entscheidend sind klare Befugnisse, geeignete Informationen und wirksame Entscheidungen.",
+      "exercise_de": "„Wir müssen festlegen, welches Gremium für welche Entscheidungen verantwortlich ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-956",
+      "number": 956,
+      "day": 319,
+      "date": "2026-11-15",
+      "topic": "Governance-Strukturen",
+      "de": "das Entscheidungsgremium",
+      "en": "decision-making body / committee",
+      "el": "όργανο λήψης αποφάσεων",
+      "meaning_de": "Eine Gruppe, die bestimmte Entscheidungen innerhalb einer Organisation trifft.",
+      "examples": {
+        "de": "Das Entscheidungsgremium bewertet die vorgeschlagenen Handlungsoptionen.",
+        "en": "The decision-making body assesses the proposed courses of action.",
+        "el": "Το όργανο λήψης αποφάσεων αξιολογεί τις προτεινόμενες επιλογές δράσης."
+      },
+      "phrase": {
+        "de": "Entscheidungsgremium einbeziehen",
+        "en": "involve the decision-making body",
+        "el": "εμπλέκω το όργανο λήψης αποφάσεων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein zusätzliches Gremium verbessert Governance nicht automatisch. Entscheidend sind klare Befugnisse, geeignete Informationen und wirksame Entscheidungen.",
+      "exercise_de": "„Wir müssen festlegen, welches Gremium für welche Entscheidungen verantwortlich ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-957",
+      "number": 957,
+      "day": 319,
+      "date": "2026-11-15",
+      "topic": "Governance-Strukturen",
+      "de": "die Governance-Verantwortung",
+      "en": "governance responsibility",
+      "el": "ευθύνη διακυβέρνησης",
+      "meaning_de": "Die Verantwortung für die übergeordnete Steuerung und Überwachung eines Bereichs.",
+      "examples": {
+        "de": "Die Governance-Verantwortung muss eindeutig zugeordnet sein.",
+        "en": "Governance responsibility must be clearly assigned.",
+        "el": "Η ευθύνη διακυβέρνησης πρέπει να ανατίθεται με σαφήνεια."
+      },
+      "phrase": {
+        "de": "Governance-Verantwortung zuweisen",
+        "en": "assign governance responsibility",
+        "el": "αναθέτω ευθύνη διακυβέρνησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein zusätzliches Gremium verbessert Governance nicht automatisch. Entscheidend sind klare Befugnisse, geeignete Informationen und wirksame Entscheidungen.",
+      "exercise_de": "„Wir müssen festlegen, welches Gremium für welche Entscheidungen verantwortlich ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-958",
+      "number": 958,
+      "day": 320,
+      "date": "2026-11-16",
+      "topic": "Managementbewertung im IMS",
+      "de": "die integrierte Managementbewertung",
+      "en": "integrated management review",
+      "el": "ενοποιημένη ανασκόπηση από τη διοίκηση",
+      "meaning_de": "Eine gemeinsame Managementbewertung, die Anforderungen mehrerer Managementsysteme berücksichtigt.",
+      "examples": {
+        "de": "Eine integrierte Managementbewertung kann gemeinsame Themen verschiedener Managementsysteme zusammenführen.",
+        "en": "An integrated management review can combine common topics from different management systems.",
+        "el": "Μια ενοποιημένη ανασκόπηση από τη διοίκηση μπορεί να συνδυάσει κοινά θέματα διαφορετικών συστημάτων διαχείρισης."
+      },
+      "phrase": {
+        "de": "Managementbewertung integrieren",
+        "en": "integrate management reviews",
+        "el": "ενοποιώ ανασκοπήσεις διοίκησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine integrierte Managementbewertung ist sinnvoll, wenn alle relevanten Anforderungen der beteiligten Managementsysteme berücksichtigt werden. Gemeinsame Durchführung darf nicht zu fehlenden normenspezifischen Inhalten führen.",
+      "exercise_de": "„Wir möchten die Managementbewertungen integrieren und gemeinsame Themen effizient behandeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-959",
+      "number": 959,
+      "day": 320,
+      "date": "2026-11-16",
+      "topic": "Managementbewertung im IMS",
+      "de": "die Managementbewertungsvorbereitung",
+      "en": "management review preparation",
+      "el": "προετοιμασία ανασκόπησης διοίκησης",
+      "meaning_de": "Die Zusammenstellung der erforderlichen Informationen für eine Managementbewertung.",
+      "examples": {
+        "de": "Die Managementbewertungsvorbereitung umfasst die Auswertung relevanter Kennzahlen und Auditergebnisse.",
+        "en": "Management review preparation includes analyzing relevant metrics and audit results.",
+        "el": "Η προετοιμασία ανασκόπησης διοίκησης περιλαμβάνει την ανάλυση σχετικών δεικτών και αποτελεσμάτων ελέγχων."
+      },
+      "phrase": {
+        "de": "Managementbewertung vorbereiten",
+        "en": "prepare a management review",
+        "el": "προετοιμάζω ανασκόπηση διοίκησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine integrierte Managementbewertung ist sinnvoll, wenn alle relevanten Anforderungen der beteiligten Managementsysteme berücksichtigt werden. Gemeinsame Durchführung darf nicht zu fehlenden normenspezifischen Inhalten führen.",
+      "exercise_de": "„Wir möchten die Managementbewertungen integrieren und gemeinsame Themen effizient behandeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-960",
+      "number": 960,
+      "day": 320,
+      "date": "2026-11-16",
+      "topic": "Managementbewertung im IMS",
+      "de": "die Managementbewertungsentscheidung",
+      "en": "management review decision",
+      "el": "απόφαση ανασκόπησης διοίκησης",
+      "meaning_de": "Eine Entscheidung, die im Rahmen einer Managementbewertung getroffen wird.",
+      "examples": {
+        "de": "Die Managementbewertungsentscheidungen müssen nachvollziehbar dokumentiert werden.",
+        "en": "The management review decisions must be documented in a traceable manner.",
+        "el": "Οι αποφάσεις ανασκόπησης διοίκησης πρέπει να τεκμηριώνονται με ιχνηλάσιμο τρόπο."
+      },
+      "phrase": {
+        "de": "Entscheidungen dokumentieren",
+        "en": "document decisions",
+        "el": "τεκμηριώνω αποφάσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine integrierte Managementbewertung ist sinnvoll, wenn alle relevanten Anforderungen der beteiligten Managementsysteme berücksichtigt werden. Gemeinsame Durchführung darf nicht zu fehlenden normenspezifischen Inhalten führen.",
+      "exercise_de": "„Wir möchten die Managementbewertungen integrieren und gemeinsame Themen effizient behandeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-961",
+      "number": 961,
+      "day": 321,
+      "date": "2026-11-17",
+      "topic": "Managementinformationen",
+      "de": "die Managementkennzahl",
+      "en": "management metric / management KPI",
+      "el": "δείκτης διοίκησης",
+      "meaning_de": "Eine Kennzahl zur Unterstützung der Steuerung und Bewertung organisatorischer Ziele.",
+      "examples": {
+        "de": "Die Managementkennzahlen müssen relevante Informationen über die Leistung des IMS liefern.",
+        "en": "Management metrics must provide relevant information about IMS performance.",
+        "el": "Οι δείκτες διοίκησης πρέπει να παρέχουν σχετικές πληροφορίες για την απόδοση του IMS."
+      },
+      "phrase": {
+        "de": "Managementkennzahlen definieren",
+        "en": "define management metrics",
+        "el": "καθορίζω δείκτες διοίκησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Kennzahlen sollten Entscheidungen unterstützen. Eine große Anzahl von KPIs kann die Übersichtlichkeit verschlechtern, wenn ihre Aussagekraft unklar ist.",
+      "exercise_de": "„Wir müssen die Leistungsentwicklung analysieren und wesentliche Zielabweichungen dem Management erläutern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-962",
+      "number": 962,
+      "day": 321,
+      "date": "2026-11-17",
+      "topic": "Managementinformationen",
+      "de": "die Leistungsentwicklung",
+      "en": "performance trend",
+      "el": "τάση απόδοσης",
+      "meaning_de": "Die Veränderung der Leistung über einen bestimmten Zeitraum.",
+      "examples": {
+        "de": "Die Leistungsentwicklung zeigt, ob unsere Maßnahmen langfristig wirksam sind.",
+        "en": "The performance trend shows whether our controls remain effective over time.",
+        "el": "Η τάση απόδοσης δείχνει αν τα μέτρα μας παραμένουν αποτελεσματικά με την πάροδο του χρόνου."
+      },
+      "phrase": {
+        "de": "Leistungsentwicklung analysieren",
+        "en": "analyze performance trends",
+        "el": "αναλύω τάσεις απόδοσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Kennzahlen sollten Entscheidungen unterstützen. Eine große Anzahl von KPIs kann die Übersichtlichkeit verschlechtern, wenn ihre Aussagekraft unklar ist.",
+      "exercise_de": "„Wir müssen die Leistungsentwicklung analysieren und wesentliche Zielabweichungen dem Management erläutern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-963",
+      "number": 963,
+      "day": 321,
+      "date": "2026-11-17",
+      "topic": "Managementinformationen",
+      "de": "die Zielabweichung",
+      "en": "deviation from target / target variance",
+      "el": "απόκλιση από τον στόχο",
+      "meaning_de": "Eine Abweichung zwischen einem festgelegten Ziel und dem tatsächlich erreichten Ergebnis.",
+      "examples": {
+        "de": "Eine wesentliche Zielabweichung muss analysiert und angemessen behandelt werden.",
+        "en": "A significant deviation from target must be analyzed and appropriately addressed.",
+        "el": "Μια σημαντική απόκλιση από τον στόχο πρέπει να αναλύεται και να αντιμετωπίζεται κατάλληλα."
+      },
+      "phrase": {
+        "de": "Zielabweichungen analysieren",
+        "en": "analyze deviations from targets",
+        "el": "αναλύω αποκλίσεις από στόχους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Kennzahlen sollten Entscheidungen unterstützen. Eine große Anzahl von KPIs kann die Übersichtlichkeit verschlechtern, wenn ihre Aussagekraft unklar ist.",
+      "exercise_de": "„Wir müssen die Leistungsentwicklung analysieren und wesentliche Zielabweichungen dem Management erläutern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-964",
+      "number": 964,
+      "day": 322,
+      "date": "2026-11-18",
+      "topic": "Managemententscheidungen",
+      "de": "der Entscheidungsbedarf",
+      "en": "need for a decision / decision required",
+      "el": "ανάγκη λήψης απόφασης",
+      "meaning_de": "Eine Situation, in der eine Entscheidung durch eine zuständige Person oder ein Gremium erforderlich ist.",
+      "examples": {
+        "de": "Aufgrund der begrenzten Ressourcen besteht Entscheidungsbedarf hinsichtlich der Projektprioritäten.",
+        "en": "Due to limited resources, a decision is required on project priorities.",
+        "el": "Λόγω των περιορισμένων πόρων υπάρχει ανάγκη λήψης απόφασης σχετικά με τις προτεραιότητες του έργου."
+      },
+      "phrase": {
+        "de": "Entscheidungsbedarf aufzeigen",
+        "en": "highlight the need for a decision",
+        "el": "αναδεικνύω την ανάγκη λήψης απόφασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "GRC sollte nicht nur auf Probleme hinweisen, sondern klar darstellen, welche Entscheidung benötigt wird, bis wann sie erforderlich ist und welche Folgen eine Verzögerung haben kann.",
+      "exercise_de": "„Wir benötigen eine Managemententscheidung, damit die kritischen Projekte rechtzeitig gestartet werden können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-965",
+      "number": 965,
+      "day": 322,
+      "date": "2026-11-18",
+      "topic": "Managemententscheidungen",
+      "de": "die Entscheidungsfrist",
+      "en": "decision deadline",
+      "el": "προθεσμία λήψης απόφασης",
+      "meaning_de": "Der Termin, bis zu dem eine Entscheidung getroffen werden soll.",
+      "examples": {
+        "de": "Die Entscheidungsfrist muss die geplanten Projektmeilensteine berücksichtigen.",
+        "en": "The decision deadline must take the planned project milestones into account.",
+        "el": "Η προθεσμία λήψης απόφασης πρέπει να λαμβάνει υπόψη τα προγραμματισμένα ορόσημα του έργου."
+      },
+      "phrase": {
+        "de": "Entscheidungsfrist festlegen",
+        "en": "set a decision deadline",
+        "el": "ορίζω προθεσμία λήψης απόφασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "GRC sollte nicht nur auf Probleme hinweisen, sondern klar darstellen, welche Entscheidung benötigt wird, bis wann sie erforderlich ist und welche Folgen eine Verzögerung haben kann.",
+      "exercise_de": "„Wir benötigen eine Managemententscheidung, damit die kritischen Projekte rechtzeitig gestartet werden können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-966",
+      "number": 966,
+      "day": 322,
+      "date": "2026-11-18",
+      "topic": "Managemententscheidungen",
+      "de": "die Entscheidungsfolge",
+      "en": "consequence of a decision",
+      "el": "συνέπεια απόφασης",
+      "meaning_de": "Eine mögliche Auswirkung einer getroffenen Entscheidung.",
+      "examples": {
+        "de": "Die Entscheidungsfolgen müssen vor der Freigabe des Projekts bewertet werden.",
+        "en": "The consequences of the decision must be assessed before the project is approved.",
+        "el": "Οι συνέπειες της απόφασης πρέπει να αξιολογηθούν πριν από την έγκριση του έργου."
+      },
+      "phrase": {
+        "de": "Entscheidungsfolgen bewerten",
+        "en": "assess decision consequences",
+        "el": "αξιολογώ τις συνέπειες μιας απόφασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "GRC sollte nicht nur auf Probleme hinweisen, sondern klar darstellen, welche Entscheidung benötigt wird, bis wann sie erforderlich ist und welche Folgen eine Verzögerung haben kann.",
+      "exercise_de": "„Wir benötigen eine Managemententscheidung, damit die kritischen Projekte rechtzeitig gestartet werden können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-967",
+      "number": 967,
+      "day": 323,
+      "date": "2026-11-19",
+      "topic": "Ressourcen und Prioritäten",
+      "de": "die Ressourcenpriorisierung",
+      "en": "resource prioritization",
+      "el": "ιεράρχηση πόρων",
+      "meaning_de": "Die Festlegung, für welche Aufgaben verfügbare Ressourcen zuerst eingesetzt werden.",
+      "examples": {
+        "de": "Eine klare Ressourcenpriorisierung ist bei mehreren parallelen Projekten erforderlich.",
+        "en": "Clear resource prioritization is necessary when several projects run in parallel.",
+        "el": "Η σαφής ιεράρχηση πόρων είναι απαραίτητη όταν εκτελούνται πολλά έργα παράλληλα."
+      },
+      "phrase": {
+        "de": "Ressourcen priorisieren",
+        "en": "prioritize resources",
+        "el": "ιεραρχώ πόρους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Priorisierung ist nur sinnvoll, wenn sie auch Auswirkungen auf die tatsächliche Ressourcenverteilung hat. Eine reine Prioritätenliste löst keine Kapazitätsprobleme.",
+      "exercise_de": "„Wir müssen unsere verfügbaren Ressourcen berücksichtigen und die wichtigsten Projekte priorisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-968",
+      "number": 968,
+      "day": 323,
+      "date": "2026-11-19",
+      "topic": "Ressourcen und Prioritäten",
+      "de": "die Ressourcenverfügbarkeit",
+      "en": "resource availability",
+      "el": "διαθεσιμότητα πόρων",
+      "meaning_de": "Das Ausmaß, in dem benötigte Ressourcen tatsächlich zur Verfügung stehen.",
+      "examples": {
+        "de": "Die Ressourcenverfügbarkeit beeinflusst die Umsetzbarkeit unseres Projektplans.",
+        "en": "Resource availability affects the feasibility of our project plan.",
+        "el": "Η διαθεσιμότητα πόρων επηρεάζει την εφικτότητα του σχεδίου έργου μας."
+      },
+      "phrase": {
+        "de": "Ressourcenverfügbarkeit prüfen",
+        "en": "assess resource availability",
+        "el": "αξιολογώ τη διαθεσιμότητα πόρων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Priorisierung ist nur sinnvoll, wenn sie auch Auswirkungen auf die tatsächliche Ressourcenverteilung hat. Eine reine Prioritätenliste löst keine Kapazitätsprobleme.",
+      "exercise_de": "„Wir müssen unsere verfügbaren Ressourcen berücksichtigen und die wichtigsten Projekte priorisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-969",
+      "number": 969,
+      "day": 323,
+      "date": "2026-11-19",
+      "topic": "Ressourcen und Prioritäten",
+      "de": "der Kapazitätskonflikt",
+      "en": "capacity conflict / resource conflict",
+      "el": "σύγκρουση διαθέσιμης δυναμικότητας",
+      "meaning_de": "Eine Situation, in der mehrere Aufgaben dieselben begrenzten Ressourcen benötigen.",
+      "examples": {
+        "de": "Zwischen Auditvorbereitung und Dokumentenaktualisierung besteht ein möglicher Kapazitätskonflikt.",
+        "en": "There may be a resource conflict between audit preparation and document updates.",
+        "el": "Μπορεί να υπάρχει σύγκρουση διαθέσιμων πόρων μεταξύ της προετοιμασίας ελέγχων και της επικαιροποίησης εγγράφων."
+      },
+      "phrase": {
+        "de": "Kapazitätskonflikte lösen",
+        "en": "resolve resource conflicts",
+        "el": "επιλύω συγκρούσεις πόρων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Priorisierung ist nur sinnvoll, wenn sie auch Auswirkungen auf die tatsächliche Ressourcenverteilung hat. Eine reine Prioritätenliste löst keine Kapazitätsprobleme.",
+      "exercise_de": "„Wir müssen unsere verfügbaren Ressourcen berücksichtigen und die wichtigsten Projekte priorisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-970",
+      "number": 970,
+      "day": 324,
+      "date": "2026-11-20",
+      "topic": "Managementsystemrisiken",
+      "de": "das Managementsystemrisiko",
+      "en": "management system risk",
+      "el": "κίνδυνος συστήματος διαχείρισης",
+      "meaning_de": "Ein Risiko, das die Wirksamkeit oder Zielerreichung eines Managementsystems beeinträchtigen kann.",
+      "examples": {
+        "de": "Veraltete Dokumentation kann ein Managementsystemrisiko darstellen.",
+        "en": "Outdated documentation can represent a management system risk.",
+        "el": "Η παρωχημένη τεκμηρίωση μπορεί να αποτελεί κίνδυνο συστήματος διαχείρισης."
+      },
+      "phrase": {
+        "de": "Managementsystemrisiken bewerten",
+        "en": "assess management system risks",
+        "el": "αξιολογώ κινδύνους συστημάτων διαχείρισης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein erfolgreiches Zertifizierungsaudit ist ein wichtiger Nachweis der Konformität, bedeutet aber nicht automatisch, dass das Managementsystem in allen Bereichen optimal funktioniert.",
+      "exercise_de": "„Wir müssen die Wirksamkeit unseres IMS regelmäßig bewerten und geeignete Verbesserungen umsetzen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-971",
+      "number": 971,
+      "day": 324,
+      "date": "2026-11-20",
+      "topic": "Managementsystemrisiken",
+      "de": "die Systemwirksamkeit",
+      "en": "system effectiveness",
+      "el": "αποτελεσματικότητα συστήματος",
+      "meaning_de": "Das Ausmaß, in dem ein Managementsystem seine vorgesehenen Ergebnisse erreicht.",
+      "examples": {
+        "de": "Die Systemwirksamkeit muss anhand geeigneter Informationen bewertet werden.",
+        "en": "System effectiveness must be assessed using appropriate information.",
+        "el": "Η αποτελεσματικότητα συστήματος πρέπει να αξιολογείται βάσει κατάλληλων πληροφοριών."
+      },
+      "phrase": {
+        "de": "Systemwirksamkeit bewerten",
+        "en": "assess system effectiveness",
+        "el": "αξιολογώ την αποτελεσματικότητα συστήματος"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein erfolgreiches Zertifizierungsaudit ist ein wichtiger Nachweis der Konformität, bedeutet aber nicht automatisch, dass das Managementsystem in allen Bereichen optimal funktioniert.",
+      "exercise_de": "„Wir müssen die Wirksamkeit unseres IMS regelmäßig bewerten und geeignete Verbesserungen umsetzen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-972",
+      "number": 972,
+      "day": 324,
+      "date": "2026-11-20",
+      "topic": "Managementsystemrisiken",
+      "de": "die Systemverbesserung",
+      "en": "system improvement",
+      "el": "βελτίωση συστήματος",
+      "meaning_de": "Eine gezielte Weiterentwicklung des Managementsystems.",
+      "examples": {
+        "de": "Die Systemverbesserung basiert auf den Ergebnissen von Audits und Managementbewertungen.",
+        "en": "System improvement is based on the results of audits and management reviews.",
+        "el": "Η βελτίωση συστήματος βασίζεται στα αποτελέσματα ελέγχων και ανασκοπήσεων της διοίκησης."
+      },
+      "phrase": {
+        "de": "Managementsystem verbessern",
+        "en": "improve the management system",
+        "el": "βελτιώνω το σύστημα διαχείρισης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein erfolgreiches Zertifizierungsaudit ist ein wichtiger Nachweis der Konformität, bedeutet aber nicht automatisch, dass das Managementsystem in allen Bereichen optimal funktioniert.",
+      "exercise_de": "„Wir müssen die Wirksamkeit unseres IMS regelmäßig bewerten und geeignete Verbesserungen umsetzen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-973",
+      "number": 973,
+      "day": 325,
+      "date": "2026-11-21",
+      "topic": "Kontinuierliche Verbesserung",
+      "de": "der kontinuierliche Verbesserungsprozess",
+      "en": "continual improvement process",
+      "el": "διαδικασία συνεχούς βελτίωσης",
+      "meaning_de": "Eine strukturierte Vorgehensweise zur fortlaufenden Verbesserung von Prozessen und Ergebnissen.",
+      "examples": {
+        "de": "Der kontinuierliche Verbesserungsprozess berücksichtigt Erkenntnisse aus Audits und dem operativen Betrieb.",
+        "en": "The continual improvement process considers lessons learned from audits and operations.",
+        "el": "Η διαδικασία συνεχούς βελτίωσης λαμβάνει υπόψη τα διδάγματα από ελέγχους και την επιχειρησιακή λειτουργία."
+      },
+      "phrase": {
+        "de": "kontinuierlich verbessern",
+        "en": "continually improve",
+        "el": "βελτιώνω συνεχώς"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Kontinuierliche Verbesserung bedeutet nicht, ständig neue Dokumente oder Kontrollen einzuführen. Auch die Vereinfachung bestehender Prozesse kann eine wirksame Verbesserung darstellen.",
+      "exercise_de": "„Wir müssen Verbesserungen anhand ihres Nutzens und ihrer tatsächlichen Wirksamkeit bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-974",
+      "number": 974,
+      "day": 325,
+      "date": "2026-11-21",
+      "topic": "Kontinuierliche Verbesserung",
+      "de": "die Verbesserungsplanung",
+      "en": "improvement planning",
+      "el": "σχεδιασμός βελτιώσεων",
+      "meaning_de": "Die Festlegung geeigneter Maßnahmen zur Verbesserung eines bestehenden Zustands.",
+      "examples": {
+        "de": "Die Verbesserungsplanung berücksichtigt Risiken, Nutzen und verfügbare Ressourcen.",
+        "en": "Improvement planning considers risks, benefits and available resources.",
+        "el": "Ο σχεδιασμός βελτιώσεων λαμβάνει υπόψη κινδύνους, οφέλη και διαθέσιμους πόρους."
+      },
+      "phrase": {
+        "de": "Verbesserungen planen",
+        "en": "plan improvements",
+        "el": "σχεδιάζω βελτιώσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Kontinuierliche Verbesserung bedeutet nicht, ständig neue Dokumente oder Kontrollen einzuführen. Auch die Vereinfachung bestehender Prozesse kann eine wirksame Verbesserung darstellen.",
+      "exercise_de": "„Wir müssen Verbesserungen anhand ihres Nutzens und ihrer tatsächlichen Wirksamkeit bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-975",
+      "number": 975,
+      "day": 325,
+      "date": "2026-11-21",
+      "topic": "Kontinuierliche Verbesserung",
+      "de": "die Verbesserungsbewertung",
+      "en": "improvement assessment",
+      "el": "αξιολόγηση βελτιώσεων",
+      "meaning_de": "Die Bewertung, ob eine geplante oder umgesetzte Verbesserung geeignet und wirksam ist.",
+      "examples": {
+        "de": "Die Verbesserungsbewertung zeigt, ob die Maßnahme den gewünschten Nutzen erzielt hat.",
+        "en": "The improvement assessment shows whether the action has achieved the intended benefit.",
+        "el": "Η αξιολόγηση βελτιώσεων δείχνει αν η ενέργεια πέτυχε το επιθυμητό όφελος."
+      },
+      "phrase": {
+        "de": "Verbesserungen bewerten",
+        "en": "assess improvements",
+        "el": "αξιολογώ βελτιώσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Kontinuierliche Verbesserung bedeutet nicht, ständig neue Dokumente oder Kontrollen einzuführen. Auch die Vereinfachung bestehender Prozesse kann eine wirksame Verbesserung darstellen.",
+      "exercise_de": "„Wir müssen Verbesserungen anhand ihres Nutzens und ihrer tatsächlichen Wirksamkeit bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-976",
+      "number": 976,
+      "day": 326,
+      "date": "2026-11-22",
+      "topic": "Compliance-Überwachung",
+      "de": "die Compliance-Überwachung",
+      "en": "compliance monitoring",
+      "el": "παρακολούθηση συμμόρφωσης",
+      "meaning_de": "Die regelmäßige Überprüfung der Einhaltung relevanter Compliance-Anforderungen.",
+      "examples": {
+        "de": "Die Compliance-Überwachung unterstützt die frühzeitige Erkennung möglicher Abweichungen.",
+        "en": "Compliance monitoring supports the early identification of potential noncompliance.",
+        "el": "Η παρακολούθηση συμμόρφωσης υποστηρίζει τον έγκαιρο εντοπισμό πιθανών περιπτώσεων μη συμμόρφωσης."
+      },
+      "phrase": {
+        "de": "Compliance überwachen",
+        "en": "monitor compliance",
+        "el": "παρακολουθώ τη συμμόρφωση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Anzahl festgestellter Compliance-Verstöße allein ist kein zuverlässiger Maßstab für die Wirksamkeit des Compliance-Managements. Eine höhere Zahl kann auch auf bessere Erkennungsmechanismen hinweisen.",
+      "exercise_de": "„Wir müssen geeignete Compliance-Kennzahlen festlegen und ihre Entwicklung regelmäßig bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-977",
+      "number": 977,
+      "day": 326,
+      "date": "2026-11-22",
+      "topic": "Compliance-Überwachung",
+      "de": "die Compliance-Kontrolle",
+      "en": "compliance control",
+      "el": "μέτρο ελέγχου συμμόρφωσης",
+      "meaning_de": "Eine Maßnahme zur Unterstützung der Einhaltung relevanter Verpflichtungen.",
+      "examples": {
+        "de": "Die Compliance-Kontrolle überprüft, ob die erforderlichen Genehmigungen vorliegen.",
+        "en": "The compliance control checks whether the required approvals are in place.",
+        "el": "Το μέτρο ελέγχου συμμόρφωσης εξετάζει αν υπάρχουν οι απαιτούμενες εγκρίσεις."
+      },
+      "phrase": {
+        "de": "Compliance-Kontrollen durchführen",
+        "en": "perform compliance controls",
+        "el": "εκτελώ μέτρα ελέγχου συμμόρφωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Anzahl festgestellter Compliance-Verstöße allein ist kein zuverlässiger Maßstab für die Wirksamkeit des Compliance-Managements. Eine höhere Zahl kann auch auf bessere Erkennungsmechanismen hinweisen.",
+      "exercise_de": "„Wir müssen geeignete Compliance-Kennzahlen festlegen und ihre Entwicklung regelmäßig bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-978",
+      "number": 978,
+      "day": 326,
+      "date": "2026-11-22",
+      "topic": "Compliance-Überwachung",
+      "de": "die Compliance-Kennzahl",
+      "en": "compliance metric",
+      "el": "δείκτης συμμόρφωσης",
+      "meaning_de": "Eine Kennzahl zur Bewertung bestimmter Aspekte der Compliance.",
+      "examples": {
+        "de": "Die Anzahl überfälliger Compliance-Maßnahmen kann als Compliance-Kennzahl verwendet werden.",
+        "en": "The number of overdue compliance actions can be used as a compliance metric.",
+        "el": "Ο αριθμός εκπρόθεσμων ενεργειών συμμόρφωσης μπορεί να χρησιμοποιηθεί ως δείκτης συμμόρφωσης."
+      },
+      "phrase": {
+        "de": "Compliance-Kennzahlen definieren",
+        "en": "define compliance metrics",
+        "el": "καθορίζω δείκτες συμμόρφωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Anzahl festgestellter Compliance-Verstöße allein ist kein zuverlässiger Maßstab für die Wirksamkeit des Compliance-Managements. Eine höhere Zahl kann auch auf bessere Erkennungsmechanismen hinweisen.",
+      "exercise_de": "„Wir müssen geeignete Compliance-Kennzahlen festlegen und ihre Entwicklung regelmäßig bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-979",
+      "number": 979,
+      "day": 327,
+      "date": "2026-11-23",
+      "topic": "Compliance-Berichterstattung",
+      "de": "der Compliance-Bericht",
+      "en": "compliance report",
+      "el": "έκθεση συμμόρφωσης",
+      "meaning_de": "Ein Bericht über den aktuellen Stand der Einhaltung relevanter Anforderungen.",
+      "examples": {
+        "de": "Der Compliance-Bericht informiert das Management über wesentliche Risiken und offene Maßnahmen.",
+        "en": "The compliance report informs management about significant risks and outstanding actions.",
+        "el": "Η έκθεση συμμόρφωσης ενημερώνει τη διοίκηση για σημαντικούς κινδύνους και εκκρεμείς ενέργειες."
+      },
+      "phrase": {
+        "de": "Compliance-Bericht erstellen",
+        "en": "prepare a compliance report",
+        "el": "συντάσσω έκθεση συμμόρφωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Compliance-Bericht sollte nicht nur Aktivitäten aufzählen. Er sollte insbesondere Risiken, Auswirkungen, Handlungsbedarf und erforderliche Entscheidungen verdeutlichen.",
+      "exercise_de": "„Wir müssen dem Management die aktuelle Compliance-Lage und die wesentlichen offenen Risiken erläutern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-980",
+      "number": 980,
+      "day": 327,
+      "date": "2026-11-23",
+      "topic": "Compliance-Berichterstattung",
+      "de": "die Compliance-Lage",
+      "en": "compliance status / compliance situation",
+      "el": "κατάσταση συμμόρφωσης",
+      "meaning_de": "Der aktuelle Gesamtzustand der Compliance innerhalb eines betrachteten Bereichs.",
+      "examples": {
+        "de": "Die aktuelle Compliance-Lage wird regelmäßig mit dem Management besprochen.",
+        "en": "The current compliance status is regularly discussed with management.",
+        "el": "Η τρέχουσα κατάσταση συμμόρφωσης συζητείται τακτικά με τη διοίκηση."
+      },
+      "phrase": {
+        "de": "Compliance-Lage darstellen",
+        "en": "present the compliance status",
+        "el": "παρουσιάζω την κατάσταση συμμόρφωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Compliance-Bericht sollte nicht nur Aktivitäten aufzählen. Er sollte insbesondere Risiken, Auswirkungen, Handlungsbedarf und erforderliche Entscheidungen verdeutlichen.",
+      "exercise_de": "„Wir müssen dem Management die aktuelle Compliance-Lage und die wesentlichen offenen Risiken erläutern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-981",
+      "number": 981,
+      "day": 327,
+      "date": "2026-11-23",
+      "topic": "Compliance-Berichterstattung",
+      "de": "die Compliance-Eskalation",
+      "en": "compliance escalation",
+      "el": "κλιμάκωση ζητήματος συμμόρφωσης",
+      "meaning_de": "Die Weiterleitung eines wesentlichen Compliance-Sachverhalts an eine zuständige höhere Entscheidungsebene.",
+      "examples": {
+        "de": "Eine schwerwiegende Compliance-Abweichung kann eine Compliance-Eskalation erforderlich machen.",
+        "en": "A serious compliance nonconformity may require compliance escalation.",
+        "el": "Μια σοβαρή μη συμμόρφωση μπορεί να απαιτεί κλιμάκωση ζητήματος συμμόρφωσης."
+      },
+      "phrase": {
+        "de": "Compliance-Thema eskalieren",
+        "en": "escalate a compliance issue",
+        "el": "κλιμακώνω ζήτημα συμμόρφωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Compliance-Bericht sollte nicht nur Aktivitäten aufzählen. Er sollte insbesondere Risiken, Auswirkungen, Handlungsbedarf und erforderliche Entscheidungen verdeutlichen.",
+      "exercise_de": "„Wir müssen dem Management die aktuelle Compliance-Lage und die wesentlichen offenen Risiken erläutern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-982",
+      "number": 982,
+      "day": 328,
+      "date": "2026-11-24",
+      "topic": "Compliance-Verstöße",
+      "de": "der Compliance-Verstoß",
+      "en": "compliance violation / compliance breach",
+      "el": "παράβαση συμμόρφωσης",
+      "meaning_de": "Die Nichterfüllung einer relevanten Compliance-Verpflichtung.",
+      "examples": {
+        "de": "Ein möglicher Compliance-Verstoß muss untersucht und angemessen bewertet werden.",
+        "en": "A potential compliance violation must be investigated and appropriately assessed.",
+        "el": "Μια πιθανή παράβαση συμμόρφωσης πρέπει να διερευνάται και να αξιολογείται κατάλληλα."
+      },
+      "phrase": {
+        "de": "Compliance-Verstoß untersuchen",
+        "en": "investigate a compliance violation",
+        "el": "διερευνώ παράβαση συμμόρφωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Verdacht ist noch kein bestätigter Verstoß. In der Kommunikation müssen Vermutungen, Feststellungen und abschließende Bewertungen unterschieden werden.",
+      "exercise_de": "„Wir müssen den möglichen Compliance-Verstoß untersuchen, bevor wir eine abschließende Bewertung vornehmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-983",
+      "number": 983,
+      "day": 328,
+      "date": "2026-11-24",
+      "topic": "Compliance-Verstöße",
+      "de": "die Verstoßmeldung",
+      "en": "violation report / breach report",
+      "el": "αναφορά παράβασης",
+      "meaning_de": "Eine Meldung über einen vermuteten oder bestätigten Verstoß.",
+      "examples": {
+        "de": "Die Verstoßmeldung muss vertraulich und entsprechend dem festgelegten Verfahren behandelt werden.",
+        "en": "The violation report must be handled confidentially and according to the established procedure.",
+        "el": "Η αναφορά παράβασης πρέπει να αντιμετωπίζεται εμπιστευτικά και σύμφωνα με την καθορισμένη διαδικασία."
+      },
+      "phrase": {
+        "de": "Verstoß melden",
+        "en": "report a violation",
+        "el": "αναφέρω παράβαση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Verdacht ist noch kein bestätigter Verstoß. In der Kommunikation müssen Vermutungen, Feststellungen und abschließende Bewertungen unterschieden werden.",
+      "exercise_de": "„Wir müssen den möglichen Compliance-Verstoß untersuchen, bevor wir eine abschließende Bewertung vornehmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-984",
+      "number": 984,
+      "day": 328,
+      "date": "2026-11-24",
+      "topic": "Compliance-Verstöße",
+      "de": "die Verstoßuntersuchung",
+      "en": "violation investigation",
+      "el": "διερεύνηση παράβασης",
+      "meaning_de": "Die systematische Prüfung eines vermuteten Compliance-Verstoßes.",
+      "examples": {
+        "de": "Die Verstoßuntersuchung muss auf nachvollziehbaren Informationen beruhen.",
+        "en": "The violation investigation must be based on verifiable information.",
+        "el": "Η διερεύνηση παράβασης πρέπει να βασίζεται σε επαληθεύσιμες πληροφορίες."
+      },
+      "phrase": {
+        "de": "Verstoß untersuchen",
+        "en": "investigate a violation",
+        "el": "διερευνώ παράβαση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Verdacht ist noch kein bestätigter Verstoß. In der Kommunikation müssen Vermutungen, Feststellungen und abschließende Bewertungen unterschieden werden.",
+      "exercise_de": "„Wir müssen den möglichen Compliance-Verstoß untersuchen, bevor wir eine abschließende Bewertung vornehmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-985",
+      "number": 985,
+      "day": 329,
+      "date": "2026-11-25",
+      "topic": "Compliance-Maßnahmen",
+      "de": "die Compliance-Maßnahme",
+      "en": "compliance measure / compliance control",
+      "el": "μέτρο συμμόρφωσης",
+      "meaning_de": "Eine Maßnahme zur Erfüllung von Compliance-Anforderungen oder zur Behandlung entsprechender Risiken.",
+      "examples": {
+        "de": "Die Compliance-Maßnahme soll die Einhaltung der relevanten Anforderungen sicherstellen.",
+        "en": "The compliance measure is intended to ensure compliance with the relevant requirements.",
+        "el": "Το μέτρο συμμόρφωσης αποσκοπεί στη διασφάλιση της τήρησης των σχετικών απαιτήσεων."
+      },
+      "phrase": {
+        "de": "Compliance-Maßnahmen umsetzen",
+        "en": "implement compliance measures",
+        "el": "εφαρμόζω μέτρα συμμόρφωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Priorisierung von Compliance-Maßnahmen darf verbindliche Fristen und Mindestanforderungen nicht ignorieren.",
+      "exercise_de": "„Wir müssen die Compliance-Maßnahmen nach Risiko, Dringlichkeit und Ressourcenbedarf priorisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-986",
+      "number": 986,
+      "day": 329,
+      "date": "2026-11-25",
+      "topic": "Compliance-Maßnahmen",
+      "de": "die Maßnahmenpriorisierung",
+      "en": "action prioritization",
+      "el": "ιεράρχηση ενεργειών",
+      "meaning_de": "Die Festlegung, welche Maßnahmen zuerst umgesetzt werden sollen.",
+      "examples": {
+        "de": "Die Maßnahmenpriorisierung berücksichtigt Risiken und verbindliche Fristen.",
+        "en": "Action prioritization considers risks and mandatory deadlines.",
+        "el": "Η ιεράρχηση ενεργειών λαμβάνει υπόψη κινδύνους και υποχρεωτικές προθεσμίες."
+      },
+      "phrase": {
+        "de": "Maßnahmen priorisieren",
+        "en": "prioritize actions",
+        "el": "ιεραρχώ ενέργειες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Priorisierung von Compliance-Maßnahmen darf verbindliche Fristen und Mindestanforderungen nicht ignorieren.",
+      "exercise_de": "„Wir müssen die Compliance-Maßnahmen nach Risiko, Dringlichkeit und Ressourcenbedarf priorisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-987",
+      "number": 987,
+      "day": 329,
+      "date": "2026-11-25",
+      "topic": "Compliance-Maßnahmen",
+      "de": "die Maßnahmenentscheidung",
+      "en": "decision on actions",
+      "el": "απόφαση σχετικά με ενέργειες",
+      "meaning_de": "Eine Entscheidung darüber, welche Maßnahmen umgesetzt werden.",
+      "examples": {
+        "de": "Die Maßnahmenentscheidung muss die erforderlichen Ressourcen berücksichtigen.",
+        "en": "The decision on actions must consider the required resources.",
+        "el": "Η απόφαση σχετικά με τις ενέργειες πρέπει να λαμβάνει υπόψη τους απαιτούμενους πόρους."
+      },
+      "phrase": {
+        "de": "Maßnahmen festlegen",
+        "en": "determine actions",
+        "el": "καθορίζω ενέργειες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Priorisierung von Compliance-Maßnahmen darf verbindliche Fristen und Mindestanforderungen nicht ignorieren.",
+      "exercise_de": "„Wir müssen die Compliance-Maßnahmen nach Risiko, Dringlichkeit und Ressourcenbedarf priorisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-988",
+      "number": 988,
+      "day": 330,
+      "date": "2026-11-26",
+      "topic": "Auditbereitschaft",
+      "de": "die Auditbereitschaft",
+      "en": "audit readiness",
+      "el": "ετοιμότητα για έλεγχο",
+      "meaning_de": "Der Zustand, in dem eine Organisation auf die Durchführung eines Audits vorbereitet ist.",
+      "examples": {
+        "de": "Die Auditbereitschaft hängt von aktuellen Dokumenten und geeigneten Nachweisen ab.",
+        "en": "Audit readiness depends on current documentation and appropriate evidence.",
+        "el": "Η ετοιμότητα για έλεγχο εξαρτάται από ενημερωμένη τεκμηρίωση και κατάλληλα αποδεικτικά στοιχεία."
+      },
+      "phrase": {
+        "de": "Auditbereitschaft bewerten",
+        "en": "assess audit readiness",
+        "el": "αξιολογώ την ετοιμότητα για έλεγχο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Auditbereitschaft bedeutet nicht, kurzfristig Dokumente für Auditoren zu erstellen. Ziel ist, dass die relevanten Prozesse und Nachweise bereits im normalen Betrieb zuverlässig vorhanden sind.",
+      "exercise_de": "„Wir müssen unsere Auditbereitschaft verbessern und sicherstellen, dass aktuelle Nachweise verfügbar sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-989",
+      "number": 989,
+      "day": 330,
+      "date": "2026-11-26",
+      "topic": "Auditbereitschaft",
+      "de": "die Auditvorbereitungsmaßnahme",
+      "en": "audit preparation action",
+      "el": "ενέργεια προετοιμασίας ελέγχου",
+      "meaning_de": "Eine Tätigkeit zur Vorbereitung auf ein bevorstehendes Audit.",
+      "examples": {
+        "de": "Die Auditvorbereitungsmaßnahmen werden anhand ihrer Kritikalität priorisiert.",
+        "en": "The audit preparation actions are prioritized based on their criticality.",
+        "el": "Οι ενέργειες προετοιμασίας ελέγχου ιεραρχούνται βάσει της κρισιμότητάς τους."
+      },
+      "phrase": {
+        "de": "Auditvorbereitung planen",
+        "en": "plan audit preparation",
+        "el": "σχεδιάζω την προετοιμασία ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Auditbereitschaft bedeutet nicht, kurzfristig Dokumente für Auditoren zu erstellen. Ziel ist, dass die relevanten Prozesse und Nachweise bereits im normalen Betrieb zuverlässig vorhanden sind.",
+      "exercise_de": "„Wir müssen unsere Auditbereitschaft verbessern und sicherstellen, dass aktuelle Nachweise verfügbar sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-990",
+      "number": 990,
+      "day": 330,
+      "date": "2026-11-26",
+      "topic": "Auditbereitschaft",
+      "de": "die Nachweisbereitschaft",
+      "en": "evidence readiness",
+      "el": "ετοιμότητα αποδεικτικών στοιχείων",
+      "meaning_de": "Die Fähigkeit, erforderliche Nachweise bei Bedarf zeitnah bereitzustellen.",
+      "examples": {
+        "de": "Eine strukturierte Ablage verbessert unsere Nachweisbereitschaft.",
+        "en": "A structured repository improves our evidence readiness.",
+        "el": "Ένα οργανωμένο αποθετήριο βελτιώνει την ετοιμότητα αποδεικτικών στοιχείων."
+      },
+      "phrase": {
+        "de": "Nachweise bereithalten",
+        "en": "keep evidence readily available",
+        "el": "διατηρώ αποδεικτικά στοιχεία άμεσα διαθέσιμα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Auditbereitschaft bedeutet nicht, kurzfristig Dokumente für Auditoren zu erstellen. Ziel ist, dass die relevanten Prozesse und Nachweise bereits im normalen Betrieb zuverlässig vorhanden sind.",
+      "exercise_de": "„Wir müssen unsere Auditbereitschaft verbessern und sicherstellen, dass aktuelle Nachweise verfügbar sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-991",
+      "number": 991,
+      "day": 331,
+      "date": "2026-11-27",
+      "topic": "Konformität und Korrektur",
+      "de": "die Konformitätsprüfung",
+      "en": "conformity assessment / conformity review",
+      "el": "έλεγχος συμμόρφωσης",
+      "meaning_de": "Die Prüfung, ob festgelegte Anforderungen erfüllt werden.",
+      "examples": {
+        "de": "Die Konformitätsprüfung bewertet die Einhaltung unserer relevanten Anforderungen.",
+        "en": "The conformity assessment evaluates compliance with our relevant requirements.",
+        "el": "Ο έλεγχος συμμόρφωσης αξιολογεί την τήρηση των σχετικών απαιτήσεών μας."
+      },
+      "phrase": {
+        "de": "Konformität prüfen",
+        "en": "assess conformity",
+        "el": "αξιολογώ τη συμμόρφωση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Korrektur behebt die festgestellte Nichtkonformität. Eine Korrekturmaßnahme soll ihre Ursache beseitigen und ein erneutes Auftreten verhindern. Beide Begriffe dürfen im Auditkontext nicht verwechselt werden.",
+      "exercise_de": "„Wir müssen die Nichtkonformität korrigieren und prüfen, ob zusätzliche Korrekturmaßnahmen erforderlich sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-992",
+      "number": 992,
+      "day": 331,
+      "date": "2026-11-27",
+      "topic": "Konformität und Korrektur",
+      "de": "die Nichtkonformitätsursache",
+      "en": "cause of nonconformity",
+      "el": "αιτία μη συμμόρφωσης",
+      "meaning_de": "Der Grund, warum eine festgelegte Anforderung nicht erfüllt wurde.",
+      "examples": {
+        "de": "Die Nichtkonformitätsursache muss analysiert werden, bevor geeignete Korrekturmaßnahmen festgelegt werden.",
+        "en": "The cause of nonconformity must be analyzed before appropriate corrective actions are defined.",
+        "el": "Η αιτία μη συμμόρφωσης πρέπει να αναλυθεί πριν καθοριστούν κατάλληλες διορθωτικές ενέργειες."
+      },
+      "phrase": {
+        "de": "Ursache ermitteln",
+        "en": "determine the cause",
+        "el": "προσδιορίζω την αιτία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Korrektur behebt die festgestellte Nichtkonformität. Eine Korrekturmaßnahme soll ihre Ursache beseitigen und ein erneutes Auftreten verhindern. Beide Begriffe dürfen im Auditkontext nicht verwechselt werden.",
+      "exercise_de": "„Wir müssen die Nichtkonformität korrigieren und prüfen, ob zusätzliche Korrekturmaßnahmen erforderlich sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-993",
+      "number": 993,
+      "day": 331,
+      "date": "2026-11-27",
+      "topic": "Konformität und Korrektur",
+      "de": "die Korrekturwirksamkeit",
+      "en": "effectiveness of correction",
+      "el": "αποτελεσματικότητα διόρθωσης",
+      "meaning_de": "Die Bewertung, ob eine Korrektur den konkret festgestellten Fehler behoben hat.",
+      "examples": {
+        "de": "Wir überprüfen die Korrekturwirksamkeit, bevor die Feststellung abgeschlossen wird.",
+        "en": "We verify the effectiveness of the correction before closing the finding.",
+        "el": "Επαληθεύουμε την αποτελεσματικότητα της διόρθωσης πριν από το κλείσιμο του ευρήματος."
+      },
+      "phrase": {
+        "de": "Korrektur überprüfen",
+        "en": "verify a correction",
+        "el": "επαληθεύω μια διόρθωση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Korrektur behebt die festgestellte Nichtkonformität. Eine Korrekturmaßnahme soll ihre Ursache beseitigen und ein erneutes Auftreten verhindern. Beide Begriffe dürfen im Auditkontext nicht verwechselt werden.",
+      "exercise_de": "„Wir müssen die Nichtkonformität korrigieren und prüfen, ob zusätzliche Korrekturmaßnahmen erforderlich sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-994",
+      "number": 994,
+      "day": 332,
+      "date": "2026-11-28",
+      "topic": "Governance und Business Impact",
+      "de": "die geschäftliche Auswirkung",
+      "en": "business impact",
+      "el": "επιχειρησιακή επίπτωση",
+      "meaning_de": "Die mögliche oder tatsächliche Auswirkung eines Ereignisses oder einer Entscheidung auf den Geschäftsbetrieb.",
+      "examples": {
+        "de": "Die geschäftlichen Auswirkungen der vorgeschlagenen Maßnahme müssen bewertet werden.",
+        "en": "The business impact of the proposed control must be assessed.",
+        "el": "Οι επιχειρησιακές επιπτώσεις του προτεινόμενου μέτρου πρέπει να αξιολογηθούν."
+      },
+      "phrase": {
+        "de": "Business Impact bewerten",
+        "en": "assess business impact",
+        "el": "αξιολογώ επιχειρησιακές επιπτώσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine fachlich richtige Compliance-Maßnahme sollte möglichst so gestaltet werden, dass sie ihre Anforderungen erfüllt, ohne unnötige operative Belastungen zu verursachen.",
+      "exercise_de": "„Wir müssen die geschäftlichen Auswirkungen und den erforderlichen Aufwand bei unserer Empfehlung berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-995",
+      "number": 995,
+      "day": 332,
+      "date": "2026-11-28",
+      "topic": "Governance und Business Impact",
+      "de": "der betriebliche Aufwand",
+      "en": "operational effort",
+      "el": "λειτουργική προσπάθεια / επιχειρησιακός φόρτος",
+      "meaning_de": "Der Aufwand, der durch eine Tätigkeit im laufenden Betrieb entsteht.",
+      "examples": {
+        "de": "Der betriebliche Aufwand für die zusätzliche Kontrolle muss angemessen sein.",
+        "en": "The operational effort required for the additional control must be proportionate.",
+        "el": "Ο επιχειρησιακός φόρτος για το πρόσθετο μέτρο ελέγχου πρέπει να είναι ανάλογος."
+      },
+      "phrase": {
+        "de": "betrieblichen Aufwand reduzieren",
+        "en": "reduce operational effort",
+        "el": "μειώνω τον επιχειρησιακό φόρτο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine fachlich richtige Compliance-Maßnahme sollte möglichst so gestaltet werden, dass sie ihre Anforderungen erfüllt, ohne unnötige operative Belastungen zu verursachen.",
+      "exercise_de": "„Wir müssen die geschäftlichen Auswirkungen und den erforderlichen Aufwand bei unserer Empfehlung berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-996",
+      "number": 996,
+      "day": 332,
+      "date": "2026-11-28",
+      "topic": "Governance und Business Impact",
+      "de": "die Geschäftsperspektive",
+      "en": "business perspective",
+      "el": "επιχειρηματική οπτική",
+      "meaning_de": "Die Betrachtung eines Sachverhalts unter Berücksichtigung der Ziele und Interessen des Unternehmens.",
+      "examples": {
+        "de": "Aus der Geschäftsperspektive müssen wir auch Kosten und operative Auswirkungen berücksichtigen.",
+        "en": "From a business perspective, we must also consider costs and operational impacts.",
+        "el": "Από την επιχειρηματική οπτική, πρέπει επίσης να λαμβάνουμε υπόψη το κόστος και τις λειτουργικές επιπτώσεις."
+      },
+      "phrase": {
+        "de": "aus Geschäftsperspektive betrachten",
+        "en": "consider from a business perspective",
+        "el": "εξετάζω από επιχειρηματική οπτική"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine fachlich richtige Compliance-Maßnahme sollte möglichst so gestaltet werden, dass sie ihre Anforderungen erfüllt, ohne unnötige operative Belastungen zu verursachen.",
+      "exercise_de": "„Wir müssen die geschäftlichen Auswirkungen und den erforderlichen Aufwand bei unserer Empfehlung berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-997",
+      "number": 997,
+      "day": 333,
+      "date": "2026-11-29",
+      "topic": "Managementberatung",
+      "de": "die Managementberatung",
+      "en": "management advisory support",
+      "el": "συμβουλευτική υποστήριξη της διοίκησης",
+      "meaning_de": "Die fachliche Unterstützung des Managements bei Entscheidungen.",
+      "examples": {
+        "de": "Unsere Managementberatung berücksichtigt Risiken, Anforderungen und mögliche Handlungsoptionen.",
+        "en": "Our management advisory support considers risks, requirements and possible courses of action.",
+        "el": "Η συμβουλευτική υποστήριξη της διοίκησης λαμβάνει υπόψη κινδύνους, απαιτήσεις και πιθανές επιλογές δράσης."
+      },
+      "phrase": {
+        "de": "Management beraten",
+        "en": "advise management",
+        "el": "συμβουλεύω τη διοίκηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein GRC Business Partner sollte Empfehlungen aussprechen und Entscheidungen vorbereiten, aber nicht ohne entsprechende Befugnis Managemententscheidungen übernehmen.",
+      "exercise_de": "„Wir müssen dem Management eine nachvollziehbare Entscheidungsgrundlage und eine begründete Handlungsempfehlung bereitstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-998",
+      "number": 998,
+      "day": 333,
+      "date": "2026-11-29",
+      "topic": "Managementberatung",
+      "de": "die Entscheidungsunterstützung",
+      "en": "decision support",
+      "el": "υποστήριξη λήψης αποφάσεων",
+      "meaning_de": "Die Bereitstellung geeigneter Informationen und Bewertungen zur Vorbereitung einer Entscheidung.",
+      "examples": {
+        "de": "GRC bietet Entscheidungsunterstützung, indem Risiken und Anforderungen transparent dargestellt werden.",
+        "en": "GRC provides decision support by presenting risks and requirements transparently.",
+        "el": "Το GRC παρέχει υποστήριξη λήψης αποφάσεων παρουσιάζοντας με διαφάνεια τους κινδύνους και τις απαιτήσεις."
+      },
+      "phrase": {
+        "de": "Entscheidungen unterstützen",
+        "en": "support decisions",
+        "el": "υποστηρίζω αποφάσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein GRC Business Partner sollte Empfehlungen aussprechen und Entscheidungen vorbereiten, aber nicht ohne entsprechende Befugnis Managemententscheidungen übernehmen.",
+      "exercise_de": "„Wir müssen dem Management eine nachvollziehbare Entscheidungsgrundlage und eine begründete Handlungsempfehlung bereitstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-999",
+      "number": 999,
+      "day": 333,
+      "date": "2026-11-29",
+      "topic": "Managementberatung",
+      "de": "die Handlungsempfehlung",
+      "en": "recommendation for action / recommended course of action",
+      "el": "σύσταση για ενέργεια",
+      "meaning_de": "Ein fachlich begründeter Vorschlag für eine konkrete Vorgehensweise.",
+      "examples": {
+        "de": "Unsere Handlungsempfehlung muss fachlich begründet und praktisch umsetzbar sein.",
+        "en": "Our recommended course of action must be well-founded and practically feasible.",
+        "el": "Η σύσταση για ενέργεια πρέπει να είναι τεκμηριωμένη και πρακτικά εφικτή."
+      },
+      "phrase": {
+        "de": "Handlungsempfehlung formulieren",
+        "en": "formulate a recommendation for action",
+        "el": "διατυπώνω σύσταση για ενέργεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein GRC Business Partner sollte Empfehlungen aussprechen und Entscheidungen vorbereiten, aber nicht ohne entsprechende Befugnis Managemententscheidungen übernehmen.",
+      "exercise_de": "„Wir müssen dem Management eine nachvollziehbare Entscheidungsgrundlage und eine begründete Handlungsempfehlung bereitstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1000",
+      "number": 1000,
+      "day": 334,
+      "date": "2026-11-30",
+      "topic": "Strategische GRC-Entwicklung",
+      "de": "die GRC-Strategie",
+      "en": "GRC strategy",
+      "el": "στρατηγική GRC",
+      "meaning_de": "Die langfristige Ausrichtung von Governance, Risikomanagement und Compliance.",
+      "examples": {
+        "de": "Unsere GRC-Strategie muss die Geschäftsziele und wesentlichen Risiken berücksichtigen.",
+        "en": "Our GRC strategy must consider business objectives and significant risks.",
+        "el": "Η στρατηγική GRC μας πρέπει να λαμβάνει υπόψη τους επιχειρηματικούς στόχους και τους σημαντικούς κινδύνους."
+      },
+      "phrase": {
+        "de": "GRC-Strategie entwickeln",
+        "en": "develop a GRC strategy",
+        "el": "αναπτύσσω στρατηγική GRC"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein hoher GRC-Reifegrad bedeutet nicht, möglichst viele Kontrollen, Richtlinien oder Register einzuführen. Entscheidend ist, ob GRC die Organisation wirksam unterstützt und einen nachvollziehbaren Geschäftsnutzen schafft.",
+      "exercise_de": "„Unser Ziel ist es, GRC als verlässlichen Business Partner zu etablieren und einen messbaren Mehrwert für das Unternehmen zu schaffen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1001",
+      "number": 1001,
+      "day": 334,
+      "date": "2026-11-30",
+      "topic": "Strategische GRC-Entwicklung",
+      "de": "die GRC-Reife",
+      "en": "GRC maturity",
+      "el": "ωριμότητα GRC",
+      "meaning_de": "Der Entwicklungsstand der Governance-, Risiko- und Compliance-Fähigkeiten einer Organisation.",
+      "examples": {
+        "de": "Wir möchten die GRC-Reife unserer Organisation schrittweise verbessern.",
+        "en": "We want to gradually improve our organization's GRC maturity.",
+        "el": "Θέλουμε να βελτιώσουμε σταδιακά την ωριμότητα GRC του οργανισμού μας."
+      },
+      "phrase": {
+        "de": "GRC-Reife bewerten",
+        "en": "assess GRC maturity",
+        "el": "αξιολογώ την ωριμότητα GRC"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein hoher GRC-Reifegrad bedeutet nicht, möglichst viele Kontrollen, Richtlinien oder Register einzuführen. Entscheidend ist, ob GRC die Organisation wirksam unterstützt und einen nachvollziehbaren Geschäftsnutzen schafft.",
+      "exercise_de": "„Unser Ziel ist es, GRC als verlässlichen Business Partner zu etablieren und einen messbaren Mehrwert für das Unternehmen zu schaffen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1002",
+      "number": 1002,
+      "day": 334,
+      "date": "2026-11-30",
+      "topic": "Strategische GRC-Entwicklung",
+      "de": "der GRC-Mehrwert",
+      "en": "GRC value / value delivered by GRC",
+      "el": "προστιθέμενη αξία του GRC",
+      "meaning_de": "Der Nutzen, den GRC für die Organisation schafft, beispielsweise durch bessere Entscheidungen, Risikotransparenz und wirksame Compliance.",
+      "examples": {
+        "de": "Ein wirksames integriertes Managementsystem verbindet relevante Anforderungen, klare Verantwortlichkeiten, risikobasierte Kontrollen und kontinuierliche Verbesserungen, um Compliance sicherzustellen und fundierte Managemententscheidungen zu unterstützen.",
+        "en": "An effective integrated management system combines relevant requirements, clear responsibilities, risk-based controls and continual improvement to ensure compliance and support informed management decisions.",
+        "el": "Ένα αποτελεσματικό ενοποιημένο σύστημα διαχείρισης συνδυάζει σχετικές απαιτήσεις, σαφείς αρμοδιότητες, μέτρα ελέγχου βάσει κινδύνου και συνεχή βελτίωση, ώστε να διασφαλίζεται η συμμόρφωση και να υποστηρίζονται τεκμηριωμένες αποφάσεις της διοίκησης."
+      },
+      "phrase": {
+        "de": "GRC-Mehrwert aufzeigen",
+        "en": "demonstrate GRC value",
+        "el": "αναδεικνύω την προστιθέμενη αξία του GRC"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein hoher GRC-Reifegrad bedeutet nicht, möglichst viele Kontrollen, Richtlinien oder Register einzuführen. Entscheidend ist, ob GRC die Organisation wirksam unterstützt und einen nachvollziehbaren Geschäftsnutzen schafft.",
+      "exercise_de": "„Unser Ziel ist es, GRC als verlässlichen Business Partner zu etablieren und einen messbaren Mehrwert für das Unternehmen zu schaffen.“",
+      "exercise_solution_en": null
+    }
+  ]
+}

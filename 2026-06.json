@@ -1,0 +1,2541 @@
+{
+  "metadata": {
+    "month": "2026-06",
+    "entries": 90,
+    "days": 30,
+    "sequential_ids": true,
+    "three_per_day": true,
+    "issue_counts": {
+      "exercise_solution_not_in_source": 90
+    },
+    "review_scope": "automated structural validation; manual legal and translation validation outstanding",
+    "items_requiring_attention": [],
+    "editorial_observations": [
+      "Review recurring governance and management terminology across months.",
+      "Decision paper and decision-making authority are context-dependent translations.",
+      "Exercise answer keys are not present in the source and must be authored and reviewed."
+    ]
+  },
+  "entries": [
+    {
+      "id": "VOC-2026-454",
+      "number": 454,
+      "day": 152,
+      "date": "2026-06-01",
+      "topic": "Auditgrundlagen",
+      "de": "das Auditmanagement",
+      "en": "audit management",
+      "el": "διαχείριση ελέγχων",
+      "meaning_de": "Die systematische Planung, Koordination, Durchführung und Nachverfolgung von Audits.",
+      "examples": {
+        "de": "Ein wirksames Auditmanagement unterstützt die kontinuierliche Verbesserung unseres IMS.",
+        "en": "Effective audit management supports the continual improvement of our IMS.",
+        "el": "Η αποτελεσματική διαχείριση ελέγχων υποστηρίζει τη συνεχή βελτίωση του IMS μας."
+      },
+      "phrase": {
+        "de": "Audits koordinieren",
+        "en": "coordinate audits",
+        "el": "συντονίζω ελέγχους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Auditmanagement ist nicht identisch mit der eigentlichen Auditdurchführung. GRC kann Audits koordinieren, ohne selbst alle Prüfungen durchzuführen.",
+      "exercise_de": "„Unser Auditmanagement muss sicherstellen, dass alle Audits rechtzeitig vorbereitet werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-455",
+      "number": 455,
+      "day": 152,
+      "date": "2026-06-01",
+      "topic": "Auditgrundlagen",
+      "de": "der Auditprozess",
+      "en": "audit process",
+      "el": "διαδικασία ελέγχου",
+      "meaning_de": "Die Abfolge der Tätigkeiten von der Auditplanung bis zum Abschluss.",
+      "examples": {
+        "de": "Unser Auditprozess beschreibt die Vorbereitung, Durchführung und Nachbereitung interner Audits.",
+        "en": "Our audit process describes the preparation, conduct and follow-up of internal audits.",
+        "el": "Η διαδικασία ελέγχου μας περιγράφει την προετοιμασία, τη διεξαγωγή και την παρακολούθηση των εσωτερικών ελέγχων."
+      },
+      "phrase": {
+        "de": "Auditprozess verbessern",
+        "en": "improve the audit process",
+        "el": "βελτιώνω τη διαδικασία ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Auditmanagement ist nicht identisch mit der eigentlichen Auditdurchführung. GRC kann Audits koordinieren, ohne selbst alle Prüfungen durchzuführen.",
+      "exercise_de": "„Unser Auditmanagement muss sicherstellen, dass alle Audits rechtzeitig vorbereitet werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-456",
+      "number": 456,
+      "day": 152,
+      "date": "2026-06-01",
+      "topic": "Auditgrundlagen",
+      "de": "die Auditkoordination",
+      "en": "audit coordination",
+      "el": "συντονισμός ελέγχων",
+      "meaning_de": "Die organisatorische Abstimmung zwischen Auditoren, Fachbereichen und weiteren Beteiligten.",
+      "examples": {
+        "de": "Die Auditkoordination stellt sicher, dass die relevanten Ansprechpartner verfügbar sind.",
+        "en": "Audit coordination ensures that the relevant contacts are available.",
+        "el": "Ο συντονισμός ελέγχων διασφαλίζει ότι τα αρμόδια πρόσωπα επικοινωνίας είναι διαθέσιμα."
+      },
+      "phrase": {
+        "de": "Audit koordinieren",
+        "en": "coordinate an audit",
+        "el": "συντονίζω έναν έλεγχο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Auditmanagement ist nicht identisch mit der eigentlichen Auditdurchführung. GRC kann Audits koordinieren, ohne selbst alle Prüfungen durchzuführen.",
+      "exercise_de": "„Unser Auditmanagement muss sicherstellen, dass alle Audits rechtzeitig vorbereitet werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-457",
+      "number": 457,
+      "day": 153,
+      "date": "2026-06-02",
+      "topic": "Auditprogramm",
+      "de": "das Auditprogramm",
+      "en": "audit programme",
+      "el": "πρόγραμμα ελέγχων",
+      "meaning_de": "Die Gesamtheit geplanter Audits für einen bestimmten Zeitraum und Zweck.",
+      "examples": {
+        "de": "Das jährliche Auditprogramm berücksichtigt die Bedeutung unserer Prozesse und die Ergebnisse früherer Audits.",
+        "en": "The annual audit programme considers the importance of our processes and the results of previous audits.",
+        "el": "Το ετήσιο πρόγραμμα ελέγχων λαμβάνει υπόψη τη σημασία των διαδικασιών μας και τα αποτελέσματα προηγούμενων ελέγχων."
+      },
+      "phrase": {
+        "de": "Auditprogramm erstellen",
+        "en": "establish an audit programme",
+        "el": "καταρτίζω πρόγραμμα ελέγχων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Auditprogramm ist nicht dasselbe wie ein Auditplan. Das Programm betrachtet mehrere Audits über einen Zeitraum, während der Auditplan ein konkretes Audit beschreibt.",
+      "exercise_de": "„Wir müssen die Auditfrequenz anhand der Risiken und der Bedeutung der Prozesse festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-458",
+      "number": 458,
+      "day": 153,
+      "date": "2026-06-02",
+      "topic": "Auditprogramm",
+      "de": "die Auditfrequenz",
+      "en": "audit frequency",
+      "el": "συχνότητα ελέγχων",
+      "meaning_de": "Die Häufigkeit, mit der ein Bereich oder Prozess auditiert wird.",
+      "examples": {
+        "de": "Die Auditfrequenz sollte die Kritikalität des jeweiligen Prozesses berücksichtigen.",
+        "en": "The audit frequency should consider the criticality of the respective process.",
+        "el": "Η συχνότητα ελέγχων πρέπει να λαμβάνει υπόψη την κρισιμότητα της αντίστοιχης διαδικασίας."
+      },
+      "phrase": {
+        "de": "Auditfrequenz festlegen",
+        "en": "define audit frequency",
+        "el": "καθορίζω τη συχνότητα ελέγχων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Auditprogramm ist nicht dasselbe wie ein Auditplan. Das Programm betrachtet mehrere Audits über einen Zeitraum, während der Auditplan ein konkretes Audit beschreibt.",
+      "exercise_de": "„Wir müssen die Auditfrequenz anhand der Risiken und der Bedeutung der Prozesse festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-459",
+      "number": 459,
+      "day": 153,
+      "date": "2026-06-02",
+      "topic": "Auditprogramm",
+      "de": "die Auditpriorität",
+      "en": "audit priority",
+      "el": "προτεραιότητα ελέγχου",
+      "meaning_de": "Die Bedeutung oder Dringlichkeit eines geplanten Audits.",
+      "examples": {
+        "de": "Kritische Prozesse können eine höhere Auditpriorität erhalten.",
+        "en": "Critical processes may be assigned a higher audit priority.",
+        "el": "Οι κρίσιμες διαδικασίες μπορεί να λάβουν υψηλότερη προτεραιότητα ελέγχου."
+      },
+      "phrase": {
+        "de": "Auditprioritäten festlegen",
+        "en": "set audit priorities",
+        "el": "καθορίζω προτεραιότητες ελέγχων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Auditprogramm ist nicht dasselbe wie ein Auditplan. Das Programm betrachtet mehrere Audits über einen Zeitraum, während der Auditplan ein konkretes Audit beschreibt.",
+      "exercise_de": "„Wir müssen die Auditfrequenz anhand der Risiken und der Bedeutung der Prozesse festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-460",
+      "number": 460,
+      "day": 154,
+      "date": "2026-06-03",
+      "topic": "Auditplanung",
+      "de": "der Auditplan",
+      "en": "audit plan",
+      "el": "σχέδιο ελέγχου",
+      "meaning_de": "Die Beschreibung der geplanten Aktivitäten und organisatorischen Einzelheiten eines bestimmten Audits.",
+      "examples": {
+        "de": "Der Auditplan enthält die vorgesehenen Auditzeiten und Ansprechpartner.",
+        "en": "The audit plan includes the scheduled audit times and contact persons.",
+        "el": "Το σχέδιο ελέγχου περιλαμβάνει τις προγραμματισμένες ώρες ελέγχου και τα αρμόδια πρόσωπα επικοινωνίας."
+      },
+      "phrase": {
+        "de": "Auditplan erstellen",
+        "en": "prepare an audit plan",
+        "el": "καταρτίζω σχέδιο ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine zu knapp geplante Auditdauer kann die Qualität der Prüfung beeinträchtigen. Gleichzeitig sollte der Aufwand zum Auditumfang passen.",
+      "exercise_de": "„Wir müssen den Auditplan mit den beteiligten Fachbereichen abstimmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-461",
+      "number": 461,
+      "day": 154,
+      "date": "2026-06-03",
+      "topic": "Auditplanung",
+      "de": "der Audittermin",
+      "en": "audit date / audit appointment",
+      "el": "ημερομηνία ελέγχου",
+      "meaning_de": "Der festgelegte Zeitpunkt für die Durchführung eines Audits.",
+      "examples": {
+        "de": "Der Audittermin wurde mit dem Fachbereich abgestimmt.",
+        "en": "The audit date has been agreed with the department.",
+        "el": "Η ημερομηνία ελέγχου έχει συμφωνηθεί με το αρμόδιο τμήμα."
+      },
+      "phrase": {
+        "de": "Audittermin vereinbaren",
+        "en": "schedule an audit",
+        "el": "προγραμματίζω έναν έλεγχο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine zu knapp geplante Auditdauer kann die Qualität der Prüfung beeinträchtigen. Gleichzeitig sollte der Aufwand zum Auditumfang passen.",
+      "exercise_de": "„Wir müssen den Auditplan mit den beteiligten Fachbereichen abstimmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-462",
+      "number": 462,
+      "day": 154,
+      "date": "2026-06-03",
+      "topic": "Auditplanung",
+      "de": "die Auditdauer",
+      "en": "audit duration",
+      "el": "διάρκεια ελέγχου",
+      "meaning_de": "Die vorgesehene oder tatsächliche Zeitspanne eines Audits.",
+      "examples": {
+        "de": "Die Auditdauer hängt vom Umfang und der Komplexität des Audits ab.",
+        "en": "The audit duration depends on the scope and complexity of the audit.",
+        "el": "Η διάρκεια ελέγχου εξαρτάται από το πεδίο και την πολυπλοκότητα του ελέγχου."
+      },
+      "phrase": {
+        "de": "Auditdauer festlegen",
+        "en": "determine audit duration",
+        "el": "καθορίζω τη διάρκεια ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine zu knapp geplante Auditdauer kann die Qualität der Prüfung beeinträchtigen. Gleichzeitig sollte der Aufwand zum Auditumfang passen.",
+      "exercise_de": "„Wir müssen den Auditplan mit den beteiligten Fachbereichen abstimmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-463",
+      "number": 463,
+      "day": 155,
+      "date": "2026-06-04",
+      "topic": "Auditziele und Auditumfang",
+      "de": "das Auditziel",
+      "en": "audit objective",
+      "el": "στόχος ελέγχου",
+      "meaning_de": "Das Ergebnis, das mit einem Audit erreicht werden soll.",
+      "examples": {
+        "de": "Das Auditziel ist die Bewertung der Konformität unseres ISMS mit den festgelegten Anforderungen.",
+        "en": "The audit objective is to assess the conformity of our ISMS with the defined requirements.",
+        "el": "Ο στόχος ελέγχου είναι η αξιολόγηση της συμμόρφωσης του ISMS μας με τις καθορισμένες απαιτήσεις."
+      },
+      "phrase": {
+        "de": "Auditziele festlegen",
+        "en": "define audit objectives",
+        "el": "καθορίζω στόχους ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Auditziele und Auditumfang sind unterschiedlich. Das Ziel beschreibt, was erreicht werden soll. Der Umfang legt fest, was geprüft wird.",
+      "exercise_de": "„Vor dem Audit müssen wir die Ziele, den Umfang und die relevanten Anforderungen festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-464",
+      "number": 464,
+      "day": 155,
+      "date": "2026-06-04",
+      "topic": "Auditziele und Auditumfang",
+      "de": "der Auditumfang",
+      "en": "audit scope",
+      "el": "πεδίο ελέγχου",
+      "meaning_de": "Die organisatorischen und fachlichen Grenzen eines Audits.",
+      "examples": {
+        "de": "Der Auditumfang umfasst die relevanten Prozesse und Standorte.",
+        "en": "The audit scope includes the relevant processes and locations.",
+        "el": "Το πεδίο ελέγχου περιλαμβάνει τις σχετικές διαδικασίες και εγκαταστάσεις."
+      },
+      "phrase": {
+        "de": "Auditumfang bestimmen",
+        "en": "determine the audit scope",
+        "el": "καθορίζω το πεδίο ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Auditziele und Auditumfang sind unterschiedlich. Das Ziel beschreibt, was erreicht werden soll. Der Umfang legt fest, was geprüft wird.",
+      "exercise_de": "„Vor dem Audit müssen wir die Ziele, den Umfang und die relevanten Anforderungen festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-465",
+      "number": 465,
+      "day": 155,
+      "date": "2026-06-04",
+      "topic": "Auditziele und Auditumfang",
+      "de": "die Auditgrenze",
+      "en": "audit boundary",
+      "el": "όριο ελέγχου",
+      "meaning_de": "Eine Abgrenzung, die festlegt, welche Bereiche innerhalb oder außerhalb des Audits liegen.",
+      "examples": {
+        "de": "Die Auditgrenzen müssen vor der Durchführung eindeutig festgelegt werden.",
+        "en": "The audit boundaries must be clearly defined before the audit.",
+        "el": "Τα όρια ελέγχου πρέπει να καθοριστούν με σαφήνεια πριν από τον έλεγχο."
+      },
+      "phrase": {
+        "de": "Auditgrenzen festlegen",
+        "en": "define audit boundaries",
+        "el": "καθορίζω όρια ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Auditziele und Auditumfang sind unterschiedlich. Das Ziel beschreibt, was erreicht werden soll. Der Umfang legt fest, was geprüft wird.",
+      "exercise_de": "„Vor dem Audit müssen wir die Ziele, den Umfang und die relevanten Anforderungen festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-466",
+      "number": 466,
+      "day": 156,
+      "date": "2026-06-05",
+      "topic": "Auditkriterien",
+      "de": "das Auditkriterium",
+      "en": "audit criterion",
+      "el": "κριτήριο ελέγχου",
+      "meaning_de": "Eine Anforderung oder ein Maßstab, anhand dessen Auditnachweise bewertet werden.",
+      "examples": {
+        "de": "Die Anforderungen der ISO 27001 können als Auditkriterien verwendet werden.",
+        "en": "The requirements of ISO 27001 can be used as audit criteria.",
+        "el": "Οι απαιτήσεις του ISO 27001 μπορούν να χρησιμοποιηθούν ως κριτήρια ελέγχου."
+      },
+      "phrase": {
+        "de": "Auditkriterien festlegen",
+        "en": "establish audit criteria",
+        "el": "καθορίζω κριτήρια ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Auditkriterien müssen vor der Bewertung bekannt sein. Eine Feststellung sollte nicht auf einer persönlichen Erwartung des Auditors beruhen, die keine nachvollziehbare Anforderungsgrundlage hat.",
+      "exercise_de": "„Der Auditor muss die Nachweise anhand der festgelegten Auditkriterien bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-467",
+      "number": 467,
+      "day": 156,
+      "date": "2026-06-05",
+      "topic": "Auditkriterien",
+      "de": "die Auditgrundlage",
+      "en": "audit basis / basis for the audit",
+      "el": "βάση ελέγχου",
+      "meaning_de": "Die Dokumente, Anforderungen und Informationen, auf denen die Prüfung beruht.",
+      "examples": {
+        "de": "Die freigegebenen Richtlinien bilden einen Teil der Auditgrundlage.",
+        "en": "The approved policies form part of the basis for the audit.",
+        "el": "Οι εγκεκριμένες πολιτικές αποτελούν μέρος της βάσης ελέγχου."
+      },
+      "phrase": {
+        "de": "Auditgrundlage bestimmen",
+        "en": "determine the audit basis",
+        "el": "καθορίζω τη βάση ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Auditkriterien müssen vor der Bewertung bekannt sein. Eine Feststellung sollte nicht auf einer persönlichen Erwartung des Auditors beruhen, die keine nachvollziehbare Anforderungsgrundlage hat.",
+      "exercise_de": "„Der Auditor muss die Nachweise anhand der festgelegten Auditkriterien bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-468",
+      "number": 468,
+      "day": 156,
+      "date": "2026-06-05",
+      "topic": "Auditkriterien",
+      "de": "die Prüfanforderung",
+      "en": "audit requirement / requirement under review",
+      "el": "απαίτηση υπό έλεγχο",
+      "meaning_de": "Eine Anforderung, deren Erfüllung im Audit untersucht wird.",
+      "examples": {
+        "de": "Für jede relevante Prüfanforderung müssen geeignete Nachweise verfügbar sein.",
+        "en": "Appropriate evidence must be available for each relevant requirement under review.",
+        "el": "Πρέπει να υπάρχουν κατάλληλα αποδεικτικά στοιχεία για κάθε σχετική απαίτηση υπό έλεγχο."
+      },
+      "phrase": {
+        "de": "Anforderungen prüfen",
+        "en": "assess requirements",
+        "el": "αξιολογώ απαιτήσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Auditkriterien müssen vor der Bewertung bekannt sein. Eine Feststellung sollte nicht auf einer persönlichen Erwartung des Auditors beruhen, die keine nachvollziehbare Anforderungsgrundlage hat.",
+      "exercise_de": "„Der Auditor muss die Nachweise anhand der festgelegten Auditkriterien bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-469",
+      "number": 469,
+      "day": 157,
+      "date": "2026-06-06",
+      "topic": "Auditteam",
+      "de": "das Auditteam",
+      "en": "audit team",
+      "el": "ομάδα ελέγχου",
+      "meaning_de": "Eine oder mehrere Personen, die gemeinsam ein Audit durchführen.",
+      "examples": {
+        "de": "Das Auditteam wurde über die relevanten Prozesse informiert.",
+        "en": "The audit team has been informed about the relevant processes.",
+        "el": "Η ομάδα ελέγχου έχει ενημερωθεί για τις σχετικές διαδικασίες."
+      },
+      "phrase": {
+        "de": "Auditteam zusammenstellen",
+        "en": "assemble an audit team",
+        "el": "συγκροτώ ομάδα ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein technischer Experte unterstützt das Audit mit Fachwissen, übernimmt aber nicht automatisch die Rolle eines Auditors.",
+      "exercise_de": "„Das Auditteam benötigt ausreichende Fachkenntnisse und muss unabhängig arbeiten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-470",
+      "number": 470,
+      "day": 157,
+      "date": "2026-06-06",
+      "topic": "Auditteam",
+      "de": "der leitende Auditor",
+      "en": "lead auditor / audit team leader",
+      "el": "επικεφαλής ελεγκτής",
+      "meaning_de": "Die Person, die die Durchführung eines Audits leitet.",
+      "examples": {
+        "de": "Der leitende Auditor koordiniert die Tätigkeiten des Auditteams.",
+        "en": "The lead auditor coordinates the activities of the audit team.",
+        "el": "Ο επικεφαλής ελεγκτής συντονίζει τις δραστηριότητες της ομάδας ελέγχου."
+      },
+      "phrase": {
+        "de": "Auditteam leiten",
+        "en": "lead an audit team",
+        "el": "ηγούμαι ομάδας ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein technischer Experte unterstützt das Audit mit Fachwissen, übernimmt aber nicht automatisch die Rolle eines Auditors.",
+      "exercise_de": "„Das Auditteam benötigt ausreichende Fachkenntnisse und muss unabhängig arbeiten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-471",
+      "number": 471,
+      "day": 157,
+      "date": "2026-06-06",
+      "topic": "Auditteam",
+      "de": "der Fachexperte",
+      "en": "technical expert / subject matter expert",
+      "el": "τεχνικός εμπειρογνώμονας",
+      "meaning_de": "Eine Person, die spezifisches Fachwissen für ein Audit bereitstellt.",
+      "examples": {
+        "de": "Ein Fachexperte unterstützt das Auditteam bei technischen Fragestellungen.",
+        "en": "A technical expert supports the audit team with technical questions.",
+        "el": "Ένας τεχνικός εμπειρογνώμονας υποστηρίζει την ομάδα ελέγχου σε τεχνικά ζητήματα."
+      },
+      "phrase": {
+        "de": "Fachexperten einbeziehen",
+        "en": "involve technical experts",
+        "el": "εμπλέκω τεχνικούς εμπειρογνώμονες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein technischer Experte unterstützt das Audit mit Fachwissen, übernimmt aber nicht automatisch die Rolle eines Auditors.",
+      "exercise_de": "„Das Auditteam benötigt ausreichende Fachkenntnisse und muss unabhängig arbeiten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-472",
+      "number": 472,
+      "day": 158,
+      "date": "2026-06-07",
+      "topic": "Auditvorbereitung",
+      "de": "die Auditvorbereitung",
+      "en": "audit preparation",
+      "el": "προετοιμασία ελέγχου",
+      "meaning_de": "Die organisatorische und fachliche Vorbereitung auf ein Audit.",
+      "examples": {
+        "de": "Eine strukturierte Auditvorbereitung erleichtert die Bereitstellung der erforderlichen Nachweise.",
+        "en": "Structured audit preparation makes it easier to provide the required evidence.",
+        "el": "Η οργανωμένη προετοιμασία ελέγχου διευκολύνει την παροχή των απαιτούμενων αποδεικτικών στοιχείων."
+      },
+      "phrase": {
+        "de": "Audit vorbereiten",
+        "en": "prepare for an audit",
+        "el": "προετοιμάζομαι για έλεγχο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Auditvorbereitung darf nicht dazu dienen, tatsächliche Abweichungen zu verbergen. Ziel ist die transparente und nachvollziehbare Darstellung des bestehenden Zustands.",
+      "exercise_de": "„Wir müssen die angeforderten Dokumente sammeln und die offenen Nachweise nachverfolgen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-473",
+      "number": 473,
+      "day": 158,
+      "date": "2026-06-07",
+      "topic": "Auditvorbereitung",
+      "de": "die Dokumentenanforderung",
+      "en": "document request",
+      "el": "αίτημα παροχής εγγράφων",
+      "meaning_de": "Eine Anfrage nach Dokumenten, die für die Auditdurchführung benötigt werden.",
+      "examples": {
+        "de": "Die Dokumentenanforderung wurde an die zuständigen Fachbereiche weitergeleitet.",
+        "en": "The document request has been forwarded to the responsible departments.",
+        "el": "Το αίτημα παροχής εγγράφων έχει προωθηθεί στα αρμόδια τμήματα."
+      },
+      "phrase": {
+        "de": "Dokumente anfordern",
+        "en": "request documents",
+        "el": "ζητώ έγγραφα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Auditvorbereitung darf nicht dazu dienen, tatsächliche Abweichungen zu verbergen. Ziel ist die transparente und nachvollziehbare Darstellung des bestehenden Zustands.",
+      "exercise_de": "„Wir müssen die angeforderten Dokumente sammeln und die offenen Nachweise nachverfolgen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-474",
+      "number": 474,
+      "day": 158,
+      "date": "2026-06-07",
+      "topic": "Auditvorbereitung",
+      "de": "die Nachweisliste",
+      "en": "evidence list",
+      "el": "κατάλογος αποδεικτικών στοιχείων",
+      "meaning_de": "Eine Übersicht der für das Audit angeforderten oder bereitgestellten Nachweise.",
+      "examples": {
+        "de": "Die Nachweisliste hilft uns, offene Anforderungen zu verfolgen.",
+        "en": "The evidence list helps us track outstanding requests.",
+        "el": "Ο κατάλογος αποδεικτικών στοιχείων μας βοηθά να παρακολουθούμε τα εκκρεμή αιτήματα."
+      },
+      "phrase": {
+        "de": "Nachweisliste aktualisieren",
+        "en": "update the evidence list",
+        "el": "ενημερώνω τον κατάλογο αποδεικτικών στοιχείων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Auditvorbereitung darf nicht dazu dienen, tatsächliche Abweichungen zu verbergen. Ziel ist die transparente und nachvollziehbare Darstellung des bestehenden Zustands.",
+      "exercise_de": "„Wir müssen die angeforderten Dokumente sammeln und die offenen Nachweise nachverfolgen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-475",
+      "number": 475,
+      "day": 159,
+      "date": "2026-06-08",
+      "topic": "Eröffnung des Audits",
+      "de": "die Eröffnungsbesprechung",
+      "en": "opening meeting",
+      "el": "εναρκτήρια συνάντηση",
+      "meaning_de": "Die Besprechung zu Beginn eines Audits, in der unter anderem Ziele, Umfang und Ablauf erläutert werden.",
+      "examples": {
+        "de": "In der Eröffnungsbesprechung erläutert der Auditor den geplanten Auditablauf.",
+        "en": "During the opening meeting, the auditor explains the planned audit process.",
+        "el": "Κατά την εναρκτήρια συνάντηση, ο ελεγκτής εξηγεί την προγραμματισμένη διαδικασία ελέγχου."
+      },
+      "phrase": {
+        "de": "Eröffnungsbesprechung durchführen",
+        "en": "conduct an opening meeting",
+        "el": "πραγματοποιώ εναρκτήρια συνάντηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Eröffnungsbesprechung dient der Abstimmung. Sie sollte nicht dazu verwendet werden, die Unabhängigkeit oder Bewertung des Auditors zu beeinflussen.",
+      "exercise_de": "„In der Eröffnungsbesprechung werden die Auditziele und der geplante Ablauf erläutert.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-476",
+      "number": 476,
+      "day": 159,
+      "date": "2026-06-08",
+      "topic": "Eröffnung des Audits",
+      "de": "die Auditagenda",
+      "en": "audit agenda",
+      "el": "ημερήσια διάταξη ελέγχου",
+      "meaning_de": "Eine Übersicht der vorgesehenen Themen und Besprechungen während des Audits.",
+      "examples": {
+        "de": "Die Auditagenda wurde mit den beteiligten Abteilungen abgestimmt.",
+        "en": "The audit agenda has been coordinated with the departments involved.",
+        "el": "Η ημερήσια διάταξη ελέγχου έχει συντονιστεί με τα εμπλεκόμενα τμήματα."
+      },
+      "phrase": {
+        "de": "Auditagenda abstimmen",
+        "en": "coordinate the audit agenda",
+        "el": "συντονίζω την ημερήσια διάταξη ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Eröffnungsbesprechung dient der Abstimmung. Sie sollte nicht dazu verwendet werden, die Unabhängigkeit oder Bewertung des Auditors zu beeinflussen.",
+      "exercise_de": "„In der Eröffnungsbesprechung werden die Auditziele und der geplante Ablauf erläutert.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-477",
+      "number": 477,
+      "day": 159,
+      "date": "2026-06-08",
+      "topic": "Eröffnung des Audits",
+      "de": "die Auditvereinbarung",
+      "en": "audit arrangement",
+      "el": "συμφωνία διεξαγωγής ελέγχου",
+      "meaning_de": "Eine organisatorische Abstimmung über die Durchführung eines Audits.",
+      "examples": {
+        "de": "Die organisatorischen Auditvereinbarungen wurden vor Beginn bestätigt.",
+        "en": "The organizational audit arrangements were confirmed before the audit began.",
+        "el": "Οι οργανωτικές συμφωνίες διεξαγωγής ελέγχου επιβεβαιώθηκαν πριν από την έναρξη του ελέγχου."
+      },
+      "phrase": {
+        "de": "Auditablauf abstimmen",
+        "en": "agree on audit arrangements",
+        "el": "συμφωνώ τις λεπτομέρειες διεξαγωγής ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Eröffnungsbesprechung dient der Abstimmung. Sie sollte nicht dazu verwendet werden, die Unabhängigkeit oder Bewertung des Auditors zu beeinflussen.",
+      "exercise_de": "„In der Eröffnungsbesprechung werden die Auditziele und der geplante Ablauf erläutert.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-478",
+      "number": 478,
+      "day": 160,
+      "date": "2026-06-09",
+      "topic": "Auditinterviews",
+      "de": "das Auditinterview",
+      "en": "audit interview",
+      "el": "συνέντευξη ελέγχου",
+      "meaning_de": "Ein Gespräch, in dem der Auditor Informationen über Prozesse und deren Umsetzung erhält.",
+      "examples": {
+        "de": "Im Auditinterview erläutert der Prozessverantwortliche die tatsächliche Vorgehensweise.",
+        "en": "During the audit interview, the process owner explains the actual procedure.",
+        "el": "Κατά τη συνέντευξη ελέγχου, ο υπεύθυνος διαδικασίας εξηγεί την πραγματική Vorgehensweise."
+      },
+      "phrase": {
+        "de": "Auditinterview führen",
+        "en": "conduct an audit interview",
+        "el": "διεξάγω συνέντευξη ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Bei Auditinterviews sollte zwischen dokumentierten Vorgaben und tatsächlich gelebten Abläufen unterschieden werden. Eine theoretisch richtige Antwort ersetzt keinen Nachweis der Umsetzung.",
+      "exercise_de": "„Können Sie bitte erläutern, wie die Berechtigungen regelmäßig überprüft werden?“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-479",
+      "number": 479,
+      "day": 160,
+      "date": "2026-06-09",
+      "topic": "Auditinterviews",
+      "de": "die Auditfrage",
+      "en": "audit question",
+      "el": "ερώτηση ελέγχου",
+      "meaning_de": "Eine Frage zur Prüfung eines bestimmten Sachverhalts.",
+      "examples": {
+        "de": "Die Auditfrage bezieht sich auf die regelmäßige Überprüfung der Zugriffsrechte.",
+        "en": "The audit question concerns the regular review of access rights.",
+        "el": "Η ερώτηση ελέγχου αφορά την τακτική επανεξέταση των δικαιωμάτων πρόσβασης."
+      },
+      "phrase": {
+        "de": "Auditfragen beantworten",
+        "en": "answer audit questions",
+        "el": "απαντώ σε ερωτήσεις ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Bei Auditinterviews sollte zwischen dokumentierten Vorgaben und tatsächlich gelebten Abläufen unterschieden werden. Eine theoretisch richtige Antwort ersetzt keinen Nachweis der Umsetzung.",
+      "exercise_de": "„Können Sie bitte erläutern, wie die Berechtigungen regelmäßig überprüft werden?“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-480",
+      "number": 480,
+      "day": 160,
+      "date": "2026-06-09",
+      "topic": "Auditinterviews",
+      "de": "die Rückfrage des Auditors",
+      "en": "auditor's follow-up question",
+      "el": "διευκρινιστική ερώτηση του ελεγκτή",
+      "meaning_de": "Eine zusätzliche Frage, mit der der Auditor Informationen präzisiert.",
+      "examples": {
+        "de": "Auf die Rückfrage des Auditors haben wir zusätzliche Nachweise bereitgestellt.",
+        "en": "We provided additional evidence in response to the auditor's follow-up question.",
+        "el": "Παρείχαμε πρόσθετα αποδεικτικά στοιχεία ως απάντηση στη διευκρινιστική ερώτηση του ελεγκτή."
+      },
+      "phrase": {
+        "de": "Rückfrage beantworten",
+        "en": "answer a follow-up question",
+        "el": "απαντώ σε διευκρινιστική ερώτηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Bei Auditinterviews sollte zwischen dokumentierten Vorgaben und tatsächlich gelebten Abläufen unterschieden werden. Eine theoretisch richtige Antwort ersetzt keinen Nachweis der Umsetzung.",
+      "exercise_de": "„Können Sie bitte erläutern, wie die Berechtigungen regelmäßig überprüft werden?“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-481",
+      "number": 481,
+      "day": 161,
+      "date": "2026-06-10",
+      "topic": "Auditnachweise",
+      "de": "der Auditnachweis",
+      "en": "audit evidence",
+      "el": "αποδεικτικό στοιχείο ελέγχου",
+      "meaning_de": "Eine überprüfbare Information, die für die Auditkriterien relevant ist.",
+      "examples": {
+        "de": "Die bereitgestellten Auditnachweise müssen nachvollziehbar und überprüfbar sein.",
+        "en": "The provided audit evidence must be traceable and verifiable.",
+        "el": "Τα αποδεικτικά στοιχεία ελέγχου που παρέχονται πρέπει να είναι ιχνηλάσιμα και επαληθεύσιμα."
+      },
+      "phrase": {
+        "de": "Auditnachweise sammeln",
+        "en": "collect audit evidence",
+        "el": "συλλέγω αποδεικτικά στοιχεία ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Viele Dokumente bedeuten nicht automatisch gute Auditnachweise. Entscheidend sind Relevanz, Zuverlässigkeit und die Verbindung zum geprüften Kriterium.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Nachweise vollständig und für die Auditkriterien relevant sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-482",
+      "number": 482,
+      "day": 161,
+      "date": "2026-06-10",
+      "topic": "Auditnachweise",
+      "de": "die Nachweisqualität",
+      "en": "quality of evidence",
+      "el": "ποιότητα αποδεικτικών στοιχείων",
+      "meaning_de": "Die Eignung und Zuverlässigkeit eines Nachweises zur Beurteilung eines Sachverhalts.",
+      "examples": {
+        "de": "Die Nachweisqualität beeinflusst die Aussagekraft der Auditfeststellungen.",
+        "en": "The quality of evidence affects the reliability of audit findings.",
+        "el": "Η ποιότητα των αποδεικτικών στοιχείων επηρεάζει την αξιοπιστία των ευρημάτων ελέγχου."
+      },
+      "phrase": {
+        "de": "Nachweisqualität bewerten",
+        "en": "assess the quality of evidence",
+        "el": "αξιολογώ την ποιότητα αποδεικτικών στοιχείων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Viele Dokumente bedeuten nicht automatisch gute Auditnachweise. Entscheidend sind Relevanz, Zuverlässigkeit und die Verbindung zum geprüften Kriterium.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Nachweise vollständig und für die Auditkriterien relevant sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-483",
+      "number": 483,
+      "day": 161,
+      "date": "2026-06-10",
+      "topic": "Auditnachweise",
+      "de": "die Nachweisvollständigkeit",
+      "en": "completeness of evidence",
+      "el": "πληρότητα αποδεικτικών στοιχείων",
+      "meaning_de": "Das Ausmaß, in dem die erforderlichen Nachweise vorhanden sind.",
+      "examples": {
+        "de": "Vor dem Audit überprüfen wir die Nachweisvollständigkeit.",
+        "en": "Before the audit, we check the completeness of evidence.",
+        "el": "Πριν από τον έλεγχο εξετάζουμε την πληρότητα των αποδεικτικών στοιχείων."
+      },
+      "phrase": {
+        "de": "Vollständigkeit prüfen",
+        "en": "check completeness",
+        "el": "ελέγχω την πληρότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Viele Dokumente bedeuten nicht automatisch gute Auditnachweise. Entscheidend sind Relevanz, Zuverlässigkeit und die Verbindung zum geprüften Kriterium.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Nachweise vollständig und für die Auditkriterien relevant sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-484",
+      "number": 484,
+      "day": 162,
+      "date": "2026-06-11",
+      "topic": "Stichproben",
+      "de": "die Stichprobenprüfung",
+      "en": "sample-based audit testing / sampling",
+      "el": "δειγματοληπτικός έλεγχος",
+      "meaning_de": "Die Prüfung einer Auswahl von Elementen statt der vollständigen Grundgesamtheit.",
+      "examples": {
+        "de": "Der Auditor führt eine Stichprobenprüfung der Benutzerberechtigungen durch.",
+        "en": "The auditor performs sample-based testing of user access rights.",
+        "el": "Ο ελεγκτής πραγματοποιεί δειγματοληπτικό έλεγχο των δικαιωμάτων πρόσβασης χρηστών."
+      },
+      "phrase": {
+        "de": "Stichproben prüfen",
+        "en": "examine samples",
+        "el": "εξετάζω δείγματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Stichprobe liefert nicht automatisch Sicherheit über jedes Element der Grundgesamtheit. Die Aussagekraft hängt unter anderem von Auswahlmethode und Stichprobenumfang ab.",
+      "exercise_de": "„Der Auditor hat eine Stichprobe aus allen Benutzerkonten ausgewählt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-485",
+      "number": 485,
+      "day": 162,
+      "date": "2026-06-11",
+      "topic": "Stichproben",
+      "de": "die Grundgesamtheit",
+      "en": "population",
+      "el": "πληθυσμός ελέγχου",
+      "meaning_de": "Die Gesamtheit der Elemente, aus denen eine Stichprobe ausgewählt wird.",
+      "examples": {
+        "de": "Die Grundgesamtheit umfasst alle Benutzerkonten des betrachteten Systems.",
+        "en": "The population includes all user accounts in the system under review.",
+        "el": "Ο πληθυσμός ελέγχου περιλαμβάνει όλους τους λογαριασμούς χρηστών του εξεταζόμενου συστήματος."
+      },
+      "phrase": {
+        "de": "Grundgesamtheit bestimmen",
+        "en": "define the population",
+        "el": "καθορίζω τον πληθυσμό ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Stichprobe liefert nicht automatisch Sicherheit über jedes Element der Grundgesamtheit. Die Aussagekraft hängt unter anderem von Auswahlmethode und Stichprobenumfang ab.",
+      "exercise_de": "„Der Auditor hat eine Stichprobe aus allen Benutzerkonten ausgewählt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-486",
+      "number": 486,
+      "day": 162,
+      "date": "2026-06-11",
+      "topic": "Stichproben",
+      "de": "die Stichprobenauswahl",
+      "en": "sample selection",
+      "el": "επιλογή δείγματος",
+      "meaning_de": "Die Auswahl der Elemente, die im Audit untersucht werden.",
+      "examples": {
+        "de": "Die Stichprobenauswahl muss zum Ziel der Prüfung passen.",
+        "en": "The sample selection must be appropriate for the audit objective.",
+        "el": "Η επιλογή δείγματος πρέπει να είναι κατάλληλη για τον στόχο του ελέγχου."
+      },
+      "phrase": {
+        "de": "Stichprobe auswählen",
+        "en": "select a sample",
+        "el": "επιλέγω δείγμα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Stichprobe liefert nicht automatisch Sicherheit über jedes Element der Grundgesamtheit. Die Aussagekraft hängt unter anderem von Auswahlmethode und Stichprobenumfang ab.",
+      "exercise_de": "„Der Auditor hat eine Stichprobe aus allen Benutzerkonten ausgewählt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-487",
+      "number": 487,
+      "day": 163,
+      "date": "2026-06-12",
+      "topic": "Auditmethoden",
+      "de": "die Dokumentenprüfung",
+      "en": "document review",
+      "el": "έλεγχος εγγράφων",
+      "meaning_de": "Die Untersuchung von Dokumenten zur Gewinnung von Auditnachweisen.",
+      "examples": {
+        "de": "Die Dokumentenprüfung zeigt, ob die erforderlichen Richtlinien vorhanden sind.",
+        "en": "The document review shows whether the required policies are available.",
+        "el": "Ο έλεγχος εγγράφων δείχνει αν οι απαιτούμενες πολιτικές είναι διαθέσιμες."
+      },
+      "phrase": {
+        "de": "Dokumente prüfen",
+        "en": "review documents",
+        "el": "ελέγχω έγγραφα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Aussage im Interview ist ein möglicher Auditnachweis, sollte aber je nach Sachverhalt durch weitere Informationen bestätigt werden.",
+      "exercise_de": "„Der Auditor verwendet Dokumentenprüfungen, Beobachtungen und Interviews.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-488",
+      "number": 488,
+      "day": 163,
+      "date": "2026-06-12",
+      "topic": "Auditmethoden",
+      "de": "die Beobachtung",
+      "en": "observation",
+      "el": "παρατήρηση",
+      "meaning_de": "Die direkte Wahrnehmung einer Tätigkeit oder eines Zustands.",
+      "examples": {
+        "de": "Durch die Beobachtung des Prozesses kann der Auditor zusätzliche Nachweise gewinnen.",
+        "en": "By observing the process, the auditor can obtain additional evidence.",
+        "el": "Μέσω της παρατήρησης της διαδικασίας, ο ελεγκτής μπορεί να αποκτήσει πρόσθετα αποδεικτικά στοιχεία."
+      },
+      "phrase": {
+        "de": "Prozess beobachten",
+        "en": "observe a process",
+        "el": "παρατηρώ μια διαδικασία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Aussage im Interview ist ein möglicher Auditnachweis, sollte aber je nach Sachverhalt durch weitere Informationen bestätigt werden.",
+      "exercise_de": "„Der Auditor verwendet Dokumentenprüfungen, Beobachtungen und Interviews.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-489",
+      "number": 489,
+      "day": 163,
+      "date": "2026-06-12",
+      "topic": "Auditmethoden",
+      "de": "die Befragung",
+      "en": "interview / inquiry",
+      "el": "συνέντευξη / ερώτηση",
+      "meaning_de": "Die gezielte Erhebung von Informationen durch Fragen.",
+      "examples": {
+        "de": "Die Befragung der Mitarbeiter unterstützt die Bewertung der tatsächlichen Prozessumsetzung.",
+        "en": "Interviews with employees support the assessment of actual process implementation.",
+        "el": "Οι συνεντεύξεις με εργαζομένους υποστηρίζουν την αξιολόγηση της πραγματικής εφαρμογής της διαδικασίας."
+      },
+      "phrase": {
+        "de": "Mitarbeiter befragen",
+        "en": "interview employees",
+        "el": "παίρνω συνέντευξη από εργαζομένους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Aussage im Interview ist ein möglicher Auditnachweis, sollte aber je nach Sachverhalt durch weitere Informationen bestätigt werden.",
+      "exercise_de": "„Der Auditor verwendet Dokumentenprüfungen, Beobachtungen und Interviews.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-490",
+      "number": 490,
+      "day": 164,
+      "date": "2026-06-13",
+      "topic": "Auditbewertung",
+      "de": "die Nachweisbewertung",
+      "en": "evaluation of audit evidence",
+      "el": "αξιολόγηση αποδεικτικών στοιχείων ελέγχου",
+      "meaning_de": "Die Beurteilung von Nachweisen anhand festgelegter Auditkriterien.",
+      "examples": {
+        "de": "Die Nachweisbewertung erfolgt anhand der relevanten Anforderungen.",
+        "en": "The evaluation of audit evidence is performed against the relevant requirements.",
+        "el": "Η αξιολόγηση αποδεικτικών στοιχείων ελέγχου πραγματοποιείται βάσει των σχετικών απαιτήσεων."
+      },
+      "phrase": {
+        "de": "Nachweise bewerten",
+        "en": "evaluate evidence",
+        "el": "αξιολογώ αποδεικτικά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Bewertung muss auf Auditkriterien und objektiven Nachweisen beruhen. Persönliche Präferenzen des Auditors sind keine eigenständige Anforderungsgrundlage.",
+      "exercise_de": "„Die Auditfeststellung muss durch geeignete Nachweise gestützt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-491",
+      "number": 491,
+      "day": 164,
+      "date": "2026-06-13",
+      "topic": "Auditbewertung",
+      "de": "die Konformitätsbewertung",
+      "en": "conformity assessment",
+      "el": "αξιολόγηση συμμόρφωσης",
+      "meaning_de": "Die Beurteilung, ob festgelegte Anforderungen erfüllt werden.",
+      "examples": {
+        "de": "Die Konformitätsbewertung basiert auf objektiven Auditnachweisen.",
+        "en": "The conformity assessment is based on objective audit evidence.",
+        "el": "Η αξιολόγηση συμμόρφωσης βασίζεται σε αντικειμενικά αποδεικτικά στοιχεία ελέγχου."
+      },
+      "phrase": {
+        "de": "Konformität bewerten",
+        "en": "assess conformity",
+        "el": "αξιολογώ τη συμμόρφωση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Bewertung muss auf Auditkriterien und objektiven Nachweisen beruhen. Persönliche Präferenzen des Auditors sind keine eigenständige Anforderungsgrundlage.",
+      "exercise_de": "„Die Auditfeststellung muss durch geeignete Nachweise gestützt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-492",
+      "number": 492,
+      "day": 164,
+      "date": "2026-06-13",
+      "topic": "Auditbewertung",
+      "de": "die Auditbeurteilung",
+      "en": "audit assessment / audit evaluation",
+      "el": "αξιολόγηση ελέγχου",
+      "meaning_de": "Die fachliche Bewertung der im Audit gewonnenen Informationen.",
+      "examples": {
+        "de": "Die Auditbeurteilung muss nachvollziehbar und unabhängig erfolgen.",
+        "en": "The audit assessment must be traceable and independent.",
+        "el": "Η αξιολόγηση ελέγχου πρέπει να είναι ιχνηλάσιμη και ανεξάρτητη."
+      },
+      "phrase": {
+        "de": "Auditbewertung dokumentieren",
+        "en": "document the audit assessment",
+        "el": "τεκμηριώνω την αξιολόγηση ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Bewertung muss auf Auditkriterien und objektiven Nachweisen beruhen. Persönliche Präferenzen des Auditors sind keine eigenständige Anforderungsgrundlage.",
+      "exercise_de": "„Die Auditfeststellung muss durch geeignete Nachweise gestützt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-493",
+      "number": 493,
+      "day": 165,
+      "date": "2026-06-14",
+      "topic": "Kommunikation während des Audits",
+      "de": "die Zwischenbesprechung",
+      "en": "interim meeting / progress meeting",
+      "el": "ενδιάμεση συνάντηση",
+      "meaning_de": "Eine Besprechung während des Audits zur Abstimmung des aktuellen Stands.",
+      "examples": {
+        "de": "In der Zwischenbesprechung werden offene Fragen und der weitere Ablauf geklärt.",
+        "en": "During the interim meeting, outstanding questions and the next steps are clarified.",
+        "el": "Κατά την ενδιάμεση συνάντηση διευκρινίζονται τα εκκρεμή ερωτήματα και τα επόμενα βήματα."
+      },
+      "phrase": {
+        "de": "Zwischenbesprechung durchführen",
+        "en": "hold an interim meeting",
+        "el": "πραγματοποιώ ενδιάμεση συνάντηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine offene Frage ist noch keine Auditabweichung. Zunächst muss geklärt werden, ob tatsächlich eine Anforderung nicht erfüllt ist.",
+      "exercise_de": "„Wir müssen die offenen Fragen mit dem Auditor klären und gegebenenfalls zusätzliche Nachweise bereitstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-494",
+      "number": 494,
+      "day": 165,
+      "date": "2026-06-14",
+      "topic": "Kommunikation während des Audits",
+      "de": "die Auditkommunikation",
+      "en": "audit communication",
+      "el": "επικοινωνία ελέγχου",
+      "meaning_de": "Der Informationsaustausch zwischen Auditoren und auditierten Bereichen.",
+      "examples": {
+        "de": "Eine klare Auditkommunikation verhindert Missverständnisse bei der Nachweisbereitstellung.",
+        "en": "Clear audit communication prevents misunderstandings when providing evidence.",
+        "el": "Η σαφής επικοινωνία ελέγχου αποτρέπει παρεξηγήσεις κατά την παροχή αποδεικτικών στοιχείων."
+      },
+      "phrase": {
+        "de": "mit Auditoren kommunizieren",
+        "en": "communicate with auditors",
+        "el": "επικοινωνώ με ελεγκτές"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine offene Frage ist noch keine Auditabweichung. Zunächst muss geklärt werden, ob tatsächlich eine Anforderung nicht erfüllt ist.",
+      "exercise_de": "„Wir müssen die offenen Fragen mit dem Auditor klären und gegebenenfalls zusätzliche Nachweise bereitstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-495",
+      "number": 495,
+      "day": 165,
+      "date": "2026-06-14",
+      "topic": "Kommunikation während des Audits",
+      "de": "die offene Frage",
+      "en": "outstanding question / open question",
+      "el": "εκκρεμές ερώτημα",
+      "meaning_de": "Eine Frage, die noch nicht abschließend beantwortet wurde.",
+      "examples": {
+        "de": "Die offenen Fragen werden nach dem Auditinterview geklärt.",
+        "en": "The outstanding questions will be clarified after the audit interview.",
+        "el": "Τα εκκρεμή ερωτήματα θα διευκρινιστούν μετά τη συνέντευξη ελέγχου."
+      },
+      "phrase": {
+        "de": "offene Fragen klären",
+        "en": "resolve outstanding questions",
+        "el": "διευκρινίζω εκκρεμή ερωτήματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine offene Frage ist noch keine Auditabweichung. Zunächst muss geklärt werden, ob tatsächlich eine Anforderung nicht erfüllt ist.",
+      "exercise_de": "„Wir müssen die offenen Fragen mit dem Auditor klären und gegebenenfalls zusätzliche Nachweise bereitstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-496",
+      "number": 496,
+      "day": 166,
+      "date": "2026-06-15",
+      "topic": "Auditfeststellungen",
+      "de": "die positive Feststellung",
+      "en": "positive audit finding",
+      "el": "θετικό εύρημα ελέγχου",
+      "meaning_de": "Eine Feststellung, die eine gut umgesetzte Praxis oder die Erfüllung von Anforderungen hervorhebt.",
+      "examples": {
+        "de": "Der Auditor dokumentierte eine positive Feststellung zur strukturierten Nachweisführung.",
+        "en": "The auditor documented a positive audit finding regarding structured evidence management.",
+        "el": "Ο ελεγκτής κατέγραψε ένα θετικό εύρημα ελέγχου σχετικά με την οργανωμένη διαχείριση αποδεικτικών στοιχείων."
+      },
+      "phrase": {
+        "de": "positive Feststellung dokumentieren",
+        "en": "document a positive finding",
+        "el": "καταγράφω θετικό εύρημα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die genaue Klassifizierung von Auditfeststellungen hängt vom jeweiligen Auditverfahren ab. Begriffe wie „kritisch“, „wesentlich“ oder „geringfügig“ sind nicht in jedem Auditkontext identisch definiert.",
+      "exercise_de": "„Der Auditor hat zwei Verbesserungsempfehlungen und eine kritische Feststellung dokumentiert.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-497",
+      "number": 497,
+      "day": 166,
+      "date": "2026-06-15",
+      "topic": "Auditfeststellungen",
+      "de": "die Verbesserungsempfehlung",
+      "en": "recommendation for improvement",
+      "el": "σύσταση βελτίωσης",
+      "meaning_de": "Ein Vorschlag zur Verbesserung eines Prozesses oder einer Maßnahme.",
+      "examples": {
+        "de": "Die Verbesserungsempfehlung betrifft die Vereinfachung unserer Dokumentenstruktur.",
+        "en": "The recommendation for improvement concerns simplifying our document structure.",
+        "el": "Η σύσταση βελτίωσης αφορά την απλοποίηση της δομής εγγράφων μας."
+      },
+      "phrase": {
+        "de": "Verbesserung empfehlen",
+        "en": "recommend an improvement",
+        "el": "προτείνω βελτίωση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die genaue Klassifizierung von Auditfeststellungen hängt vom jeweiligen Auditverfahren ab. Begriffe wie „kritisch“, „wesentlich“ oder „geringfügig“ sind nicht in jedem Auditkontext identisch definiert.",
+      "exercise_de": "„Der Auditor hat zwei Verbesserungsempfehlungen und eine kritische Feststellung dokumentiert.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-498",
+      "number": 498,
+      "day": 166,
+      "date": "2026-06-15",
+      "topic": "Auditfeststellungen",
+      "de": "die kritische Feststellung",
+      "en": "critical audit finding",
+      "el": "κρίσιμο εύρημα ελέγχου",
+      "meaning_de": "Eine Feststellung, die auf einen besonders bedeutsamen Sachverhalt hinweist.",
+      "examples": {
+        "de": "Die kritische Feststellung muss zeitnah mit dem verantwortlichen Fachbereich besprochen werden.",
+        "en": "The critical audit finding must be discussed promptly with the responsible department.",
+        "el": "Το κρίσιμο εύρημα ελέγχου πρέπει να συζητηθεί έγκαιρα με το αρμόδιο τμήμα."
+      },
+      "phrase": {
+        "de": "kritische Feststellung eskalieren",
+        "en": "escalate a critical finding",
+        "el": "κλιμακώνω ένα κρίσιμο εύρημα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die genaue Klassifizierung von Auditfeststellungen hängt vom jeweiligen Auditverfahren ab. Begriffe wie „kritisch“, „wesentlich“ oder „geringfügig“ sind nicht in jedem Auditkontext identisch definiert.",
+      "exercise_de": "„Der Auditor hat zwei Verbesserungsempfehlungen und eine kritische Feststellung dokumentiert.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-499",
+      "number": 499,
+      "day": 167,
+      "date": "2026-06-16",
+      "topic": "Nichtkonformitäten",
+      "de": "die wesentliche Nichtkonformität",
+      "en": "major nonconformity",
+      "el": "μείζων μη συμμόρφωση",
+      "meaning_de": "Eine schwerwiegende Nichterfüllung von Anforderungen nach den anwendbaren Audit- oder Zertifizierungsregeln.",
+      "examples": {
+        "de": "Eine wesentliche Nichtkonformität kann Auswirkungen auf die Zertifizierungsentscheidung haben.",
+        "en": "A major nonconformity can affect the certification decision.",
+        "el": "Μια μείζων μη συμμόρφωση μπορεί να επηρεάσει την απόφαση πιστοποίησης."
+      },
+      "phrase": {
+        "de": "wesentliche Nichtkonformität beheben",
+        "en": "address a major nonconformity",
+        "el": "αντιμετωπίζω μείζονα μη συμμόρφωση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine geringfügige Nichtkonformität ist nicht automatisch unwichtig. Wiederholte oder systematische Probleme können eine andere Bewertung rechtfertigen.",
+      "exercise_de": "„Wir müssen die Nichtkonformität entsprechend ihrer Bedeutung bewerten und behandeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-500",
+      "number": 500,
+      "day": 167,
+      "date": "2026-06-16",
+      "topic": "Nichtkonformitäten",
+      "de": "die geringfügige Nichtkonformität",
+      "en": "minor nonconformity",
+      "el": "ελάσσων μη συμμόρφωση",
+      "meaning_de": "Eine weniger schwerwiegende Nichterfüllung einer Anforderung nach den geltenden Klassifizierungskriterien.",
+      "examples": {
+        "de": "Auch eine geringfügige Nichtkonformität muss angemessen behandelt werden.",
+        "en": "A minor nonconformity must also be appropriately addressed.",
+        "el": "Ακόμη και μια ελάσσων μη συμμόρφωση πρέπει να αντιμετωπίζεται κατάλληλα."
+      },
+      "phrase": {
+        "de": "geringfügige Nichtkonformität dokumentieren",
+        "en": "document a minor nonconformity",
+        "el": "τεκμηριώνω ελάσσονα μη συμμόρφωση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine geringfügige Nichtkonformität ist nicht automatisch unwichtig. Wiederholte oder systematische Probleme können eine andere Bewertung rechtfertigen.",
+      "exercise_de": "„Wir müssen die Nichtkonformität entsprechend ihrer Bedeutung bewerten und behandeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-501",
+      "number": 501,
+      "day": 167,
+      "date": "2026-06-16",
+      "topic": "Nichtkonformitäten",
+      "de": "die Feststellungsklassifizierung",
+      "en": "finding classification",
+      "el": "ταξινόμηση ευρημάτων",
+      "meaning_de": "Die Einordnung von Auditfeststellungen nach festgelegten Kategorien.",
+      "examples": {
+        "de": "Die Feststellungsklassifizierung erfolgt anhand der geltenden Auditkriterien.",
+        "en": "The finding classification is performed according to the applicable audit criteria.",
+        "el": "Η ταξινόμηση ευρημάτων πραγματοποιείται σύμφωνα με τα ισχύοντα κριτήρια ελέγχου."
+      },
+      "phrase": {
+        "de": "Feststellungen klassifizieren",
+        "en": "classify findings",
+        "el": "ταξινομώ ευρήματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine geringfügige Nichtkonformität ist nicht automatisch unwichtig. Wiederholte oder systematische Probleme können eine andere Bewertung rechtfertigen.",
+      "exercise_de": "„Wir müssen die Nichtkonformität entsprechend ihrer Bedeutung bewerten und behandeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-502",
+      "number": 502,
+      "day": 168,
+      "date": "2026-06-17",
+      "topic": "Auditbericht",
+      "de": "der Auditbericht",
+      "en": "audit report",
+      "el": "έκθεση ελέγχου",
+      "meaning_de": "Ein Dokument, das die wesentlichen Ergebnisse eines Audits zusammenfasst.",
+      "examples": {
+        "de": "Der Auditbericht enthält die Auditfeststellungen und die Schlussfolgerungen des Auditteams.",
+        "en": "The audit report contains the audit findings and the audit team's conclusions.",
+        "el": "Η έκθεση ελέγχου περιλαμβάνει τα ευρήματα και τα συμπεράσματα της ομάδας ελέγχου."
+      },
+      "phrase": {
+        "de": "Auditbericht erstellen",
+        "en": "prepare an audit report",
+        "el": "συντάσσω έκθεση ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Auditbericht sollte Tatsachen, Bewertungen und Empfehlungen klar unterscheiden. Eine Empfehlung darf nicht ohne entsprechende Grundlage als verbindliche Anforderung dargestellt werden.",
+      "exercise_de": "„Der Auditbericht muss die wichtigsten Feststellungen und Schlussfolgerungen nachvollziehbar darstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-503",
+      "number": 503,
+      "day": 168,
+      "date": "2026-06-17",
+      "topic": "Auditbericht",
+      "de": "die Auditzusammenfassung",
+      "en": "audit summary",
+      "el": "σύνοψη ελέγχου",
+      "meaning_de": "Eine kompakte Darstellung der wichtigsten Auditergebnisse.",
+      "examples": {
+        "de": "Die Auditzusammenfassung informiert das Management über die wesentlichen Ergebnisse.",
+        "en": "The audit summary informs management about the key results.",
+        "el": "Η σύνοψη ελέγχου ενημερώνει τη διοίκηση για τα βασικά αποτελέσματα."
+      },
+      "phrase": {
+        "de": "Auditergebnisse zusammenfassen",
+        "en": "summarize audit results",
+        "el": "συνοψίζω αποτελέσματα ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Auditbericht sollte Tatsachen, Bewertungen und Empfehlungen klar unterscheiden. Eine Empfehlung darf nicht ohne entsprechende Grundlage als verbindliche Anforderung dargestellt werden.",
+      "exercise_de": "„Der Auditbericht muss die wichtigsten Feststellungen und Schlussfolgerungen nachvollziehbar darstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-504",
+      "number": 504,
+      "day": 168,
+      "date": "2026-06-17",
+      "topic": "Auditbericht",
+      "de": "die Auditschlussfolgerung",
+      "en": "audit conclusion",
+      "el": "συμπέρασμα ελέγχου",
+      "meaning_de": "Die abschließende Bewertung der Auditergebnisse im Verhältnis zu den Auditzielen.",
+      "examples": {
+        "de": "Die Auditschlussfolgerung basiert auf den gewonnenen Auditnachweisen.",
+        "en": "The audit conclusion is based on the audit evidence obtained.",
+        "el": "Το συμπέρασμα ελέγχου βασίζεται στα αποδεικτικά στοιχεία που συγκεντρώθηκαν."
+      },
+      "phrase": {
+        "de": "Auditschlussfolgerung formulieren",
+        "en": "formulate an audit conclusion",
+        "el": "διατυπώνω συμπέρασμα ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Auditbericht sollte Tatsachen, Bewertungen und Empfehlungen klar unterscheiden. Eine Empfehlung darf nicht ohne entsprechende Grundlage als verbindliche Anforderung dargestellt werden.",
+      "exercise_de": "„Der Auditbericht muss die wichtigsten Feststellungen und Schlussfolgerungen nachvollziehbar darstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-505",
+      "number": 505,
+      "day": 169,
+      "date": "2026-06-18",
+      "topic": "Abschlussbesprechung",
+      "de": "die Abschlussbesprechung",
+      "en": "closing meeting",
+      "el": "καταληκτική συνάντηση",
+      "meaning_de": "Die Besprechung am Ende eines Audits zur Vorstellung der wesentlichen Ergebnisse.",
+      "examples": {
+        "de": "In der Abschlussbesprechung stellt das Auditteam die wichtigsten Feststellungen vor.",
+        "en": "During the closing meeting, the audit team presents the key findings.",
+        "el": "Κατά την καταληκτική συνάντηση, η ομάδα ελέγχου παρουσιάζει τα σημαντικότερα ευρήματα."
+      },
+      "phrase": {
+        "de": "Abschlussbesprechung durchführen",
+        "en": "conduct a closing meeting",
+        "el": "πραγματοποιώ καταληκτική συνάντηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Abschlussbesprechung dient nicht dazu, berechtigte Feststellungen wegzuverhandeln. Sachliche Fehler oder Missverständnisse sollten jedoch geklärt werden.",
+      "exercise_de": "„In der Abschlussbesprechung wurden die wichtigsten Auditfeststellungen vorgestellt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-506",
+      "number": 506,
+      "day": 169,
+      "date": "2026-06-18",
+      "topic": "Abschlussbesprechung",
+      "de": "die Ergebnisvorstellung",
+      "en": "presentation of results",
+      "el": "παρουσίαση αποτελεσμάτων",
+      "meaning_de": "Die strukturierte Darstellung der Ergebnisse einer Prüfung.",
+      "examples": {
+        "de": "Die Ergebnisvorstellung muss sachlich und verständlich erfolgen.",
+        "en": "The presentation of results must be factual and understandable.",
+        "el": "Η παρουσίαση αποτελεσμάτων πρέπει να είναι αντικειμενική και κατανοητή."
+      },
+      "phrase": {
+        "de": "Ergebnisse vorstellen",
+        "en": "present results",
+        "el": "παρουσιάζω αποτελέσματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Abschlussbesprechung dient nicht dazu, berechtigte Feststellungen wegzuverhandeln. Sachliche Fehler oder Missverständnisse sollten jedoch geklärt werden.",
+      "exercise_de": "„In der Abschlussbesprechung wurden die wichtigsten Auditfeststellungen vorgestellt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-507",
+      "number": 507,
+      "day": 169,
+      "date": "2026-06-18",
+      "topic": "Abschlussbesprechung",
+      "de": "die Ergebnisabstimmung",
+      "en": "discussion of findings / alignment on results",
+      "el": "συζήτηση και διευκρίνιση ευρημάτων",
+      "meaning_de": "Die Klärung von Fragen zu den vorgestellten Ergebnissen.",
+      "examples": {
+        "de": "Während der Ergebnisabstimmung können offene Sachverhalte geklärt werden.",
+        "en": "During the discussion of findings, outstanding issues can be clarified.",
+        "el": "Κατά τη συζήτηση των ευρημάτων μπορούν να διευκρινιστούν εκκρεμή ζητήματα."
+      },
+      "phrase": {
+        "de": "Feststellungen besprechen",
+        "en": "discuss findings",
+        "el": "συζητώ ευρήματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Abschlussbesprechung dient nicht dazu, berechtigte Feststellungen wegzuverhandeln. Sachliche Fehler oder Missverständnisse sollten jedoch geklärt werden.",
+      "exercise_de": "„In der Abschlussbesprechung wurden die wichtigsten Auditfeststellungen vorgestellt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-508",
+      "number": 508,
+      "day": 170,
+      "date": "2026-06-19",
+      "topic": "Auditnachbereitung",
+      "de": "die Auditnachbereitung",
+      "en": "audit follow-up / post-audit activities",
+      "el": "ενέργειες μετά τον έλεγχο",
+      "meaning_de": "Die Tätigkeiten nach Abschluss eines Audits.",
+      "examples": {
+        "de": "Die Auditnachbereitung umfasst die Bearbeitung offener Feststellungen.",
+        "en": "Audit follow-up includes addressing outstanding findings.",
+        "el": "Οι ενέργειες μετά τον έλεγχο περιλαμβάνουν την αντιμετώπιση εκκρεμών ευρημάτων."
+      },
+      "phrase": {
+        "de": "Audit nachbereiten",
+        "en": "follow up on an audit",
+        "el": "παρακολουθώ τις ενέργειες μετά τον έλεγχο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Maßnahmenplan ist erst dann hilfreich, wenn die Maßnahmen tatsächlich verfolgt und ihre Ergebnisse überprüft werden.",
+      "exercise_de": "„Nach dem Audit müssen wir einen Maßnahmenplan mit Verantwortlichkeiten und Fristen erstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-509",
+      "number": 509,
+      "day": 170,
+      "date": "2026-06-19",
+      "topic": "Auditnachbereitung",
+      "de": "der Maßnahmenplan",
+      "en": "action plan",
+      "el": "σχέδιο ενεργειών",
+      "meaning_de": "Eine Übersicht geplanter Maßnahmen mit Verantwortlichkeiten und Terminen.",
+      "examples": {
+        "de": "Der Maßnahmenplan enthält die vereinbarten Korrekturmaßnahmen.",
+        "en": "The action plan contains the agreed corrective actions.",
+        "el": "Το σχέδιο ενεργειών περιλαμβάνει τις συμφωνημένες διορθωτικές ενέργειες."
+      },
+      "phrase": {
+        "de": "Maßnahmenplan erstellen",
+        "en": "develop an action plan",
+        "el": "καταρτίζω σχέδιο ενεργειών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Maßnahmenplan ist erst dann hilfreich, wenn die Maßnahmen tatsächlich verfolgt und ihre Ergebnisse überprüft werden.",
+      "exercise_de": "„Nach dem Audit müssen wir einen Maßnahmenplan mit Verantwortlichkeiten und Fristen erstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-510",
+      "number": 510,
+      "day": 170,
+      "date": "2026-06-19",
+      "topic": "Auditnachbereitung",
+      "de": "die Maßnahmenzuordnung",
+      "en": "assignment of actions",
+      "el": "ανάθεση ενεργειών",
+      "meaning_de": "Die Zuordnung einzelner Maßnahmen zu verantwortlichen Personen oder Bereichen.",
+      "examples": {
+        "de": "Die Maßnahmenzuordnung muss eindeutig dokumentiert werden.",
+        "en": "The assignment of actions must be clearly documented.",
+        "el": "Η ανάθεση ενεργειών πρέπει να τεκμηριώνεται με σαφήνεια."
+      },
+      "phrase": {
+        "de": "Maßnahmen zuweisen",
+        "en": "assign actions",
+        "el": "αναθέτω ενέργειες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Maßnahmenplan ist erst dann hilfreich, wenn die Maßnahmen tatsächlich verfolgt und ihre Ergebnisse überprüft werden.",
+      "exercise_de": "„Nach dem Audit müssen wir einen Maßnahmenplan mit Verantwortlichkeiten und Fristen erstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-511",
+      "number": 511,
+      "day": 171,
+      "date": "2026-06-20",
+      "topic": "Ursachenanalyse",
+      "de": "die Fehlerursache",
+      "en": "cause of failure / root cause",
+      "el": "αιτία σφάλματος",
+      "meaning_de": "Der Grund, warum ein Fehler oder eine Nichtkonformität entstanden ist.",
+      "examples": {
+        "de": "Die Fehlerursache muss analysiert werden, bevor geeignete Korrekturmaßnahmen festgelegt werden.",
+        "en": "The cause of failure must be analyzed before appropriate corrective actions are defined.",
+        "el": "Η αιτία σφάλματος πρέπει να αναλυθεί πριν καθοριστούν κατάλληλες διορθωτικές ενέργειες."
+      },
+      "phrase": {
+        "de": "Fehlerursache ermitteln",
+        "en": "identify the cause of failure",
+        "el": "εντοπίζω την αιτία σφάλματος"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "„Mitarbeiterfehler“ ist häufig keine ausreichende Ursachenanalyse. Auch unklare Prozesse, fehlende Schulungen oder ungeeignete Kontrollen können eine Rolle spielen.",
+      "exercise_de": "„Wir müssen die tatsächliche Ursache der Nichtkonformität identifizieren und beseitigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-512",
+      "number": 512,
+      "day": 171,
+      "date": "2026-06-20",
+      "topic": "Ursachenanalyse",
+      "de": "die Ursachenbeseitigung",
+      "en": "elimination of the root cause",
+      "el": "εξάλειψη βασικής αιτίας",
+      "meaning_de": "Die Entfernung der zugrunde liegenden Ursache eines Problems.",
+      "examples": {
+        "de": "Die Ursachenbeseitigung soll verhindern, dass die Nichtkonformität erneut auftritt.",
+        "en": "Eliminating the root cause is intended to prevent the nonconformity from recurring.",
+        "el": "Η εξάλειψη της βασικής αιτίας αποσκοπεί στην αποτροπή επανεμφάνισης της μη συμμόρφωσης."
+      },
+      "phrase": {
+        "de": "Ursache beseitigen",
+        "en": "eliminate the root cause",
+        "el": "εξαλείφω τη βασική αιτία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "„Mitarbeiterfehler“ ist häufig keine ausreichende Ursachenanalyse. Auch unklare Prozesse, fehlende Schulungen oder ungeeignete Kontrollen können eine Rolle spielen.",
+      "exercise_de": "„Wir müssen die tatsächliche Ursache der Nichtkonformität identifizieren und beseitigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-513",
+      "number": 513,
+      "day": 171,
+      "date": "2026-06-20",
+      "topic": "Ursachenanalyse",
+      "de": "die Ursachenprüfung",
+      "en": "root cause verification / cause analysis review",
+      "el": "επαλήθευση βασικής αιτίας",
+      "meaning_de": "Die Prüfung, ob die ermittelte Ursache plausibel und ausreichend belegt ist.",
+      "examples": {
+        "de": "Die Ursachenprüfung soll sicherstellen, dass wir nicht nur Symptome behandeln.",
+        "en": "The root cause verification should ensure that we do not address only the symptoms.",
+        "el": "Η επαλήθευση της βασικής αιτίας πρέπει να διασφαλίζει ότι δεν αντιμετωπίζουμε μόνο τα συμπτώματα."
+      },
+      "phrase": {
+        "de": "Ursachenanalyse überprüfen",
+        "en": "review the root cause analysis",
+        "el": "επανεξετάζω την ανάλυση βασικής αιτίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "„Mitarbeiterfehler“ ist häufig keine ausreichende Ursachenanalyse. Auch unklare Prozesse, fehlende Schulungen oder ungeeignete Kontrollen können eine Rolle spielen.",
+      "exercise_de": "„Wir müssen die tatsächliche Ursache der Nichtkonformität identifizieren und beseitigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-514",
+      "number": 514,
+      "day": 172,
+      "date": "2026-06-21",
+      "topic": "Korrekturmaßnahmen",
+      "de": "die Sofortkorrektur",
+      "en": "immediate correction",
+      "el": "άμεση διόρθωση",
+      "meaning_de": "Eine unmittelbare Maßnahme zur Behebung einer festgestellten Nichtkonformität.",
+      "examples": {
+        "de": "Die fehlende Dokumentation wurde durch eine Sofortkorrektur ergänzt.",
+        "en": "The missing documentation was addressed through an immediate correction.",
+        "el": "Η ελλιπής τεκμηρίωση συμπληρώθηκε μέσω άμεσης διόρθωσης."
+      },
+      "phrase": {
+        "de": "Sofortkorrektur durchführen",
+        "en": "implement an immediate correction",
+        "el": "εφαρμόζω άμεση διόρθωση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Sofortkorrektur behebt den konkreten Fehler. Eine Korrekturmaßnahme soll die Ursache beseitigen, damit der Fehler nicht erneut auftritt.",
+      "exercise_de": "„Wir haben den Fehler korrigiert, müssen aber noch die zugrunde liegende Ursache beseitigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-515",
+      "number": 515,
+      "day": 172,
+      "date": "2026-06-21",
+      "topic": "Korrekturmaßnahmen",
+      "de": "die Korrekturmaßnahmenplanung",
+      "en": "corrective action planning",
+      "el": "σχεδιασμός διορθωτικών ενεργειών",
+      "meaning_de": "Die Planung von Maßnahmen zur Beseitigung der Ursachen einer Nichtkonformität.",
+      "examples": {
+        "de": "Die Korrekturmaßnahmenplanung muss die Ergebnisse der Ursachenanalyse berücksichtigen.",
+        "en": "Corrective action planning must consider the results of the root cause analysis.",
+        "el": "Ο σχεδιασμός διορθωτικών ενεργειών πρέπει να λαμβάνει υπόψη τα αποτελέσματα της ανάλυσης βασικής αιτίας."
+      },
+      "phrase": {
+        "de": "Korrekturmaßnahmen planen",
+        "en": "plan corrective actions",
+        "el": "σχεδιάζω διορθωτικές ενέργειες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Sofortkorrektur behebt den konkreten Fehler. Eine Korrekturmaßnahme soll die Ursache beseitigen, damit der Fehler nicht erneut auftritt.",
+      "exercise_de": "„Wir haben den Fehler korrigiert, müssen aber noch die zugrunde liegende Ursache beseitigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-516",
+      "number": 516,
+      "day": 172,
+      "date": "2026-06-21",
+      "topic": "Korrekturmaßnahmen",
+      "de": "die Korrekturmaßnahmenumsetzung",
+      "en": "implementation of corrective actions",
+      "el": "εφαρμογή διορθωτικών ενεργειών",
+      "meaning_de": "Die tatsächliche Durchführung geplanter Korrekturmaßnahmen.",
+      "examples": {
+        "de": "Die Korrekturmaßnahmenumsetzung muss nachvollziehbar dokumentiert werden.",
+        "en": "The implementation of corrective actions must be documented in a traceable manner.",
+        "el": "Η εφαρμογή διορθωτικών ενεργειών πρέπει να τεκμηριώνεται με ιχνηλάσιμο τρόπο."
+      },
+      "phrase": {
+        "de": "Korrekturmaßnahmen umsetzen",
+        "en": "implement corrective actions",
+        "el": "εφαρμόζω διορθωτικές ενέργειες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Sofortkorrektur behebt den konkreten Fehler. Eine Korrekturmaßnahme soll die Ursache beseitigen, damit der Fehler nicht erneut auftritt.",
+      "exercise_de": "„Wir haben den Fehler korrigiert, müssen aber noch die zugrunde liegende Ursache beseitigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-517",
+      "number": 517,
+      "day": 173,
+      "date": "2026-06-22",
+      "topic": "Maßnahmenüberwachung",
+      "de": "die Maßnahmenüberwachung",
+      "en": "action monitoring",
+      "el": "παρακολούθηση ενεργειών",
+      "meaning_de": "Die regelmäßige Kontrolle des Fortschritts vereinbarter Maßnahmen.",
+      "examples": {
+        "de": "Die Maßnahmenüberwachung erfolgt über unser zentrales Maßnahmenregister.",
+        "en": "Action monitoring is carried out through our central action register.",
+        "el": "Η παρακολούθηση ενεργειών πραγματοποιείται μέσω του κεντρικού μητρώου ενεργειών μας."
+      },
+      "phrase": {
+        "de": "Maßnahmen überwachen",
+        "en": "monitor actions",
+        "el": "παρακολουθώ ενέργειες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Fristüberschreitung sollte nicht automatisch zu einer Eskalation führen. Entscheidend sind Risiko, Auswirkungen und die vereinbarten Eskalationskriterien.",
+      "exercise_de": "„Die Maßnahme ist überfällig und muss mit dem verantwortlichen Fachbereich besprochen werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-518",
+      "number": 518,
+      "day": 173,
+      "date": "2026-06-22",
+      "topic": "Maßnahmenüberwachung",
+      "de": "die Fristüberschreitung",
+      "en": "missed deadline / deadline overrun",
+      "el": "υπέρβαση προθεσμίας",
+      "meaning_de": "Eine Situation, in der eine festgelegte Frist nicht eingehalten wurde.",
+      "examples": {
+        "de": "Eine Fristüberschreitung muss mit dem Maßnahmenverantwortlichen geklärt werden.",
+        "en": "A missed deadline must be discussed with the action owner.",
+        "el": "Η υπέρβαση προθεσμίας πρέπει να διευκρινιστεί με τον υπεύθυνο της ενέργειας."
+      },
+      "phrase": {
+        "de": "Fristüberschreitung melden",
+        "en": "report a missed deadline",
+        "el": "αναφέρω υπέρβαση προθεσμίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Fristüberschreitung sollte nicht automatisch zu einer Eskalation führen. Entscheidend sind Risiko, Auswirkungen und die vereinbarten Eskalationskriterien.",
+      "exercise_de": "„Die Maßnahme ist überfällig und muss mit dem verantwortlichen Fachbereich besprochen werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-519",
+      "number": 519,
+      "day": 173,
+      "date": "2026-06-22",
+      "topic": "Maßnahmenüberwachung",
+      "de": "die Maßnahmeneskalation",
+      "en": "action escalation",
+      "el": "κλιμάκωση ενέργειας",
+      "meaning_de": "Die Weiterleitung einer überfälligen oder kritischen Maßnahme an eine höhere Entscheidungsebene.",
+      "examples": {
+        "de": "Bei wiederholten Verzögerungen kann eine Maßnahmeneskalation erforderlich sein.",
+        "en": "Repeated delays may require action escalation.",
+        "el": "Οι επαναλαμβανόμενες καθυστερήσεις μπορεί να απαιτούν κλιμάκωση ενέργειας."
+      },
+      "phrase": {
+        "de": "Maßnahme eskalieren",
+        "en": "escalate an action",
+        "el": "κλιμακώνω μια ενέργεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Fristüberschreitung sollte nicht automatisch zu einer Eskalation führen. Entscheidend sind Risiko, Auswirkungen und die vereinbarten Eskalationskriterien.",
+      "exercise_de": "„Die Maßnahme ist überfällig und muss mit dem verantwortlichen Fachbereich besprochen werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-520",
+      "number": 520,
+      "day": 174,
+      "date": "2026-06-23",
+      "topic": "Wirksamkeitsprüfung",
+      "de": "die Wirksamkeitsprüfung",
+      "en": "effectiveness review / effectiveness verification",
+      "el": "έλεγχος αποτελεσματικότητας",
+      "meaning_de": "Die Prüfung, ob eine umgesetzte Maßnahme das gewünschte Ergebnis erzielt.",
+      "examples": {
+        "de": "Nach der Umsetzung der Korrekturmaßnahme führen wir eine Wirksamkeitsprüfung durch.",
+        "en": "After implementing the corrective action, we conduct an effectiveness review.",
+        "el": "Μετά την εφαρμογή της διορθωτικής ενέργειας πραγματοποιούμε έλεγχο αποτελεσματικότητας."
+      },
+      "phrase": {
+        "de": "Wirksamkeit überprüfen",
+        "en": "verify effectiveness",
+        "el": "επαληθεύω την αποτελεσματικότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Umsetzung einer Maßnahme und ihre Wirksamkeit sind zwei unterschiedliche Sachverhalte. Ein Abschlussnachweis sollte sich an den tatsächlich geltenden Anforderungen orientieren.",
+      "exercise_de": "„Die Maßnahme wurde umgesetzt, aber ihre Wirksamkeit muss noch überprüft werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-521",
+      "number": 521,
+      "day": 174,
+      "date": "2026-06-23",
+      "topic": "Wirksamkeitsprüfung",
+      "de": "der Wirksamkeitsnachweis",
+      "en": "evidence of effectiveness",
+      "el": "αποδεικτικό αποτελεσματικότητας",
+      "meaning_de": "Eine Information, die belegt, dass eine Maßnahme wirksam ist.",
+      "examples": {
+        "de": "Für den Abschluss der Feststellung benötigen wir einen geeigneten Wirksamkeitsnachweis.",
+        "en": "We need appropriate evidence of effectiveness before closing the finding.",
+        "el": "Χρειαζόμαστε κατάλληλο αποδεικτικό αποτελεσματικότητας πριν κλείσουμε το εύρημα."
+      },
+      "phrase": {
+        "de": "Wirksamkeit nachweisen",
+        "en": "demonstrate effectiveness",
+        "el": "αποδεικνύω την αποτελεσματικότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Umsetzung einer Maßnahme und ihre Wirksamkeit sind zwei unterschiedliche Sachverhalte. Ein Abschlussnachweis sollte sich an den tatsächlich geltenden Anforderungen orientieren.",
+      "exercise_de": "„Die Maßnahme wurde umgesetzt, aber ihre Wirksamkeit muss noch überprüft werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-522",
+      "number": 522,
+      "day": 174,
+      "date": "2026-06-23",
+      "topic": "Wirksamkeitsprüfung",
+      "de": "die Nachhaltigkeit der Maßnahme",
+      "en": "sustainability of the corrective action / lasting effectiveness",
+      "el": "διατηρήσιμη αποτελεσματικότητα του μέτρου",
+      "meaning_de": "Die Fähigkeit einer Maßnahme, ihre Wirkung langfristig aufrechtzuerhalten.",
+      "examples": {
+        "de": "Wir müssen prüfen, ob die Wirksamkeit der Maßnahme langfristig erhalten bleibt.",
+        "en": "We must assess whether the corrective action remains effective over time.",
+        "el": "Πρέπει να αξιολογήσουμε αν η διορθωτική ενέργεια παραμένει αποτελεσματική με την πάροδο του χρόνου."
+      },
+      "phrase": {
+        "de": "langfristige Wirksamkeit überprüfen",
+        "en": "verify lasting effectiveness",
+        "el": "επαληθεύω τη διατηρήσιμη αποτελεσματικότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Umsetzung einer Maßnahme und ihre Wirksamkeit sind zwei unterschiedliche Sachverhalte. Ein Abschlussnachweis sollte sich an den tatsächlich geltenden Anforderungen orientieren.",
+      "exercise_de": "„Die Maßnahme wurde umgesetzt, aber ihre Wirksamkeit muss noch überprüft werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-523",
+      "number": 523,
+      "day": 175,
+      "date": "2026-06-24",
+      "topic": "Abschluss von Auditfeststellungen",
+      "de": "der Feststellungsabschluss",
+      "en": "closure of an audit finding",
+      "el": "κλείσιμο ευρήματος ελέγχου",
+      "meaning_de": "Die formelle Beendigung der Bearbeitung einer Auditfeststellung.",
+      "examples": {
+        "de": "Der Feststellungsabschluss erfolgt nach der Prüfung der erforderlichen Nachweise.",
+        "en": "Closure of the audit finding takes place after the required evidence has been reviewed.",
+        "el": "Το κλείσιμο του ευρήματος ελέγχου πραγματοποιείται μετά την εξέταση των απαιτούμενων αποδεικτικών στοιχείων."
+      },
+      "phrase": {
+        "de": "Feststellung abschließen",
+        "en": "close an audit finding",
+        "el": "κλείνω ένα εύρημα ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Der Abschluss einer Feststellung sollte nicht allein aufgrund einer Statusmeldung erfolgen. Die erforderlichen Nachweise und gegebenenfalls die Wirksamkeit müssen berücksichtigt werden.",
+      "exercise_de": "„Die Feststellung kann abgeschlossen werden, sobald die erforderlichen Nachweise geprüft wurden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-524",
+      "number": 524,
+      "day": 175,
+      "date": "2026-06-24",
+      "topic": "Abschluss von Auditfeststellungen",
+      "de": "die Abschlussbestätigung",
+      "en": "closure confirmation",
+      "el": "επιβεβαίωση ολοκλήρωσης",
+      "meaning_de": "Die Bestätigung, dass eine Maßnahme oder Feststellung abgeschlossen wurde.",
+      "examples": {
+        "de": "Die Abschlussbestätigung wird nach der erfolgreichen Überprüfung dokumentiert.",
+        "en": "The closure confirmation is documented after successful verification.",
+        "el": "Η επιβεβαίωση ολοκλήρωσης τεκμηριώνεται μετά την επιτυχή επαλήθευση."
+      },
+      "phrase": {
+        "de": "Abschluss bestätigen",
+        "en": "confirm closure",
+        "el": "επιβεβαιώνω την ολοκλήρωση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Der Abschluss einer Feststellung sollte nicht allein aufgrund einer Statusmeldung erfolgen. Die erforderlichen Nachweise und gegebenenfalls die Wirksamkeit müssen berücksichtigt werden.",
+      "exercise_de": "„Die Feststellung kann abgeschlossen werden, sobald die erforderlichen Nachweise geprüft wurden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-525",
+      "number": 525,
+      "day": 175,
+      "date": "2026-06-24",
+      "topic": "Abschluss von Auditfeststellungen",
+      "de": "die Wiedereröffnung",
+      "en": "reopening",
+      "el": "επαναφορά σε ανοικτή κατάσταση",
+      "meaning_de": "Die erneute Bearbeitung einer bereits abgeschlossenen Feststellung.",
+      "examples": {
+        "de": "Wenn die Maßnahme nicht wirksam ist, kann eine Wiedereröffnung der Feststellung erforderlich sein.",
+        "en": "If the action is ineffective, reopening the finding may be necessary.",
+        "el": "Εάν η ενέργεια δεν είναι αποτελεσματική, μπορεί να απαιτείται επαναφορά του ευρήματος σε ανοικτή κατάσταση."
+      },
+      "phrase": {
+        "de": "Feststellung wiedereröffnen",
+        "en": "reopen a finding",
+        "el": "ανοίγω ξανά ένα εύρημα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Der Abschluss einer Feststellung sollte nicht allein aufgrund einer Statusmeldung erfolgen. Die erforderlichen Nachweise und gegebenenfalls die Wirksamkeit müssen berücksichtigt werden.",
+      "exercise_de": "„Die Feststellung kann abgeschlossen werden, sobald die erforderlichen Nachweise geprüft wurden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-526",
+      "number": 526,
+      "day": 176,
+      "date": "2026-06-25",
+      "topic": "Auditdokumentation",
+      "de": "die Auditakte",
+      "en": "audit file",
+      "el": "φάκελος ελέγχου",
+      "meaning_de": "Eine strukturierte Sammlung der relevanten Unterlagen eines Audits.",
+      "examples": {
+        "de": "Die Auditakte enthält den Auditplan, die Nachweise und den Abschlussbericht.",
+        "en": "The audit file contains the audit plan, evidence and final report.",
+        "el": "Ο φάκελος ελέγχου περιλαμβάνει το σχέδιο ελέγχου, τα αποδεικτικά στοιχεία και την τελική έκθεση."
+      },
+      "phrase": {
+        "de": "Auditakte führen",
+        "en": "maintain an audit file",
+        "el": "τηρώ φάκελο ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes während eines Audits betrachtete Dokument muss dauerhaft in der Auditakte gespeichert werden. Aufbewahrung, Vertraulichkeit und Zugriffsschutz müssen angemessen geregelt sein.",
+      "exercise_de": "„Wir müssen die Auditunterlagen strukturiert ablegen, damit die Ergebnisse später nachvollziehbar sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-527",
+      "number": 527,
+      "day": 176,
+      "date": "2026-06-25",
+      "topic": "Auditdokumentation",
+      "de": "die Auditaufzeichnung",
+      "en": "audit record",
+      "el": "καταγραφή ελέγχου",
+      "meaning_de": "Eine dokumentierte Information über eine während des Audits durchgeführte Tätigkeit oder ein Ergebnis.",
+      "examples": {
+        "de": "Die Auditaufzeichnungen müssen nachvollziehbar aufbewahrt werden.",
+        "en": "The audit records must be retained in a traceable manner.",
+        "el": "Οι καταγραφές ελέγχου πρέπει να διατηρούνται με ιχνηλάσιμο τρόπο."
+      },
+      "phrase": {
+        "de": "Auditaufzeichnungen aufbewahren",
+        "en": "retain audit records",
+        "el": "διατηρώ καταγραφές ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes während eines Audits betrachtete Dokument muss dauerhaft in der Auditakte gespeichert werden. Aufbewahrung, Vertraulichkeit und Zugriffsschutz müssen angemessen geregelt sein.",
+      "exercise_de": "„Wir müssen die Auditunterlagen strukturiert ablegen, damit die Ergebnisse später nachvollziehbar sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-528",
+      "number": 528,
+      "day": 176,
+      "date": "2026-06-25",
+      "topic": "Auditdokumentation",
+      "de": "die Auditnachvollziehbarkeit",
+      "en": "audit traceability",
+      "el": "ιχνηλασιμότητα ελέγχου",
+      "meaning_de": "Die Möglichkeit, Auditaktivitäten, Nachweise und Ergebnisse später nachzuvollziehen.",
+      "examples": {
+        "de": "Eine strukturierte Auditakte verbessert die Auditnachvollziehbarkeit.",
+        "en": "A structured audit file improves audit traceability.",
+        "el": "Ένας οργανωμένος φάκελος ελέγχου βελτιώνει την ιχνηλασιμότητα ελέγχου."
+      },
+      "phrase": {
+        "de": "Auditnachvollziehbarkeit sicherstellen",
+        "en": "ensure audit traceability",
+        "el": "διασφαλίζω την ιχνηλασιμότητα ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes während eines Audits betrachtete Dokument muss dauerhaft in der Auditakte gespeichert werden. Aufbewahrung, Vertraulichkeit und Zugriffsschutz müssen angemessen geregelt sein.",
+      "exercise_de": "„Wir müssen die Auditunterlagen strukturiert ablegen, damit die Ergebnisse später nachvollziehbar sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-529",
+      "number": 529,
+      "day": 177,
+      "date": "2026-06-26",
+      "topic": "Auditqualität",
+      "de": "die Auditqualität",
+      "en": "audit quality",
+      "el": "ποιότητα ελέγχου",
+      "meaning_de": "Die Güte eines Audits hinsichtlich seiner Planung, Durchführung und Ergebnisse.",
+      "examples": {
+        "de": "Eine hohe Auditqualität erfordert geeignete Methoden und kompetente Auditoren.",
+        "en": "High audit quality requires appropriate methods and competent auditors.",
+        "el": "Η υψηλή ποιότητα ελέγχου απαιτεί κατάλληλες μεθόδους και ικανούς ελεγκτές."
+      },
+      "phrase": {
+        "de": "Auditqualität verbessern",
+        "en": "improve audit quality",
+        "el": "βελτιώνω την ποιότητα ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein formal vollständig durchgeführtes Audit ist nicht automatisch ein qualitativ gutes Audit. Entscheidend ist, ob relevante Sachverhalte mit geeigneten Methoden bewertet wurden.",
+      "exercise_de": "„Die Qualität unserer internen Audits hängt von der Kompetenz der Auditoren und der angewendeten Methodik ab.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-530",
+      "number": 530,
+      "day": 177,
+      "date": "2026-06-26",
+      "topic": "Auditqualität",
+      "de": "die Auditkompetenz",
+      "en": "auditor competence / audit competence",
+      "el": "επάρκεια ελεγκτή",
+      "meaning_de": "Die erforderlichen Kenntnisse und Fähigkeiten zur Durchführung eines Audits.",
+      "examples": {
+        "de": "Die Auditkompetenz muss bei der Auswahl interner Auditoren berücksichtigt werden.",
+        "en": "Auditor competence must be considered when selecting internal auditors.",
+        "el": "Η επάρκεια των ελεγκτών πρέπει να λαμβάνεται υπόψη κατά την επιλογή εσωτερικών ελεγκτών."
+      },
+      "phrase": {
+        "de": "Auditorenkompetenz bewerten",
+        "en": "assess auditor competence",
+        "el": "αξιολογώ την επάρκεια ελεγκτών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein formal vollständig durchgeführtes Audit ist nicht automatisch ein qualitativ gutes Audit. Entscheidend ist, ob relevante Sachverhalte mit geeigneten Methoden bewertet wurden.",
+      "exercise_de": "„Die Qualität unserer internen Audits hängt von der Kompetenz der Auditoren und der angewendeten Methodik ab.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-531",
+      "number": 531,
+      "day": 177,
+      "date": "2026-06-26",
+      "topic": "Auditqualität",
+      "de": "die Auditmethodik",
+      "en": "audit methodology",
+      "el": "μεθοδολογία ελέγχου",
+      "meaning_de": "Die festgelegte Vorgehensweise zur Durchführung eines Audits.",
+      "examples": {
+        "de": "Eine einheitliche Auditmethodik unterstützt vergleichbare Ergebnisse.",
+        "en": "A consistent audit methodology supports comparable results.",
+        "el": "Μια ενιαία μεθοδολογία ελέγχου υποστηρίζει συγκρίσιμα αποτελέσματα."
+      },
+      "phrase": {
+        "de": "Auditmethodik anwenden",
+        "en": "apply an audit methodology",
+        "el": "εφαρμόζω μεθοδολογία ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein formal vollständig durchgeführtes Audit ist nicht automatisch ein qualitativ gutes Audit. Entscheidend ist, ob relevante Sachverhalte mit geeigneten Methoden bewertet wurden.",
+      "exercise_de": "„Die Qualität unserer internen Audits hängt von der Kompetenz der Auditoren und der angewendeten Methodik ab.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-532",
+      "number": 532,
+      "day": 178,
+      "date": "2026-06-27",
+      "topic": "Auditrisiken",
+      "de": "das Auditrisiko",
+      "en": "audit risk",
+      "el": "κίνδυνος ελέγχου",
+      "meaning_de": "Das Risiko, dass ein Audit zu einer unzutreffenden oder unzureichend begründeten Schlussfolgerung gelangt.",
+      "examples": {
+        "de": "Eine ungeeignete Stichprobenauswahl kann das Auditrisiko erhöhen.",
+        "en": "Inappropriate sample selection can increase audit risk.",
+        "el": "Η ακατάλληλη επιλογή δείγματος μπορεί να αυξήσει τον κίνδυνο ελέγχου."
+      },
+      "phrase": {
+        "de": "Auditrisiko reduzieren",
+        "en": "reduce audit risk",
+        "el": "μειώνω τον κίνδυνο ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Audit bietet keine absolute Sicherheit. Die Aussagekraft hängt unter anderem von Umfang, Methoden und verfügbaren Nachweisen ab.",
+      "exercise_de": "„Der Auditor muss mögliche Einschränkungen der Prüfung berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-533",
+      "number": 533,
+      "day": 178,
+      "date": "2026-06-27",
+      "topic": "Auditrisiken",
+      "de": "die Prüfungsunsicherheit",
+      "en": "audit uncertainty",
+      "el": "αβεβαιότητα ελέγχου",
+      "meaning_de": "Unsicherheit bei der Bewertung aufgrund begrenzter oder unvollständiger Informationen.",
+      "examples": {
+        "de": "Eine begrenzte Nachweislage kann zu Prüfungsunsicherheit führen.",
+        "en": "Limited evidence can lead to audit uncertainty.",
+        "el": "Τα περιορισμένα αποδεικτικά στοιχεία μπορεί να οδηγήσουν σε αβεβαιότητα ελέγχου."
+      },
+      "phrase": {
+        "de": "Unsicherheiten dokumentieren",
+        "en": "document uncertainties",
+        "el": "τεκμηριώνω αβεβαιότητες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Audit bietet keine absolute Sicherheit. Die Aussagekraft hängt unter anderem von Umfang, Methoden und verfügbaren Nachweisen ab.",
+      "exercise_de": "„Der Auditor muss mögliche Einschränkungen der Prüfung berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-534",
+      "number": 534,
+      "day": 178,
+      "date": "2026-06-27",
+      "topic": "Auditrisiken",
+      "de": "die Prüfungsgrenze",
+      "en": "audit limitation",
+      "el": "περιορισμός ελέγχου",
+      "meaning_de": "Ein Umstand, der die Durchführung oder Aussagekraft eines Audits begrenzt.",
+      "examples": {
+        "de": "Fehlende Nachweise können eine Prüfungsgrenze darstellen.",
+        "en": "Missing evidence can represent an audit limitation.",
+        "el": "Η έλλειψη αποδεικτικών στοιχείων μπορεί να αποτελεί περιορισμό ελέγχου."
+      },
+      "phrase": {
+        "de": "Prüfungsgrenzen offenlegen",
+        "en": "disclose audit limitations",
+        "el": "γνωστοποιώ περιορισμούς ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Audit bietet keine absolute Sicherheit. Die Aussagekraft hängt unter anderem von Umfang, Methoden und verfügbaren Nachweisen ab.",
+      "exercise_de": "„Der Auditor muss mögliche Einschränkungen der Prüfung berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-535",
+      "number": 535,
+      "day": 179,
+      "date": "2026-06-28",
+      "topic": "Kommunikation mit Auditoren",
+      "de": "die Nachweisanforderung",
+      "en": "evidence request",
+      "el": "αίτημα αποδεικτικών στοιχείων",
+      "meaning_de": "Eine Anfrage nach Informationen oder Dokumenten zur Beurteilung eines Auditkriteriums.",
+      "examples": {
+        "de": "Die Nachweisanforderung wurde an den zuständigen Fachbereich weitergeleitet.",
+        "en": "The evidence request has been forwarded to the responsible department.",
+        "el": "Το αίτημα αποδεικτικών στοιχείων έχει προωθηθεί στο αρμόδιο τμήμα."
+      },
+      "phrase": {
+        "de": "Nachweise anfordern",
+        "en": "request evidence",
+        "el": "ζητώ αποδεικτικά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Bei Nachweisanfragen sollte immer klar sein, welche Anforderung geprüft wird und welcher Zeitraum betroffen ist. Dadurch vermeidest du unnötige Rückfragen und zusätzlichen Aufwand.",
+      "exercise_de": "„Könnten Sie uns bitte den Nachweis für die Durchführung der Kontrolle bereitstellen?“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-536",
+      "number": 536,
+      "day": 179,
+      "date": "2026-06-28",
+      "topic": "Kommunikation mit Auditoren",
+      "de": "die Nachweisbereitstellung",
+      "en": "provision of evidence",
+      "el": "παροχή αποδεικτικών στοιχείων",
+      "meaning_de": "Die Übergabe oder Bereitstellung angeforderter Auditnachweise.",
+      "examples": {
+        "de": "Die Nachweisbereitstellung muss innerhalb der vereinbarten Frist erfolgen.",
+        "en": "The provision of evidence must take place within the agreed deadline.",
+        "el": "Η παροχή αποδεικτικών στοιχείων πρέπει να πραγματοποιηθεί εντός της συμφωνημένης προθεσμίας."
+      },
+      "phrase": {
+        "de": "Nachweise bereitstellen",
+        "en": "provide evidence",
+        "el": "παρέχω αποδεικτικά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Bei Nachweisanfragen sollte immer klar sein, welche Anforderung geprüft wird und welcher Zeitraum betroffen ist. Dadurch vermeidest du unnötige Rückfragen und zusätzlichen Aufwand.",
+      "exercise_de": "„Könnten Sie uns bitte den Nachweis für die Durchführung der Kontrolle bereitstellen?“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-537",
+      "number": 537,
+      "day": 179,
+      "date": "2026-06-28",
+      "topic": "Kommunikation mit Auditoren",
+      "de": "die Nachweisrückfrage",
+      "en": "follow-up question regarding evidence",
+      "el": "διευκρινιστική ερώτηση σχετικά με αποδεικτικά στοιχεία",
+      "meaning_de": "Eine zusätzliche Frage zur Klärung eines bereitgestellten Nachweises.",
+      "examples": {
+        "de": "Die Nachweisrückfrage betrifft den Zeitraum der durchgeführten Kontrolle.",
+        "en": "The follow-up question regarding the evidence concerns the period during which the control was performed.",
+        "el": "Η διευκρινιστική ερώτηση σχετικά με τα αποδεικτικά στοιχεία αφορά την περίοδο κατά την οποία πραγματοποιήθηκε ο έλεγχος."
+      },
+      "phrase": {
+        "de": "Rückfragen klären",
+        "en": "clarify follow-up questions",
+        "el": "διευκρινίζω συμπληρωματικές ερωτήσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Bei Nachweisanfragen sollte immer klar sein, welche Anforderung geprüft wird und welcher Zeitraum betroffen ist. Dadurch vermeidest du unnötige Rückfragen und zusätzlichen Aufwand.",
+      "exercise_de": "„Könnten Sie uns bitte den Nachweis für die Durchführung der Kontrolle bereitstellen?“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-538",
+      "number": 538,
+      "day": 180,
+      "date": "2026-06-29",
+      "topic": "Auditkommunikation mit dem Management",
+      "de": "die Auditberichterstattung",
+      "en": "audit reporting",
+      "el": "υποβολή εκθέσεων ελέγχου",
+      "meaning_de": "Die strukturierte Kommunikation von Auditergebnissen an relevante Empfänger.",
+      "examples": {
+        "de": "Die Auditberichterstattung muss die wesentlichen Risiken und Feststellungen hervorheben.",
+        "en": "Audit reporting must highlight significant risks and findings.",
+        "el": "Η υποβολή εκθέσεων ελέγχου πρέπει να αναδεικνύει σημαντικούς κινδύνους και ευρήματα."
+      },
+      "phrase": {
+        "de": "über Auditergebnisse berichten",
+        "en": "report audit results",
+        "el": "αναφέρω αποτελέσματα ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Managementzusammenfassung sollte nicht nur die Anzahl der Feststellungen nennen. Wichtig sind Risiken, Auswirkungen, Verantwortlichkeiten und erforderliche Entscheidungen.",
+      "exercise_de": "„Die Managementzusammenfassung muss die wesentlichen Auditfeststellungen und den aktuellen Maßnahmenstatus enthalten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-539",
+      "number": 539,
+      "day": 180,
+      "date": "2026-06-29",
+      "topic": "Auditkommunikation mit dem Management",
+      "de": "die Managementzusammenfassung",
+      "en": "executive summary",
+      "el": "σύνοψη για τη διοίκηση",
+      "meaning_de": "Eine kompakte Darstellung der wichtigsten Informationen für Entscheidungsträger.",
+      "examples": {
+        "de": "Die Managementzusammenfassung enthält die wichtigsten Auditfeststellungen und den Handlungsbedarf.",
+        "en": "The executive summary contains the key audit findings and required actions.",
+        "el": "Η σύνοψη για τη διοίκηση περιλαμβάνει τα σημαντικότερα ευρήματα ελέγχου και τις απαιτούμενες ενέργειες."
+      },
+      "phrase": {
+        "de": "Managementzusammenfassung erstellen",
+        "en": "prepare an executive summary",
+        "el": "συντάσσω σύνοψη για τη διοίκηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Managementzusammenfassung sollte nicht nur die Anzahl der Feststellungen nennen. Wichtig sind Risiken, Auswirkungen, Verantwortlichkeiten und erforderliche Entscheidungen.",
+      "exercise_de": "„Die Managementzusammenfassung muss die wesentlichen Auditfeststellungen und den aktuellen Maßnahmenstatus enthalten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-540",
+      "number": 540,
+      "day": 180,
+      "date": "2026-06-29",
+      "topic": "Auditkommunikation mit dem Management",
+      "de": "der Auditstatus",
+      "en": "audit status",
+      "el": "κατάσταση ελέγχου",
+      "meaning_de": "Der aktuelle Stand eines Audits oder seiner Nachbereitung.",
+      "examples": {
+        "de": "Der Auditstatus wird regelmäßig an das Management berichtet.",
+        "en": "The audit status is regularly reported to management.",
+        "el": "Η κατάσταση ελέγχου αναφέρεται τακτικά στη διοίκηση."
+      },
+      "phrase": {
+        "de": "Auditstatus berichten",
+        "en": "report audit status",
+        "el": "αναφέρω την κατάσταση ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Managementzusammenfassung sollte nicht nur die Anzahl der Feststellungen nennen. Wichtig sind Risiken, Auswirkungen, Verantwortlichkeiten und erforderliche Entscheidungen.",
+      "exercise_de": "„Die Managementzusammenfassung muss die wesentlichen Auditfeststellungen und den aktuellen Maßnahmenstatus enthalten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-541",
+      "number": 541,
+      "day": 181,
+      "date": "2026-06-30",
+      "topic": "Verbesserung des Auditmanagements",
+      "de": "die Auditverbesserung",
+      "en": "audit improvement",
+      "el": "βελτίωση ελέγχων",
+      "meaning_de": "Eine gezielte Verbesserung der Planung, Durchführung oder Nachbereitung von Audits.",
+      "examples": {
+        "de": "Die Auditverbesserung basiert auf den Erfahrungen aus vergangenen Audits.",
+        "en": "Audit improvement is based on lessons learned from previous audits.",
+        "el": "Η βελτίωση ελέγχων βασίζεται στα διδάγματα προηγούμενων ελέγχων."
+      },
+      "phrase": {
+        "de": "Auditprozess verbessern",
+        "en": "improve the audit process",
+        "el": "βελτιώνω τη διαδικασία ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Mehr Dokumentation bedeutet nicht automatisch bessere Auditqualität. Ziel sollte sein, relevante Informationen zuverlässig und mit angemessenem Aufwand bereitzustellen.",
+      "exercise_de": "„Wir möchten unseren Auditprozess verbessern und den Aufwand für die Nachweisbereitstellung reduzieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-542",
+      "number": 542,
+      "day": 181,
+      "date": "2026-06-30",
+      "topic": "Verbesserung des Auditmanagements",
+      "de": "die Auditnachbesprechung",
+      "en": "audit debrief / post-audit review",
+      "el": "ανασκόπηση μετά τον έλεγχο",
+      "meaning_de": "Eine Besprechung zur Bewertung des Auditablaufs und möglicher Verbesserungen.",
+      "examples": {
+        "de": "In der Auditnachbesprechung identifizieren wir Verbesserungsmöglichkeiten für zukünftige Audits.",
+        "en": "During the post-audit review, we identify opportunities to improve future audits.",
+        "el": "Κατά την ανασκόπηση μετά τον έλεγχο, εντοπίζουμε δυνατότητες βελτίωσης μελλοντικών ελέγχων."
+      },
+      "phrase": {
+        "de": "Audit nachbesprechen",
+        "en": "conduct a post-audit review",
+        "el": "πραγματοποιώ ανασκόπηση μετά τον έλεγχο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Mehr Dokumentation bedeutet nicht automatisch bessere Auditqualität. Ziel sollte sein, relevante Informationen zuverlässig und mit angemessenem Aufwand bereitzustellen.",
+      "exercise_de": "„Wir möchten unseren Auditprozess verbessern und den Aufwand für die Nachweisbereitstellung reduzieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-543",
+      "number": 543,
+      "day": 181,
+      "date": "2026-06-30",
+      "topic": "Verbesserung des Auditmanagements",
+      "de": "die Auditprozessoptimierung",
+      "en": "audit process optimization",
+      "el": "βελτιστοποίηση διαδικασίας ελέγχου",
+      "meaning_de": "Die gezielte Verbesserung des Auditprozesses hinsichtlich Wirksamkeit und Aufwand.",
+      "examples": {
+        "de": "Ein wirksames Auditmanagement stellt sicher, dass Audits risikoorientiert geplant, unabhängig durchgeführt, nachvollziehbar dokumentiert und festgestellte Nichtkonformitäten angemessen behandelt werden.",
+        "en": "Effective audit management ensures that audits are planned using a risk-based approach, conducted independently, documented in a traceable manner and that identified nonconformities are appropriately addressed.",
+        "el": "Η αποτελεσματική διαχείριση ελέγχων διασφαλίζει ότι οι έλεγχοι σχεδιάζονται βάσει κινδύνου, διεξάγονται ανεξάρτητα, τεκμηριώνονται με ιχνηλάσιμο τρόπο και ότι οι εντοπισμένες μη συμμορφώσεις αντιμετωπίζονται κατάλληλα."
+      },
+      "phrase": {
+        "de": "Auditprozess optimieren",
+        "en": "optimize the audit process",
+        "el": "βελτιστοποιώ τη διαδικασία ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Mehr Dokumentation bedeutet nicht automatisch bessere Auditqualität. Ziel sollte sein, relevante Informationen zuverlässig und mit angemessenem Aufwand bereitzustellen.",
+      "exercise_de": "„Wir möchten unseren Auditprozess verbessern und den Aufwand für die Nachweisbereitstellung reduzieren.“",
+      "exercise_solution_en": null
+    }
+  ]
+}

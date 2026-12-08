@@ -1,0 +1,2373 @@
+{
+  "metadata": {
+    "month": "2026-02",
+    "entries": 84,
+    "days": 28,
+    "sequential_ids": true,
+    "three_per_day": true,
+    "issue_counts": {
+      "exercise_solution_not_in_source": 84
+    },
+    "review_scope": "automated structural validation; manual legal and translation validation outstanding",
+    "items_requiring_attention": [],
+    "editorial_observations": [
+      "Review recurring governance and management terminology across months.",
+      "Decision paper and decision-making authority are context-dependent translations.",
+      "Exercise answer keys are not present in the source and must be authored and reviewed."
+    ]
+  },
+  "entries": [
+    {
+      "id": "VOC-2026-094",
+      "number": 94,
+      "day": 32,
+      "date": "2026-02-01",
+      "topic": "Unternehmensführung",
+      "de": "die Unternehmensführung",
+      "en": "corporate governance / corporate management",
+      "el": "εταιρική διακυβέρνηση / διοίκηση επιχείρησης",
+      "meaning_de": "Die Steuerung und Überwachung eines Unternehmens. Corporate governance bezeichnet insbesondere den Rahmen für Leitung und Kontrolle.",
+      "examples": {
+        "de": "Eine wirksame Unternehmensführung erfordert klare Verantwortlichkeiten und transparente Entscheidungen.",
+        "en": "Effective corporate governance requires clear responsibilities and transparent decisions.",
+        "el": "Η αποτελεσματική εταιρική διακυβέρνηση απαιτεί σαφείς αρμοδιότητες και διαφανείς αποφάσεις."
+      },
+      "phrase": {
+        "de": "Unternehmensführung verbessern",
+        "en": "improve corporate governance",
+        "el": "βελτιώνω την εταιρική διακυβέρνηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Management beschreibt eher die operative Steuerung, oversight die übergeordnete Aufsicht. Diese Unterscheidung ist für Governance wichtig.",
+      "exercise_de": "„Eine wirksame Unternehmensführung erfordert die regelmäßige Überwachung wesentlicher Risiken.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-095",
+      "number": 95,
+      "day": 32,
+      "date": "2026-02-01",
+      "topic": "Unternehmensführung",
+      "de": "die Steuerung",
+      "en": "management / steering",
+      "el": "διαχείριση / καθοδήγηση",
+      "meaning_de": "Die gezielte Ausrichtung und Beeinflussung von Tätigkeiten zur Erreichung bestimmter Ziele.",
+      "examples": {
+        "de": "Die Steuerung des ISMS erfolgt anhand festgelegter Ziele und Kennzahlen.",
+        "en": "The ISMS is managed using defined objectives and performance indicators.",
+        "el": "Η διαχείριση του ISMS πραγματοποιείται με βάση καθορισμένους στόχους και δείκτες απόδοσης."
+      },
+      "phrase": {
+        "de": "Prozesse steuern",
+        "en": "manage processes",
+        "el": "διαχειρίζομαι διαδικασίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Management beschreibt eher die operative Steuerung, oversight die übergeordnete Aufsicht. Diese Unterscheidung ist für Governance wichtig.",
+      "exercise_de": "„Eine wirksame Unternehmensführung erfordert die regelmäßige Überwachung wesentlicher Risiken.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-096",
+      "number": 96,
+      "day": 32,
+      "date": "2026-02-01",
+      "topic": "Unternehmensführung",
+      "de": "die Überwachung",
+      "en": "monitoring / oversight",
+      "el": "παρακολούθηση / εποπτεία",
+      "meaning_de": "Die regelmäßige Beobachtung, ob Aktivitäten und Ergebnisse den Erwartungen entsprechen.",
+      "examples": {
+        "de": "Das Management ist für die angemessene Überwachung wesentlicher Risiken verantwortlich.",
+        "en": "Management is responsible for appropriate oversight of significant risks.",
+        "el": "Η διοίκηση είναι υπεύθυνη για την κατάλληλη εποπτεία σημαντικών κινδύνων."
+      },
+      "phrase": {
+        "de": "Risiken überwachen",
+        "en": "monitor risks",
+        "el": "παρακολουθώ κινδύνους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Management beschreibt eher die operative Steuerung, oversight die übergeordnete Aufsicht. Diese Unterscheidung ist für Governance wichtig.",
+      "exercise_de": "„Eine wirksame Unternehmensführung erfordert die regelmäßige Überwachung wesentlicher Risiken.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-097",
+      "number": 97,
+      "day": 33,
+      "date": "2026-02-02",
+      "topic": "Strategische Ausrichtung",
+      "de": "die Strategie",
+      "en": "strategy",
+      "el": "στρατηγική",
+      "meaning_de": "Ein langfristiger Ansatz zur Erreichung bestimmter Ziele.",
+      "examples": {
+        "de": "Unsere Informationssicherheitsstrategie muss die Geschäftsziele unterstützen.",
+        "en": "Our information security strategy must support the business objectives.",
+        "el": "Η στρατηγική ασφάλειας πληροφοριών πρέπει να υποστηρίζει τους επιχειρηματικούς στόχους."
+      },
+      "phrase": {
+        "de": "eine Strategie entwickeln",
+        "en": "develop a strategy",
+        "el": "αναπτύσσω μια στρατηγική"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Strategy beschreibt die langfristige Richtung. Priority bezeichnet, was vorrangig behandelt werden soll.",
+      "exercise_de": "„Unsere Strategie muss sich an den Unternehmenszielen orientieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-098",
+      "number": 98,
+      "day": 33,
+      "date": "2026-02-02",
+      "topic": "Strategische Ausrichtung",
+      "de": "die Ausrichtung",
+      "en": "alignment / orientation",
+      "el": "ευθυγράμμιση / προσανατολισμός",
+      "meaning_de": "Die Abstimmung von Tätigkeiten und Zielen auf eine gemeinsame Richtung.",
+      "examples": {
+        "de": "Die Ausrichtung des ISMS an den Unternehmenszielen ist wichtig.",
+        "en": "The alignment of the ISMS with business objectives is important.",
+        "el": "Η ευθυγράμμιση του ISMS με τους επιχειρηματικούς στόχους είναι σημαντική."
+      },
+      "phrase": {
+        "de": "Ziele aufeinander abstimmen",
+        "en": "align objectives",
+        "el": "ευθυγραμμίζω στόχους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Strategy beschreibt die langfristige Richtung. Priority bezeichnet, was vorrangig behandelt werden soll.",
+      "exercise_de": "„Unsere Strategie muss sich an den Unternehmenszielen orientieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-099",
+      "number": 99,
+      "day": 33,
+      "date": "2026-02-02",
+      "topic": "Strategische Ausrichtung",
+      "de": "der Schwerpunkt",
+      "en": "focus / priority area",
+      "el": "τομέας προτεραιότητας / επίκεντρο",
+      "meaning_de": "Ein Thema, dem besondere Aufmerksamkeit gewidmet wird.",
+      "examples": {
+        "de": "Unser Schwerpunkt liegt derzeit auf der Aktualisierung der IMS-Dokumentation.",
+        "en": "Our current focus is on updating the IMS documentation.",
+        "el": "Το τρέχον επίκεντρο της εργασίας μας είναι η επικαιροποίηση της τεκμηρίωσης του IMS."
+      },
+      "phrase": {
+        "de": "einen Schwerpunkt setzen",
+        "en": "set a priority",
+        "el": "θέτω μια προτεραιότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Strategy beschreibt die langfristige Richtung. Priority bezeichnet, was vorrangig behandelt werden soll.",
+      "exercise_de": "„Unsere Strategie muss sich an den Unternehmenszielen orientieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-100",
+      "number": 100,
+      "day": 34,
+      "date": "2026-02-03",
+      "topic": "Managemententscheidungen",
+      "de": "die Entscheidungsbefugnis",
+      "en": "decision-making authority",
+      "el": "εξουσία λήψης αποφάσεων",
+      "meaning_de": "Das formelle Recht, bestimmte Entscheidungen zu treffen.",
+      "examples": {
+        "de": "Die Entscheidungsbefugnis für die Risikoakzeptanz muss klar festgelegt sein.",
+        "en": "Decision-making authority for risk acceptance must be clearly defined.",
+        "el": "Η εξουσία λήψης αποφάσεων για την αποδοχή κινδύνων πρέπει να καθορίζεται με σαφήνεια."
+      },
+      "phrase": {
+        "de": "Entscheidungsbefugnisse festlegen",
+        "en": "define decision-making authority",
+        "el": "καθορίζω αρμοδιότητες λήψης αποφάσεων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Entscheidungsvorlage sollte nicht nur Probleme beschreiben. Sie sollte Optionen, Risiken, Aufwand und eine begründete Empfehlung enthalten.",
+      "exercise_de": "„Wir müssen dem Management drei Handlungsoptionen mit ihren Vor- und Nachteilen vorstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-101",
+      "number": 101,
+      "day": 34,
+      "date": "2026-02-03",
+      "topic": "Managemententscheidungen",
+      "de": "die Entscheidungsvorlage",
+      "en": "decision paper / decision proposal",
+      "el": "εισήγηση για λήψη απόφασης",
+      "meaning_de": "Ein Dokument, das Informationen und Handlungsoptionen für eine Entscheidung zusammenfasst.",
+      "examples": {
+        "de": "Wir erstellen eine Entscheidungsvorlage für die Neustrukturierung unserer Dokumentenablage.",
+        "en": "We are preparing a decision paper for restructuring our document repository.",
+        "el": "Ετοιμάζουμε μια εισήγηση για λήψη απόφασης σχετικά με την αναδιοργάνωση του αποθετηρίου εγγράφων μας."
+      },
+      "phrase": {
+        "de": "Entscheidungsvorlage erstellen",
+        "en": "prepare a decision paper",
+        "el": "συντάσσω εισήγηση για λήψη απόφασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Entscheidungsvorlage sollte nicht nur Probleme beschreiben. Sie sollte Optionen, Risiken, Aufwand und eine begründete Empfehlung enthalten.",
+      "exercise_de": "„Wir müssen dem Management drei Handlungsoptionen mit ihren Vor- und Nachteilen vorstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-102",
+      "number": 102,
+      "day": 34,
+      "date": "2026-02-03",
+      "topic": "Managemententscheidungen",
+      "de": "die Handlungsoption",
+      "en": "course of action / option",
+      "el": "επιλογή δράσης",
+      "meaning_de": "Eine mögliche Vorgehensweise zur Lösung eines Problems.",
+      "examples": {
+        "de": "Wir müssen dem Management verschiedene Handlungsoptionen aufzeigen.",
+        "en": "We must present different courses of action to management.",
+        "el": "Πρέπει να παρουσιάσουμε στη διοίκηση διαφορετικές επιλογές δράσης."
+      },
+      "phrase": {
+        "de": "Handlungsoptionen vergleichen",
+        "en": "compare options",
+        "el": "συγκρίνω επιλογές"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Entscheidungsvorlage sollte nicht nur Probleme beschreiben. Sie sollte Optionen, Risiken, Aufwand und eine begründete Empfehlung enthalten.",
+      "exercise_de": "„Wir müssen dem Management drei Handlungsoptionen mit ihren Vor- und Nachteilen vorstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-103",
+      "number": 103,
+      "day": 35,
+      "date": "2026-02-04",
+      "topic": "Ressourcenmanagement",
+      "de": "die Ressource",
+      "en": "resource",
+      "el": "πόρος",
+      "meaning_de": "Ein Mittel, das für die Durchführung einer Tätigkeit benötigt wird, beispielsweise Personal, Zeit oder Budget.",
+      "examples": {
+        "de": "Für die Umsetzung des Projekts benötigen wir zusätzliche Ressourcen.",
+        "en": "We need additional resources to implement the project.",
+        "el": "Χρειαζόμαστε πρόσθετους πόρους για την υλοποίηση του έργου."
+      },
+      "phrase": {
+        "de": "Ressourcen bereitstellen",
+        "en": "provide resources",
+        "el": "παρέχω πόρους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Effort bezeichnet den Arbeitsaufwand. Workload beschreibt die Arbeitsbelastung. Beide Begriffe sind nicht immer austauschbar.",
+      "exercise_de": "„Wir müssen den Aufwand und die verfügbaren Ressourcen berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-104",
+      "number": 104,
+      "day": 35,
+      "date": "2026-02-04",
+      "topic": "Ressourcenmanagement",
+      "de": "die Kapazität",
+      "en": "capacity",
+      "el": "δυναμικότητα / διαθέσιμη ικανότητα",
+      "meaning_de": "Die verfügbare Leistungsfähigkeit, um Aufgaben zu erledigen.",
+      "examples": {
+        "de": "Unsere personellen Kapazitäten sind aufgrund der Auditvorbereitung begrenzt.",
+        "en": "Our staff capacity is limited due to audit preparation.",
+        "el": "Η διαθέσιμη δυναμικότητα του προσωπικού μας είναι περιορισμένη λόγω της προετοιμασίας για τους ελέγχους."
+      },
+      "phrase": {
+        "de": "Kapazitäten prüfen",
+        "en": "assess capacity",
+        "el": "αξιολογώ τη διαθέσιμη δυναμικότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Effort bezeichnet den Arbeitsaufwand. Workload beschreibt die Arbeitsbelastung. Beide Begriffe sind nicht immer austauschbar.",
+      "exercise_de": "„Wir müssen den Aufwand und die verfügbaren Ressourcen berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-105",
+      "number": 105,
+      "day": 35,
+      "date": "2026-02-04",
+      "topic": "Ressourcenmanagement",
+      "de": "der Aufwand",
+      "en": "effort / workload",
+      "el": "απαιτούμενη προσπάθεια / φόρτος εργασίας",
+      "meaning_de": "Die Zeit, Arbeit oder Ressourcen, die eine Tätigkeit benötigt.",
+      "examples": {
+        "de": "Der Aufwand für die Überarbeitung der Richtlinien muss realistisch eingeschätzt werden.",
+        "en": "The effort required to revise the policies must be estimated realistically.",
+        "el": "Η απαιτούμενη προσπάθεια για την αναθεώρηση των πολιτικών πρέπει να εκτιμηθεί ρεαλιστικά."
+      },
+      "phrase": {
+        "de": "Aufwand einschätzen",
+        "en": "estimate effort",
+        "el": "εκτιμώ την απαιτούμενη προσπάθεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Effort bezeichnet den Arbeitsaufwand. Workload beschreibt die Arbeitsbelastung. Beide Begriffe sind nicht immer austauschbar.",
+      "exercise_de": "„Wir müssen den Aufwand und die verfügbaren Ressourcen berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-106",
+      "number": 106,
+      "day": 36,
+      "date": "2026-02-05",
+      "topic": "Projektplanung",
+      "de": "der Meilenstein",
+      "en": "milestone",
+      "el": "ορόσημο",
+      "meaning_de": "Ein wichtiger Zwischenpunkt innerhalb eines Projekts.",
+      "examples": {
+        "de": "Die Freigabe aller kritischen IMS-Dokumente ist ein wichtiger Meilenstein.",
+        "en": "The approval of all critical IMS documents is an important milestone.",
+        "el": "Η έγκριση όλων των κρίσιμων εγγράφων IMS αποτελεί σημαντικό ορόσημο."
+      },
+      "phrase": {
+        "de": "Meilensteine definieren",
+        "en": "define milestones",
+        "el": "καθορίζω ορόσημα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Meilenstein ist nicht dasselbe wie eine Aufgabe. Er kennzeichnet einen wichtigen erreichten Zustand oder ein Ergebnis.",
+      "exercise_de": "„Wenn sich die Freigabe verzögert, können wir den nächsten Meilenstein nicht erreichen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-107",
+      "number": 107,
+      "day": 36,
+      "date": "2026-02-05",
+      "topic": "Projektplanung",
+      "de": "die Abhängigkeit",
+      "en": "dependency",
+      "el": "εξάρτηση",
+      "meaning_de": "Eine Situation, in der eine Tätigkeit vom Abschluss einer anderen Tätigkeit abhängt.",
+      "examples": {
+        "de": "Die Aktualisierung der Verfahren hat eine Abhängigkeit von der Freigabe der Richtlinien.",
+        "en": "Updating the procedures depends on the approval of the policies.",
+        "el": "Η επικαιροποίηση των διαδικασιών εξαρτάται από την έγκριση των πολιτικών."
+      },
+      "phrase": {
+        "de": "Abhängigkeiten identifizieren",
+        "en": "identify dependencies",
+        "el": "εντοπίζω εξαρτήσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Meilenstein ist nicht dasselbe wie eine Aufgabe. Er kennzeichnet einen wichtigen erreichten Zustand oder ein Ergebnis.",
+      "exercise_de": "„Wenn sich die Freigabe verzögert, können wir den nächsten Meilenstein nicht erreichen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-108",
+      "number": 108,
+      "day": 36,
+      "date": "2026-02-05",
+      "topic": "Projektplanung",
+      "de": "die Verzögerung",
+      "en": "delay",
+      "el": "καθυστέρηση",
+      "meaning_de": "Eine spätere Durchführung als ursprünglich geplant.",
+      "examples": {
+        "de": "Eine Verzögerung bei der Dokumentenfreigabe kann die Auditvorbereitung beeinträchtigen.",
+        "en": "A delay in document approval can affect audit preparation.",
+        "el": "Μια καθυστέρηση στην έγκριση εγγράφων μπορεί να επηρεάσει την προετοιμασία για τον έλεγχο."
+      },
+      "phrase": {
+        "de": "Verzögerungen vermeiden",
+        "en": "avoid delays",
+        "el": "αποφεύγω καθυστερήσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Meilenstein ist nicht dasselbe wie eine Aufgabe. Er kennzeichnet einen wichtigen erreichten Zustand oder ein Ergebnis.",
+      "exercise_de": "„Wenn sich die Freigabe verzögert, können wir den nächsten Meilenstein nicht erreichen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-109",
+      "number": 109,
+      "day": 37,
+      "date": "2026-02-06",
+      "topic": "Risiken kommunizieren",
+      "de": "die Risikotransparenz",
+      "en": "risk transparency / visibility of risks",
+      "el": "διαφάνεια κινδύνων",
+      "meaning_de": "Die nachvollziehbare Darstellung relevanter Risiken gegenüber Entscheidungsträgern.",
+      "examples": {
+        "de": "Eine gute Risikotransparenz unterstützt fundierte Managemententscheidungen.",
+        "en": "Good visibility of risks supports informed management decisions.",
+        "el": "Η καλή διαφάνεια κινδύνων υποστηρίζει τεκμηριωμένες αποφάσεις της διοίκησης."
+      },
+      "phrase": {
+        "de": "Risiken transparent darstellen",
+        "en": "communicate risks transparently",
+        "el": "παρουσιάζω τους κινδύνους με διαφάνεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Eskalation ist nicht automatisch ein Zeichen schlechten Managements. Sie kann notwendig sein, wenn Entscheidungsbefugnisse oder Ressourcen auf einer höheren Ebene liegen.",
+      "exercise_de": "„Wir müssen das Management über die kritischen Risiken informieren und gegebenenfalls eine Eskalation einleiten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-110",
+      "number": 110,
+      "day": 37,
+      "date": "2026-02-06",
+      "topic": "Risiken kommunizieren",
+      "de": "die Risikoberichterstattung",
+      "en": "risk reporting",
+      "el": "αναφορά κινδύνων",
+      "meaning_de": "Die strukturierte Weitergabe von Informationen über Risiken.",
+      "examples": {
+        "de": "Die regelmäßige Risikoberichterstattung informiert das Management über wesentliche Entwicklungen.",
+        "en": "Regular risk reporting informs management about significant developments.",
+        "el": "Η τακτική αναφορά κινδύνων ενημερώνει τη διοίκηση για σημαντικές εξελίξεις."
+      },
+      "phrase": {
+        "de": "über Risiken berichten",
+        "en": "report on risks",
+        "el": "αναφέρω πληροφορίες σχετικά με κινδύνους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Eskalation ist nicht automatisch ein Zeichen schlechten Managements. Sie kann notwendig sein, wenn Entscheidungsbefugnisse oder Ressourcen auf einer höheren Ebene liegen.",
+      "exercise_de": "„Wir müssen das Management über die kritischen Risiken informieren und gegebenenfalls eine Eskalation einleiten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-111",
+      "number": 111,
+      "day": 37,
+      "date": "2026-02-06",
+      "topic": "Risiken kommunizieren",
+      "de": "die Eskalation",
+      "en": "escalation",
+      "el": "κλιμάκωση",
+      "meaning_de": "Die Weiterleitung eines Problems oder Risikos an eine höhere Entscheidungsebene.",
+      "examples": {
+        "de": "Kritische Risiken können eine Eskalation an die Geschäftsführung erfordern.",
+        "en": "Critical risks may require escalation to senior management.",
+        "el": "Οι κρίσιμοι κίνδυνοι ενδέχεται να απαιτούν κλιμάκωση προς την ανώτατη διοίκηση."
+      },
+      "phrase": {
+        "de": "ein Risiko eskalieren",
+        "en": "escalate a risk",
+        "el": "κλιμακώνω έναν κίνδυνο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Eskalation ist nicht automatisch ein Zeichen schlechten Managements. Sie kann notwendig sein, wenn Entscheidungsbefugnisse oder Ressourcen auf einer höheren Ebene liegen.",
+      "exercise_de": "„Wir müssen das Management über die kritischen Risiken informieren und gegebenenfalls eine Eskalation einleiten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-112",
+      "number": 112,
+      "day": 38,
+      "date": "2026-02-07",
+      "topic": "Aufgabenverteilung",
+      "de": "die Aufgabenverteilung",
+      "en": "allocation of responsibilities / task allocation",
+      "el": "κατανομή αρμοδιοτήτων",
+      "meaning_de": "Die Zuordnung von Aufgaben zu Personen oder Abteilungen.",
+      "examples": {
+        "de": "Eine klare Aufgabenverteilung verhindert Missverständnisse zwischen den Fachbereichen.",
+        "en": "A clear allocation of responsibilities prevents misunderstandings between departments.",
+        "el": "Η σαφής κατανομή αρμοδιοτήτων αποτρέπει παρεξηγήσεις μεταξύ των τμημάτων."
+      },
+      "phrase": {
+        "de": "Aufgaben verteilen",
+        "en": "allocate tasks",
+        "el": "κατανέμω εργασίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Delegation einer Aufgabe bedeutet nicht zwangsläufig, dass auch die übergeordnete Rechenschaftspflicht übertragen wird.",
+      "exercise_de": "„Wir müssen die Aufgaben klar verteilen und eine Vertretung festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-113",
+      "number": 113,
+      "day": 38,
+      "date": "2026-02-07",
+      "topic": "Aufgabenverteilung",
+      "de": "die Delegation",
+      "en": "delegation",
+      "el": "ανάθεση / μεταβίβαση αρμοδιοτήτων",
+      "meaning_de": "Die Übertragung von Aufgaben oder Befugnissen auf andere Personen.",
+      "examples": {
+        "de": "Die Delegation von Aufgaben muss mit klaren Erwartungen verbunden sein.",
+        "en": "The delegation of tasks must be accompanied by clear expectations.",
+        "el": "Η ανάθεση εργασιών πρέπει να συνοδεύεται από σαφείς προσδοκίες."
+      },
+      "phrase": {
+        "de": "Aufgaben delegieren",
+        "en": "delegate tasks",
+        "el": "αναθέτω εργασίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Delegation einer Aufgabe bedeutet nicht zwangsläufig, dass auch die übergeordnete Rechenschaftspflicht übertragen wird.",
+      "exercise_de": "„Wir müssen die Aufgaben klar verteilen und eine Vertretung festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-114",
+      "number": 114,
+      "day": 38,
+      "date": "2026-02-07",
+      "topic": "Aufgabenverteilung",
+      "de": "die Vertretung",
+      "en": "deputy / substitute / cover",
+      "el": "αναπλήρωση",
+      "meaning_de": "Die Übernahme von Aufgaben bei Abwesenheit der zuständigen Person.",
+      "examples": {
+        "de": "Für kritische GRC-Aufgaben muss eine geeignete Vertretung festgelegt sein.",
+        "en": "Appropriate cover must be arranged for critical GRC tasks.",
+        "el": "Πρέπει να προβλέπεται κατάλληλη αναπλήρωση για κρίσιμες εργασίες GRC."
+      },
+      "phrase": {
+        "de": "Vertretung sicherstellen",
+        "en": "ensure appropriate cover",
+        "el": "διασφαλίζω κατάλληλη αναπλήρωση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Delegation einer Aufgabe bedeutet nicht zwangsläufig, dass auch die übergeordnete Rechenschaftspflicht übertragen wird.",
+      "exercise_de": "„Wir müssen die Aufgaben klar verteilen und eine Vertretung festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-115",
+      "number": 115,
+      "day": 39,
+      "date": "2026-02-08",
+      "topic": "Zusammenarbeit",
+      "de": "die Zusammenarbeit",
+      "en": "collaboration / cooperation",
+      "el": "συνεργασία",
+      "meaning_de": "Das gemeinsame Arbeiten an einer Aufgabe oder einem Ziel.",
+      "examples": {
+        "de": "Eine enge Zusammenarbeit zwischen GRC und IT verbessert die Informationssicherheit.",
+        "en": "Close collaboration between GRC and IT improves information security.",
+        "el": "Η στενή συνεργασία μεταξύ GRC και IT βελτιώνει την ασφάλεια πληροφοριών."
+      },
+      "phrase": {
+        "de": "Zusammenarbeit verbessern",
+        "en": "improve collaboration",
+        "el": "βελτιώνω τη συνεργασία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Collaboration betont gemeinsames Arbeiten. Cooperation beschreibt allgemeiner die Zusammenarbeit oder Unterstützung.",
+      "exercise_de": "„Wir benötigen eine bessere Zusammenarbeit und eine frühzeitige Beteiligung der Fachbereiche.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-116",
+      "number": 116,
+      "day": 39,
+      "date": "2026-02-08",
+      "topic": "Zusammenarbeit",
+      "de": "die Beteiligung",
+      "en": "involvement / participation",
+      "el": "συμμετοχή",
+      "meaning_de": "Die aktive Einbindung einer Person oder Abteilung in eine Tätigkeit.",
+      "examples": {
+        "de": "Die frühzeitige Beteiligung der Fachbereiche erleichtert die Umsetzung neuer Anforderungen.",
+        "en": "Early involvement of departments makes implementing new requirements easier.",
+        "el": "Η έγκαιρη συμμετοχή των τμημάτων διευκολύνει την εφαρμογή νέων απαιτήσεων."
+      },
+      "phrase": {
+        "de": "Fachbereiche einbeziehen",
+        "en": "involve departments",
+        "el": "εμπλέκω τα τμήματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Collaboration betont gemeinsames Arbeiten. Cooperation beschreibt allgemeiner die Zusammenarbeit oder Unterstützung.",
+      "exercise_de": "„Wir benötigen eine bessere Zusammenarbeit und eine frühzeitige Beteiligung der Fachbereiche.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-117",
+      "number": 117,
+      "day": 39,
+      "date": "2026-02-08",
+      "topic": "Zusammenarbeit",
+      "de": "die Abstimmungsrunde",
+      "en": "coordination meeting",
+      "el": "συνάντηση συντονισμού",
+      "meaning_de": "Ein Treffen zur gemeinsamen Klärung von Aufgaben und offenen Fragen.",
+      "examples": {
+        "de": "In der nächsten Abstimmungsrunde besprechen wir den Status der offenen Maßnahmen.",
+        "en": "In the next coordination meeting, we will discuss the status of open actions.",
+        "el": "Στην επόμενη συνάντηση συντονισμού θα συζητήσουμε την κατάσταση των εκκρεμών ενεργειών."
+      },
+      "phrase": {
+        "de": "Abstimmungsrunde organisieren",
+        "en": "arrange a coordination meeting",
+        "el": "οργανώνω συνάντηση συντονισμού"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Collaboration betont gemeinsames Arbeiten. Cooperation beschreibt allgemeiner die Zusammenarbeit oder Unterstützung.",
+      "exercise_de": "„Wir benötigen eine bessere Zusammenarbeit und eine frühzeitige Beteiligung der Fachbereiche.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-118",
+      "number": 118,
+      "day": 40,
+      "date": "2026-02-09",
+      "topic": "Stakeholdermanagement",
+      "de": "der Stakeholder",
+      "en": "stakeholder",
+      "el": "ενδιαφερόμενο μέρος",
+      "meaning_de": "Eine Person oder Gruppe, die ein Interesse an einer Entscheidung oder Tätigkeit hat oder davon betroffen ist.",
+      "examples": {
+        "de": "Wir müssen die relevanten Stakeholder frühzeitig in das Projekt einbeziehen.",
+        "en": "We must involve the relevant stakeholders in the project at an early stage.",
+        "el": "Πρέπει να εμπλέξουμε τα σχετικά ενδιαφερόμενα μέρη στο έργο από νωρίς."
+      },
+      "phrase": {
+        "de": "Stakeholder identifizieren",
+        "en": "identify stakeholders",
+        "el": "εντοπίζω ενδιαφερόμενα μέρη"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jeder Stakeholder hat dieselben Interessen. Gute Governance bedeutet auch, Zielkonflikte transparent zu machen.",
+      "exercise_de": "„Wir müssen die Erwartungen der wichtigsten Stakeholder verstehen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-119",
+      "number": 119,
+      "day": 40,
+      "date": "2026-02-09",
+      "topic": "Stakeholdermanagement",
+      "de": "die Erwartung",
+      "en": "expectation",
+      "el": "προσδοκία",
+      "meaning_de": "Eine Vorstellung darüber, welches Ergebnis oder Verhalten erwartet wird.",
+      "examples": {
+        "de": "Die Erwartungen des Managements müssen vor Projektbeginn geklärt werden.",
+        "en": "Management expectations must be clarified before the project begins.",
+        "el": "Οι προσδοκίες της διοίκησης πρέπει να διευκρινιστούν πριν από την έναρξη του έργου."
+      },
+      "phrase": {
+        "de": "Erwartungen klären",
+        "en": "clarify expectations",
+        "el": "διευκρινίζω προσδοκίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jeder Stakeholder hat dieselben Interessen. Gute Governance bedeutet auch, Zielkonflikte transparent zu machen.",
+      "exercise_de": "„Wir müssen die Erwartungen der wichtigsten Stakeholder verstehen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-120",
+      "number": 120,
+      "day": 40,
+      "date": "2026-02-09",
+      "topic": "Stakeholdermanagement",
+      "de": "das Interesse",
+      "en": "interest",
+      "el": "ενδιαφέρον / συμφέρον",
+      "meaning_de": "Ein Anliegen oder Nutzen, den eine Person oder Gruppe verfolgt.",
+      "examples": {
+        "de": "Bei der Projektplanung müssen wir die Interessen der beteiligten Fachbereiche berücksichtigen.",
+        "en": "During project planning, we must consider the interests of the departments involved.",
+        "el": "Κατά τον σχεδιασμό του έργου πρέπει να λάβουμε υπόψη τα συμφέροντα των εμπλεκόμενων τμημάτων."
+      },
+      "phrase": {
+        "de": "Interessen berücksichtigen",
+        "en": "consider interests",
+        "el": "λαμβάνω υπόψη συμφέροντα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jeder Stakeholder hat dieselben Interessen. Gute Governance bedeutet auch, Zielkonflikte transparent zu machen.",
+      "exercise_de": "„Wir müssen die Erwartungen der wichtigsten Stakeholder verstehen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-121",
+      "number": 121,
+      "day": 41,
+      "date": "2026-02-10",
+      "topic": "Kommunikation mit dem Management",
+      "de": "die Managementinformation",
+      "en": "management briefing / management information",
+      "el": "ενημέρωση διοίκησης",
+      "meaning_de": "Eine strukturierte Information für Entscheidungsträger.",
+      "examples": {
+        "de": "Die Managementinformation fasst die wichtigsten Risiken und offenen Entscheidungen zusammen.",
+        "en": "The management briefing summarizes the key risks and outstanding decisions.",
+        "el": "Η ενημέρωση διοίκησης συνοψίζει τους σημαντικότερους κινδύνους και τις εκκρεμείς αποφάσεις."
+      },
+      "phrase": {
+        "de": "Management informieren",
+        "en": "brief management",
+        "el": "ενημερώνω τη διοίκηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Managementinformationen sollten nicht nur Aktivitäten aufzählen, sondern Risiken, Auswirkungen, Handlungsbedarf und erforderliche Entscheidungen verdeutlichen.",
+      "exercise_de": "„Die Zusammenfassung muss die wichtigsten Risiken und Entscheidungen enthalten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-122",
+      "number": 122,
+      "day": 41,
+      "date": "2026-02-10",
+      "topic": "Kommunikation mit dem Management",
+      "de": "die Kernaussage",
+      "en": "key message",
+      "el": "βασικό μήνυμα",
+      "meaning_de": "Die wichtigste Information, die vermittelt werden soll.",
+      "examples": {
+        "de": "Die Kernaussage unserer Präsentation muss klar und verständlich sein.",
+        "en": "The key message of our presentation must be clear and understandable.",
+        "el": "Το βασικό μήνυμα της παρουσίασής μας πρέπει να είναι σαφές και κατανοητό."
+      },
+      "phrase": {
+        "de": "Kernaussage formulieren",
+        "en": "formulate a key message",
+        "el": "διατυπώνω ένα βασικό μήνυμα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Managementinformationen sollten nicht nur Aktivitäten aufzählen, sondern Risiken, Auswirkungen, Handlungsbedarf und erforderliche Entscheidungen verdeutlichen.",
+      "exercise_de": "„Die Zusammenfassung muss die wichtigsten Risiken und Entscheidungen enthalten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-123",
+      "number": 123,
+      "day": 41,
+      "date": "2026-02-10",
+      "topic": "Kommunikation mit dem Management",
+      "de": "die Zusammenfassung",
+      "en": "summary",
+      "el": "σύνοψη / περίληψη",
+      "meaning_de": "Eine kurze Darstellung der wichtigsten Informationen.",
+      "examples": {
+        "de": "Die Zusammenfassung enthält die wesentlichen Ergebnisse des Audits.",
+        "en": "The summary contains the main audit results.",
+        "el": "Η σύνοψη περιλαμβάνει τα βασικά αποτελέσματα του ελέγχου."
+      },
+      "phrase": {
+        "de": "Zusammenfassung erstellen",
+        "en": "prepare a summary",
+        "el": "συντάσσω μια σύνοψη"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Managementinformationen sollten nicht nur Aktivitäten aufzählen, sondern Risiken, Auswirkungen, Handlungsbedarf und erforderliche Entscheidungen verdeutlichen.",
+      "exercise_de": "„Die Zusammenfassung muss die wichtigsten Risiken und Entscheidungen enthalten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-124",
+      "number": 124,
+      "day": 42,
+      "date": "2026-02-11",
+      "topic": "Kommunikation im Meeting",
+      "de": "die Tagesordnung",
+      "en": "agenda",
+      "el": "ημερήσια διάταξη",
+      "meaning_de": "Eine Liste der Themen, die in einer Besprechung behandelt werden sollen.",
+      "examples": {
+        "de": "Die Tagesordnung für unser GRC-Meeting wurde bereits verteilt.",
+        "en": "The agenda for our GRC meeting has already been shared.",
+        "el": "Η ημερήσια διάταξη της συνάντησης GRC έχει ήδη κοινοποιηθεί."
+      },
+      "phrase": {
+        "de": "Tagesordnung erstellen",
+        "en": "prepare an agenda",
+        "el": "καταρτίζω ημερήσια διάταξη"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Minutes bedeutet im Meetingkontext „Protokoll“ und nicht „Minuten“. Das Wort wird hier normalerweise im Plural verwendet.",
+      "exercise_de": "„Bitte nehmen Sie diesen Punkt in die Tagesordnung auf.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-125",
+      "number": 125,
+      "day": 42,
+      "date": "2026-02-11",
+      "topic": "Kommunikation im Meeting",
+      "de": "der Tagesordnungspunkt",
+      "en": "agenda item",
+      "el": "θέμα ημερήσιας διάταξης",
+      "meaning_de": "Ein einzelnes Thema innerhalb einer Besprechung.",
+      "examples": {
+        "de": "Der nächste Tagesordnungspunkt betrifft die offenen Auditmaßnahmen.",
+        "en": "The next agenda item concerns the outstanding audit actions.",
+        "el": "Το επόμενο θέμα ημερήσιας διάταξης αφορά τις εκκρεμείς ενέργειες του ελέγχου."
+      },
+      "phrase": {
+        "de": "Tagesordnungspunkt besprechen",
+        "en": "discuss an agenda item",
+        "el": "συζητώ ένα θέμα ημερήσιας διάταξης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Minutes bedeutet im Meetingkontext „Protokoll“ und nicht „Minuten“. Das Wort wird hier normalerweise im Plural verwendet.",
+      "exercise_de": "„Bitte nehmen Sie diesen Punkt in die Tagesordnung auf.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-126",
+      "number": 126,
+      "day": 42,
+      "date": "2026-02-11",
+      "topic": "Kommunikation im Meeting",
+      "de": "das Besprechungsprotokoll",
+      "en": "meeting minutes",
+      "el": "πρακτικά συνάντησης",
+      "meaning_de": "Eine schriftliche Aufzeichnung wichtiger Ergebnisse, Entscheidungen und Aufgaben einer Besprechung.",
+      "examples": {
+        "de": "Die vereinbarten Maßnahmen werden im Besprechungsprotokoll dokumentiert.",
+        "en": "The agreed actions are documented in the meeting minutes.",
+        "el": "Οι συμφωνημένες ενέργειες καταγράφονται στα πρακτικά συνάντησης."
+      },
+      "phrase": {
+        "de": "Protokoll erstellen",
+        "en": "take meeting minutes",
+        "el": "κρατώ πρακτικά συνάντησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Minutes bedeutet im Meetingkontext „Protokoll“ und nicht „Minuten“. Das Wort wird hier normalerweise im Plural verwendet.",
+      "exercise_de": "„Bitte nehmen Sie diesen Punkt in die Tagesordnung auf.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-127",
+      "number": 127,
+      "day": 43,
+      "date": "2026-02-12",
+      "topic": "Professionelle Rückfragen",
+      "de": "nachfragen",
+      "en": "ask for clarification / follow up",
+      "el": "ζητώ διευκρινίσεις / επανέρχομαι με ερώτηση",
+      "meaning_de": "Zusätzliche Informationen erfragen, wenn etwas unklar ist.",
+      "examples": {
+        "de": "Ich möchte kurz nachfragen, ob die Maßnahme bereits umgesetzt wurde.",
+        "en": "I would like to follow up and ask whether the action has already been implemented.",
+        "el": "Θα ήθελα να επανέλθω με μια ερώτηση σχετικά με το αν η ενέργεια έχει ήδη εφαρμοστεί."
+      },
+      "phrase": {
+        "de": "höflich nachfragen",
+        "en": "follow up politely",
+        "el": "επανέρχομαι ευγενικά"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Follow up eignet sich für eine erneute Nachfrage. Clarify wird verwendet, wenn eine Information unklar ist.",
+      "exercise_de": "„Ich möchte nachfragen, ob Sie die Umsetzung der Maßnahme bestätigen können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-128",
+      "number": 128,
+      "day": 43,
+      "date": "2026-02-12",
+      "topic": "Professionelle Rückfragen",
+      "de": "präzisieren",
+      "en": "clarify / specify more precisely",
+      "el": "διευκρινίζω / προσδιορίζω με μεγαλύτερη ακρίβεια",
+      "meaning_de": "Eine Aussage genauer und eindeutiger formulieren.",
+      "examples": {
+        "de": "Können Sie bitte präzisieren, welche Anforderungen betroffen sind?",
+        "en": "Could you please clarify which requirements are affected?",
+        "el": "Μπορείτε παρακαλώ να διευκρινίσετε ποιες απαιτήσεις επηρεάζονται;"
+      },
+      "phrase": {
+        "de": "Anforderungen präzisieren",
+        "en": "clarify requirements",
+        "el": "διευκρινίζω απαιτήσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Follow up eignet sich für eine erneute Nachfrage. Clarify wird verwendet, wenn eine Information unklar ist.",
+      "exercise_de": "„Ich möchte nachfragen, ob Sie die Umsetzung der Maßnahme bestätigen können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-129",
+      "number": 129,
+      "day": 43,
+      "date": "2026-02-12",
+      "topic": "Professionelle Rückfragen",
+      "de": "bestätigen",
+      "en": "confirm",
+      "el": "επιβεβαιώνω",
+      "meaning_de": "Die Richtigkeit einer Information ausdrücklich bestätigen.",
+      "examples": {
+        "de": "Können Sie bitte bestätigen, dass die Dokumentation aktuell ist?",
+        "en": "Could you please confirm that the documentation is up to date?",
+        "el": "Μπορείτε παρακαλώ να επιβεβαιώσετε ότι η τεκμηρίωση είναι ενημερωμένη;"
+      },
+      "phrase": {
+        "de": "einen Termin bestätigen",
+        "en": "confirm an appointment",
+        "el": "επιβεβαιώνω ένα ραντεβού"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Follow up eignet sich für eine erneute Nachfrage. Clarify wird verwendet, wenn eine Information unklar ist.",
+      "exercise_de": "„Ich möchte nachfragen, ob Sie die Umsetzung der Maßnahme bestätigen können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-130",
+      "number": 130,
+      "day": 44,
+      "date": "2026-02-13",
+      "topic": "Konflikte und unterschiedliche Interessen",
+      "de": "der Zielkonflikt",
+      "en": "conflicting objectives / trade-off",
+      "el": "σύγκρουση στόχων",
+      "meaning_de": "Eine Situation, in der unterschiedliche Ziele nicht gleichzeitig vollständig erreicht werden können.",
+      "examples": {
+        "de": "Zwischen Sicherheitsanforderungen und operativer Effizienz kann ein Zielkonflikt entstehen.",
+        "en": "A conflict between objectives can arise between security requirements and operational efficiency.",
+        "el": "Μπορεί να προκύψει σύγκρουση στόχων μεταξύ των απαιτήσεων ασφαλείας και της επιχειρησιακής αποδοτικότητας."
+      },
+      "phrase": {
+        "de": "Zielkonflikte erkennen",
+        "en": "identify conflicting objectives",
+        "el": "εντοπίζω συγκρουόμενους στόχους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Kompromiss ist nicht immer zulässig. Gesetzliche Mindestanforderungen dürfen nicht allein aus wirtschaftlichen Gründen unterschritten werden.",
+      "exercise_de": "„Wir müssen die Interessen der Fachbereiche berücksichtigen, ohne die Sicherheitsanforderungen zu verletzen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-131",
+      "number": 131,
+      "day": 44,
+      "date": "2026-02-13",
+      "topic": "Konflikte und unterschiedliche Interessen",
+      "de": "der Kompromiss",
+      "en": "compromise",
+      "el": "συμβιβασμός",
+      "meaning_de": "Eine Lösung, bei der Beteiligte gegenseitige Zugeständnisse machen.",
+      "examples": {
+        "de": "Wir müssen einen angemessenen Kompromiss zwischen Sicherheit und Aufwand finden.",
+        "en": "We must find an appropriate compromise between security and effort.",
+        "el": "Πρέπει να βρούμε έναν κατάλληλο συμβιβασμό μεταξύ ασφάλειας και απαιτούμενης προσπάθειας."
+      },
+      "phrase": {
+        "de": "Kompromiss finden",
+        "en": "reach a compromise",
+        "el": "καταλήγω σε συμβιβασμό"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Kompromiss ist nicht immer zulässig. Gesetzliche Mindestanforderungen dürfen nicht allein aus wirtschaftlichen Gründen unterschritten werden.",
+      "exercise_de": "„Wir müssen die Interessen der Fachbereiche berücksichtigen, ohne die Sicherheitsanforderungen zu verletzen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-132",
+      "number": 132,
+      "day": 44,
+      "date": "2026-02-13",
+      "topic": "Konflikte und unterschiedliche Interessen",
+      "de": "die Interessenabwägung",
+      "en": "balancing of interests",
+      "el": "στάθμιση συμφερόντων",
+      "meaning_de": "Die systematische Gegenüberstellung unterschiedlicher Interessen.",
+      "examples": {
+        "de": "Vor der Entscheidung ist eine sorgfältige Interessenabwägung erforderlich.",
+        "en": "A careful balancing of interests is required before making the decision.",
+        "el": "Απαιτείται προσεκτική στάθμιση συμφερόντων πριν από τη λήψη της απόφασης."
+      },
+      "phrase": {
+        "de": "Interessen abwägen",
+        "en": "balance interests",
+        "el": "σταθμίζω συμφέροντα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Kompromiss ist nicht immer zulässig. Gesetzliche Mindestanforderungen dürfen nicht allein aus wirtschaftlichen Gründen unterschritten werden.",
+      "exercise_de": "„Wir müssen die Interessen der Fachbereiche berücksichtigen, ohne die Sicherheitsanforderungen zu verletzen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-133",
+      "number": 133,
+      "day": 45,
+      "date": "2026-02-14",
+      "topic": "Kontrollsysteme",
+      "de": "das interne Kontrollsystem",
+      "en": "internal control system",
+      "el": "σύστημα εσωτερικού ελέγχου",
+      "meaning_de": "Ein System aus Regelungen, Prozessen und Kontrollen zur Unterstützung der Zielerreichung und Risikosteuerung.",
+      "examples": {
+        "de": "Ein wirksames internes Kontrollsystem unterstützt die Einhaltung interner und externer Anforderungen.",
+        "en": "An effective internal control system supports compliance with internal and external requirements.",
+        "el": "Ένα αποτελεσματικό σύστημα εσωτερικού ελέγχου υποστηρίζει τη συμμόρφωση με εσωτερικές και εξωτερικές απαιτήσεις."
+      },
+      "phrase": {
+        "de": "Kontrollsystem verbessern",
+        "en": "improve the internal control system",
+        "el": "βελτιώνω το σύστημα εσωτερικού ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Kontrolle sollte nicht nur dokumentiert sein. Es muss auch klar sein, wer sie tatsächlich durchführt und wie ihre Wirksamkeit nachgewiesen wird.",
+      "exercise_de": "„Für jede wesentliche Kontrolle muss eine verantwortliche Person festgelegt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-134",
+      "number": 134,
+      "day": 45,
+      "date": "2026-02-14",
+      "topic": "Kontrollsysteme",
+      "de": "die Kontrollaktivität",
+      "en": "control activity",
+      "el": "δραστηριότητα ελέγχου",
+      "meaning_de": "Eine konkrete Tätigkeit, die zur Steuerung eines Risikos durchgeführt wird.",
+      "examples": {
+        "de": "Die regelmäßige Überprüfung von Berechtigungen ist eine wichtige Kontrollaktivität.",
+        "en": "Regular access rights reviews are an important control activity.",
+        "el": "Ο τακτικός έλεγχος δικαιωμάτων πρόσβασης αποτελεί σημαντική δραστηριότητα ελέγχου."
+      },
+      "phrase": {
+        "de": "Kontrollaktivitäten durchführen",
+        "en": "perform control activities",
+        "el": "εκτελώ δραστηριότητες ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Kontrolle sollte nicht nur dokumentiert sein. Es muss auch klar sein, wer sie tatsächlich durchführt und wie ihre Wirksamkeit nachgewiesen wird.",
+      "exercise_de": "„Für jede wesentliche Kontrolle muss eine verantwortliche Person festgelegt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-135",
+      "number": 135,
+      "day": 45,
+      "date": "2026-02-14",
+      "topic": "Kontrollsysteme",
+      "de": "die Kontrollverantwortung",
+      "en": "control ownership / responsibility for a control",
+      "el": "ευθύνη ελέγχου",
+      "meaning_de": "Die Verantwortung für die Durchführung oder Überwachung einer bestimmten Kontrolle.",
+      "examples": {
+        "de": "Die Kontrollverantwortung muss eindeutig einer Rolle zugeordnet werden.",
+        "en": "Control ownership must be clearly assigned to a role.",
+        "el": "Η ευθύνη ελέγχου πρέπει να ανατίθεται με σαφήνεια σε έναν ρόλο."
+      },
+      "phrase": {
+        "de": "Kontrollverantwortung zuweisen",
+        "en": "assign control ownership",
+        "el": "αναθέτω ευθύνη ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Kontrolle sollte nicht nur dokumentiert sein. Es muss auch klar sein, wer sie tatsächlich durchführt und wie ihre Wirksamkeit nachgewiesen wird.",
+      "exercise_de": "„Für jede wesentliche Kontrolle muss eine verantwortliche Person festgelegt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-136",
+      "number": 136,
+      "day": 46,
+      "date": "2026-02-15",
+      "topic": "Kontrollbewertung",
+      "de": "das Kontrolldesign",
+      "en": "control design",
+      "el": "σχεδιασμός μέτρου ελέγχου",
+      "meaning_de": "Die Gestaltung einer Kontrolle, damit sie ein bestimmtes Risiko angemessen adressiert.",
+      "examples": {
+        "de": "Wir müssen prüfen, ob das Kontrolldesign geeignet ist, das identifizierte Risiko zu reduzieren.",
+        "en": "We must assess whether the control design is suitable for reducing the identified risk.",
+        "el": "Πρέπει να αξιολογήσουμε αν ο σχεδιασμός του μέτρου ελέγχου είναι κατάλληλος για τη μείωση του εντοπισμένου κινδύνου."
+      },
+      "phrase": {
+        "de": "Kontrolldesign bewerten",
+        "en": "assess control design",
+        "el": "αξιολογώ τον σχεδιασμό του μέτρου ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine gut gestaltete Kontrolle ist nicht automatisch wirksam umgesetzt. Control design effectiveness und operating effectiveness müssen unterschieden werden.",
+      "exercise_de": "„Die Kontrolle ist angemessen gestaltet, aber ihre operative Wirksamkeit wurde noch nicht nachgewiesen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-137",
+      "number": 137,
+      "day": 46,
+      "date": "2026-02-15",
+      "topic": "Kontrollbewertung",
+      "de": "die Kontrollwirksamkeit",
+      "en": "control effectiveness",
+      "el": "αποτελεσματικότητα μέτρου ελέγχου",
+      "meaning_de": "Das Ausmaß, in dem eine Kontrolle ihre vorgesehene Wirkung erzielt.",
+      "examples": {
+        "de": "Die Kontrollwirksamkeit wird anhand geeigneter Nachweise überprüft.",
+        "en": "Control effectiveness is assessed using appropriate evidence.",
+        "el": "Η αποτελεσματικότητα του μέτρου ελέγχου αξιολογείται με κατάλληλα αποδεικτικά στοιχεία."
+      },
+      "phrase": {
+        "de": "Kontrollwirksamkeit überprüfen",
+        "en": "assess control effectiveness",
+        "el": "αξιολογώ την αποτελεσματικότητα του μέτρου ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine gut gestaltete Kontrolle ist nicht automatisch wirksam umgesetzt. Control design effectiveness und operating effectiveness müssen unterschieden werden.",
+      "exercise_de": "„Die Kontrolle ist angemessen gestaltet, aber ihre operative Wirksamkeit wurde noch nicht nachgewiesen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-138",
+      "number": 138,
+      "day": 46,
+      "date": "2026-02-15",
+      "topic": "Kontrollbewertung",
+      "de": "die Kontrolllücke",
+      "en": "control gap",
+      "el": "κενό ελέγχου",
+      "meaning_de": "Eine fehlende oder unzureichende Kontrolle in Bezug auf ein identifiziertes Risiko oder eine Anforderung.",
+      "examples": {
+        "de": "Während der Bewertung wurde eine Kontrolllücke im Berechtigungsmanagement festgestellt.",
+        "en": "A control gap was identified in access rights management during the assessment.",
+        "el": "Κατά την αξιολόγηση εντοπίστηκε ένα κενό ελέγχου στη διαχείριση δικαιωμάτων πρόσβασης."
+      },
+      "phrase": {
+        "de": "Kontrolllücken identifizieren",
+        "en": "identify control gaps",
+        "el": "εντοπίζω κενά ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine gut gestaltete Kontrolle ist nicht automatisch wirksam umgesetzt. Control design effectiveness und operating effectiveness müssen unterschieden werden.",
+      "exercise_de": "„Die Kontrolle ist angemessen gestaltet, aber ihre operative Wirksamkeit wurde noch nicht nachgewiesen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-139",
+      "number": 139,
+      "day": 47,
+      "date": "2026-02-16",
+      "topic": "Compliance-Management",
+      "de": "die Compliance-Verpflichtung",
+      "en": "compliance obligation",
+      "el": "υποχρέωση συμμόρφωσης",
+      "meaning_de": "Eine Verpflichtung, die eine Organisation einhalten muss oder zu deren Einhaltung sie sich verpflichtet hat.",
+      "examples": {
+        "de": "Wir müssen die relevanten Compliance-Verpflichtungen identifizieren und bewerten.",
+        "en": "We must identify and assess the relevant compliance obligations.",
+        "el": "Πρέπει να εντοπίσουμε και να αξιολογήσουμε τις σχετικές υποχρεώσεις συμμόρφωσης."
+      },
+      "phrase": {
+        "de": "Compliance-Verpflichtungen identifizieren",
+        "en": "identify compliance obligations",
+        "el": "εντοπίζω υποχρεώσεις συμμόρφωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Normanforderung ist automatisch eine gesetzliche oder regulatorische Verpflichtung. Die Verbindlichkeit hängt von ihrer rechtlichen oder vertraglichen Einbindung ab.",
+      "exercise_de": "„Wir müssen prüfen, ob diese regulatorische Anforderung für unser Unternehmen anwendbar ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-140",
+      "number": 140,
+      "day": 47,
+      "date": "2026-02-16",
+      "topic": "Compliance-Management",
+      "de": "die Anwendbarkeit",
+      "en": "applicability",
+      "el": "εφαρμοσιμότητα",
+      "meaning_de": "Die Frage, ob eine bestimmte Anforderung für eine Organisation oder einen Sachverhalt gilt.",
+      "examples": {
+        "de": "Die Anwendbarkeit neuer regulatorischer Anforderungen muss geprüft werden.",
+        "en": "The applicability of new regulatory requirements must be assessed.",
+        "el": "Η εφαρμοσιμότητα νέων κανονιστικών απαιτήσεων πρέπει να αξιολογηθεί."
+      },
+      "phrase": {
+        "de": "Anwendbarkeit prüfen",
+        "en": "assess applicability",
+        "el": "αξιολογώ την εφαρμοσιμότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Normanforderung ist automatisch eine gesetzliche oder regulatorische Verpflichtung. Die Verbindlichkeit hängt von ihrer rechtlichen oder vertraglichen Einbindung ab.",
+      "exercise_de": "„Wir müssen prüfen, ob diese regulatorische Anforderung für unser Unternehmen anwendbar ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-141",
+      "number": 141,
+      "day": 47,
+      "date": "2026-02-16",
+      "topic": "Compliance-Management",
+      "de": "die regulatorische Anforderung",
+      "en": "regulatory requirement",
+      "el": "κανονιστική απαίτηση",
+      "meaning_de": "Eine Anforderung, die sich aus einer verbindlichen regulatorischen Regelung ergibt.",
+      "examples": {
+        "de": "Wir müssen bewerten, welche regulatorischen Anforderungen für unseren Rechenzentrumsbetrieb relevant sind.",
+        "en": "We must assess which regulatory requirements are relevant to our data center operations.",
+        "el": "Πρέπει να αξιολογήσουμε ποιες κανονιστικές απαιτήσεις είναι σχετικές με τη λειτουργία του κέντρου δεδομένων μας."
+      },
+      "phrase": {
+        "de": "regulatorische Anforderungen erfüllen",
+        "en": "meet regulatory requirements",
+        "el": "πληρώ κανονιστικές απαιτήσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Normanforderung ist automatisch eine gesetzliche oder regulatorische Verpflichtung. Die Verbindlichkeit hängt von ihrer rechtlichen oder vertraglichen Einbindung ab.",
+      "exercise_de": "„Wir müssen prüfen, ob diese regulatorische Anforderung für unser Unternehmen anwendbar ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-142",
+      "number": 142,
+      "day": 48,
+      "date": "2026-02-17",
+      "topic": "Compliance-Bewertung",
+      "de": "die Compliance-Bewertung",
+      "en": "compliance assessment",
+      "el": "αξιολόγηση συμμόρφωσης",
+      "meaning_de": "Die Prüfung, inwieweit festgelegte Anforderungen erfüllt werden.",
+      "examples": {
+        "de": "Die Compliance-Bewertung zeigt, welche Anforderungen bereits erfüllt sind.",
+        "en": "The compliance assessment shows which requirements have already been met.",
+        "el": "Η αξιολόγηση συμμόρφωσης δείχνει ποιες απαιτήσεις έχουν ήδη εκπληρωθεί."
+      },
+      "phrase": {
+        "de": "Compliance bewerten",
+        "en": "assess compliance",
+        "el": "αξιολογώ τη συμμόρφωση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Dokumentation einer Anforderung bedeutet nicht automatisch, dass sie operativ erfüllt wird. Dokumentenabdeckung und tatsächliche Compliance sind getrennt zu bewerten.",
+      "exercise_de": "„Wir müssen prüfen, welche Anforderungen bereits abgedeckt sind und wo noch Lücken bestehen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-143",
+      "number": 143,
+      "day": 48,
+      "date": "2026-02-17",
+      "topic": "Compliance-Bewertung",
+      "de": "die Anforderungslücke",
+      "en": "requirements gap",
+      "el": "κενό απαιτήσεων",
+      "meaning_de": "Eine fehlende oder unzureichende Abdeckung einer relevanten Anforderung.",
+      "examples": {
+        "de": "Wir haben eine Anforderungslücke in unserer aktuellen IMS-Dokumentation identifiziert.",
+        "en": "We identified a requirements gap in our current IMS documentation.",
+        "el": "Εντοπίσαμε ένα κενό απαιτήσεων στην τρέχουσα τεκμηρίωση του IMS."
+      },
+      "phrase": {
+        "de": "Anforderungslücken schließen",
+        "en": "close requirements gaps",
+        "el": "καλύπτω κενά απαιτήσεων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Dokumentation einer Anforderung bedeutet nicht automatisch, dass sie operativ erfüllt wird. Dokumentenabdeckung und tatsächliche Compliance sind getrennt zu bewerten.",
+      "exercise_de": "„Wir müssen prüfen, welche Anforderungen bereits abgedeckt sind und wo noch Lücken bestehen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-144",
+      "number": 144,
+      "day": 48,
+      "date": "2026-02-17",
+      "topic": "Compliance-Bewertung",
+      "de": "die Abdeckungsanalyse",
+      "en": "coverage analysis / gap analysis",
+      "el": "ανάλυση κάλυψης / ανάλυση κενών",
+      "meaning_de": "Die Untersuchung, welche Anforderungen durch bestehende Dokumente, Prozesse oder Kontrollen abgedeckt werden.",
+      "examples": {
+        "de": "Eine Abdeckungsanalyse hilft uns zu erkennen, welche Anforderungen noch nicht berücksichtigt wurden.",
+        "en": "A coverage analysis helps us identify requirements that have not yet been addressed.",
+        "el": "Μια ανάλυση κάλυψης μας βοηθά να εντοπίσουμε απαιτήσεις που δεν έχουν ακόμη αντιμετωπιστεί."
+      },
+      "phrase": {
+        "de": "Abdeckungsanalyse durchführen",
+        "en": "conduct a coverage analysis",
+        "el": "διενεργώ ανάλυση κάλυψης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Dokumentation einer Anforderung bedeutet nicht automatisch, dass sie operativ erfüllt wird. Dokumentenabdeckung und tatsächliche Compliance sind getrennt zu bewerten.",
+      "exercise_de": "„Wir müssen prüfen, welche Anforderungen bereits abgedeckt sind und wo noch Lücken bestehen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-145",
+      "number": 145,
+      "day": 49,
+      "date": "2026-02-18",
+      "topic": "Nachweise und Dokumentation",
+      "de": "die Nachweispflicht",
+      "en": "obligation to provide evidence / documentation requirement",
+      "el": "υποχρέωση παροχής αποδεικτικών στοιχείων",
+      "meaning_de": "Eine Verpflichtung, bestimmte Sachverhalte belegen zu können.",
+      "examples": {
+        "de": "Für bestimmte Anforderungen besteht eine Nachweispflicht.",
+        "en": "Certain requirements include an obligation to provide evidence.",
+        "el": "Ορισμένες απαιτήσεις περιλαμβάνουν υποχρέωση παροχής αποδεικτικών στοιχείων."
+      },
+      "phrase": {
+        "de": "Nachweispflichten erfüllen",
+        "en": "fulfil evidence requirements",
+        "el": "εκπληρώνω υποχρεώσεις τεκμηρίωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Anforderung verlangt einen eigenen dokumentierten Nachweis. Nachweisumfang und Dokumentation sollten sich an den tatsächlichen Anforderungen und Risiken orientieren.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Umsetzung der Maßnahmen nachvollziehbar dokumentiert ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-146",
+      "number": 146,
+      "day": 49,
+      "date": "2026-02-18",
+      "topic": "Nachweise und Dokumentation",
+      "de": "die Nachweisführung",
+      "en": "provision of evidence / evidence management",
+      "el": "παροχή και διαχείριση αποδεικτικών στοιχείων",
+      "meaning_de": "Die systematische Bereitstellung und Verwaltung geeigneter Nachweise.",
+      "examples": {
+        "de": "Eine strukturierte Nachweisführung erleichtert die Durchführung von Audits.",
+        "en": "Structured evidence management makes audits easier to conduct.",
+        "el": "Η οργανωμένη διαχείριση αποδεικτικών στοιχείων διευκολύνει τη διεξαγωγή ελέγχων."
+      },
+      "phrase": {
+        "de": "Nachweise bereitstellen",
+        "en": "provide evidence",
+        "el": "παρέχω αποδεικτικά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Anforderung verlangt einen eigenen dokumentierten Nachweis. Nachweisumfang und Dokumentation sollten sich an den tatsächlichen Anforderungen und Risiken orientieren.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Umsetzung der Maßnahmen nachvollziehbar dokumentiert ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-147",
+      "number": 147,
+      "day": 49,
+      "date": "2026-02-18",
+      "topic": "Nachweise und Dokumentation",
+      "de": "die Nachvollziehbarkeit",
+      "en": "traceability",
+      "el": "ιχνηλασιμότητα",
+      "meaning_de": "Die Möglichkeit, Entscheidungen, Änderungen oder Aktivitäten später nachzuvollziehen.",
+      "examples": {
+        "de": "Eine klare Dokumentation verbessert die Nachvollziehbarkeit unserer Entscheidungen.",
+        "en": "Clear documentation improves the traceability of our decisions.",
+        "el": "Η σαφής τεκμηρίωση βελτιώνει την ιχνηλασιμότητα των αποφάσεών μας."
+      },
+      "phrase": {
+        "de": "Nachvollziehbarkeit sicherstellen",
+        "en": "ensure traceability",
+        "el": "διασφαλίζω την ιχνηλασιμότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Anforderung verlangt einen eigenen dokumentierten Nachweis. Nachweisumfang und Dokumentation sollten sich an den tatsächlichen Anforderungen und Risiken orientieren.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Umsetzung der Maßnahmen nachvollziehbar dokumentiert ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-148",
+      "number": 148,
+      "day": 50,
+      "date": "2026-02-19",
+      "topic": "Dokumentenlenkung",
+      "de": "die Dokumentenlenkung",
+      "en": "document control",
+      "el": "έλεγχος και διαχείριση εγγράφων",
+      "meaning_de": "Die geregelte Erstellung, Prüfung, Freigabe, Änderung und Bereitstellung von Dokumenten.",
+      "examples": {
+        "de": "Eine wirksame Dokumentenlenkung stellt sicher, dass aktuelle Dokumente verwendet werden.",
+        "en": "Effective document control ensures that current documents are used.",
+        "el": "Ο αποτελεσματικός έλεγχος και η διαχείριση εγγράφων διασφαλίζουν ότι χρησιμοποιούνται τα ισχύοντα έγγραφα."
+      },
+      "phrase": {
+        "de": "Dokumentenlenkung verbessern",
+        "en": "improve document control",
+        "el": "βελτιώνω τη διαχείριση εγγράφων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die höchste Versionsnummer bedeutet nicht automatisch, dass ein Dokument freigegeben ist. Entwurfsstatus und Freigabestatus müssen eindeutig erkennbar sein.",
+      "exercise_de": "„Wir müssen sicherstellen, dass ausschließlich freigegebene und gültige Richtlinien verwendet werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-149",
+      "number": 149,
+      "day": 50,
+      "date": "2026-02-19",
+      "topic": "Dokumentenlenkung",
+      "de": "die Versionskontrolle",
+      "en": "version control",
+      "el": "έλεγχος εκδόσεων",
+      "meaning_de": "Die systematische Verwaltung unterschiedlicher Versionen eines Dokuments.",
+      "examples": {
+        "de": "Die Versionskontrolle verhindert, dass veraltete Richtlinien versehentlich verwendet werden.",
+        "en": "Version control prevents outdated policies from being used accidentally.",
+        "el": "Ο έλεγχος εκδόσεων αποτρέπει την κατά λάθος χρήση παρωχημένων πολιτικών."
+      },
+      "phrase": {
+        "de": "Versionen verwalten",
+        "en": "manage versions",
+        "el": "διαχειρίζομαι εκδόσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die höchste Versionsnummer bedeutet nicht automatisch, dass ein Dokument freigegeben ist. Entwurfsstatus und Freigabestatus müssen eindeutig erkennbar sein.",
+      "exercise_de": "„Wir müssen sicherstellen, dass ausschließlich freigegebene und gültige Richtlinien verwendet werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-150",
+      "number": 150,
+      "day": 50,
+      "date": "2026-02-19",
+      "topic": "Dokumentenlenkung",
+      "de": "die Gültigkeit",
+      "en": "validity",
+      "el": "ισχύς / εγκυρότητα",
+      "meaning_de": "Der Zustand, dass ein Dokument oder eine Regelung aktuell gültig ist.",
+      "examples": {
+        "de": "Vor der Verwendung müssen wir die Gültigkeit des Dokuments überprüfen.",
+        "en": "We must verify the document's validity before using it.",
+        "el": "Πρέπει να ελέγξουμε την ισχύ του εγγράφου πριν από τη χρήση του."
+      },
+      "phrase": {
+        "de": "Gültigkeit prüfen",
+        "en": "verify validity",
+        "el": "ελέγχω την ισχύ"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die höchste Versionsnummer bedeutet nicht automatisch, dass ein Dokument freigegeben ist. Entwurfsstatus und Freigabestatus müssen eindeutig erkennbar sein.",
+      "exercise_de": "„Wir müssen sicherstellen, dass ausschließlich freigegebene und gültige Richtlinien verwendet werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-151",
+      "number": 151,
+      "day": 51,
+      "date": "2026-02-20",
+      "topic": "Informationsmanagement",
+      "de": "die Informationsquelle",
+      "en": "information source",
+      "el": "πηγή πληροφοριών",
+      "meaning_de": "Der Ursprung einer Information.",
+      "examples": {
+        "de": "Vor der Verwendung müssen wir die Zuverlässigkeit der Informationsquelle prüfen.",
+        "en": "We must assess the reliability of the information source before using it.",
+        "el": "Πρέπει να αξιολογήσουμε την αξιοπιστία της πηγής πληροφοριών πριν τη χρησιμοποιήσουμε."
+      },
+      "phrase": {
+        "de": "Informationsquellen bewerten",
+        "en": "assess information sources",
+        "el": "αξιολογώ πηγές πληροφοριών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Information kann korrekt gewesen sein, inzwischen aber veraltet sein. Für KI-gestützte Analysen sind Aktualität, Quellenqualität und Freigabestatus besonders wichtig.",
+      "exercise_de": "„Wir müssen sicherstellen, dass unsere Informationsquellen zuverlässig und aktuell sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-152",
+      "number": 152,
+      "day": 51,
+      "date": "2026-02-20",
+      "topic": "Informationsmanagement",
+      "de": "die Zuverlässigkeit",
+      "en": "reliability",
+      "el": "αξιοπιστία",
+      "meaning_de": "Die Eigenschaft, vertrauenswürdige und konsistente Ergebnisse oder Informationen zu liefern.",
+      "examples": {
+        "de": "Die Zuverlässigkeit unserer Informationen ist für Managemententscheidungen entscheidend.",
+        "en": "The reliability of our information is essential for management decisions.",
+        "el": "Η αξιοπιστία των πληροφοριών μας είναι καθοριστική για τις αποφάσεις της διοίκησης."
+      },
+      "phrase": {
+        "de": "Zuverlässigkeit prüfen",
+        "en": "assess reliability",
+        "el": "αξιολογώ την αξιοπιστία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Information kann korrekt gewesen sein, inzwischen aber veraltet sein. Für KI-gestützte Analysen sind Aktualität, Quellenqualität und Freigabestatus besonders wichtig.",
+      "exercise_de": "„Wir müssen sicherstellen, dass unsere Informationsquellen zuverlässig und aktuell sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-153",
+      "number": 153,
+      "day": 51,
+      "date": "2026-02-20",
+      "topic": "Informationsmanagement",
+      "de": "die Aktualität",
+      "en": "currency / being up to date",
+      "el": "επικαιρότητα",
+      "meaning_de": "Die Eigenschaft, dem aktuellen Informationsstand zu entsprechen.",
+      "examples": {
+        "de": "Die Aktualität der IMS-Dokumentation muss regelmäßig überprüft werden.",
+        "en": "We must regularly check whether the IMS documentation is up to date.",
+        "el": "Πρέπει να ελέγχουμε τακτικά την επικαιρότητα της τεκμηρίωσης του IMS."
+      },
+      "phrase": {
+        "de": "Informationen aktuell halten",
+        "en": "keep information up to date",
+        "el": "διατηρώ τις πληροφορίες ενημερωμένες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Information kann korrekt gewesen sein, inzwischen aber veraltet sein. Für KI-gestützte Analysen sind Aktualität, Quellenqualität und Freigabestatus besonders wichtig.",
+      "exercise_de": "„Wir müssen sicherstellen, dass unsere Informationsquellen zuverlässig und aktuell sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-154",
+      "number": 154,
+      "day": 52,
+      "date": "2026-02-21",
+      "topic": "Sachverhalte bewerten",
+      "de": "einschätzen",
+      "en": "assess / estimate",
+      "el": "εκτιμώ / αξιολογώ",
+      "meaning_de": "Eine fachliche Beurteilung auf Grundlage verfügbarer Informationen vornehmen.",
+      "examples": {
+        "de": "Wir müssen einschätzen, wie viel Aufwand die Aktualisierung der Dokumentation erfordert.",
+        "en": "We must estimate how much effort is required to update the documentation.",
+        "el": "Πρέπει να εκτιμήσουμε πόση προσπάθεια απαιτείται για την επικαιροποίηση της τεκμηρίωσης."
+      },
+      "phrase": {
+        "de": "Aufwand einschätzen",
+        "en": "estimate effort",
+        "el": "εκτιμώ την απαιτούμενη προσπάθεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Estimate eignet sich besonders für Größen wie Zeit, Kosten oder Aufwand. Assess bezeichnet eine breitere Bewertung.",
+      "exercise_de": "„Wir müssen den Aufwand realistisch einschätzen und die Risiken berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-155",
+      "number": 155,
+      "day": 52,
+      "date": "2026-02-21",
+      "topic": "Sachverhalte bewerten",
+      "de": "berücksichtigen",
+      "en": "consider / take into account",
+      "el": "λαμβάνω υπόψη",
+      "meaning_de": "Einen bestimmten Faktor in eine Bewertung oder Entscheidung einbeziehen.",
+      "examples": {
+        "de": "Bei der Planung müssen wir die verfügbaren Ressourcen berücksichtigen.",
+        "en": "We must take into account the available resources when planning.",
+        "el": "Κατά τον σχεδιασμό πρέπει να λάβουμε υπόψη τους διαθέσιμους πόρους."
+      },
+      "phrase": {
+        "de": "Risiken berücksichtigen",
+        "en": "consider risks",
+        "el": "λαμβάνω υπόψη κινδύνους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Estimate eignet sich besonders für Größen wie Zeit, Kosten oder Aufwand. Assess bezeichnet eine breitere Bewertung.",
+      "exercise_de": "„Wir müssen den Aufwand realistisch einschätzen und die Risiken berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-156",
+      "number": 156,
+      "day": 52,
+      "date": "2026-02-21",
+      "topic": "Sachverhalte bewerten",
+      "de": "abwägen",
+      "en": "weigh up / balance",
+      "el": "σταθμίζω",
+      "meaning_de": "Unterschiedliche Vor- und Nachteile sorgfältig miteinander vergleichen.",
+      "examples": {
+        "de": "Wir müssen die Risiken und Vorteile der vorgeschlagenen Lösung abwägen.",
+        "en": "We must weigh up the risks and benefits of the proposed solution.",
+        "el": "Πρέπει να σταθμίσουμε τους κινδύνους και τα οφέλη της προτεινόμενης λύσης."
+      },
+      "phrase": {
+        "de": "Vor- und Nachteile abwägen",
+        "en": "weigh up pros and cons",
+        "el": "σταθμίζω πλεονεκτήματα και μειονεκτήματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Estimate eignet sich besonders für Größen wie Zeit, Kosten oder Aufwand. Assess bezeichnet eine breitere Bewertung.",
+      "exercise_de": "„Wir müssen den Aufwand realistisch einschätzen und die Risiken berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-157",
+      "number": 157,
+      "day": 53,
+      "date": "2026-02-22",
+      "topic": "Professionelle Empfehlungen",
+      "de": "die Einschätzung",
+      "en": "assessment / opinion",
+      "el": "εκτίμηση",
+      "meaning_de": "Eine fachliche Beurteilung eines Sachverhalts.",
+      "examples": {
+        "de": "Nach meiner Einschätzung sollten wir die kritischen Dokumente priorisieren.",
+        "en": "In my assessment, we should prioritize the critical documents.",
+        "el": "Κατά την εκτίμησή μου, πρέπει να δώσουμε προτεραιότητα στα κρίσιμα έγγραφα."
+      },
+      "phrase": {
+        "de": "nach meiner Einschätzung",
+        "en": "in my assessment / in my view",
+        "el": "κατά την εκτίμησή μου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine fachliche Empfehlung sollte erkennbar von einer verbindlichen Anforderung unterschieden werden.",
+      "exercise_de": "„Nach meiner Einschätzung ist diese Alternative mit weniger Aufwand verbunden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-158",
+      "number": 158,
+      "day": 53,
+      "date": "2026-02-22",
+      "topic": "Professionelle Empfehlungen",
+      "de": "die Empfehlung",
+      "en": "recommendation",
+      "el": "σύσταση / πρόταση",
+      "meaning_de": "Ein fachlich begründeter Vorschlag für eine Vorgehensweise.",
+      "examples": {
+        "de": "Meine Empfehlung ist, zunächst die Anforderungen vollständig zu erfassen.",
+        "en": "My recommendation is to identify all relevant requirements first.",
+        "el": "Η σύστασή μου είναι να καταγράψουμε πρώτα όλες τις σχετικές απαιτήσεις."
+      },
+      "phrase": {
+        "de": "Empfehlung aussprechen",
+        "en": "make a recommendation",
+        "el": "διατυπώνω σύσταση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine fachliche Empfehlung sollte erkennbar von einer verbindlichen Anforderung unterschieden werden.",
+      "exercise_de": "„Nach meiner Einschätzung ist diese Alternative mit weniger Aufwand verbunden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-159",
+      "number": 159,
+      "day": 53,
+      "date": "2026-02-22",
+      "topic": "Professionelle Empfehlungen",
+      "de": "die Alternative",
+      "en": "alternative",
+      "el": "εναλλακτική λύση",
+      "meaning_de": "Eine andere mögliche Vorgehensweise.",
+      "examples": {
+        "de": "Als Alternative könnten wir die Dokumentation schrittweise aktualisieren.",
+        "en": "As an alternative, we could update the documentation in stages.",
+        "el": "Ως εναλλακτική λύση, θα μπορούσαμε να επικαιροποιήσουμε την τεκμηρίωση σταδιακά."
+      },
+      "phrase": {
+        "de": "Alternativen aufzeigen",
+        "en": "present alternatives",
+        "el": "παρουσιάζω εναλλακτικές λύσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine fachliche Empfehlung sollte erkennbar von einer verbindlichen Anforderung unterschieden werden.",
+      "exercise_de": "„Nach meiner Einschätzung ist diese Alternative mit weniger Aufwand verbunden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-160",
+      "number": 160,
+      "day": 54,
+      "date": "2026-02-23",
+      "topic": "Probleme professionell ansprechen",
+      "de": "die Herausforderung",
+      "en": "challenge",
+      "el": "πρόκληση",
+      "meaning_de": "Eine anspruchsvolle Situation, die bewältigt werden muss.",
+      "examples": {
+        "de": "Die größte Herausforderung ist die begrenzte Zeit bis zum nächsten Audit.",
+        "en": "The biggest challenge is the limited time before the next audit.",
+        "el": "Η μεγαλύτερη πρόκληση είναι ο περιορισμένος χρόνος μέχρι τον επόμενο έλεγχο."
+      },
+      "phrase": {
+        "de": "Herausforderungen bewältigen",
+        "en": "overcome challenges",
+        "el": "αντιμετωπίζω προκλήσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Challenge klingt häufig neutraler als problem. Dennoch sollten tatsächliche Risiken oder kritische Probleme nicht sprachlich verharmlost werden.",
+      "exercise_de": "„Die begrenzten personellen Ressourcen stellen eine wesentliche Herausforderung dar.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-161",
+      "number": 161,
+      "day": 54,
+      "date": "2026-02-23",
+      "topic": "Probleme professionell ansprechen",
+      "de": "das Hindernis",
+      "en": "obstacle",
+      "el": "εμπόδιο",
+      "meaning_de": "Ein Umstand, der die Durchführung einer Tätigkeit erschwert oder verhindert.",
+      "examples": {
+        "de": "Fehlende Ressourcen können ein wesentliches Hindernis für die Umsetzung sein.",
+        "en": "Insufficient resources can be a significant obstacle to implementation.",
+        "el": "Η έλλειψη πόρων μπορεί να αποτελέσει σημαντικό εμπόδιο στην εφαρμογή."
+      },
+      "phrase": {
+        "de": "Hindernisse beseitigen",
+        "en": "remove obstacles",
+        "el": "απομακρύνω εμπόδια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Challenge klingt häufig neutraler als problem. Dennoch sollten tatsächliche Risiken oder kritische Probleme nicht sprachlich verharmlost werden.",
+      "exercise_de": "„Die begrenzten personellen Ressourcen stellen eine wesentliche Herausforderung dar.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-162",
+      "number": 162,
+      "day": 54,
+      "date": "2026-02-23",
+      "topic": "Probleme professionell ansprechen",
+      "de": "der Engpass",
+      "en": "bottleneck / resource constraint",
+      "el": "σημείο συμφόρησης / περιορισμός πόρων",
+      "meaning_de": "Eine begrenzte Ressource oder Kapazität, die den Fortschritt beeinträchtigt.",
+      "examples": {
+        "de": "Die Verfügbarkeit der Fachbereiche ist derzeit ein Engpass.",
+        "en": "Departmental availability is currently a resource constraint.",
+        "el": "Η διαθεσιμότητα των τμημάτων αποτελεί αυτή τη στιγμή περιορισμό πόρων."
+      },
+      "phrase": {
+        "de": "Engpässe identifizieren",
+        "en": "identify bottlenecks",
+        "el": "εντοπίζω σημεία συμφόρησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Challenge klingt häufig neutraler als problem. Dennoch sollten tatsächliche Risiken oder kritische Probleme nicht sprachlich verharmlost werden.",
+      "exercise_de": "„Die begrenzten personellen Ressourcen stellen eine wesentliche Herausforderung dar.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-163",
+      "number": 163,
+      "day": 55,
+      "date": "2026-02-24",
+      "topic": "Maßnahmen verfolgen",
+      "de": "die Maßnahmenverfolgung",
+      "en": "action tracking",
+      "el": "παρακολούθηση ενεργειών",
+      "meaning_de": "Die systematische Überwachung des Fortschritts vereinbarter Maßnahmen.",
+      "examples": {
+        "de": "Die Maßnahmenverfolgung erfolgt über ein zentrales Register.",
+        "en": "Action tracking is carried out using a central register.",
+        "el": "Η παρακολούθηση ενεργειών πραγματοποιείται μέσω ενός κεντρικού μητρώου."
+      },
+      "phrase": {
+        "de": "Maßnahmen verfolgen",
+        "en": "track actions",
+        "el": "παρακολουθώ ενέργειες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Deadline betont eine einzuhaltende Frist. Due date bezeichnet den konkreten Fälligkeitstermin.",
+      "exercise_de": "„Bitte informieren Sie uns über den aktuellen Bearbeitungsstand und den geplanten Abschlusstermin.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-164",
+      "number": 164,
+      "day": 55,
+      "date": "2026-02-24",
+      "topic": "Maßnahmen verfolgen",
+      "de": "der Bearbeitungsstand",
+      "en": "progress status / status of completion",
+      "el": "κατάσταση προόδου",
+      "meaning_de": "Der aktuelle Fortschritt bei der Bearbeitung einer Aufgabe.",
+      "examples": {
+        "de": "Bitte teilen Sie uns den aktuellen Bearbeitungsstand der Maßnahme mit.",
+        "en": "Please provide us with the current progress status of the action.",
+        "el": "Παρακαλούμε ενημερώστε μας για την τρέχουσα κατάσταση προόδου της ενέργειας."
+      },
+      "phrase": {
+        "de": "Bearbeitungsstand mitteilen",
+        "en": "provide a status update",
+        "el": "παρέχω ενημέρωση προόδου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Deadline betont eine einzuhaltende Frist. Due date bezeichnet den konkreten Fälligkeitstermin.",
+      "exercise_de": "„Bitte informieren Sie uns über den aktuellen Bearbeitungsstand und den geplanten Abschlusstermin.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-165",
+      "number": 165,
+      "day": 55,
+      "date": "2026-02-24",
+      "topic": "Maßnahmen verfolgen",
+      "de": "die Fälligkeit",
+      "en": "due date",
+      "el": "ημερομηνία λήξης προθεσμίας",
+      "meaning_de": "Der Termin, bis zu dem eine Aufgabe erledigt sein soll.",
+      "examples": {
+        "de": "Die Fälligkeit der Korrekturmaßnahme ist für Ende Februar festgelegt.",
+        "en": "The due date for the corrective action is set for the end of February.",
+        "el": "Η ημερομηνία λήξης προθεσμίας της διορθωτικής ενέργειας έχει οριστεί για το τέλος Φεβρουαρίου."
+      },
+      "phrase": {
+        "de": "Fälligkeit überwachen",
+        "en": "monitor due dates",
+        "el": "παρακολουθώ ημερομηνίες λήξης προθεσμιών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Deadline betont eine einzuhaltende Frist. Due date bezeichnet den konkreten Fälligkeitstermin.",
+      "exercise_de": "„Bitte informieren Sie uns über den aktuellen Bearbeitungsstand und den geplanten Abschlusstermin.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-166",
+      "number": 166,
+      "day": 56,
+      "date": "2026-02-25",
+      "topic": "Ergebnisse kommunizieren",
+      "de": "die Erkenntnis",
+      "en": "insight / finding",
+      "el": "συμπέρασμα / διαπίστωση",
+      "meaning_de": "Eine Information oder Schlussfolgerung, die durch eine Analyse oder Erfahrung gewonnen wurde.",
+      "examples": {
+        "de": "Die wichtigste Erkenntnis aus dem Audit ist, dass wir unsere Dokumentenlenkung verbessern müssen.",
+        "en": "The key finding from the audit is that we need to improve our document control.",
+        "el": "Το σημαντικότερο συμπέρασμα από τον έλεγχο είναι ότι πρέπει να βελτιώσουμε τη διαχείριση εγγράφων."
+      },
+      "phrase": {
+        "de": "Erkenntnisse gewinnen",
+        "en": "gain insights",
+        "el": "αποκτώ νέες γνώσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Beobachtung ist nicht automatisch eine Schlussfolgerung. Eine belastbare Schlussfolgerung muss durch geeignete Informationen gestützt werden.",
+      "exercise_de": "„Aus den Ergebnissen ziehen wir die Schlussfolgerung, dass weitere Maßnahmen erforderlich sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-167",
+      "number": 167,
+      "day": 56,
+      "date": "2026-02-25",
+      "topic": "Ergebnisse kommunizieren",
+      "de": "die Schlussfolgerung",
+      "en": "conclusion",
+      "el": "συμπέρασμα",
+      "meaning_de": "Eine Bewertung oder Aussage, die aus Informationen und Ergebnissen abgeleitet wird.",
+      "examples": {
+        "de": "Unsere Schlussfolgerung ist, dass zusätzliche Kontrollen erforderlich sind.",
+        "en": "Our conclusion is that additional controls are required.",
+        "el": "Το συμπέρασμά μας είναι ότι απαιτούνται πρόσθετα μέτρα ελέγχου."
+      },
+      "phrase": {
+        "de": "Schlussfolgerungen ziehen",
+        "en": "draw conclusions",
+        "el": "εξάγω συμπεράσματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Beobachtung ist nicht automatisch eine Schlussfolgerung. Eine belastbare Schlussfolgerung muss durch geeignete Informationen gestützt werden.",
+      "exercise_de": "„Aus den Ergebnissen ziehen wir die Schlussfolgerung, dass weitere Maßnahmen erforderlich sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-168",
+      "number": 168,
+      "day": 56,
+      "date": "2026-02-25",
+      "topic": "Ergebnisse kommunizieren",
+      "de": "die wesentliche Aussage",
+      "en": "key statement / main point",
+      "el": "βασική δήλωση / κύριο σημείο",
+      "meaning_de": "Die wichtigste Aussage einer Analyse oder Präsentation.",
+      "examples": {
+        "de": "Die wesentliche Aussage ist, dass die bestehenden Maßnahmen nicht ausreichen.",
+        "en": "The main point is that the existing controls are insufficient.",
+        "el": "Το κύριο σημείο είναι ότι τα υφιστάμενα μέτρα ελέγχου δεν επαρκούν."
+      },
+      "phrase": {
+        "de": "wesentliche Aussagen hervorheben",
+        "en": "highlight key points",
+        "el": "επισημαίνω βασικά σημεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Beobachtung ist nicht automatisch eine Schlussfolgerung. Eine belastbare Schlussfolgerung muss durch geeignete Informationen gestützt werden.",
+      "exercise_de": "„Aus den Ergebnissen ziehen wir die Schlussfolgerung, dass weitere Maßnahmen erforderlich sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-169",
+      "number": 169,
+      "day": 57,
+      "date": "2026-02-26",
+      "topic": "Entscheidungen vorbereiten",
+      "de": "die Entscheidungsreife",
+      "en": "readiness for decision-making",
+      "el": "ετοιμότητα για λήψη απόφασης",
+      "meaning_de": "Der Zustand, in dem ausreichend Informationen für eine fundierte Entscheidung vorliegen.",
+      "examples": {
+        "de": "Die Entscheidungsreife ist noch nicht erreicht, da wichtige Informationen fehlen.",
+        "en": "We are not yet ready to make a decision because important information is missing.",
+        "el": "Δεν είμαστε ακόμη έτοιμοι να λάβουμε απόφαση, επειδή λείπουν σημαντικές πληροφορίες."
+      },
+      "phrase": {
+        "de": "Entscheidungsreife herstellen",
+        "en": "establish readiness for decision-making",
+        "el": "εξασφαλίζω ετοιμότητα για λήψη απόφασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Entscheidung muss nicht auf vollständiger Gewissheit beruhen. Wichtig ist, dass wesentliche Unsicherheiten transparent gemacht werden.",
+      "exercise_de": "„Für eine fundierte Entscheidung benötigen wir zuverlässige Informationen über Risiken, Aufwand und Nutzen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-170",
+      "number": 170,
+      "day": 57,
+      "date": "2026-02-26",
+      "topic": "Entscheidungen vorbereiten",
+      "de": "die Entscheidungsfindung",
+      "en": "decision-making",
+      "el": "λήψη αποφάσεων",
+      "meaning_de": "Der Prozess, in dem Informationen bewertet und Handlungsoptionen ausgewählt werden.",
+      "examples": {
+        "de": "Eine strukturierte Risikoanalyse unterstützt die Entscheidungsfindung.",
+        "en": "A structured risk analysis supports decision-making.",
+        "el": "Μια δομημένη ανάλυση κινδύνων υποστηρίζει τη λήψη αποφάσεων."
+      },
+      "phrase": {
+        "de": "Entscheidungsfindung unterstützen",
+        "en": "support decision-making",
+        "el": "υποστηρίζω τη λήψη αποφάσεων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Entscheidung muss nicht auf vollständiger Gewissheit beruhen. Wichtig ist, dass wesentliche Unsicherheiten transparent gemacht werden.",
+      "exercise_de": "„Für eine fundierte Entscheidung benötigen wir zuverlässige Informationen über Risiken, Aufwand und Nutzen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-171",
+      "number": 171,
+      "day": 57,
+      "date": "2026-02-26",
+      "topic": "Entscheidungen vorbereiten",
+      "de": "die Entscheidungsqualität",
+      "en": "decision quality / quality of decisions",
+      "el": "ποιότητα αποφάσεων",
+      "meaning_de": "Die Güte einer Entscheidung hinsichtlich ihrer Begründung, Informationsbasis und Zielerreichung.",
+      "examples": {
+        "de": "Vollständige und zuverlässige Informationen verbessern die Entscheidungsqualität.",
+        "en": "Complete and reliable information improves the quality of decisions.",
+        "el": "Οι πλήρεις και αξιόπιστες πληροφορίες βελτιώνουν την ποιότητα αποφάσεων."
+      },
+      "phrase": {
+        "de": "Entscheidungsqualität verbessern",
+        "en": "improve decision quality",
+        "el": "βελτιώνω την ποιότητα αποφάσεων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Entscheidung muss nicht auf vollständiger Gewissheit beruhen. Wichtig ist, dass wesentliche Unsicherheiten transparent gemacht werden.",
+      "exercise_de": "„Für eine fundierte Entscheidung benötigen wir zuverlässige Informationen über Risiken, Aufwand und Nutzen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-172",
+      "number": 172,
+      "day": 58,
+      "date": "2026-02-27",
+      "topic": "Business Impact",
+      "de": "der Geschäftsnutzen",
+      "en": "business value / business benefit",
+      "el": "επιχειρηματικό όφελος",
+      "meaning_de": "Der positive Beitrag einer Maßnahme oder eines Projekts zum Unternehmen.",
+      "examples": {
+        "de": "Wir müssen den Geschäftsnutzen der neuen Dokumentenstruktur deutlich machen.",
+        "en": "We must clearly demonstrate the business value of the new document structure.",
+        "el": "Πρέπει να αναδείξουμε με σαφήνεια το επιχειρηματικό όφελος της νέας δομής εγγράφων."
+      },
+      "phrase": {
+        "de": "Geschäftsnutzen aufzeigen",
+        "en": "demonstrate business value",
+        "el": "αναδεικνύω επιχειρηματικό όφελος"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Compliance-Maßnahme muss unmittelbar einen finanziellen Gewinn erzeugen. Der Business Value kann auch in Risikoreduktion, Rechtssicherheit oder höherer operativer Zuverlässigkeit liegen.",
+      "exercise_de": "„Wir müssen zeigen, welchen Mehrwert das Projekt bietet und ob der Aufwand angemessen ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-173",
+      "number": 173,
+      "day": 58,
+      "date": "2026-02-27",
+      "topic": "Business Impact",
+      "de": "die Wirtschaftlichkeit",
+      "en": "cost-effectiveness / economic viability",
+      "el": "οικονομική αποδοτικότητα / οικονομική βιωσιμότητα",
+      "meaning_de": "Die Beurteilung, ob Nutzen und Aufwand in einem angemessenen Verhältnis stehen.",
+      "examples": {
+        "de": "Bei der Auswahl neuer Sicherheitsmaßnahmen müssen wir auch die Wirtschaftlichkeit berücksichtigen.",
+        "en": "When selecting new security controls, we must also consider their cost-effectiveness.",
+        "el": "Κατά την επιλογή νέων μέτρων ασφαλείας πρέπει να λαμβάνουμε υπόψη και την οικονομική αποδοτικότητά τους."
+      },
+      "phrase": {
+        "de": "Wirtschaftlichkeit bewerten",
+        "en": "assess cost-effectiveness",
+        "el": "αξιολογώ την οικονομική αποδοτικότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Compliance-Maßnahme muss unmittelbar einen finanziellen Gewinn erzeugen. Der Business Value kann auch in Risikoreduktion, Rechtssicherheit oder höherer operativer Zuverlässigkeit liegen.",
+      "exercise_de": "„Wir müssen zeigen, welchen Mehrwert das Projekt bietet und ob der Aufwand angemessen ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-174",
+      "number": 174,
+      "day": 58,
+      "date": "2026-02-27",
+      "topic": "Business Impact",
+      "de": "der Mehrwert",
+      "en": "added value",
+      "el": "προστιθέμενη αξία",
+      "meaning_de": "Ein zusätzlicher Nutzen, der durch eine Tätigkeit oder Maßnahme entsteht.",
+      "examples": {
+        "de": "Eine strukturierte GRC-Dokumentation bietet einen erheblichen Mehrwert für die Auditvorbereitung.",
+        "en": "Structured GRC documentation provides significant added value for audit preparation.",
+        "el": "Η δομημένη τεκμηρίωση GRC προσφέρει σημαντική προστιθέμενη αξία στην προετοιμασία ελέγχων."
+      },
+      "phrase": {
+        "de": "Mehrwert schaffen",
+        "en": "create added value",
+        "el": "δημιουργώ προστιθέμενη αξία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Compliance-Maßnahme muss unmittelbar einen finanziellen Gewinn erzeugen. Der Business Value kann auch in Risikoreduktion, Rechtssicherheit oder höherer operativer Zuverlässigkeit liegen.",
+      "exercise_de": "„Wir müssen zeigen, welchen Mehrwert das Projekt bietet und ob der Aufwand angemessen ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-175",
+      "number": 175,
+      "day": 59,
+      "date": "2026-02-28",
+      "topic": "GRC Business Partner",
+      "de": "die Beratung",
+      "en": "advisory support / consultation",
+      "el": "συμβουλευτική υποστήριξη",
+      "meaning_de": "Die fachliche Unterstützung anderer Personen oder Abteilungen bei Fragen und Entscheidungen.",
+      "examples": {
+        "de": "Unser GRC-Team bietet den Fachbereichen Beratung zu Sicherheits- und Compliance-Anforderungen.",
+        "en": "Our GRC team provides advisory support to departments on security and compliance requirements.",
+        "el": "Η ομάδα GRC παρέχει συμβουλευτική υποστήριξη στα τμήματα σχετικά με απαιτήσεις ασφάλειας και συμμόρφωσης."
+      },
+      "phrase": {
+        "de": "Fachbereiche beraten",
+        "en": "advise departments",
+        "el": "συμβουλεύω τα τμήματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein guter GRC Business Partner überzeugt nicht allein durch Vorschriften. Er erklärt Risiken, zeigt praktikable Lösungen auf und berücksichtigt die geschäftlichen Auswirkungen.",
+      "exercise_de": "„Als GRC Business Partner möchte ich die Fachbereiche beraten und gemeinsam praktikable Lösungen entwickeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-176",
+      "number": 176,
+      "day": 59,
+      "date": "2026-02-28",
+      "topic": "GRC Business Partner",
+      "de": "die Lösungsorientierung",
+      "en": "solution-oriented approach",
+      "el": "προσανατολισμός στην επίλυση προβλημάτων",
+      "meaning_de": "Die Fähigkeit, nicht nur Probleme zu identifizieren, sondern praktikable Lösungen zu entwickeln.",
+      "examples": {
+        "de": "Eine hohe Lösungsorientierung ist für die Zusammenarbeit zwischen GRC und den Fachbereichen wichtig.",
+        "en": "A solution-oriented approach is important for collaboration between GRC and other departments.",
+        "el": "Ο προσανατολισμός στην επίλυση προβλημάτων είναι σημαντικός για τη συνεργασία μεταξύ GRC και άλλων τμημάτων."
+      },
+      "phrase": {
+        "de": "lösungsorientiert arbeiten",
+        "en": "take a solution-oriented approach",
+        "el": "εργάζομαι με προσανατολισμό στην επίλυση προβλημάτων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein guter GRC Business Partner überzeugt nicht allein durch Vorschriften. Er erklärt Risiken, zeigt praktikable Lösungen auf und berücksichtigt die geschäftlichen Auswirkungen.",
+      "exercise_de": "„Als GRC Business Partner möchte ich die Fachbereiche beraten und gemeinsam praktikable Lösungen entwickeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-177",
+      "number": 177,
+      "day": 59,
+      "date": "2026-02-28",
+      "topic": "GRC Business Partner",
+      "de": "die Überzeugungskraft",
+      "en": "persuasiveness / ability to persuade",
+      "el": "πειστικότητα / ικανότητα πειθούς",
+      "meaning_de": "Die Fähigkeit, andere Menschen durch nachvollziehbare Argumente zu überzeugen.",
+      "examples": {
+        "de": "Deutsch",
+        "en": "Englisch",
+        "el": "Griechisch"
+      },
+      "phrase": {
+        "de": "überzeugend argumentieren",
+        "en": "make a convincing argument",
+        "el": "επιχειρηματολογώ πειστικά"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein guter GRC Business Partner überzeugt nicht allein durch Vorschriften. Er erklärt Risiken, zeigt praktikable Lösungen auf und berücksichtigt die geschäftlichen Auswirkungen.",
+      "exercise_de": "„Als GRC Business Partner möchte ich die Fachbereiche beraten und gemeinsam praktikable Lösungen entwickeln.“",
+      "exercise_solution_en": null
+    }
+  ]
+}

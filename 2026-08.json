@@ -1,0 +1,2625 @@
+{
+  "metadata": {
+    "month": "2026-08",
+    "entries": 93,
+    "days": 31,
+    "sequential_ids": true,
+    "three_per_day": true,
+    "issue_counts": {
+      "exercise_solution_not_in_source": 93
+    },
+    "review_scope": "automated structural validation; manual legal and translation validation outstanding",
+    "items_requiring_attention": [],
+    "editorial_observations": [
+      "Review recurring governance and management terminology across months.",
+      "Decision paper and decision-making authority are context-dependent translations.",
+      "Exercise answer keys are not present in the source and must be authored and reviewed."
+    ]
+  },
+  "entries": [
+    {
+      "id": "VOC-2026-637",
+      "number": 637,
+      "day": 213,
+      "date": "2026-08-01",
+      "topic": "Internationale Datenübermittlung",
+      "de": "die internationale Datenübermittlung",
+      "en": "international data transfer",
+      "el": "διεθνής διαβίβαση δεδομένων",
+      "meaning_de": "Die Übermittlung personenbezogener Daten über nationale oder rechtliche Grenzen hinweg.",
+      "examples": {
+        "de": "Vor einer internationalen Datenübermittlung müssen wir die geltenden Datenschutzanforderungen prüfen.",
+        "en": "Before an international data transfer, we must assess the applicable data protection requirements.",
+        "el": "Πριν από μια διεθνή διαβίβαση δεδομένων, πρέπει να εξετάσουμε τις ισχύουσες απαιτήσεις προστασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Daten international übermitteln",
+        "en": "transfer data internationally",
+        "el": "διαβιβάζω δεδομένα διεθνώς"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede internationale Datenverarbeitung ist automatisch eine Drittlandübermittlung im Sinne von Kapitel V DSGVO. Die rechtliche Einordnung hängt von den tatsächlichen Beteiligten und Übermittlungsvorgängen ab.",
+      "exercise_de": "„Wir müssen prüfen, ob personenbezogene Daten an einen Dienstleister außerhalb des EWR übermittelt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-638",
+      "number": 638,
+      "day": 213,
+      "date": "2026-08-01",
+      "topic": "Internationale Datenübermittlung",
+      "de": "das Drittland",
+      "en": "third country",
+      "el": "τρίτη χώρα",
+      "meaning_de": "Im Kontext des Kapitels V der DSGVO ein Staat außerhalb des Europäischen Wirtschaftsraums.",
+      "examples": {
+        "de": "Die Übermittlung personenbezogener Daten in ein Drittland kann zusätzliche Datenschutzanforderungen auslösen.",
+        "en": "The transfer of personal data to a third country may trigger additional data protection requirements.",
+        "el": "Η διαβίβαση δεδομένων προσωπικού χαρακτήρα σε τρίτη χώρα μπορεί να συνεπάγεται πρόσθετες απαιτήσεις προστασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Daten in ein Drittland übermitteln",
+        "en": "transfer data to a third country",
+        "el": "διαβιβάζω δεδομένα σε τρίτη χώρα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede internationale Datenverarbeitung ist automatisch eine Drittlandübermittlung im Sinne von Kapitel V DSGVO. Die rechtliche Einordnung hängt von den tatsächlichen Beteiligten und Übermittlungsvorgängen ab.",
+      "exercise_de": "„Wir müssen prüfen, ob personenbezogene Daten an einen Dienstleister außerhalb des EWR übermittelt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-639",
+      "number": 639,
+      "day": 213,
+      "date": "2026-08-01",
+      "topic": "Internationale Datenübermittlung",
+      "de": "der Datenempfänger im Drittland",
+      "en": "data recipient in a third country",
+      "el": "αποδέκτης δεδομένων σε τρίτη χώρα",
+      "meaning_de": "Eine Person oder Organisation außerhalb des EWR, an die personenbezogene Daten übermittelt werden.",
+      "examples": {
+        "de": "Wir müssen prüfen, welche personenbezogenen Daten der Datenempfänger im Drittland erhält.",
+        "en": "We must determine which personal data the recipient in the third country receives.",
+        "el": "Πρέπει να εξετάσουμε ποια δεδομένα προσωπικού χαρακτήρα λαμβάνει ο αποδέκτης σε τρίτη χώρα."
+      },
+      "phrase": {
+        "de": "Datenempfänger identifizieren",
+        "en": "identify data recipients",
+        "el": "προσδιορίζω αποδέκτες δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede internationale Datenverarbeitung ist automatisch eine Drittlandübermittlung im Sinne von Kapitel V DSGVO. Die rechtliche Einordnung hängt von den tatsächlichen Beteiligten und Übermittlungsvorgängen ab.",
+      "exercise_de": "„Wir müssen prüfen, ob personenbezogene Daten an einen Dienstleister außerhalb des EWR übermittelt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-640",
+      "number": 640,
+      "day": 214,
+      "date": "2026-08-02",
+      "topic": "Angemessenheitsbeschlüsse",
+      "de": "der Angemessenheitsbeschluss",
+      "en": "adequacy decision",
+      "el": "απόφαση επάρκειας",
+      "meaning_de": "Eine Entscheidung der Europäischen Kommission, dass ein Drittland oder ein bestimmter Bereich ein angemessenes Datenschutzniveau gewährleistet.",
+      "examples": {
+        "de": "Vor der Datenübermittlung prüfen wir, ob ein gültiger Angemessenheitsbeschluss vorliegt.",
+        "en": "Before transferring data, we check whether a valid adequacy decision exists.",
+        "el": "Πριν από τη διαβίβαση δεδομένων, ελέγχουμε αν υπάρχει έγκυρη απόφαση επάρκειας."
+      },
+      "phrase": {
+        "de": "Angemessenheitsbeschluss prüfen",
+        "en": "verify an adequacy decision",
+        "el": "ελέγχω απόφαση επάρκειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Rechtsgrundlage nach Art. 6 DSGVO und ein Übermittlungsmechanismus nach Kapitel V DSGVO erfüllen unterschiedliche Funktionen. Bei einer Drittlandübermittlung können beide erforderlich sein.",
+      "exercise_de": "„Wir müssen prüfen, ob für das Drittland ein gültiger Angemessenheitsbeschluss besteht.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-641",
+      "number": 641,
+      "day": 214,
+      "date": "2026-08-02",
+      "topic": "Angemessenheitsbeschlüsse",
+      "de": "das angemessene Datenschutzniveau",
+      "en": "adequate level of data protection",
+      "el": "επαρκές επίπεδο προστασίας δεδομένων",
+      "meaning_de": "Ein Datenschutzniveau, das den maßgeblichen Anforderungen an den Schutz personenbezogener Daten entspricht.",
+      "examples": {
+        "de": "Die Europäische Kommission bewertet, ob ein Drittland ein angemessenes Datenschutzniveau bietet.",
+        "en": "The European Commission assesses whether a third country provides an adequate level of data protection.",
+        "el": "Η Ευρωπαϊκή Επιτροπή αξιολογεί αν μια τρίτη χώρα παρέχει επαρκές επίπεδο προστασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Datenschutzniveau bewerten",
+        "en": "assess the level of data protection",
+        "el": "αξιολογώ το επίπεδο προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Rechtsgrundlage nach Art. 6 DSGVO und ein Übermittlungsmechanismus nach Kapitel V DSGVO erfüllen unterschiedliche Funktionen. Bei einer Drittlandübermittlung können beide erforderlich sein.",
+      "exercise_de": "„Wir müssen prüfen, ob für das Drittland ein gültiger Angemessenheitsbeschluss besteht.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-642",
+      "number": 642,
+      "day": 214,
+      "date": "2026-08-02",
+      "topic": "Angemessenheitsbeschlüsse",
+      "de": "die Übermittlungsgrundlage",
+      "en": "transfer mechanism / legal basis for transfer",
+      "el": "νομικός μηχανισμός διαβίβασης",
+      "meaning_de": "Der rechtliche Mechanismus, der eine internationale Datenübermittlung unter den jeweiligen Voraussetzungen ermöglicht.",
+      "examples": {
+        "de": "Wir müssen eine geeignete Übermittlungsgrundlage für den Datentransfer bestimmen.",
+        "en": "We must determine an appropriate transfer mechanism for the data transfer.",
+        "el": "Πρέπει να καθορίσουμε κατάλληλο νομικό μηχανισμό διαβίβασης για τη μεταφορά δεδομένων."
+      },
+      "phrase": {
+        "de": "Übermittlungsgrundlage bestimmen",
+        "en": "determine a transfer mechanism",
+        "el": "καθορίζω μηχανισμό διαβίβασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Rechtsgrundlage nach Art. 6 DSGVO und ein Übermittlungsmechanismus nach Kapitel V DSGVO erfüllen unterschiedliche Funktionen. Bei einer Drittlandübermittlung können beide erforderlich sein.",
+      "exercise_de": "„Wir müssen prüfen, ob für das Drittland ein gültiger Angemessenheitsbeschluss besteht.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-643",
+      "number": 643,
+      "day": 215,
+      "date": "2026-08-03",
+      "topic": "Standardvertragsklauseln",
+      "de": "die Standardvertragsklauseln",
+      "en": "standard contractual clauses (SCCs)",
+      "el": "τυποποιημένες συμβατικές ρήτρες",
+      "meaning_de": "Von der Europäischen Kommission angenommene Vertragsklauseln, die unter bestimmten Voraussetzungen als geeignete Garantien für Drittlandübermittlungen dienen können.",
+      "examples": {
+        "de": "Bei einer Drittlandübermittlung können Standardvertragsklauseln erforderlich sein.",
+        "en": "Standard contractual clauses may be required for a transfer to a third country.",
+        "el": "Για διαβίβαση δεδομένων σε τρίτη χώρα μπορεί να απαιτούνται τυποποιημένες συμβατικές ρήτρες."
+      },
+      "phrase": {
+        "de": "Standardvertragsklauseln abschließen",
+        "en": "enter into standard contractual clauses",
+        "el": "συνάπτω τυποποιημένες συμβατικές ρήτρες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Standardvertragsklauseln allein garantieren nicht in jeder Situation ein ausreichendes Schutzniveau. Die konkreten Übermittlungsbedingungen müssen berücksichtigt werden.",
+      "exercise_de": "„Wir müssen prüfen, ob die Standardvertragsklauseln für die geplante Datenübermittlung geeignet sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-644",
+      "number": 644,
+      "day": 215,
+      "date": "2026-08-03",
+      "topic": "Standardvertragsklauseln",
+      "de": "die vertragliche Garantie",
+      "en": "contractual safeguard",
+      "el": "συμβατική εγγύηση",
+      "meaning_de": "Eine vertragliche Verpflichtung, die zum Schutz personenbezogener Daten beiträgt.",
+      "examples": {
+        "de": "Die vereinbarten vertraglichen Garantien müssen den geltenden Anforderungen entsprechen.",
+        "en": "The agreed contractual safeguards must meet the applicable requirements.",
+        "el": "Οι συμφωνημένες συμβατικές εγγυήσεις πρέπει να πληρούν τις ισχύουσες απαιτήσεις."
+      },
+      "phrase": {
+        "de": "vertragliche Garantien vereinbaren",
+        "en": "establish contractual safeguards",
+        "el": "καθορίζω συμβατικές εγγυήσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Standardvertragsklauseln allein garantieren nicht in jeder Situation ein ausreichendes Schutzniveau. Die konkreten Übermittlungsbedingungen müssen berücksichtigt werden.",
+      "exercise_de": "„Wir müssen prüfen, ob die Standardvertragsklauseln für die geplante Datenübermittlung geeignet sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-645",
+      "number": 645,
+      "day": 215,
+      "date": "2026-08-03",
+      "topic": "Standardvertragsklauseln",
+      "de": "die Vertragsprüfung",
+      "en": "contract review",
+      "el": "έλεγχος σύμβασης",
+      "meaning_de": "Die systematische Prüfung eines Vertrags auf relevante Anforderungen und Risiken.",
+      "examples": {
+        "de": "Vor der Beauftragung führen wir eine Vertragsprüfung durch.",
+        "en": "We conduct a contract review before engaging the service provider.",
+        "el": "Πραγματοποιούμε έλεγχο σύμβασης πριν από τη συνεργασία με τον πάροχο υπηρεσιών."
+      },
+      "phrase": {
+        "de": "Vertrag prüfen",
+        "en": "review a contract",
+        "el": "ελέγχω μια σύμβαση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Standardvertragsklauseln allein garantieren nicht in jeder Situation ein ausreichendes Schutzniveau. Die konkreten Übermittlungsbedingungen müssen berücksichtigt werden.",
+      "exercise_de": "„Wir müssen prüfen, ob die Standardvertragsklauseln für die geplante Datenübermittlung geeignet sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-646",
+      "number": 646,
+      "day": 216,
+      "date": "2026-08-04",
+      "topic": "Transfer Impact Assessment",
+      "de": "die Transfer-Folgenabschätzung",
+      "en": "transfer impact assessment (TIA)",
+      "el": "εκτίμηση αντικτύπου διαβίβασης δεδομένων",
+      "meaning_de": "Eine Bewertung der Risiken und rechtlichen Rahmenbedingungen einer internationalen Datenübermittlung.",
+      "examples": {
+        "de": "Vor bestimmten Drittlandübermittlungen kann eine Transfer-Folgenabschätzung erforderlich sein.",
+        "en": "A transfer impact assessment may be required before certain transfers to third countries.",
+        "el": "Μπορεί να απαιτείται εκτίμηση αντικτύπου διαβίβασης δεδομένων πριν από ορισμένες διαβιβάσεις σε τρίτες χώρες."
+      },
+      "phrase": {
+        "de": "Transfer-Folgenabschätzung durchführen",
+        "en": "conduct a transfer impact assessment",
+        "el": "διενεργώ εκτίμηση αντικτύπου διαβίβασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine TIA und eine Datenschutz-Folgenabschätzung nach Art. 35 DSGVO sind unterschiedliche Bewertungen. Sie können sich ergänzen, ersetzen einander aber nicht automatisch.",
+      "exercise_de": "„Wir müssen bewerten, ob zusätzliche Schutzmaßnahmen für die Datenübermittlung erforderlich sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-647",
+      "number": 647,
+      "day": 216,
+      "date": "2026-08-04",
+      "topic": "Transfer Impact Assessment",
+      "de": "die Rechtslage im Empfängerland",
+      "en": "legal framework in the recipient country",
+      "el": "νομικό πλαίσιο της χώρας παραλήπτη",
+      "meaning_de": "Die geltenden Gesetze und staatlichen Zugriffsmöglichkeiten im Land des Datenempfängers.",
+      "examples": {
+        "de": "Bei der Bewertung berücksichtigen wir die Rechtslage im Empfängerland.",
+        "en": "We consider the legal framework in the recipient country during the assessment.",
+        "el": "Κατά την αξιολόγηση λαμβάνουμε υπόψη το νομικό πλαίσιο της χώρας παραλήπτη."
+      },
+      "phrase": {
+        "de": "Rechtslage prüfen",
+        "en": "assess the legal framework",
+        "el": "αξιολογώ το νομικό πλαίσιο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine TIA und eine Datenschutz-Folgenabschätzung nach Art. 35 DSGVO sind unterschiedliche Bewertungen. Sie können sich ergänzen, ersetzen einander aber nicht automatisch.",
+      "exercise_de": "„Wir müssen bewerten, ob zusätzliche Schutzmaßnahmen für die Datenübermittlung erforderlich sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-648",
+      "number": 648,
+      "day": 216,
+      "date": "2026-08-04",
+      "topic": "Transfer Impact Assessment",
+      "de": "die ergänzende Schutzmaßnahme",
+      "en": "supplementary measure",
+      "el": "συμπληρωματικό μέτρο προστασίας",
+      "meaning_de": "Eine zusätzliche technische, organisatorische oder vertragliche Maßnahme zur Absicherung einer Datenübermittlung.",
+      "examples": {
+        "de": "Zusätzliche Verschlüsselung kann unter geeigneten Voraussetzungen eine ergänzende Schutzmaßnahme darstellen.",
+        "en": "Additional encryption may constitute a supplementary measure under appropriate conditions.",
+        "el": "Η πρόσθετη κρυπτογράφηση μπορεί να αποτελεί συμπληρωματικό μέτρο προστασίας υπό κατάλληλες προϋποθέσεις."
+      },
+      "phrase": {
+        "de": "ergänzende Maßnahmen festlegen",
+        "en": "define supplementary measures",
+        "el": "καθορίζω συμπληρωματικά μέτρα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine TIA und eine Datenschutz-Folgenabschätzung nach Art. 35 DSGVO sind unterschiedliche Bewertungen. Sie können sich ergänzen, ersetzen einander aber nicht automatisch.",
+      "exercise_de": "„Wir müssen bewerten, ob zusätzliche Schutzmaßnahmen für die Datenübermittlung erforderlich sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-649",
+      "number": 649,
+      "day": 217,
+      "date": "2026-08-05",
+      "topic": "Internationale Dienstleister",
+      "de": "der Datenimporteur",
+      "en": "data importer",
+      "el": "εισαγωγέας δεδομένων",
+      "meaning_de": "Die Partei, die im Rahmen einer internationalen Datenübermittlung personenbezogene Daten empfängt.",
+      "examples": {
+        "de": "Der Datenimporteur muss die vereinbarten Datenschutzanforderungen erfüllen.",
+        "en": "The data importer must comply with the agreed data protection requirements.",
+        "el": "Ο εισαγωγέας δεδομένων πρέπει να συμμορφώνεται με τις συμφωνημένες απαιτήσεις προστασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Datenimporteur bewerten",
+        "en": "assess the data importer",
+        "el": "αξιολογώ τον εισαγωγέα δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Begriffe data exporter und data importer beschreiben Rollen bei internationalen Datenübermittlungen. Sie sind nicht automatisch gleichbedeutend mit controller und processor.",
+      "exercise_de": "„Wir müssen prüfen, ob der Datenimporteur personenbezogene Daten an weitere Empfänger übermittelt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-650",
+      "number": 650,
+      "day": 217,
+      "date": "2026-08-05",
+      "topic": "Internationale Dienstleister",
+      "de": "der Datenexporteur",
+      "en": "data exporter",
+      "el": "εξαγωγέας δεδομένων",
+      "meaning_de": "Die Partei, die personenbezogene Daten im Rahmen einer internationalen Übermittlung weitergibt.",
+      "examples": {
+        "de": "Der Datenexporteur muss die Voraussetzungen der Übermittlung prüfen.",
+        "en": "The data exporter must assess the conditions for the transfer.",
+        "el": "Ο εξαγωγέας δεδομένων πρέπει να αξιολογεί τις προϋποθέσεις της διαβίβασης."
+      },
+      "phrase": {
+        "de": "Datenübermittlung dokumentieren",
+        "en": "document the data transfer",
+        "el": "τεκμηριώνω τη διαβίβαση δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Begriffe data exporter und data importer beschreiben Rollen bei internationalen Datenübermittlungen. Sie sind nicht automatisch gleichbedeutend mit controller und processor.",
+      "exercise_de": "„Wir müssen prüfen, ob der Datenimporteur personenbezogene Daten an weitere Empfänger übermittelt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-651",
+      "number": 651,
+      "day": 217,
+      "date": "2026-08-05",
+      "topic": "Internationale Dienstleister",
+      "de": "die Weiterübermittlung",
+      "en": "onward transfer",
+      "el": "περαιτέρω διαβίβαση",
+      "meaning_de": "Die anschließende Übermittlung personenbezogener Daten an eine weitere Partei.",
+      "examples": {
+        "de": "Eine Weiterübermittlung an einen zusätzlichen Dienstleister muss datenschutzrechtlich geprüft werden.",
+        "en": "An onward transfer to an additional service provider must be assessed from a data protection perspective.",
+        "el": "Μια περαιτέρω διαβίβαση σε πρόσθετο πάροχο υπηρεσιών πρέπει να αξιολογείται από την άποψη της προστασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Weiterübermittlung prüfen",
+        "en": "assess onward transfers",
+        "el": "αξιολογώ περαιτέρω διαβιβάσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Begriffe data exporter und data importer beschreiben Rollen bei internationalen Datenübermittlungen. Sie sind nicht automatisch gleichbedeutend mit controller und processor.",
+      "exercise_de": "„Wir müssen prüfen, ob der Datenimporteur personenbezogene Daten an weitere Empfänger übermittelt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-652",
+      "number": 652,
+      "day": 218,
+      "date": "2026-08-06",
+      "topic": "Cloud-Datenschutz",
+      "de": "der Cloud-Dienst",
+      "en": "cloud service",
+      "el": "υπηρεσία υπολογιστικού νέφους",
+      "meaning_de": "Eine IT-Dienstleistung, bei der Ressourcen über ein Netzwerk bereitgestellt werden.",
+      "examples": {
+        "de": "Vor der Nutzung eines neuen Cloud-Dienstes müssen wir die Datenschutzrisiken bewerten.",
+        "en": "Before using a new cloud service, we must assess the data protection risks.",
+        "el": "Πριν από τη χρήση μιας νέας υπηρεσίας υπολογιστικού νέφους, πρέπει να αξιολογήσουμε τους κινδύνους προστασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Cloud-Dienst bewerten",
+        "en": "assess a cloud service",
+        "el": "αξιολογώ υπηρεσία υπολογιστικού νέφους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Serverstandort innerhalb der EU bedeutet nicht automatisch, dass keine Drittlandübermittlung stattfindet. Auch bestimmte Zugriffsmöglichkeiten aus Drittländern können relevant sein.",
+      "exercise_de": "„Wir müssen prüfen, wo die Daten gespeichert werden und wer darauf zugreifen kann.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-653",
+      "number": 653,
+      "day": 218,
+      "date": "2026-08-06",
+      "topic": "Cloud-Datenschutz",
+      "de": "der Speicherort",
+      "en": "storage location",
+      "el": "τοποθεσία αποθήκευσης",
+      "meaning_de": "Der physische oder logische Ort, an dem Daten gespeichert werden.",
+      "examples": {
+        "de": "Der Speicherort personenbezogener Daten muss bei der Dienstleisterbewertung berücksichtigt werden.",
+        "en": "The storage location of personal data must be considered during the service provider assessment.",
+        "el": "Η τοποθεσία αποθήκευσης δεδομένων προσωπικού χαρακτήρα πρέπει να λαμβάνεται υπόψη κατά την αξιολόγηση του παρόχου υπηρεσιών."
+      },
+      "phrase": {
+        "de": "Speicherort bestimmen",
+        "en": "determine the storage location",
+        "el": "καθορίζω την τοποθεσία αποθήκευσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Serverstandort innerhalb der EU bedeutet nicht automatisch, dass keine Drittlandübermittlung stattfindet. Auch bestimmte Zugriffsmöglichkeiten aus Drittländern können relevant sein.",
+      "exercise_de": "„Wir müssen prüfen, wo die Daten gespeichert werden und wer darauf zugreifen kann.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-654",
+      "number": 654,
+      "day": 218,
+      "date": "2026-08-06",
+      "topic": "Cloud-Datenschutz",
+      "de": "der Fernzugriff",
+      "en": "remote access",
+      "el": "απομακρυσμένη πρόσβαση",
+      "meaning_de": "Der Zugriff auf Systeme oder Daten von einem anderen Standort aus.",
+      "examples": {
+        "de": "Der Fernzugriff auf personenbezogene Daten muss angemessen abgesichert werden.",
+        "en": "Remote access to personal data must be adequately secured.",
+        "el": "Η απομακρυσμένη πρόσβαση σε δεδομένα προσωπικού χαρακτήρα πρέπει να προστατεύεται κατάλληλα."
+      },
+      "phrase": {
+        "de": "Fernzugriff beschränken",
+        "en": "restrict remote access",
+        "el": "περιορίζω την απομακρυσμένη πρόσβαση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Serverstandort innerhalb der EU bedeutet nicht automatisch, dass keine Drittlandübermittlung stattfindet. Auch bestimmte Zugriffsmöglichkeiten aus Drittländern können relevant sein.",
+      "exercise_de": "„Wir müssen prüfen, wo die Daten gespeichert werden und wer darauf zugreifen kann.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-655",
+      "number": 655,
+      "day": 219,
+      "date": "2026-08-07",
+      "topic": "Datenschutz bei Dienstleistern",
+      "de": "die Dienstleisterprüfung",
+      "en": "service provider assessment",
+      "el": "αξιολόγηση παρόχου υπηρεσιών",
+      "meaning_de": "Die strukturierte Bewertung eines Dienstleisters hinsichtlich relevanter Anforderungen und Risiken.",
+      "examples": {
+        "de": "Die Dienstleisterprüfung berücksichtigt auch die technischen und organisatorischen Maßnahmen.",
+        "en": "The service provider assessment also considers technical and organisational measures.",
+        "el": "Η αξιολόγηση παρόχου υπηρεσιών λαμβάνει υπόψη και τα τεχνικά και οργανωτικά μέτρα."
+      },
+      "phrase": {
+        "de": "Dienstleister prüfen",
+        "en": "assess service providers",
+        "el": "αξιολογώ παρόχους υπηρεσιών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Zertifikat oder ein ausgefüllter Sicherheitsfragebogen ersetzt nicht automatisch eine angemessene Dienstleisterbewertung.",
+      "exercise_de": "„Wir müssen prüfen, ob der Dienstleister die vereinbarten Datenschutzanforderungen erfüllt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-656",
+      "number": 656,
+      "day": 219,
+      "date": "2026-08-07",
+      "topic": "Datenschutz bei Dienstleistern",
+      "de": "die Dienstleisterüberwachung",
+      "en": "service provider monitoring",
+      "el": "παρακολούθηση παρόχου υπηρεσιών",
+      "meaning_de": "Die regelmäßige Überprüfung relevanter Leistungen und Anforderungen eines Dienstleisters.",
+      "examples": {
+        "de": "Die Dienstleisterüberwachung unterstützt die frühzeitige Erkennung von Sicherheitsproblemen.",
+        "en": "Service provider monitoring supports the early identification of security issues.",
+        "el": "Η παρακολούθηση παρόχου υπηρεσιών υποστηρίζει τον έγκαιρο εντοπισμό προβλημάτων ασφάλειας."
+      },
+      "phrase": {
+        "de": "Dienstleister überwachen",
+        "en": "monitor service providers",
+        "el": "παρακολουθώ παρόχους υπηρεσιών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Zertifikat oder ein ausgefüllter Sicherheitsfragebogen ersetzt nicht automatisch eine angemessene Dienstleisterbewertung.",
+      "exercise_de": "„Wir müssen prüfen, ob der Dienstleister die vereinbarten Datenschutzanforderungen erfüllt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-657",
+      "number": 657,
+      "day": 219,
+      "date": "2026-08-07",
+      "topic": "Datenschutz bei Dienstleistern",
+      "de": "der Dienstleisternachweis",
+      "en": "service provider evidence",
+      "el": "αποδεικτικό στοιχείο παρόχου υπηρεσιών",
+      "meaning_de": "Eine Information, mit der ein Dienstleister die Erfüllung bestimmter Anforderungen belegt.",
+      "examples": {
+        "de": "Wir benötigen geeignete Dienstleisternachweise für die Bewertung der Sicherheitsmaßnahmen.",
+        "en": "We need appropriate service provider evidence to assess the security controls.",
+        "el": "Χρειαζόμαστε κατάλληλα αποδεικτικά στοιχεία από τον πάροχο υπηρεσιών για την αξιολόγηση των μέτρων ασφαλείας."
+      },
+      "phrase": {
+        "de": "Nachweise anfordern",
+        "en": "request evidence",
+        "el": "ζητώ αποδεικτικά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Zertifikat oder ein ausgefüllter Sicherheitsfragebogen ersetzt nicht automatisch eine angemessene Dienstleisterbewertung.",
+      "exercise_de": "„Wir müssen prüfen, ob der Dienstleister die vereinbarten Datenschutzanforderungen erfüllt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-658",
+      "number": 658,
+      "day": 220,
+      "date": "2026-08-08",
+      "topic": "Löschkonzept",
+      "de": "das Löschkonzept",
+      "en": "data deletion concept / data erasure policy",
+      "el": "σχέδιο διαγραφής δεδομένων",
+      "meaning_de": "Eine strukturierte Festlegung, wann und wie Daten gelöscht werden.",
+      "examples": {
+        "de": "Das Löschkonzept beschreibt die Löschung personenbezogener Daten nach Ablauf der relevanten Fristen.",
+        "en": "The data deletion concept describes how personal data is erased after the relevant retention periods expire.",
+        "el": "Το σχέδιο διαγραφής δεδομένων περιγράφει πώς διαγράφονται τα δεδομένα προσωπικού χαρακτήρα μετά τη λήξη των σχετικών περιόδων διατήρησης."
+      },
+      "phrase": {
+        "de": "Löschkonzept entwickeln",
+        "en": "develop a data deletion concept",
+        "el": "αναπτύσσω σχέδιο διαγραφής δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die DSGVO verlangt die Einhaltung der Speicherbegrenzung, schreibt aber nicht pauschal ein separates Dokument mit dem Titel „Löschkonzept“ vor.",
+      "exercise_de": "„Wir müssen festlegen, wann personenbezogene Daten gelöscht werden und wer dafür verantwortlich ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-659",
+      "number": 659,
+      "day": 220,
+      "date": "2026-08-08",
+      "topic": "Löschkonzept",
+      "de": "die Löschregel",
+      "en": "deletion rule",
+      "el": "κανόνας διαγραφής",
+      "meaning_de": "Eine Festlegung, unter welchen Voraussetzungen bestimmte Daten gelöscht werden.",
+      "examples": {
+        "de": "Für jede relevante Datenkategorie muss eine geeignete Löschregel festgelegt werden.",
+        "en": "An appropriate deletion rule must be defined for each relevant data category.",
+        "el": "Πρέπει να καθορίζεται κατάλληλος κανόνας διαγραφής για κάθε σχετική κατηγορία δεδομένων."
+      },
+      "phrase": {
+        "de": "Löschregeln festlegen",
+        "en": "define deletion rules",
+        "el": "καθορίζω κανόνες διαγραφής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die DSGVO verlangt die Einhaltung der Speicherbegrenzung, schreibt aber nicht pauschal ein separates Dokument mit dem Titel „Löschkonzept“ vor.",
+      "exercise_de": "„Wir müssen festlegen, wann personenbezogene Daten gelöscht werden und wer dafür verantwortlich ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-660",
+      "number": 660,
+      "day": 220,
+      "date": "2026-08-08",
+      "topic": "Löschkonzept",
+      "de": "der Löschzeitpunkt",
+      "en": "deletion date / time of deletion",
+      "el": "χρόνος διαγραφής",
+      "meaning_de": "Der Zeitpunkt, zu dem bestimmte Daten gelöscht werden sollen.",
+      "examples": {
+        "de": "Der Löschzeitpunkt hängt vom Verarbeitungszweck und den geltenden Anforderungen ab.",
+        "en": "The time of deletion depends on the processing purpose and applicable requirements.",
+        "el": "Ο χρόνος διαγραφής εξαρτάται από τον σκοπό επεξεργασίας και τις ισχύουσες απαιτήσεις."
+      },
+      "phrase": {
+        "de": "Löschzeitpunkt bestimmen",
+        "en": "determine when data must be deleted",
+        "el": "καθορίζω πότε πρέπει να διαγραφούν τα δεδομένα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die DSGVO verlangt die Einhaltung der Speicherbegrenzung, schreibt aber nicht pauschal ein separates Dokument mit dem Titel „Löschkonzept“ vor.",
+      "exercise_de": "„Wir müssen festlegen, wann personenbezogene Daten gelöscht werden und wer dafür verantwortlich ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-661",
+      "number": 661,
+      "day": 221,
+      "date": "2026-08-09",
+      "topic": "Aufbewahrungsmanagement",
+      "de": "das Aufbewahrungskonzept",
+      "en": "data retention policy / retention concept",
+      "el": "πολιτική διατήρησης δεδομένων",
+      "meaning_de": "Eine strukturierte Festlegung zur Aufbewahrung von Daten und Dokumenten.",
+      "examples": {
+        "de": "Unser Aufbewahrungskonzept berücksichtigt gesetzliche und betriebliche Anforderungen.",
+        "en": "Our data retention policy considers legal and operational requirements.",
+        "el": "Η πολιτική διατήρησης δεδομένων μας λαμβάνει υπόψη νομικές και λειτουργικές απαιτήσεις."
+      },
+      "phrase": {
+        "de": "Aufbewahrungskonzept erstellen",
+        "en": "develop a retention policy",
+        "el": "αναπτύσσω πολιτική διατήρησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine interne Aufbewahrungsfrist ist nicht automatisch gesetzlich vorgeschrieben. Die rechtliche Grundlage und der Zweck sollten eindeutig sein.",
+      "exercise_de": "„Wir müssen gesetzliche Aufbewahrungspflichten berücksichtigen, bevor personenbezogene Daten gelöscht werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-662",
+      "number": 662,
+      "day": 221,
+      "date": "2026-08-09",
+      "topic": "Aufbewahrungsmanagement",
+      "de": "die gesetzliche Aufbewahrungspflicht",
+      "en": "statutory retention obligation",
+      "el": "νόμιμη υποχρέωση διατήρησης",
+      "meaning_de": "Eine gesetzliche Verpflichtung, bestimmte Informationen für einen festgelegten Zeitraum aufzubewahren.",
+      "examples": {
+        "de": "Die gesetzliche Aufbewahrungspflicht kann eine sofortige Löschung verhindern.",
+        "en": "A statutory retention obligation may prevent immediate deletion.",
+        "el": "Μια νόμιμη υποχρέωση διατήρησης μπορεί να εμποδίσει την άμεση διαγραφή."
+      },
+      "phrase": {
+        "de": "Aufbewahrungspflicht erfüllen",
+        "en": "comply with a retention obligation",
+        "el": "συμμορφώνομαι με υποχρέωση διατήρησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine interne Aufbewahrungsfrist ist nicht automatisch gesetzlich vorgeschrieben. Die rechtliche Grundlage und der Zweck sollten eindeutig sein.",
+      "exercise_de": "„Wir müssen gesetzliche Aufbewahrungspflichten berücksichtigen, bevor personenbezogene Daten gelöscht werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-663",
+      "number": 663,
+      "day": 221,
+      "date": "2026-08-09",
+      "topic": "Aufbewahrungsmanagement",
+      "de": "die Aufbewahrungsentscheidung",
+      "en": "retention decision",
+      "el": "απόφαση διατήρησης",
+      "meaning_de": "Die Entscheidung, wie lange bestimmte Daten aufbewahrt werden sollen.",
+      "examples": {
+        "de": "Die Aufbewahrungsentscheidung muss auf nachvollziehbaren rechtlichen und fachlichen Gründen beruhen.",
+        "en": "The retention decision must be based on clear legal and operational reasons.",
+        "el": "Η απόφαση διατήρησης πρέπει να βασίζεται σε σαφείς νομικούς και λειτουργικούς λόγους."
+      },
+      "phrase": {
+        "de": "Aufbewahrungsdauer bestimmen",
+        "en": "determine the retention period",
+        "el": "καθορίζω την περίοδο διατήρησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine interne Aufbewahrungsfrist ist nicht automatisch gesetzlich vorgeschrieben. Die rechtliche Grundlage und der Zweck sollten eindeutig sein.",
+      "exercise_de": "„Wir müssen gesetzliche Aufbewahrungspflichten berücksichtigen, bevor personenbezogene Daten gelöscht werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-664",
+      "number": 664,
+      "day": 222,
+      "date": "2026-08-10",
+      "topic": "Speicherbegrenzung",
+      "de": "der Grundsatz der Speicherbegrenzung",
+      "en": "principle of storage limitation",
+      "el": "αρχή του περιορισμού της περιόδου αποθήκευσης",
+      "meaning_de": "Personenbezogene Daten dürfen grundsätzlich nicht länger in identifizierbarer Form gespeichert werden, als es für ihre Zwecke erforderlich ist, vorbehaltlich zulässiger Ausnahmen.",
+      "examples": {
+        "de": "Der Grundsatz der Speicherbegrenzung muss bei der Festlegung von Aufbewahrungsfristen berücksichtigt werden.",
+        "en": "The principle of storage limitation must be considered when defining retention periods.",
+        "el": "Η αρχή του περιορισμού της περιόδου αποθήκευσης πρέπει να λαμβάνεται υπόψη κατά τον καθορισμό περιόδων διατήρησης."
+      },
+      "phrase": {
+        "de": "Speicherbegrenzung einhalten",
+        "en": "comply with storage limitation",
+        "el": "τηρώ τον περιορισμό της περιόδου αποθήκευσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Speicherbegrenzung bedeutet nicht, dass personenbezogene Daten nach einer pauschalen Frist gelöscht werden müssen. Die zulässige Dauer hängt von Zweck und rechtlichen Anforderungen ab.",
+      "exercise_de": "„Wir müssen die Speicherdauer begrenzen und die geltenden Aufbewahrungsfristen überwachen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-665",
+      "number": 665,
+      "day": 222,
+      "date": "2026-08-10",
+      "topic": "Speicherbegrenzung",
+      "de": "die Speicherdauer",
+      "en": "storage duration / retention period",
+      "el": "διάρκεια αποθήκευσης",
+      "meaning_de": "Die Zeitspanne, während der Daten gespeichert werden.",
+      "examples": {
+        "de": "Die Speicherdauer muss dem jeweiligen Verarbeitungszweck entsprechen.",
+        "en": "The storage duration must be appropriate for the respective processing purpose.",
+        "el": "Η διάρκεια αποθήκευσης πρέπει να είναι κατάλληλη για τον αντίστοιχο σκοπό επεξεργασίας."
+      },
+      "phrase": {
+        "de": "Speicherdauer begrenzen",
+        "en": "limit storage duration",
+        "el": "περιορίζω τη διάρκεια αποθήκευσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Speicherbegrenzung bedeutet nicht, dass personenbezogene Daten nach einer pauschalen Frist gelöscht werden müssen. Die zulässige Dauer hängt von Zweck und rechtlichen Anforderungen ab.",
+      "exercise_de": "„Wir müssen die Speicherdauer begrenzen und die geltenden Aufbewahrungsfristen überwachen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-666",
+      "number": 666,
+      "day": 222,
+      "date": "2026-08-10",
+      "topic": "Speicherbegrenzung",
+      "de": "die Fristenüberwachung",
+      "en": "deadline monitoring / retention monitoring",
+      "el": "παρακολούθηση προθεσμιών",
+      "meaning_de": "Die Überwachung festgelegter Fristen, damit erforderliche Tätigkeiten rechtzeitig erfolgen.",
+      "examples": {
+        "de": "Eine automatisierte Fristenüberwachung kann das Löschmanagement unterstützen.",
+        "en": "Automated retention monitoring can support data deletion management.",
+        "el": "Η αυτοματοποιημένη παρακολούθηση προθεσμιών μπορεί να υποστηρίξει τη διαχείριση διαγραφής δεδομένων."
+      },
+      "phrase": {
+        "de": "Fristen überwachen",
+        "en": "monitor deadlines",
+        "el": "παρακολουθώ προθεσμίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Speicherbegrenzung bedeutet nicht, dass personenbezogene Daten nach einer pauschalen Frist gelöscht werden müssen. Die zulässige Dauer hängt von Zweck und rechtlichen Anforderungen ab.",
+      "exercise_de": "„Wir müssen die Speicherdauer begrenzen und die geltenden Aufbewahrungsfristen überwachen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-667",
+      "number": 667,
+      "day": 223,
+      "date": "2026-08-11",
+      "topic": "Löschverfahren",
+      "de": "das Löschverfahren",
+      "en": "deletion procedure / erasure procedure",
+      "el": "διαδικασία διαγραφής",
+      "meaning_de": "Eine festgelegte Vorgehensweise zur Löschung von Daten.",
+      "examples": {
+        "de": "Das Löschverfahren muss die unterschiedlichen Datenquellen berücksichtigen.",
+        "en": "The deletion procedure must consider the different data sources.",
+        "el": "Η διαδικασία διαγραφής πρέπει να λαμβάνει υπόψη τις διαφορετικές πηγές δεδομένων."
+      },
+      "phrase": {
+        "de": "Löschverfahren festlegen",
+        "en": "establish a deletion procedure",
+        "el": "καθορίζω διαδικασία διαγραφής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Entfernen einer Datei aus einem Verzeichnis ist nicht zwangsläufig eine sichere Löschung. Die technische Methode muss zum Schutzbedarf und Speichermedium passen.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Daten vollständig und sicher gelöscht wurden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-668",
+      "number": 668,
+      "day": 223,
+      "date": "2026-08-11",
+      "topic": "Löschverfahren",
+      "de": "die sichere Löschung",
+      "en": "secure deletion / secure erasure",
+      "el": "ασφαλής διαγραφή",
+      "meaning_de": "Die Löschung von Daten mit geeigneten Maßnahmen, um eine unbefugte Wiederherstellung zu verhindern.",
+      "examples": {
+        "de": "Die sichere Löschung muss bei der Entsorgung von Datenträgern berücksichtigt werden.",
+        "en": "Secure deletion must be considered when disposing of storage media.",
+        "el": "Η ασφαλής διαγραφή πρέπει να λαμβάνεται υπόψη κατά την απόρριψη μέσων αποθήκευσης."
+      },
+      "phrase": {
+        "de": "Daten sicher löschen",
+        "en": "securely erase data",
+        "el": "διαγράφω δεδομένα με ασφάλεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Entfernen einer Datei aus einem Verzeichnis ist nicht zwangsläufig eine sichere Löschung. Die technische Methode muss zum Schutzbedarf und Speichermedium passen.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Daten vollständig und sicher gelöscht wurden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-669",
+      "number": 669,
+      "day": 223,
+      "date": "2026-08-11",
+      "topic": "Löschverfahren",
+      "de": "die Löschbestätigung",
+      "en": "deletion confirmation",
+      "el": "επιβεβαίωση διαγραφής",
+      "meaning_de": "Eine Bestätigung, dass eine vorgesehene Löschung durchgeführt wurde.",
+      "examples": {
+        "de": "Nach der Datenlöschung kann eine Löschbestätigung erforderlich sein.",
+        "en": "A deletion confirmation may be required after the data has been erased.",
+        "el": "Μετά τη διαγραφή δεδομένων μπορεί να απαιτείται επιβεβαίωση διαγραφής."
+      },
+      "phrase": {
+        "de": "Löschung bestätigen",
+        "en": "confirm deletion",
+        "el": "επιβεβαιώνω τη διαγραφή"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Entfernen einer Datei aus einem Verzeichnis ist nicht zwangsläufig eine sichere Löschung. Die technische Methode muss zum Schutzbedarf und Speichermedium passen.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Daten vollständig und sicher gelöscht wurden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-670",
+      "number": 670,
+      "day": 224,
+      "date": "2026-08-12",
+      "topic": "Datenträgerentsorgung",
+      "de": "der Datenträger",
+      "en": "storage medium / data carrier",
+      "el": "μέσο αποθήκευσης δεδομένων",
+      "meaning_de": "Ein physisches Medium zur Speicherung von Daten.",
+      "examples": {
+        "de": "Vor der Entsorgung eines Datenträgers müssen die gespeicherten Informationen angemessen geschützt werden.",
+        "en": "Before disposing of a storage medium, the stored information must be adequately protected.",
+        "el": "Πριν από την απόρριψη ενός μέσου αποθήκευσης δεδομένων, οι αποθηκευμένες πληροφορίες πρέπει να προστατεύονται κατάλληλα."
+      },
+      "phrase": {
+        "de": "Datenträger entsorgen",
+        "en": "dispose of storage media",
+        "el": "απορρίπτω μέσα αποθήκευσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Vernichtungszertifikat ist ein Nachweis, ersetzt aber nicht automatisch die Bewertung der Zuverlässigkeit des Dienstleisters und des verwendeten Vernichtungsverfahrens.",
+      "exercise_de": "„Wir müssen nachweisen können, dass die Datenträger sicher vernichtet wurden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-671",
+      "number": 671,
+      "day": 224,
+      "date": "2026-08-12",
+      "topic": "Datenträgerentsorgung",
+      "de": "die Datenträgervernichtung",
+      "en": "storage media destruction",
+      "el": "καταστροφή μέσων αποθήκευσης",
+      "meaning_de": "Die physische Zerstörung von Datenträgern, um die Wiederherstellung gespeicherter Informationen zu verhindern.",
+      "examples": {
+        "de": "Die Datenträgervernichtung muss dem Schutzbedarf der Informationen entsprechen.",
+        "en": "Storage media destruction must be appropriate to the protection requirements of the information.",
+        "el": "Η καταστροφή μέσων αποθήκευσης πρέπει να ανταποκρίνεται στις απαιτήσεις προστασίας των πληροφοριών."
+      },
+      "phrase": {
+        "de": "Datenträger vernichten",
+        "en": "destroy storage media",
+        "el": "καταστρέφω μέσα αποθήκευσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Vernichtungszertifikat ist ein Nachweis, ersetzt aber nicht automatisch die Bewertung der Zuverlässigkeit des Dienstleisters und des verwendeten Vernichtungsverfahrens.",
+      "exercise_de": "„Wir müssen nachweisen können, dass die Datenträger sicher vernichtet wurden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-672",
+      "number": 672,
+      "day": 224,
+      "date": "2026-08-12",
+      "topic": "Datenträgerentsorgung",
+      "de": "das Vernichtungszertifikat",
+      "en": "certificate of destruction",
+      "el": "πιστοποιητικό καταστροφής",
+      "meaning_de": "Ein Dokument, das die Durchführung einer bestimmten Vernichtung bestätigt.",
+      "examples": {
+        "de": "Der Dienstleister stellt nach der Datenträgervernichtung ein Vernichtungszertifikat bereit.",
+        "en": "The service provider provides a certificate of destruction after destroying the storage media.",
+        "el": "Ο πάροχος υπηρεσιών παρέχει πιστοποιητικό καταστροφής μετά την καταστροφή των μέσων αποθήκευσης."
+      },
+      "phrase": {
+        "de": "Vernichtungszertifikat anfordern",
+        "en": "request a certificate of destruction",
+        "el": "ζητώ πιστοποιητικό καταστροφής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Vernichtungszertifikat ist ein Nachweis, ersetzt aber nicht automatisch die Bewertung der Zuverlässigkeit des Dienstleisters und des verwendeten Vernichtungsverfahrens.",
+      "exercise_de": "„Wir müssen nachweisen können, dass die Datenträger sicher vernichtet wurden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-673",
+      "number": 673,
+      "day": 225,
+      "date": "2026-08-13",
+      "topic": "Datenarchivierung",
+      "de": "das Datenarchiv",
+      "en": "data archive",
+      "el": "αρχείο δεδομένων",
+      "meaning_de": "Ein Speicherbereich für Daten, die nicht mehr regelmäßig im operativen Betrieb benötigt werden.",
+      "examples": {
+        "de": "Der Zugriff auf das Datenarchiv muss angemessen beschränkt werden.",
+        "en": "Access to the data archive must be appropriately restricted.",
+        "el": "Η πρόσβαση στο αρχείο δεδομένων πρέπει να περιορίζεται κατάλληλα."
+      },
+      "phrase": {
+        "de": "Daten archivieren",
+        "en": "archive data",
+        "el": "αρχειοθετώ δεδομένα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Archivierte personenbezogene Daten unterliegen weiterhin den Datenschutzanforderungen. Die Archivierung beendet nicht automatisch die Verarbeitung.",
+      "exercise_de": "„Archivierte personenbezogene Daten müssen weiterhin angemessen geschützt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-674",
+      "number": 674,
+      "day": 225,
+      "date": "2026-08-13",
+      "topic": "Datenarchivierung",
+      "de": "die Archivierungsregel",
+      "en": "archiving rule",
+      "el": "κανόνας αρχειοθέτησης",
+      "meaning_de": "Eine Festlegung, welche Daten unter welchen Voraussetzungen archiviert werden.",
+      "examples": {
+        "de": "Die Archivierungsregeln müssen mit den Aufbewahrungsanforderungen vereinbar sein.",
+        "en": "The archiving rules must be consistent with the retention requirements.",
+        "el": "Οι κανόνες αρχειοθέτησης πρέπει να είναι συμβατοί με τις απαιτήσεις διατήρησης."
+      },
+      "phrase": {
+        "de": "Archivierungsregeln definieren",
+        "en": "define archiving rules",
+        "el": "καθορίζω κανόνες αρχειοθέτησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Archivierte personenbezogene Daten unterliegen weiterhin den Datenschutzanforderungen. Die Archivierung beendet nicht automatisch die Verarbeitung.",
+      "exercise_de": "„Archivierte personenbezogene Daten müssen weiterhin angemessen geschützt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-675",
+      "number": 675,
+      "day": 225,
+      "date": "2026-08-13",
+      "topic": "Datenarchivierung",
+      "de": "der Archivzugriff",
+      "en": "archive access",
+      "el": "πρόσβαση στο αρχείο",
+      "meaning_de": "Die Berechtigung zum Zugriff auf archivierte Informationen.",
+      "examples": {
+        "de": "Der Archivzugriff wird nur autorisierten Mitarbeitern gewährt.",
+        "en": "Archive access is granted only to authorized employees.",
+        "el": "Η πρόσβαση στο αρχείο παρέχεται μόνο σε εξουσιοδοτημένους εργαζομένους."
+      },
+      "phrase": {
+        "de": "Archivzugriff beschränken",
+        "en": "restrict archive access",
+        "el": "περιορίζω την πρόσβαση στο αρχείο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Archivierte personenbezogene Daten unterliegen weiterhin den Datenschutzanforderungen. Die Archivierung beendet nicht automatisch die Verarbeitung.",
+      "exercise_de": "„Archivierte personenbezogene Daten müssen weiterhin angemessen geschützt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-676",
+      "number": 676,
+      "day": 226,
+      "date": "2026-08-14",
+      "topic": "Datenklassifizierung",
+      "de": "die Datenkategorie",
+      "en": "data category",
+      "el": "κατηγορία δεδομένων",
+      "meaning_de": "Eine Gruppe von Daten mit gemeinsamen Merkmalen.",
+      "examples": {
+        "de": "Für jede relevante Datenkategorie müssen wir den Verarbeitungszweck bestimmen.",
+        "en": "We must determine the processing purpose for each relevant data category.",
+        "el": "Πρέπει να καθορίσουμε τον σκοπό επεξεργασίας για κάθε σχετική κατηγορία δεδομένων."
+      },
+      "phrase": {
+        "de": "Datenkategorien bestimmen",
+        "en": "determine data categories",
+        "el": "καθορίζω κατηγορίες δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Einstufung als „vertraulich“ ist nicht gleichbedeutend mit der rechtlichen Einordnung als personenbezogenes Datum. Beide Klassifizierungen verfolgen unterschiedliche Zwecke.",
+      "exercise_de": "„Wir müssen personenbezogene Daten identifizieren und entsprechend ihrem Schutzbedarf behandeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-677",
+      "number": 677,
+      "day": 226,
+      "date": "2026-08-14",
+      "topic": "Datenklassifizierung",
+      "de": "die Vertraulichkeitsstufe",
+      "en": "confidentiality level",
+      "el": "επίπεδο εμπιστευτικότητας",
+      "meaning_de": "Eine Einstufung von Informationen nach ihrem Vertraulichkeitsbedarf.",
+      "examples": {
+        "de": "Die Vertraulichkeitsstufe beeinflusst die erforderlichen Zugriffsbeschränkungen.",
+        "en": "The confidentiality level influences the required access restrictions.",
+        "el": "Το επίπεδο εμπιστευτικότητας επηρεάζει τους απαιτούμενους περιορισμούς πρόσβασης."
+      },
+      "phrase": {
+        "de": "Vertraulichkeitsstufe festlegen",
+        "en": "define a confidentiality level",
+        "el": "καθορίζω επίπεδο εμπιστευτικότητας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Einstufung als „vertraulich“ ist nicht gleichbedeutend mit der rechtlichen Einordnung als personenbezogenes Datum. Beide Klassifizierungen verfolgen unterschiedliche Zwecke.",
+      "exercise_de": "„Wir müssen personenbezogene Daten identifizieren und entsprechend ihrem Schutzbedarf behandeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-678",
+      "number": 678,
+      "day": 226,
+      "date": "2026-08-14",
+      "topic": "Datenklassifizierung",
+      "de": "die Datenkennzeichnung",
+      "en": "data labelling",
+      "el": "επισήμανση δεδομένων",
+      "meaning_de": "Die Kennzeichnung von Daten entsprechend einer festgelegten Klassifizierung.",
+      "examples": {
+        "de": "Eine eindeutige Datenkennzeichnung unterstützt den angemessenen Umgang mit vertraulichen Informationen.",
+        "en": "Clear data labelling supports the appropriate handling of confidential information.",
+        "el": "Η σαφής επισήμανση δεδομένων υποστηρίζει τον κατάλληλο χειρισμό εμπιστευτικών πληροφοριών."
+      },
+      "phrase": {
+        "de": "Daten kennzeichnen",
+        "en": "label data",
+        "el": "επισημαίνω δεδομένα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Einstufung als „vertraulich“ ist nicht gleichbedeutend mit der rechtlichen Einordnung als personenbezogenes Datum. Beide Klassifizierungen verfolgen unterschiedliche Zwecke.",
+      "exercise_de": "„Wir müssen personenbezogene Daten identifizieren und entsprechend ihrem Schutzbedarf behandeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-679",
+      "number": 679,
+      "day": 227,
+      "date": "2026-08-15",
+      "topic": "Beschäftigtendaten",
+      "de": "die Beschäftigtendaten",
+      "en": "employee personal data",
+      "el": "δεδομένα προσωπικού χαρακτήρα εργαζομένων",
+      "meaning_de": "Personenbezogene Daten, die im Zusammenhang mit einem Beschäftigungsverhältnis verarbeitet werden.",
+      "examples": {
+        "de": "Beschäftigtendaten müssen entsprechend den geltenden Datenschutzanforderungen verarbeitet werden.",
+        "en": "Employee personal data must be processed in accordance with applicable data protection requirements.",
+        "el": "Τα δεδομένα προσωπικού χαρακτήρα εργαζομένων πρέπει να υποβάλλονται σε επεξεργασία σύμφωνα με τις ισχύουσες απαιτήσεις προστασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Beschäftigtendaten schützen",
+        "en": "protect employee personal data",
+        "el": "προστατεύω δεδομένα εργαζομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Beschäftigtendatenschutz kann neben der DSGVO auch nationalen Regelungen unterliegen. In Deutschland sind insbesondere die jeweils anwendbaren beschäftigungsdatenschutzrechtlichen Vorschriften zu prüfen.",
+      "exercise_de": "„Wir müssen sicherstellen, dass nur berechtigte Mitarbeiter Zugriff auf Personalakten haben.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-680",
+      "number": 680,
+      "day": 227,
+      "date": "2026-08-15",
+      "topic": "Beschäftigtendaten",
+      "de": "die Personalakte",
+      "en": "personnel file / employee file",
+      "el": "προσωπικός φάκελος εργαζομένου",
+      "meaning_de": "Eine Sammlung relevanter Unterlagen über ein Beschäftigungsverhältnis.",
+      "examples": {
+        "de": "Der Zugriff auf die Personalakte muss auf berechtigte Personen beschränkt werden.",
+        "en": "Access to the personnel file must be restricted to authorized persons.",
+        "el": "Η πρόσβαση στον προσωπικό φάκελο εργαζομένου πρέπει να περιορίζεται σε εξουσιοδοτημένα άτομα."
+      },
+      "phrase": {
+        "de": "Personalakte verwalten",
+        "en": "manage personnel files",
+        "el": "διαχειρίζομαι φακέλους προσωπικού"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Beschäftigtendatenschutz kann neben der DSGVO auch nationalen Regelungen unterliegen. In Deutschland sind insbesondere die jeweils anwendbaren beschäftigungsdatenschutzrechtlichen Vorschriften zu prüfen.",
+      "exercise_de": "„Wir müssen sicherstellen, dass nur berechtigte Mitarbeiter Zugriff auf Personalakten haben.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-681",
+      "number": 681,
+      "day": 227,
+      "date": "2026-08-15",
+      "topic": "Beschäftigtendaten",
+      "de": "die Personaldatenverarbeitung",
+      "en": "HR data processing",
+      "el": "επεξεργασία δεδομένων προσωπικού",
+      "meaning_de": "Die Verarbeitung personenbezogener Daten im Rahmen personalbezogener Tätigkeiten.",
+      "examples": {
+        "de": "Die Personaldatenverarbeitung muss auf geeigneten Rechtsgrundlagen beruhen.",
+        "en": "HR data processing must be based on appropriate legal grounds.",
+        "el": "Η επεξεργασία δεδομένων προσωπικού πρέπει να βασίζεται σε κατάλληλες νομικές βάσεις."
+      },
+      "phrase": {
+        "de": "Personaldaten verarbeiten",
+        "en": "process HR data",
+        "el": "επεξεργάζομαι δεδομένα προσωπικού"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Beschäftigtendatenschutz kann neben der DSGVO auch nationalen Regelungen unterliegen. In Deutschland sind insbesondere die jeweils anwendbaren beschäftigungsdatenschutzrechtlichen Vorschriften zu prüfen.",
+      "exercise_de": "„Wir müssen sicherstellen, dass nur berechtigte Mitarbeiter Zugriff auf Personalakten haben.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-682",
+      "number": 682,
+      "day": 228,
+      "date": "2026-08-16",
+      "topic": "Bewerberdaten",
+      "de": "die Bewerberdaten",
+      "en": "applicant data / candidate personal data",
+      "el": "δεδομένα υποψηφίων",
+      "meaning_de": "Personenbezogene Daten, die im Rahmen eines Bewerbungsverfahrens verarbeitet werden.",
+      "examples": {
+        "de": "Bewerberdaten dürfen nur entsprechend den geltenden Anforderungen verarbeitet werden.",
+        "en": "Applicant data may only be processed in accordance with applicable requirements.",
+        "el": "Τα δεδομένα υποψηφίων επιτρέπεται να υποβάλλονται σε επεξεργασία μόνο σύμφωνα με τις ισχύουσες απαιτήσεις."
+      },
+      "phrase": {
+        "de": "Bewerberdaten verarbeiten",
+        "en": "process applicant data",
+        "el": "επεξεργάζομαι δεδομένα υποψηφίων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Für Bewerberdaten gibt es nicht in jeder Situation eine einheitliche gesetzliche Löschfrist. Die Aufbewahrung muss anhand der konkreten rechtlichen und tatsächlichen Umstände bewertet werden.",
+      "exercise_de": "„Wir müssen festlegen, wie lange Bewerberdaten nach Abschluss des Bewerbungsverfahrens aufbewahrt werden dürfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-683",
+      "number": 683,
+      "day": 228,
+      "date": "2026-08-16",
+      "topic": "Bewerberdaten",
+      "de": "das Bewerbungsverfahren",
+      "en": "recruitment process / application process",
+      "el": "διαδικασία πρόσληψης",
+      "meaning_de": "Die organisatorische Abwicklung einer Bewerbung bis zur Entscheidung über eine mögliche Einstellung.",
+      "examples": {
+        "de": "Im Bewerbungsverfahren müssen die Datenschutzanforderungen berücksichtigt werden.",
+        "en": "Data protection requirements must be considered during the recruitment process.",
+        "el": "Οι απαιτήσεις προστασίας δεδομένων πρέπει να λαμβάνονται υπόψη κατά τη διαδικασία πρόσληψης."
+      },
+      "phrase": {
+        "de": "Bewerbungsverfahren durchführen",
+        "en": "conduct a recruitment process",
+        "el": "διεξάγω διαδικασία πρόσληψης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Für Bewerberdaten gibt es nicht in jeder Situation eine einheitliche gesetzliche Löschfrist. Die Aufbewahrung muss anhand der konkreten rechtlichen und tatsächlichen Umstände bewertet werden.",
+      "exercise_de": "„Wir müssen festlegen, wie lange Bewerberdaten nach Abschluss des Bewerbungsverfahrens aufbewahrt werden dürfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-684",
+      "number": 684,
+      "day": 228,
+      "date": "2026-08-16",
+      "topic": "Bewerberdaten",
+      "de": "die Bewerberdatenlöschung",
+      "en": "deletion of applicant data",
+      "el": "διαγραφή δεδομένων υποψηφίων",
+      "meaning_de": "Die Löschung personenbezogener Bewerberdaten nach Wegfall der zulässigen Aufbewahrungsgründe.",
+      "examples": {
+        "de": "Die Bewerberdatenlöschung muss die geltenden Aufbewahrungsanforderungen berücksichtigen.",
+        "en": "The deletion of applicant data must take the applicable retention requirements into account.",
+        "el": "Η διαγραφή δεδομένων υποψηφίων πρέπει να λαμβάνει υπόψη τις ισχύουσες απαιτήσεις διατήρησης."
+      },
+      "phrase": {
+        "de": "Bewerberdaten löschen",
+        "en": "delete applicant data",
+        "el": "διαγράφω δεδομένα υποψηφίων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Für Bewerberdaten gibt es nicht in jeder Situation eine einheitliche gesetzliche Löschfrist. Die Aufbewahrung muss anhand der konkreten rechtlichen und tatsächlichen Umstände bewertet werden.",
+      "exercise_de": "„Wir müssen festlegen, wie lange Bewerberdaten nach Abschluss des Bewerbungsverfahrens aufbewahrt werden dürfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-685",
+      "number": 685,
+      "day": 229,
+      "date": "2026-08-17",
+      "topic": "Mitarbeiterüberwachung",
+      "de": "die Mitarbeiterüberwachung",
+      "en": "employee monitoring",
+      "el": "παρακολούθηση εργαζομένων",
+      "meaning_de": "Die Beobachtung oder Auswertung bestimmter Aktivitäten von Beschäftigten.",
+      "examples": {
+        "de": "Die Mitarbeiterüberwachung muss datenschutzrechtlich sorgfältig bewertet werden.",
+        "en": "Employee monitoring must be carefully assessed from a data protection perspective.",
+        "el": "Η παρακολούθηση εργαζομένων πρέπει να αξιολογείται προσεκτικά από την άποψη της προστασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Mitarbeiterüberwachung prüfen",
+        "en": "assess employee monitoring",
+        "el": "αξιολογώ την παρακολούθηση εργαζομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein berechtigtes Sicherheitsinteresse rechtfertigt nicht automatisch jede Form der Mitarbeiterüberwachung. Erforderlichkeit, Rechtsgrundlage, Transparenz und gegebenenfalls Mitbestimmungsrechte müssen geprüft werden.",
+      "exercise_de": "„Wir müssen bewerten, ob die geplante Mitarbeiterüberwachung erforderlich und verhältnismäßig ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-686",
+      "number": 686,
+      "day": 229,
+      "date": "2026-08-17",
+      "topic": "Mitarbeiterüberwachung",
+      "de": "die Leistungsüberwachung",
+      "en": "performance monitoring",
+      "el": "παρακολούθηση απόδοσης",
+      "meaning_de": "Die systematische Erfassung oder Bewertung der Arbeitsleistung.",
+      "examples": {
+        "de": "Eine automatisierte Leistungsüberwachung kann erhebliche Datenschutzfragen aufwerfen.",
+        "en": "Automated performance monitoring can raise significant data protection concerns.",
+        "el": "Η αυτοματοποιημένη παρακολούθηση απόδοσης μπορεί να εγείρει σημαντικά ζητήματα προστασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Arbeitsleistung überwachen",
+        "en": "monitor employee performance",
+        "el": "παρακολουθώ την απόδοση εργαζομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein berechtigtes Sicherheitsinteresse rechtfertigt nicht automatisch jede Form der Mitarbeiterüberwachung. Erforderlichkeit, Rechtsgrundlage, Transparenz und gegebenenfalls Mitbestimmungsrechte müssen geprüft werden.",
+      "exercise_de": "„Wir müssen bewerten, ob die geplante Mitarbeiterüberwachung erforderlich und verhältnismäßig ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-687",
+      "number": 687,
+      "day": 229,
+      "date": "2026-08-17",
+      "topic": "Mitarbeiterüberwachung",
+      "de": "die Verhältnismäßigkeit",
+      "en": "proportionality",
+      "el": "αναλογικότητα",
+      "meaning_de": "Der Grundsatz, dass eine Maßnahme in einem angemessenen Verhältnis zu ihrem Zweck stehen muss.",
+      "examples": {
+        "de": "Bei der Mitarbeiterüberwachung müssen wir die Verhältnismäßigkeit berücksichtigen.",
+        "en": "We must consider proportionality when assessing employee monitoring.",
+        "el": "Πρέπει να λαμβάνουμε υπόψη την αναλογικότητα κατά την αξιολόγηση της παρακολούθησης εργαζομένων."
+      },
+      "phrase": {
+        "de": "Verhältnismäßigkeit prüfen",
+        "en": "assess proportionality",
+        "el": "αξιολογώ την αναλογικότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein berechtigtes Sicherheitsinteresse rechtfertigt nicht automatisch jede Form der Mitarbeiterüberwachung. Erforderlichkeit, Rechtsgrundlage, Transparenz und gegebenenfalls Mitbestimmungsrechte müssen geprüft werden.",
+      "exercise_de": "„Wir müssen bewerten, ob die geplante Mitarbeiterüberwachung erforderlich und verhältnismäßig ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-688",
+      "number": 688,
+      "day": 230,
+      "date": "2026-08-18",
+      "topic": "Betriebsrat und Datenschutz",
+      "de": "der Betriebsrat",
+      "en": "works council",
+      "el": "συμβούλιο εργαζομένων",
+      "meaning_de": "Die gewählte Interessenvertretung der Beschäftigten in einem Betrieb.",
+      "examples": {
+        "de": "Bei bestimmten technischen Systemen kann eine Beteiligung des Betriebsrats erforderlich sein.",
+        "en": "The involvement of the works council may be required for certain technical systems.",
+        "el": "Η συμμετοχή του συμβουλίου εργαζομένων μπορεί να απαιτείται για ορισμένα τεχνικά συστήματα."
+      },
+      "phrase": {
+        "de": "Betriebsrat einbeziehen",
+        "en": "involve the works council",
+        "el": "εμπλέκω το συμβούλιο εργαζομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Betriebsvereinbarung ersetzt nicht automatisch die Prüfung der datenschutzrechtlichen Anforderungen. Mitbestimmungsrecht und Datenschutzrecht müssen gemeinsam berücksichtigt werden.",
+      "exercise_de": "„Vor der Einführung des Systems müssen wir prüfen, ob der Betriebsrat beteiligt werden muss.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-689",
+      "number": 689,
+      "day": 230,
+      "date": "2026-08-18",
+      "topic": "Betriebsrat und Datenschutz",
+      "de": "die Mitbestimmung",
+      "en": "co-determination",
+      "el": "συναπόφαση / συμμετοχή στη λήψη αποφάσεων",
+      "meaning_de": "Gesetzlich geregelte Beteiligungsrechte der Arbeitnehmervertretung bei bestimmten betrieblichen Entscheidungen.",
+      "examples": {
+        "de": "Vor der Einführung eines neuen Überwachungssystems müssen mögliche Mitbestimmungsrechte geprüft werden.",
+        "en": "Potential co-determination rights must be assessed before introducing a new monitoring system.",
+        "el": "Πρέπει να εξεταστούν πιθανά δικαιώματα συναπόφασης πριν από την εισαγωγή νέου συστήματος παρακολούθησης."
+      },
+      "phrase": {
+        "de": "Mitbestimmungsrechte berücksichtigen",
+        "en": "consider co-determination rights",
+        "el": "λαμβάνω υπόψη δικαιώματα συναπόφασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Betriebsvereinbarung ersetzt nicht automatisch die Prüfung der datenschutzrechtlichen Anforderungen. Mitbestimmungsrecht und Datenschutzrecht müssen gemeinsam berücksichtigt werden.",
+      "exercise_de": "„Vor der Einführung des Systems müssen wir prüfen, ob der Betriebsrat beteiligt werden muss.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-690",
+      "number": 690,
+      "day": 230,
+      "date": "2026-08-18",
+      "topic": "Betriebsrat und Datenschutz",
+      "de": "die Betriebsvereinbarung",
+      "en": "works agreement",
+      "el": "επιχειρησιακή συμφωνία",
+      "meaning_de": "Eine Vereinbarung zwischen Arbeitgeber und Betriebsrat über bestimmte betriebliche Angelegenheiten.",
+      "examples": {
+        "de": "Die Betriebsvereinbarung kann Regelungen zur Nutzung bestimmter IT-Systeme enthalten.",
+        "en": "The works agreement may contain rules governing the use of certain IT systems.",
+        "el": "Η επιχειρησιακή συμφωνία μπορεί να περιλαμβάνει κανόνες για τη χρήση ορισμένων συστημάτων πληροφορικής."
+      },
+      "phrase": {
+        "de": "Betriebsvereinbarung abschließen",
+        "en": "conclude a works agreement",
+        "el": "συνάπτω επιχειρησιακή συμφωνία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Betriebsvereinbarung ersetzt nicht automatisch die Prüfung der datenschutzrechtlichen Anforderungen. Mitbestimmungsrecht und Datenschutzrecht müssen gemeinsam berücksichtigt werden.",
+      "exercise_de": "„Vor der Einführung des Systems müssen wir prüfen, ob der Betriebsrat beteiligt werden muss.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-691",
+      "number": 691,
+      "day": 231,
+      "date": "2026-08-19",
+      "topic": "Datenschutz bei Zutrittssystemen",
+      "de": "das Zutrittsdatum",
+      "en": "access record / entry record",
+      "el": "δεδομένο καταγραφής εισόδου",
+      "meaning_de": "Eine Information über einen physischen Zutritt, beispielsweise Zeitpunkt oder Zutrittsbereich.",
+      "examples": {
+        "de": "Zutrittsdaten können personenbezogene Daten darstellen.",
+        "en": "Physical access records may constitute personal data.",
+        "el": "Τα δεδομένα καταγραφής φυσικής πρόσβασης μπορεί να αποτελούν δεδομένα προσωπικού χαρακτήρα."
+      },
+      "phrase": {
+        "de": "Zutrittsdaten verarbeiten",
+        "en": "process physical access records",
+        "el": "επεξεργάζομαι δεδομένα φυσικής πρόσβασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Daten aus Zutrittskontrollsystemen dürfen nicht automatisch für beliebige andere Zwecke, beispielsweise zur allgemeinen Leistungsüberwachung, verwendet werden.",
+      "exercise_de": "„Wir müssen prüfen, für welche Zwecke die Zutrittsdaten verwendet werden dürfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-692",
+      "number": 692,
+      "day": 231,
+      "date": "2026-08-19",
+      "topic": "Datenschutz bei Zutrittssystemen",
+      "de": "die Zutrittsprotokollierung",
+      "en": "physical access logging",
+      "el": "καταγραφή φυσικής πρόσβασης",
+      "meaning_de": "Die systematische Aufzeichnung von Zutrittsereignissen.",
+      "examples": {
+        "de": "Die Zutrittsprotokollierung muss auf einen festgelegten Zweck ausgerichtet sein.",
+        "en": "Physical access logging must serve a defined purpose.",
+        "el": "Η καταγραφή φυσικής πρόσβασης πρέπει να εξυπηρετεί καθορισμένο σκοπό."
+      },
+      "phrase": {
+        "de": "Zutritte protokollieren",
+        "en": "log physical access events",
+        "el": "καταγράφω συμβάντα φυσικής πρόσβασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Daten aus Zutrittskontrollsystemen dürfen nicht automatisch für beliebige andere Zwecke, beispielsweise zur allgemeinen Leistungsüberwachung, verwendet werden.",
+      "exercise_de": "„Wir müssen prüfen, für welche Zwecke die Zutrittsdaten verwendet werden dürfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-693",
+      "number": 693,
+      "day": 231,
+      "date": "2026-08-19",
+      "topic": "Datenschutz bei Zutrittssystemen",
+      "de": "die Zutrittsdatenauswertung",
+      "en": "analysis of physical access records",
+      "el": "ανάλυση δεδομένων φυσικής πρόσβασης",
+      "meaning_de": "Die Untersuchung gespeicherter Zutrittsinformationen.",
+      "examples": {
+        "de": "Eine Zutrittsdatenauswertung kann bei der Untersuchung eines Sicherheitsvorfalls erforderlich sein.",
+        "en": "An analysis of physical access records may be necessary when investigating a security incident.",
+        "el": "Η ανάλυση δεδομένων φυσικής πρόσβασης μπορεί να είναι απαραίτητη κατά τη διερεύνηση περιστατικού ασφάλειας."
+      },
+      "phrase": {
+        "de": "Zutrittsdaten auswerten",
+        "en": "analyze physical access records",
+        "el": "αναλύω δεδομένα φυσικής πρόσβασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Daten aus Zutrittskontrollsystemen dürfen nicht automatisch für beliebige andere Zwecke, beispielsweise zur allgemeinen Leistungsüberwachung, verwendet werden.",
+      "exercise_de": "„Wir müssen prüfen, für welche Zwecke die Zutrittsdaten verwendet werden dürfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-694",
+      "number": 694,
+      "day": 232,
+      "date": "2026-08-20",
+      "topic": "Datenschutz bei Videoüberwachung",
+      "de": "der Überwachungszweck",
+      "en": "purpose of surveillance",
+      "el": "σκοπός επιτήρησης",
+      "meaning_de": "Das festgelegte Ziel einer Überwachungsmaßnahme.",
+      "examples": {
+        "de": "Der Überwachungszweck muss vor dem Einsatz der Kameras bestimmt werden.",
+        "en": "The purpose of surveillance must be defined before the cameras are used.",
+        "el": "Ο σκοπός επιτήρησης πρέπει να καθορίζεται πριν από τη χρήση των καμερών."
+      },
+      "phrase": {
+        "de": "Überwachungszweck festlegen",
+        "en": "define the purpose of surveillance",
+        "el": "καθορίζω τον σκοπό επιτήρησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Für Videoaufzeichnungen gibt es keine pauschale DSGVO-Aufbewahrungsfrist, die unabhängig von Zweck und Umständen immer gilt.",
+      "exercise_de": "„Wir müssen den Zweck, den Erfassungsbereich und die Aufbewahrungsdauer der Videoüberwachung dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-695",
+      "number": 695,
+      "day": 232,
+      "date": "2026-08-20",
+      "topic": "Datenschutz bei Videoüberwachung",
+      "de": "der Erfassungsbereich",
+      "en": "area of coverage / monitored area",
+      "el": "περιοχή κάλυψης",
+      "meaning_de": "Der räumliche Bereich, der durch ein Überwachungssystem erfasst wird.",
+      "examples": {
+        "de": "Der Erfassungsbereich der Kamera muss auf das erforderliche Maß begrenzt werden.",
+        "en": "The camera's area of coverage must be limited to what is necessary.",
+        "el": "Η περιοχή κάλυψης της κάμερας πρέπει να περιορίζεται στο αναγκαίο μέτρο."
+      },
+      "phrase": {
+        "de": "Erfassungsbereich begrenzen",
+        "en": "limit the monitored area",
+        "el": "περιορίζω την περιοχή επιτήρησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Für Videoaufzeichnungen gibt es keine pauschale DSGVO-Aufbewahrungsfrist, die unabhängig von Zweck und Umständen immer gilt.",
+      "exercise_de": "„Wir müssen den Zweck, den Erfassungsbereich und die Aufbewahrungsdauer der Videoüberwachung dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-696",
+      "number": 696,
+      "day": 232,
+      "date": "2026-08-20",
+      "topic": "Datenschutz bei Videoüberwachung",
+      "de": "die Aufzeichnungsdauer",
+      "en": "recording retention period",
+      "el": "διάρκεια διατήρησης καταγραφών",
+      "meaning_de": "Die Zeitspanne, während der Videoaufzeichnungen gespeichert werden.",
+      "examples": {
+        "de": "Die Aufzeichnungsdauer muss anhand des Zwecks und der geltenden Anforderungen bestimmt werden.",
+        "en": "The recording retention period must be determined based on the purpose and applicable requirements.",
+        "el": "Η διάρκεια διατήρησης καταγραφών πρέπει να καθορίζεται βάσει του σκοπού και των ισχυουσών απαιτήσεων."
+      },
+      "phrase": {
+        "de": "Aufzeichnungsdauer festlegen",
+        "en": "define the recording retention period",
+        "el": "καθορίζω τη διάρκεια διατήρησης καταγραφών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Für Videoaufzeichnungen gibt es keine pauschale DSGVO-Aufbewahrungsfrist, die unabhängig von Zweck und Umständen immer gilt.",
+      "exercise_de": "„Wir müssen den Zweck, den Erfassungsbereich und die Aufbewahrungsdauer der Videoüberwachung dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-697",
+      "number": 697,
+      "day": 233,
+      "date": "2026-08-21",
+      "topic": "Datenschutz bei Sicherheitsprotokollen",
+      "de": "die Protokolldatei",
+      "en": "log file",
+      "el": "αρχείο καταγραφής",
+      "meaning_de": "Eine Datei, die Ereignisse und Aktivitäten eines Systems aufzeichnet.",
+      "examples": {
+        "de": "Eine Protokolldatei kann personenbezogene Informationen enthalten.",
+        "en": "A log file may contain personal data.",
+        "el": "Ένα αρχείο καταγραφής μπορεί να περιέχει δεδομένα προσωπικού χαρακτήρα."
+      },
+      "phrase": {
+        "de": "Protokolldateien auswerten",
+        "en": "analyze log files",
+        "el": "αναλύω αρχεία καταγραφής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Sicherheitsprotokollierung kann zur Informationssicherheit erforderlich sein. Trotzdem müssen Datenminimierung, Zweckbindung und Speicherbegrenzung berücksichtigt werden.",
+      "exercise_de": "„Wir müssen sicherstellen, dass nur berechtigte Personen Zugriff auf Sicherheitsprotokolle haben.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-698",
+      "number": 698,
+      "day": 233,
+      "date": "2026-08-21",
+      "topic": "Datenschutz bei Sicherheitsprotokollen",
+      "de": "die Protokollaufbewahrung",
+      "en": "log retention",
+      "el": "διατήρηση αρχείων καταγραφής",
+      "meaning_de": "Die Speicherung von Protokolldaten über einen festgelegten Zeitraum.",
+      "examples": {
+        "de": "Die Protokollaufbewahrung muss den Sicherheits- und Datenschutzanforderungen entsprechen.",
+        "en": "Log retention must comply with security and data protection requirements.",
+        "el": "Η διατήρηση αρχείων καταγραφής πρέπει να συμμορφώνεται με τις απαιτήσεις ασφάλειας και προστασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Protokolle aufbewahren",
+        "en": "retain logs",
+        "el": "διατηρώ αρχεία καταγραφής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Sicherheitsprotokollierung kann zur Informationssicherheit erforderlich sein. Trotzdem müssen Datenminimierung, Zweckbindung und Speicherbegrenzung berücksichtigt werden.",
+      "exercise_de": "„Wir müssen sicherstellen, dass nur berechtigte Personen Zugriff auf Sicherheitsprotokolle haben.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-699",
+      "number": 699,
+      "day": 233,
+      "date": "2026-08-21",
+      "topic": "Datenschutz bei Sicherheitsprotokollen",
+      "de": "die Protokollzugriffsbeschränkung",
+      "en": "restriction of access to logs",
+      "el": "περιορισμός πρόσβασης σε αρχεία καταγραφής",
+      "meaning_de": "Die Begrenzung des Zugriffs auf Protokolldaten auf berechtigte Personen.",
+      "examples": {
+        "de": "Die Protokollzugriffsbeschränkung schützt sensible Informationen vor unbefugter Einsicht.",
+        "en": "Restricting access to logs protects sensitive information against unauthorized viewing.",
+        "el": "Ο περιορισμός πρόσβασης σε αρχεία καταγραφής προστατεύει ευαίσθητες πληροφορίες από μη εξουσιοδοτημένη προβολή."
+      },
+      "phrase": {
+        "de": "Protokollzugriff beschränken",
+        "en": "restrict access to logs",
+        "el": "περιορίζω την πρόσβαση σε αρχεία καταγραφής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Sicherheitsprotokollierung kann zur Informationssicherheit erforderlich sein. Trotzdem müssen Datenminimierung, Zweckbindung und Speicherbegrenzung berücksichtigt werden.",
+      "exercise_de": "„Wir müssen sicherstellen, dass nur berechtigte Personen Zugriff auf Sicherheitsprotokolle haben.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-700",
+      "number": 700,
+      "day": 234,
+      "date": "2026-08-22",
+      "topic": "Datenschutzmanagement",
+      "de": "das Datenschutzmanagementsystem",
+      "en": "data protection management system",
+      "el": "σύστημα διαχείρισης προστασίας δεδομένων",
+      "meaning_de": "Ein strukturierter organisatorischer Rahmen zur Steuerung datenschutzrelevanter Aufgaben.",
+      "examples": {
+        "de": "Ein Datenschutzmanagementsystem unterstützt die systematische Umsetzung der Datenschutzanforderungen.",
+        "en": "A data protection management system supports the systematic implementation of data protection requirements.",
+        "el": "Ένα σύστημα διαχείρισης προστασίας δεδομένων υποστηρίζει τη συστηματική εφαρμογή των απαιτήσεων προστασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Datenschutzmanagement verbessern",
+        "en": "improve data protection management",
+        "el": "βελτιώνω τη διαχείριση προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die DSGVO schreibt nicht allgemein ein eigenständiges Datenschutzmanagementsystem nach einem bestimmten Modell vor. Ein solches System kann jedoch eine geeignete Organisationsmaßnahme sein.",
+      "exercise_de": "„Wir müssen klare Datenschutzprozesse und Verantwortlichkeiten festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-701",
+      "number": 701,
+      "day": 234,
+      "date": "2026-08-22",
+      "topic": "Datenschutzmanagement",
+      "de": "der Datenschutzprozess",
+      "en": "data protection process",
+      "el": "διαδικασία προστασίας δεδομένων",
+      "meaning_de": "Eine festgelegte Abfolge von Tätigkeiten zur Erfüllung datenschutzrechtlicher Anforderungen.",
+      "examples": {
+        "de": "Der Datenschutzprozess beschreibt die Bearbeitung von Betroffenenanfragen.",
+        "en": "The data protection process describes how data subject requests are handled.",
+        "el": "Η διαδικασία προστασίας δεδομένων περιγράφει τον τρόπο διαχείρισης αιτημάτων υποκειμένων των δεδομένων."
+      },
+      "phrase": {
+        "de": "Datenschutzprozesse definieren",
+        "en": "define data protection processes",
+        "el": "καθορίζω διαδικασίες προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die DSGVO schreibt nicht allgemein ein eigenständiges Datenschutzmanagementsystem nach einem bestimmten Modell vor. Ein solches System kann jedoch eine geeignete Organisationsmaßnahme sein.",
+      "exercise_de": "„Wir müssen klare Datenschutzprozesse und Verantwortlichkeiten festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-702",
+      "number": 702,
+      "day": 234,
+      "date": "2026-08-22",
+      "topic": "Datenschutzmanagement",
+      "de": "die Datenschutzverantwortlichkeit",
+      "en": "data protection responsibility",
+      "el": "ευθύνη προστασίας δεδομένων",
+      "meaning_de": "Die Zuordnung von Aufgaben und Pflichten im Datenschutz.",
+      "examples": {
+        "de": "Die Datenschutzverantwortlichkeiten müssen innerhalb der Organisation klar definiert sein.",
+        "en": "Data protection responsibilities must be clearly defined within the organization.",
+        "el": "Οι ευθύνες προστασίας δεδομένων πρέπει να είναι σαφώς καθορισμένες εντός του οργανισμού."
+      },
+      "phrase": {
+        "de": "Verantwortlichkeiten festlegen",
+        "en": "define responsibilities",
+        "el": "καθορίζω ευθύνες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die DSGVO schreibt nicht allgemein ein eigenständiges Datenschutzmanagementsystem nach einem bestimmten Modell vor. Ein solches System kann jedoch eine geeignete Organisationsmaßnahme sein.",
+      "exercise_de": "„Wir müssen klare Datenschutzprozesse und Verantwortlichkeiten festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-703",
+      "number": 703,
+      "day": 235,
+      "date": "2026-08-23",
+      "topic": "Datenschutzprüfung",
+      "de": "die Datenschutzprüfung",
+      "en": "data protection review / privacy assessment",
+      "el": "έλεγχος προστασίας δεδομένων",
+      "meaning_de": "Die Prüfung einer Tätigkeit oder eines Prozesses hinsichtlich datenschutzrechtlicher Anforderungen.",
+      "examples": {
+        "de": "Vor der Einführung eines neuen Systems führen wir eine Datenschutzprüfung durch.",
+        "en": "We conduct a data protection review before introducing a new system.",
+        "el": "Πραγματοποιούμε έλεγχο προστασίας δεδομένων πριν από την εισαγωγή νέου συστήματος."
+      },
+      "phrase": {
+        "de": "Datenschutzprüfung durchführen",
+        "en": "conduct a data protection review",
+        "el": "διενεργώ έλεγχο προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine formelle „Datenschutzfreigabe“ ist kein allgemeines Erfordernis der DSGVO. Sie kann Bestandteil eines internen Governance-Prozesses sein. Der Datenschutzbeauftragte ist dabei nicht automatisch die genehmigende Instanz.",
+      "exercise_de": "„Vor der Einführung des Systems müssen wir die datenschutzrechtlichen Anforderungen prüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-704",
+      "number": 704,
+      "day": 235,
+      "date": "2026-08-23",
+      "topic": "Datenschutzprüfung",
+      "de": "die Datenschutzbewertung",
+      "en": "data protection assessment",
+      "el": "αξιολόγηση προστασίας δεδομένων",
+      "meaning_de": "Die fachliche Bewertung eines Sachverhalts aus Datenschutzperspektive.",
+      "examples": {
+        "de": "Die Datenschutzbewertung berücksichtigt die geplanten Verarbeitungszwecke.",
+        "en": "The data protection assessment considers the planned processing purposes.",
+        "el": "Η αξιολόγηση προστασίας δεδομένων λαμβάνει υπόψη τους προγραμματισμένους σκοπούς επεξεργασίας."
+      },
+      "phrase": {
+        "de": "Datenschutzrisiken bewerten",
+        "en": "assess data protection risks",
+        "el": "αξιολογώ κινδύνους προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine formelle „Datenschutzfreigabe“ ist kein allgemeines Erfordernis der DSGVO. Sie kann Bestandteil eines internen Governance-Prozesses sein. Der Datenschutzbeauftragte ist dabei nicht automatisch die genehmigende Instanz.",
+      "exercise_de": "„Vor der Einführung des Systems müssen wir die datenschutzrechtlichen Anforderungen prüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-705",
+      "number": 705,
+      "day": 235,
+      "date": "2026-08-23",
+      "topic": "Datenschutzprüfung",
+      "de": "die Datenschutzfreigabe",
+      "en": "data protection approval / privacy sign-off",
+      "el": "έγκριση από πλευράς προστασίας δεδομένων",
+      "meaning_de": "Eine interne Bestätigung, dass festgelegte Datenschutzprüfungen abgeschlossen wurden.",
+      "examples": {
+        "de": "Vor dem Projektstart kann eine interne Datenschutzfreigabe vorgesehen sein.",
+        "en": "An internal privacy sign-off may be required before the project starts.",
+        "el": "Μπορεί να προβλέπεται εσωτερική έγκριση από πλευράς προστασίας δεδομένων πριν από την έναρξη του έργου."
+      },
+      "phrase": {
+        "de": "Datenschutzfreigabe einholen",
+        "en": "obtain privacy sign-off",
+        "el": "λαμβάνω έγκριση προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine formelle „Datenschutzfreigabe“ ist kein allgemeines Erfordernis der DSGVO. Sie kann Bestandteil eines internen Governance-Prozesses sein. Der Datenschutzbeauftragte ist dabei nicht automatisch die genehmigende Instanz.",
+      "exercise_de": "„Vor der Einführung des Systems müssen wir die datenschutzrechtlichen Anforderungen prüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-706",
+      "number": 706,
+      "day": 236,
+      "date": "2026-08-24",
+      "topic": "Datenschutz bei Projekten",
+      "de": "die Datenschutzanforderungsanalyse",
+      "en": "data protection requirements analysis",
+      "el": "ανάλυση απαιτήσεων προστασίας δεδομένων",
+      "meaning_de": "Die systematische Ermittlung datenschutzrechtlicher Anforderungen an ein Projekt.",
+      "examples": {
+        "de": "Die Datenschutzanforderungsanalyse sollte frühzeitig im Projekt durchgeführt werden.",
+        "en": "The data protection requirements analysis should be conducted early in the project.",
+        "el": "Η ανάλυση απαιτήσεων προστασίας δεδομένων πρέπει να πραγματοποιείται σε πρώιμο στάδιο του έργου."
+      },
+      "phrase": {
+        "de": "Datenschutzanforderungen analysieren",
+        "en": "analyze data protection requirements",
+        "el": "αναλύω απαιτήσεις προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Datenschutz sollte nicht erst kurz vor Projektabschluss geprüft werden. Frühzeitige Einbindung reduziert Nacharbeiten und kann Projektkosten senken.",
+      "exercise_de": "„Wir sollten den Datenschutzbeauftragten bereits in der Planungsphase einbeziehen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-707",
+      "number": 707,
+      "day": 236,
+      "date": "2026-08-24",
+      "topic": "Datenschutz bei Projekten",
+      "de": "die Projektbeteiligung",
+      "en": "project involvement",
+      "el": "συμμετοχή σε έργο",
+      "meaning_de": "Die Einbindung relevanter Personen oder Funktionen in ein Projekt.",
+      "examples": {
+        "de": "Eine frühzeitige Projektbeteiligung des Datenschutzbeauftragten kann spätere Probleme vermeiden.",
+        "en": "Early project involvement of the data protection officer can help prevent problems later.",
+        "el": "Η έγκαιρη συμμετοχή του υπευθύνου προστασίας δεδομένων στο έργο μπορεί να βοηθήσει στην αποφυγή μελλοντικών προβλημάτων."
+      },
+      "phrase": {
+        "de": "frühzeitig einbeziehen",
+        "en": "involve at an early stage",
+        "el": "εμπλέκω σε πρώιμο στάδιο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Datenschutz sollte nicht erst kurz vor Projektabschluss geprüft werden. Frühzeitige Einbindung reduziert Nacharbeiten und kann Projektkosten senken.",
+      "exercise_de": "„Wir sollten den Datenschutzbeauftragten bereits in der Planungsphase einbeziehen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-708",
+      "number": 708,
+      "day": 236,
+      "date": "2026-08-24",
+      "topic": "Datenschutz bei Projekten",
+      "de": "die Datenschutzanforderungsumsetzung",
+      "en": "implementation of data protection requirements",
+      "el": "εφαρμογή απαιτήσεων προστασίας δεδομένων",
+      "meaning_de": "Die praktische Berücksichtigung datenschutzrechtlicher Anforderungen in einem Projekt.",
+      "examples": {
+        "de": "Die Umsetzung der Datenschutzanforderungen muss vor der Inbetriebnahme überprüft werden.",
+        "en": "The implementation of data protection requirements must be reviewed before the system goes live.",
+        "el": "Η εφαρμογή των απαιτήσεων προστασίας δεδομένων πρέπει να ελέγχεται πριν από την έναρξη λειτουργίας του συστήματος."
+      },
+      "phrase": {
+        "de": "Anforderungen umsetzen",
+        "en": "implement requirements",
+        "el": "εφαρμόζω απαιτήσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Datenschutz sollte nicht erst kurz vor Projektabschluss geprüft werden. Frühzeitige Einbindung reduziert Nacharbeiten und kann Projektkosten senken.",
+      "exercise_de": "„Wir sollten den Datenschutzbeauftragten bereits in der Planungsphase einbeziehen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-709",
+      "number": 709,
+      "day": 237,
+      "date": "2026-08-25",
+      "topic": "Datenschutzvorfälle bearbeiten",
+      "de": "die Datenschutzvorfallbearbeitung",
+      "en": "personal data breach handling",
+      "el": "διαχείριση περιστατικού παραβίασης δεδομένων",
+      "meaning_de": "Die strukturierte Bearbeitung eines möglichen oder bestätigten Datenschutzvorfalls.",
+      "examples": {
+        "de": "Die Datenschutzvorfallbearbeitung muss eine schnelle Bewertung möglicher Risiken ermöglichen.",
+        "en": "Personal data breach handling must enable a prompt assessment of potential risks.",
+        "el": "Η διαχείριση περιστατικού παραβίασης δεδομένων πρέπει να επιτρέπει την άμεση αξιολόγηση πιθανών κινδύνων."
+      },
+      "phrase": {
+        "de": "Datenschutzvorfall bearbeiten",
+        "en": "handle a personal data breach",
+        "el": "διαχειρίζομαι παραβίαση δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nach Art. 33 Abs. 5 DSGVO muss der Verantwortliche Verletzungen des Schutzes personenbezogener Daten dokumentieren, auch wenn nicht jede Verletzung meldepflichtig ist.",
+      "exercise_de": "„Wir müssen den Vorfall dokumentieren und die möglichen Risiken für betroffene Personen bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-710",
+      "number": 710,
+      "day": 237,
+      "date": "2026-08-25",
+      "topic": "Datenschutzvorfälle bearbeiten",
+      "de": "die Vorfallklassifizierung",
+      "en": "incident classification",
+      "el": "ταξινόμηση περιστατικού",
+      "meaning_de": "Die Einordnung eines Ereignisses anhand festgelegter Kriterien.",
+      "examples": {
+        "de": "Die Vorfallklassifizierung hilft bei der Bestimmung der erforderlichen Maßnahmen.",
+        "en": "Incident classification helps determine the required actions.",
+        "el": "Η ταξινόμηση περιστατικού βοηθά στον καθορισμό των απαιτούμενων ενεργειών."
+      },
+      "phrase": {
+        "de": "Vorfall klassifizieren",
+        "en": "classify an incident",
+        "el": "ταξινομώ ένα περιστατικό"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nach Art. 33 Abs. 5 DSGVO muss der Verantwortliche Verletzungen des Schutzes personenbezogener Daten dokumentieren, auch wenn nicht jede Verletzung meldepflichtig ist.",
+      "exercise_de": "„Wir müssen den Vorfall dokumentieren und die möglichen Risiken für betroffene Personen bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-711",
+      "number": 711,
+      "day": 237,
+      "date": "2026-08-25",
+      "topic": "Datenschutzvorfälle bearbeiten",
+      "de": "die Vorfalldokumentation",
+      "en": "incident documentation",
+      "el": "τεκμηρίωση περιστατικού",
+      "meaning_de": "Die systematische Erfassung relevanter Informationen über einen Vorfall.",
+      "examples": {
+        "de": "Die Vorfalldokumentation muss die wesentlichen Fakten und Entscheidungen enthalten.",
+        "en": "The incident documentation must contain the key facts and decisions.",
+        "el": "Η τεκμηρίωση περιστατικού πρέπει να περιλαμβάνει τα βασικά γεγονότα και τις αποφάσεις."
+      },
+      "phrase": {
+        "de": "Vorfall dokumentieren",
+        "en": "document an incident",
+        "el": "τεκμηριώνω ένα περιστατικό"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nach Art. 33 Abs. 5 DSGVO muss der Verantwortliche Verletzungen des Schutzes personenbezogener Daten dokumentieren, auch wenn nicht jede Verletzung meldepflichtig ist.",
+      "exercise_de": "„Wir müssen den Vorfall dokumentieren und die möglichen Risiken für betroffene Personen bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-712",
+      "number": 712,
+      "day": 238,
+      "date": "2026-08-26",
+      "topic": "Datenschutzmaßnahmen verfolgen",
+      "de": "die Datenschutzmaßnahme",
+      "en": "data protection measure",
+      "el": "μέτρο προστασίας δεδομένων",
+      "meaning_de": "Eine Maßnahme zur Erfüllung von Datenschutzanforderungen oder Verringerung von Datenschutzrisiken.",
+      "examples": {
+        "de": "Die Datenschutzmaßnahme soll das Risiko unbefugter Datenzugriffe reduzieren.",
+        "en": "The data protection measure is intended to reduce the risk of unauthorized access to data.",
+        "el": "Το μέτρο προστασίας δεδομένων αποσκοπεί στη μείωση του κινδύνου μη εξουσιοδοτημένης πρόσβασης σε δεδομένα."
+      },
+      "phrase": {
+        "de": "Datenschutzmaßnahmen umsetzen",
+        "en": "implement data protection measures",
+        "el": "εφαρμόζω μέτρα προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine abgeschlossene Maßnahme ist nicht automatisch wirksam. Die Bewertung sollte sich am ursprünglichen Ziel der Maßnahme orientieren.",
+      "exercise_de": "„Wir müssen den Fortschritt der Datenschutzmaßnahmen verfolgen und ihre Wirksamkeit überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-713",
+      "number": 713,
+      "day": 238,
+      "date": "2026-08-26",
+      "topic": "Datenschutzmaßnahmen verfolgen",
+      "de": "der Maßnahmenfortschritt",
+      "en": "action progress / implementation progress",
+      "el": "πρόοδος υλοποίησης μέτρων",
+      "meaning_de": "Der aktuelle Stand bei der Umsetzung einer Maßnahme.",
+      "examples": {
+        "de": "Der Maßnahmenfortschritt wird regelmäßig mit den Fachbereichen besprochen.",
+        "en": "Implementation progress is regularly discussed with the departments.",
+        "el": "Η πρόοδος υλοποίησης μέτρων συζητείται τακτικά με τα τμήματα."
+      },
+      "phrase": {
+        "de": "Fortschritt überprüfen",
+        "en": "review progress",
+        "el": "ελέγχω την πρόοδο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine abgeschlossene Maßnahme ist nicht automatisch wirksam. Die Bewertung sollte sich am ursprünglichen Ziel der Maßnahme orientieren.",
+      "exercise_de": "„Wir müssen den Fortschritt der Datenschutzmaßnahmen verfolgen und ihre Wirksamkeit überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-714",
+      "number": 714,
+      "day": 238,
+      "date": "2026-08-26",
+      "topic": "Datenschutzmaßnahmen verfolgen",
+      "de": "die Maßnahmenwirksamkeit",
+      "en": "effectiveness of measures",
+      "el": "αποτελεσματικότητα μέτρων",
+      "meaning_de": "Die tatsächliche Wirkung einer umgesetzten Maßnahme.",
+      "examples": {
+        "de": "Nach der Umsetzung müssen wir die Maßnahmenwirksamkeit überprüfen.",
+        "en": "After implementation, we must assess the effectiveness of the measures.",
+        "el": "Μετά την εφαρμογή πρέπει να αξιολογήσουμε την αποτελεσματικότητα των μέτρων."
+      },
+      "phrase": {
+        "de": "Wirksamkeit überprüfen",
+        "en": "assess effectiveness",
+        "el": "αξιολογώ την αποτελεσματικότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine abgeschlossene Maßnahme ist nicht automatisch wirksam. Die Bewertung sollte sich am ursprünglichen Ziel der Maßnahme orientieren.",
+      "exercise_de": "„Wir müssen den Fortschritt der Datenschutzmaßnahmen verfolgen und ihre Wirksamkeit überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-715",
+      "number": 715,
+      "day": 239,
+      "date": "2026-08-27",
+      "topic": "Datenschutzkommunikation",
+      "de": "die Datenschutzanfrage",
+      "en": "data protection inquiry",
+      "el": "ερώτημα προστασίας δεδομένων",
+      "meaning_de": "Eine Anfrage zu datenschutzrechtlichen Anforderungen oder Sachverhalten.",
+      "examples": {
+        "de": "Die Datenschutzanfrage wurde an den Datenschutzbeauftragten weitergeleitet.",
+        "en": "The data protection inquiry was forwarded to the data protection officer.",
+        "el": "Το ερώτημα προστασίας δεδομένων προωθήθηκε στον υπεύθυνο προστασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Datenschutzanfrage beantworten",
+        "en": "respond to a data protection inquiry",
+        "el": "απαντώ σε ερώτημα προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Empfehlung des Datenschutzbeauftragten ist nicht automatisch eine rechtlich verbindliche Anforderung. Die jeweilige Grundlage muss klar benannt werden.",
+      "exercise_de": "„Wir müssen die Datenschutzrisiken erläutern und eine praktikable Lösung empfehlen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-716",
+      "number": 716,
+      "day": 239,
+      "date": "2026-08-27",
+      "topic": "Datenschutzkommunikation",
+      "de": "die Datenschutzstellungnahme",
+      "en": "data protection opinion / privacy assessment statement",
+      "el": "γνωμοδότηση προστασίας δεδομένων",
+      "meaning_de": "Eine fachliche Einschätzung zu einer datenschutzrechtlichen Fragestellung.",
+      "examples": {
+        "de": "Die Datenschutzstellungnahme erläutert die relevanten Risiken und Anforderungen.",
+        "en": "The data protection opinion explains the relevant risks and requirements.",
+        "el": "Η γνωμοδότηση προστασίας δεδομένων εξηγεί τους σχετικούς κινδύνους και τις απαιτήσεις."
+      },
+      "phrase": {
+        "de": "Stellungnahme abgeben",
+        "en": "provide an opinion",
+        "el": "παρέχω γνωμοδότηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Empfehlung des Datenschutzbeauftragten ist nicht automatisch eine rechtlich verbindliche Anforderung. Die jeweilige Grundlage muss klar benannt werden.",
+      "exercise_de": "„Wir müssen die Datenschutzrisiken erläutern und eine praktikable Lösung empfehlen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-717",
+      "number": 717,
+      "day": 239,
+      "date": "2026-08-27",
+      "topic": "Datenschutzkommunikation",
+      "de": "die Datenschutzempfehlung",
+      "en": "data protection recommendation",
+      "el": "σύσταση προστασίας δεδομένων",
+      "meaning_de": "Ein fachlich begründeter Vorschlag zur Verbesserung des Datenschutzes.",
+      "examples": {
+        "de": "Unsere Datenschutzempfehlung berücksichtigt sowohl die rechtlichen Anforderungen als auch die praktische Umsetzbarkeit.",
+        "en": "Our data protection recommendation considers both legal requirements and practical feasibility.",
+        "el": "Η σύσταση προστασίας δεδομένων μας λαμβάνει υπόψη τόσο τις νομικές απαιτήσεις όσο και την πρακτική εφικτότητα."
+      },
+      "phrase": {
+        "de": "Empfehlung formulieren",
+        "en": "formulate a recommendation",
+        "el": "διατυπώνω σύσταση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Empfehlung des Datenschutzbeauftragten ist nicht automatisch eine rechtlich verbindliche Anforderung. Die jeweilige Grundlage muss klar benannt werden.",
+      "exercise_de": "„Wir müssen die Datenschutzrisiken erläutern und eine praktikable Lösung empfehlen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-718",
+      "number": 718,
+      "day": 240,
+      "date": "2026-08-28",
+      "topic": "Datenschutzschulungen",
+      "de": "die Datenschutzschulung",
+      "en": "data protection training",
+      "el": "εκπαίδευση στην προστασία δεδομένων",
+      "meaning_de": "Eine Schulung zum richtigen Umgang mit personenbezogenen Daten.",
+      "examples": {
+        "de": "Neue Mitarbeiter erhalten eine Datenschutzschulung zu ihren relevanten Aufgaben.",
+        "en": "New employees receive data protection training relevant to their responsibilities.",
+        "el": "Οι νέοι εργαζόμενοι λαμβάνουν εκπαίδευση στην προστασία δεδομένων σχετική με τις αρμοδιότητές τους."
+      },
+      "phrase": {
+        "de": "Datenschutzschulung durchführen",
+        "en": "conduct data protection training",
+        "el": "πραγματοποιώ εκπαίδευση στην προστασία δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Teilnahmebestätigung beweist nicht automatisch, dass Mitarbeiter die Inhalte verstanden haben oder richtig anwenden.",
+      "exercise_de": "„Wir müssen den Schulungsbedarf ermitteln und die Wirksamkeit der Datenschutzschulungen überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-719",
+      "number": 719,
+      "day": 240,
+      "date": "2026-08-28",
+      "topic": "Datenschutzschulungen",
+      "de": "der Schulungsbedarf",
+      "en": "training needs",
+      "el": "ανάγκες εκπαίδευσης",
+      "meaning_de": "Die Kenntnisse und Fähigkeiten, die durch Schulungen entwickelt werden sollen.",
+      "examples": {
+        "de": "Der Schulungsbedarf hängt von den Aufgaben und Datenschutzrisiken ab.",
+        "en": "Training needs depend on responsibilities and data protection risks.",
+        "el": "Οι ανάγκες εκπαίδευσης εξαρτώνται από τις αρμοδιότητες και τους κινδύνους προστασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Schulungsbedarf ermitteln",
+        "en": "identify training needs",
+        "el": "εντοπίζω ανάγκες εκπαίδευσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Teilnahmebestätigung beweist nicht automatisch, dass Mitarbeiter die Inhalte verstanden haben oder richtig anwenden.",
+      "exercise_de": "„Wir müssen den Schulungsbedarf ermitteln und die Wirksamkeit der Datenschutzschulungen überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-720",
+      "number": 720,
+      "day": 240,
+      "date": "2026-08-28",
+      "topic": "Datenschutzschulungen",
+      "de": "die Schulungswirksamkeit",
+      "en": "training effectiveness",
+      "el": "αποτελεσματικότητα εκπαίδευσης",
+      "meaning_de": "Das Ausmaß, in dem eine Schulung die gewünschten Kenntnisse oder Verhaltensänderungen erreicht.",
+      "examples": {
+        "de": "Wir überprüfen die Schulungswirksamkeit anhand geeigneter Kriterien.",
+        "en": "We assess training effectiveness using appropriate criteria.",
+        "el": "Αξιολογούμε την αποτελεσματικότητα της εκπαίδευσης βάσει κατάλληλων κριτηρίων."
+      },
+      "phrase": {
+        "de": "Schulungswirksamkeit bewerten",
+        "en": "assess training effectiveness",
+        "el": "αξιολογώ την αποτελεσματικότητα εκπαίδευσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Teilnahmebestätigung beweist nicht automatisch, dass Mitarbeiter die Inhalte verstanden haben oder richtig anwenden.",
+      "exercise_de": "„Wir müssen den Schulungsbedarf ermitteln und die Wirksamkeit der Datenschutzschulungen überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-721",
+      "number": 721,
+      "day": 241,
+      "date": "2026-08-29",
+      "topic": "Datenschutz und Geschäftsbetrieb",
+      "de": "die Datenschutzanforderungsintegration",
+      "en": "integration of data protection requirements",
+      "el": "ενσωμάτωση απαιτήσεων προστασίας δεδομένων",
+      "meaning_de": "Die Einbindung datenschutzrechtlicher Anforderungen in bestehende Prozesse.",
+      "examples": {
+        "de": "Die Integration der Datenschutzanforderungen in operative Prozesse reduziert spätere Anpassungen.",
+        "en": "The integration of data protection requirements into operational processes reduces the need for later adjustments.",
+        "el": "Η ενσωμάτωση απαιτήσεων προστασίας δεδομένων στις επιχειρησιακές διαδικασίες μειώνει την ανάγκη μεταγενέστερων προσαρμογών."
+      },
+      "phrase": {
+        "de": "Datenschutz integrieren",
+        "en": "integrate data protection",
+        "el": "ενσωματώνω την προστασία δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Praktische Umsetzbarkeit ist wichtig, rechtfertigt aber nicht automatisch die Nichterfüllung verbindlicher gesetzlicher Anforderungen.",
+      "exercise_de": "„Wir müssen eine Lösung entwickeln, die sowohl datenschutzkonform als auch praktisch umsetzbar ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-722",
+      "number": 722,
+      "day": 241,
+      "date": "2026-08-29",
+      "topic": "Datenschutz und Geschäftsbetrieb",
+      "de": "die Prozessverträglichkeit",
+      "en": "process compatibility",
+      "el": "συμβατότητα με τη διαδικασία",
+      "meaning_de": "Die Eignung einer Maßnahme für bestehende betriebliche Abläufe.",
+      "examples": {
+        "de": "Bei neuen Datenschutzmaßnahmen berücksichtigen wir auch die Prozessverträglichkeit.",
+        "en": "When introducing new data protection measures, we also consider process compatibility.",
+        "el": "Κατά την εισαγωγή νέων μέτρων προστασίας δεδομένων λαμβάνουμε υπόψη και τη συμβατότητα με τη διαδικασία."
+      },
+      "phrase": {
+        "de": "operative Auswirkungen berücksichtigen",
+        "en": "consider operational impacts",
+        "el": "λαμβάνω υπόψη λειτουργικές επιπτώσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Praktische Umsetzbarkeit ist wichtig, rechtfertigt aber nicht automatisch die Nichterfüllung verbindlicher gesetzlicher Anforderungen.",
+      "exercise_de": "„Wir müssen eine Lösung entwickeln, die sowohl datenschutzkonform als auch praktisch umsetzbar ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-723",
+      "number": 723,
+      "day": 241,
+      "date": "2026-08-29",
+      "topic": "Datenschutz und Geschäftsbetrieb",
+      "de": "die Umsetzbarkeit",
+      "en": "feasibility / practicability",
+      "el": "εφικτότητα / πρακτική δυνατότητα εφαρμογής",
+      "meaning_de": "Die Möglichkeit, eine Maßnahme unter den vorhandenen Bedingungen praktisch durchzuführen.",
+      "examples": {
+        "de": "Wir müssen die Umsetzbarkeit der vorgeschlagenen Datenschutzmaßnahmen bewerten.",
+        "en": "We must assess the feasibility of the proposed data protection measures.",
+        "el": "Πρέπει να αξιολογήσουμε την εφικτότητα των προτεινόμενων μέτρων προστασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Umsetzbarkeit prüfen",
+        "en": "assess feasibility",
+        "el": "αξιολογώ την εφικτότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Praktische Umsetzbarkeit ist wichtig, rechtfertigt aber nicht automatisch die Nichterfüllung verbindlicher gesetzlicher Anforderungen.",
+      "exercise_de": "„Wir müssen eine Lösung entwickeln, die sowohl datenschutzkonform als auch praktisch umsetzbar ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-724",
+      "number": 724,
+      "day": 242,
+      "date": "2026-08-30",
+      "topic": "Datenschutzentscheidungen",
+      "de": "die Datenschutzentscheidung",
+      "en": "data protection decision",
+      "el": "απόφαση προστασίας δεδομένων",
+      "meaning_de": "Eine Entscheidung über die datenschutzrechtliche Gestaltung oder Durchführung einer Tätigkeit.",
+      "examples": {
+        "de": "Die Datenschutzentscheidung muss auf einer nachvollziehbaren Bewertung beruhen.",
+        "en": "The data protection decision must be based on a well-documented assessment.",
+        "el": "Η απόφαση προστασίας δεδομένων πρέπει να βασίζεται σε τεκμηριωμένη αξιολόγηση."
+      },
+      "phrase": {
+        "de": "Datenschutzentscheidung begründen",
+        "en": "justify a data protection decision",
+        "el": "αιτιολογώ απόφαση προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Management kann innerhalb seiner Befugnisse über den Umgang mit Risiken entscheiden. Es kann jedoch nicht durch eine Risikoakzeptanz eine rechtswidrige Datenverarbeitung rechtmäßig machen.",
+      "exercise_de": "„Wir müssen dem Management die Datenschutzrisiken und die möglichen Handlungsoptionen erläutern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-725",
+      "number": 725,
+      "day": 242,
+      "date": "2026-08-30",
+      "topic": "Datenschutzentscheidungen",
+      "de": "die Datenschutzrisikoakzeptanz",
+      "en": "acceptance of data protection risk",
+      "el": "αποδοχή κινδύνου προστασίας δεδομένων",
+      "meaning_de": "Die bewusste Entscheidung, ein verbleibendes Datenschutzrisiko innerhalb der rechtlich zulässigen Grenzen zu tragen.",
+      "examples": {
+        "de": "Eine Datenschutzrisikoakzeptanz darf gesetzliche Anforderungen nicht außer Kraft setzen.",
+        "en": "Acceptance of data protection risk cannot override legal requirements.",
+        "el": "Η αποδοχή κινδύνου προστασίας δεδομένων δεν μπορεί να παρακάμπτει νομικές απαιτήσεις."
+      },
+      "phrase": {
+        "de": "verbleibendes Risiko bewerten",
+        "en": "assess residual risk",
+        "el": "αξιολογώ τον υπολειπόμενο κίνδυνο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Management kann innerhalb seiner Befugnisse über den Umgang mit Risiken entscheiden. Es kann jedoch nicht durch eine Risikoakzeptanz eine rechtswidrige Datenverarbeitung rechtmäßig machen.",
+      "exercise_de": "„Wir müssen dem Management die Datenschutzrisiken und die möglichen Handlungsoptionen erläutern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-726",
+      "number": 726,
+      "day": 242,
+      "date": "2026-08-30",
+      "topic": "Datenschutzentscheidungen",
+      "de": "die Datenschutzentscheidungsvorlage",
+      "en": "data protection decision paper",
+      "el": "εισήγηση απόφασης για την προστασία δεδομένων",
+      "meaning_de": "Eine strukturierte Zusammenfassung von Datenschutzfragen, Risiken und möglichen Lösungen für Entscheidungsträger.",
+      "examples": {
+        "de": "Die Datenschutzentscheidungsvorlage enthält die rechtlichen Anforderungen und mögliche Handlungsoptionen.",
+        "en": "The data protection decision paper contains the legal requirements and possible courses of action.",
+        "el": "Η εισήγηση απόφασης για την προστασία δεδομένων περιλαμβάνει τις νομικές απαιτήσεις και τις πιθανές επιλογές δράσης."
+      },
+      "phrase": {
+        "de": "Entscheidungsvorlage erstellen",
+        "en": "prepare a decision paper",
+        "el": "συντάσσω εισήγηση απόφασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Management kann innerhalb seiner Befugnisse über den Umgang mit Risiken entscheiden. Es kann jedoch nicht durch eine Risikoakzeptanz eine rechtswidrige Datenverarbeitung rechtmäßig machen.",
+      "exercise_de": "„Wir müssen dem Management die Datenschutzrisiken und die möglichen Handlungsoptionen erläutern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-727",
+      "number": 727,
+      "day": 243,
+      "date": "2026-08-31",
+      "topic": "Datenschutz kontinuierlich verbessern",
+      "de": "die Datenschutzprozessverbesserung",
+      "en": "data protection process improvement",
+      "el": "βελτίωση διαδικασιών προστασίας δεδομένων",
+      "meaning_de": "Die gezielte Weiterentwicklung datenschutzrelevanter Prozesse.",
+      "examples": {
+        "de": "Die Datenschutzprozessverbesserung soll die Bearbeitung von Betroffenenanfragen vereinfachen.",
+        "en": "Data protection process improvement is intended to simplify the handling of data subject requests.",
+        "el": "Η βελτίωση διαδικασιών προστασίας δεδομένων αποσκοπεί στην απλοποίηση της διαχείρισης αιτημάτων υποκειμένων των δεδομένων."
+      },
+      "phrase": {
+        "de": "Datenschutzprozesse verbessern",
+        "en": "improve data protection processes",
+        "el": "βελτιώνω διαδικασίες προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein wirksames Datenschutzmanagement sollte nicht nur Dokumente erstellen, sondern tatsächliche Risiken reduzieren, Betroffenenrechte unterstützen und praktikable Prozesse schaffen.",
+      "exercise_de": "„Unser Ziel ist es, die Datenschutzprozesse kontinuierlich zu verbessern und ihre Wirksamkeit sicherzustellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-728",
+      "number": 728,
+      "day": 243,
+      "date": "2026-08-31",
+      "topic": "Datenschutz kontinuierlich verbessern",
+      "de": "die Datenschutzwirksamkeit",
+      "en": "effectiveness of data protection measures",
+      "el": "αποτελεσματικότητα μέτρων προστασίας δεδομένων",
+      "meaning_de": "Das Ausmaß, in dem Datenschutzmaßnahmen ihre vorgesehenen Ziele erreichen.",
+      "examples": {
+        "de": "Die Datenschutzwirksamkeit muss anhand geeigneter Kriterien bewertet werden.",
+        "en": "The effectiveness of data protection measures must be assessed using appropriate criteria.",
+        "el": "Η αποτελεσματικότητα των μέτρων προστασίας δεδομένων πρέπει να αξιολογείται βάσει κατάλληλων κριτηρίων."
+      },
+      "phrase": {
+        "de": "Datenschutzwirksamkeit überprüfen",
+        "en": "assess data protection effectiveness",
+        "el": "αξιολογώ την αποτελεσματικότητα προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein wirksames Datenschutzmanagement sollte nicht nur Dokumente erstellen, sondern tatsächliche Risiken reduzieren, Betroffenenrechte unterstützen und praktikable Prozesse schaffen.",
+      "exercise_de": "„Unser Ziel ist es, die Datenschutzprozesse kontinuierlich zu verbessern und ihre Wirksamkeit sicherzustellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-729",
+      "number": 729,
+      "day": 243,
+      "date": "2026-08-31",
+      "topic": "Datenschutz kontinuierlich verbessern",
+      "de": "die Datenschutzverbesserungsmaßnahme",
+      "en": "data protection improvement action",
+      "el": "ενέργεια βελτίωσης προστασίας δεδομένων",
+      "meaning_de": "Eine gezielte Maßnahme zur Verbesserung des Datenschutzes.",
+      "examples": {
+        "de": "Ein wirksames Datenschutzmanagement berücksichtigt internationale Datenübermittlungen, angemessene Aufbewahrungs- und Löschfristen sowie die frühzeitige Integration von Datenschutzanforderungen in betriebliche Prozesse.",
+        "en": "Effective data protection management addresses international data transfers, appropriate retention and deletion periods, and the early integration of data protection requirements into business processes.",
+        "el": "Η αποτελεσματική διαχείριση προστασίας δεδομένων λαμβάνει υπόψη τις διεθνείς διαβιβάσεις δεδομένων, τις κατάλληλες περιόδους διατήρησης και διαγραφής, καθώς και την έγκαιρη ενσωμάτωση των απαιτήσεων προστασίας δεδομένων στις επιχειρησιακές διαδικασίες."
+      },
+      "phrase": {
+        "de": "Verbesserungsmaßnahme umsetzen",
+        "en": "implement an improvement action",
+        "el": "εφαρμόζω ενέργεια βελτίωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein wirksames Datenschutzmanagement sollte nicht nur Dokumente erstellen, sondern tatsächliche Risiken reduzieren, Betroffenenrechte unterstützen und praktikable Prozesse schaffen.",
+      "exercise_de": "„Unser Ziel ist es, die Datenschutzprozesse kontinuierlich zu verbessern und ihre Wirksamkeit sicherzustellen.“",
+      "exercise_solution_en": null
+    }
+  ]
+}

@@ -1,0 +1,2625 @@
+{
+  "metadata": {
+    "month": "2026-10",
+    "entries": 93,
+    "days": 31,
+    "sequential_ids": true,
+    "three_per_day": true,
+    "issue_counts": {
+      "exercise_solution_not_in_source": 93
+    },
+    "review_scope": "automated structural validation; manual legal and translation validation outstanding",
+    "items_requiring_attention": [],
+    "editorial_observations": [
+      "Review recurring governance and management terminology across months.",
+      "Decision paper and decision-making authority are context-dependent translations.",
+      "Exercise answer keys are not present in the source and must be authored and reviewed."
+    ]
+  },
+  "entries": [
+    {
+      "id": "VOC-2026-820",
+      "number": 820,
+      "day": 274,
+      "date": "2026-10-01",
+      "topic": "Kontrollarten",
+      "de": "die präventive Kontrolle",
+      "en": "preventive control",
+      "el": "προληπτικό μέτρο ελέγχου",
+      "meaning_de": "Eine Kontrolle, die verhindern soll, dass ein unerwünschtes Ereignis eintritt.",
+      "examples": {
+        "de": "Die Mehrfaktor-Authentifizierung ist eine wichtige präventive Kontrolle gegen unbefugte Zugriffe.",
+        "en": "Multi-factor authentication is an important preventive control against unauthorized access.",
+        "el": "Ο πολυπαραγοντικός έλεγχος ταυτότητας αποτελεί σημαντικό προληπτικό μέτρο ελέγχου κατά της μη εξουσιοδοτημένης πρόσβασης."
+      },
+      "phrase": {
+        "de": "präventive Kontrollen umsetzen",
+        "en": "implement preventive controls",
+        "el": "εφαρμόζω προληπτικά μέτρα ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Sicherheitsmaßnahme kann mehrere Funktionen erfüllen. Beispielsweise kann ein Überwachungssystem Angriffe erkennen und gleichzeitig abschreckend wirken.",
+      "exercise_de": "„Wir benötigen präventive, detektive und korrektive Kontrollen, um Sicherheitsrisiken angemessen zu behandeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-821",
+      "number": 821,
+      "day": 274,
+      "date": "2026-10-01",
+      "topic": "Kontrollarten",
+      "de": "die detektive Kontrolle",
+      "en": "detective control",
+      "el": "μέτρο ελέγχου ανίχνευσης",
+      "meaning_de": "Eine Kontrolle, die unerwünschte Ereignisse oder Abweichungen erkennen soll.",
+      "examples": {
+        "de": "Die regelmäßige Auswertung von Sicherheitsprotokollen ist eine detektive Kontrolle.",
+        "en": "Regular analysis of security logs is a detective control.",
+        "el": "Η τακτική ανάλυση αρχείων καταγραφής ασφάλειας αποτελεί μέτρο ελέγχου ανίχνευσης."
+      },
+      "phrase": {
+        "de": "detektive Kontrollen einsetzen",
+        "en": "implement detective controls",
+        "el": "εφαρμόζω μέτρα ελέγχου ανίχνευσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Sicherheitsmaßnahme kann mehrere Funktionen erfüllen. Beispielsweise kann ein Überwachungssystem Angriffe erkennen und gleichzeitig abschreckend wirken.",
+      "exercise_de": "„Wir benötigen präventive, detektive und korrektive Kontrollen, um Sicherheitsrisiken angemessen zu behandeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-822",
+      "number": 822,
+      "day": 274,
+      "date": "2026-10-01",
+      "topic": "Kontrollarten",
+      "de": "die korrektive Kontrolle",
+      "en": "corrective control",
+      "el": "διορθωτικό μέτρο ελέγχου",
+      "meaning_de": "Eine Kontrolle, die dazu beiträgt, die Auswirkungen eines eingetretenen Ereignisses zu beheben oder zu begrenzen.",
+      "examples": {
+        "de": "Die Wiederherstellung von Daten aus einer Sicherung kann eine korrektive Kontrolle darstellen.",
+        "en": "Restoring data from a backup can serve as a corrective control.",
+        "el": "Η αποκατάσταση δεδομένων από αντίγραφο ασφαλείας μπορεί να αποτελεί διορθωτικό μέτρο ελέγχου."
+      },
+      "phrase": {
+        "de": "korrektive Kontrollen anwenden",
+        "en": "apply corrective controls",
+        "el": "εφαρμόζω διορθωτικά μέτρα ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Sicherheitsmaßnahme kann mehrere Funktionen erfüllen. Beispielsweise kann ein Überwachungssystem Angriffe erkennen und gleichzeitig abschreckend wirken.",
+      "exercise_de": "„Wir benötigen präventive, detektive und korrektive Kontrollen, um Sicherheitsrisiken angemessen zu behandeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-823",
+      "number": 823,
+      "day": 275,
+      "date": "2026-10-02",
+      "topic": "Kontrollgestaltung",
+      "de": "das Kontrollziel",
+      "en": "control objective",
+      "el": "στόχος μέτρου ελέγχου",
+      "meaning_de": "Das Ergebnis, das mit einer bestimmten Kontrolle erreicht werden soll.",
+      "examples": {
+        "de": "Das Kontrollziel ist die Verhinderung unbefugter Zugriffe auf kritische Systeme.",
+        "en": "The control objective is to prevent unauthorized access to critical systems.",
+        "el": "Ο στόχος του μέτρου ελέγχου είναι η αποτροπή μη εξουσιοδοτημένης πρόσβασης σε κρίσιμα συστήματα."
+      },
+      "phrase": {
+        "de": "Kontrollziele definieren",
+        "en": "define control objectives",
+        "el": "καθορίζω στόχους μέτρων ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Kontrolle sollte nicht nur beschreiben, was durchgeführt wird. Auch Ziel, Verantwortlichkeit, Häufigkeit und geeignete Nachweise können für ihre wirksame Steuerung relevant sein.",
+      "exercise_de": "„Wir müssen das Kontrollziel, die Verantwortlichkeit und die Häufigkeit der Kontrolle festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-824",
+      "number": 824,
+      "day": 275,
+      "date": "2026-10-02",
+      "topic": "Kontrollgestaltung",
+      "de": "die Kontrollbeschreibung",
+      "en": "control description",
+      "el": "περιγραφή μέτρου ελέγχου",
+      "meaning_de": "Eine verständliche Darstellung des Zwecks und der Funktionsweise einer Kontrolle.",
+      "examples": {
+        "de": "Die Kontrollbeschreibung muss erklären, welches Risiko durch die Maßnahme reduziert werden soll.",
+        "en": "The control description must explain which risk the control is intended to reduce.",
+        "el": "Η περιγραφή του μέτρου ελέγχου πρέπει να εξηγεί ποιον κίνδυνο αποσκοπεί να μειώσει."
+      },
+      "phrase": {
+        "de": "Kontrolle beschreiben",
+        "en": "describe a control",
+        "el": "περιγράφω ένα μέτρο ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Kontrolle sollte nicht nur beschreiben, was durchgeführt wird. Auch Ziel, Verantwortlichkeit, Häufigkeit und geeignete Nachweise können für ihre wirksame Steuerung relevant sein.",
+      "exercise_de": "„Wir müssen das Kontrollziel, die Verantwortlichkeit und die Häufigkeit der Kontrolle festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-825",
+      "number": 825,
+      "day": 275,
+      "date": "2026-10-02",
+      "topic": "Kontrollgestaltung",
+      "de": "die Kontrollhäufigkeit",
+      "en": "control frequency",
+      "el": "συχνότητα εφαρμογής μέτρου ελέγχου",
+      "meaning_de": "Die Häufigkeit, mit der eine Kontrolle durchgeführt wird.",
+      "examples": {
+        "de": "Die Kontrollhäufigkeit muss dem Risiko und dem Kontrollziel entsprechen.",
+        "en": "The control frequency must be appropriate to the risk and control objective.",
+        "el": "Η συχνότητα εφαρμογής του μέτρου ελέγχου πρέπει να είναι κατάλληλη για τον κίνδυνο και τον στόχο του ελέγχου."
+      },
+      "phrase": {
+        "de": "Kontrollhäufigkeit festlegen",
+        "en": "define control frequency",
+        "el": "καθορίζω τη συχνότητα εφαρμογής μέτρου ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Kontrolle sollte nicht nur beschreiben, was durchgeführt wird. Auch Ziel, Verantwortlichkeit, Häufigkeit und geeignete Nachweise können für ihre wirksame Steuerung relevant sein.",
+      "exercise_de": "„Wir müssen das Kontrollziel, die Verantwortlichkeit und die Häufigkeit der Kontrolle festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-826",
+      "number": 826,
+      "day": 276,
+      "date": "2026-10-03",
+      "topic": "Kontrollbetrieb",
+      "de": "die Kontrolldurchführung",
+      "en": "control execution / performance of a control",
+      "el": "εκτέλεση μέτρου ελέγχου",
+      "meaning_de": "Die tatsächliche Durchführung einer vorgesehenen Kontrolle.",
+      "examples": {
+        "de": "Die Kontrolldurchführung muss entsprechend den festgelegten Anforderungen erfolgen.",
+        "en": "Control execution must follow the defined requirements.",
+        "el": "Η εκτέλεση του μέτρου ελέγχου πρέπει να ακολουθεί τις καθορισμένες απαιτήσεις."
+      },
+      "phrase": {
+        "de": "Kontrolle durchführen",
+        "en": "perform a control",
+        "el": "εκτελώ ένα μέτρο ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine dokumentierte Kontrolle ist nicht automatisch eine durchgeführte Kontrolle. Ein Kontrollnachweis muss den tatsächlich geprüften Sachverhalt belegen.",
+      "exercise_de": "„Wir müssen nachweisen können, dass die Kontrolle regelmäßig durchgeführt wurde.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-827",
+      "number": 827,
+      "day": 276,
+      "date": "2026-10-03",
+      "topic": "Kontrollbetrieb",
+      "de": "die Kontrolldokumentation",
+      "en": "control documentation",
+      "el": "τεκμηρίωση μέτρου ελέγχου",
+      "meaning_de": "Die Erfassung relevanter Informationen über eine Kontrolle und ihre Durchführung.",
+      "examples": {
+        "de": "Die Kontrolldokumentation unterstützt die Nachvollziehbarkeit unserer Sicherheitsmaßnahmen.",
+        "en": "Control documentation supports the traceability of our security measures.",
+        "el": "Η τεκμηρίωση των μέτρων ελέγχου υποστηρίζει την ιχνηλασιμότητα των μέτρων ασφαλείας μας."
+      },
+      "phrase": {
+        "de": "Kontrollen dokumentieren",
+        "en": "document controls",
+        "el": "τεκμηριώνω μέτρα ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine dokumentierte Kontrolle ist nicht automatisch eine durchgeführte Kontrolle. Ein Kontrollnachweis muss den tatsächlich geprüften Sachverhalt belegen.",
+      "exercise_de": "„Wir müssen nachweisen können, dass die Kontrolle regelmäßig durchgeführt wurde.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-828",
+      "number": 828,
+      "day": 276,
+      "date": "2026-10-03",
+      "topic": "Kontrollbetrieb",
+      "de": "der Kontrollnachweis",
+      "en": "control evidence",
+      "el": "αποδεικτικό στοιχείο εφαρμογής μέτρου ελέγχου",
+      "meaning_de": "Eine Information, die die Durchführung oder Wirksamkeit einer Kontrolle belegt.",
+      "examples": {
+        "de": "Für das Audit benötigen wir geeignete Kontrollnachweise.",
+        "en": "We need appropriate control evidence for the audit.",
+        "el": "Χρειαζόμαστε κατάλληλα αποδεικτικά στοιχεία εφαρμογής μέτρων ελέγχου για τον έλεγχο."
+      },
+      "phrase": {
+        "de": "Kontrollnachweise bereitstellen",
+        "en": "provide control evidence",
+        "el": "παρέχω αποδεικτικά στοιχεία εφαρμογής μέτρων ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine dokumentierte Kontrolle ist nicht automatisch eine durchgeführte Kontrolle. Ein Kontrollnachweis muss den tatsächlich geprüften Sachverhalt belegen.",
+      "exercise_de": "„Wir müssen nachweisen können, dass die Kontrolle regelmäßig durchgeführt wurde.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-829",
+      "number": 829,
+      "day": 277,
+      "date": "2026-10-04",
+      "topic": "Kontrollüberprüfung",
+      "de": "die Kontrollüberprüfung",
+      "en": "control review",
+      "el": "επανεξέταση μέτρου ελέγχου",
+      "meaning_de": "Die Prüfung, ob eine Kontrolle weiterhin geeignet und angemessen ist.",
+      "examples": {
+        "de": "Die regelmäßige Kontrollüberprüfung hilft uns, notwendige Anpassungen zu erkennen.",
+        "en": "Regular control reviews help us identify necessary adjustments.",
+        "el": "Η τακτική επανεξέταση μέτρων ελέγχου μας βοηθά να εντοπίζουμε αναγκαίες προσαρμογές."
+      },
+      "phrase": {
+        "de": "Kontrollen überprüfen",
+        "en": "review controls",
+        "el": "επανεξετάζω μέτρα ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Control review und control testing sind nicht identisch. Ein Review kann die Gestaltung und Angemessenheit betrachten, während ein Test die tatsächliche Funktionsweise untersucht.",
+      "exercise_de": "„Wir müssen die Kontrolle testen und das Ergebnis nachvollziehbar dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-830",
+      "number": 830,
+      "day": 277,
+      "date": "2026-10-04",
+      "topic": "Kontrollüberprüfung",
+      "de": "der Kontrolltest",
+      "en": "control test",
+      "el": "δοκιμή μέτρου ελέγχου",
+      "meaning_de": "Eine Prüfung zur Feststellung, ob eine Kontrolle wie vorgesehen funktioniert.",
+      "examples": {
+        "de": "Der Kontrolltest soll zeigen, ob die Zugriffsbeschränkung wirksam ist.",
+        "en": "The control test is intended to determine whether the access restriction is effective.",
+        "el": "Η δοκιμή του μέτρου ελέγχου αποσκοπεί να δείξει αν ο περιορισμός πρόσβασης είναι αποτελεσματικός."
+      },
+      "phrase": {
+        "de": "Kontrolle testen",
+        "en": "test a control",
+        "el": "δοκιμάζω ένα μέτρο ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Control review und control testing sind nicht identisch. Ein Review kann die Gestaltung und Angemessenheit betrachten, während ein Test die tatsächliche Funktionsweise untersucht.",
+      "exercise_de": "„Wir müssen die Kontrolle testen und das Ergebnis nachvollziehbar dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-831",
+      "number": 831,
+      "day": 277,
+      "date": "2026-10-04",
+      "topic": "Kontrollüberprüfung",
+      "de": "das Kontrollergebnis",
+      "en": "control result / control test result",
+      "el": "αποτέλεσμα ελέγχου",
+      "meaning_de": "Das Ergebnis einer durchgeführten Kontrolle oder eines Kontrolltests.",
+      "examples": {
+        "de": "Das Kontrollergebnis wird dokumentiert und bei Bedarf bewertet.",
+        "en": "The control test result is documented and assessed where necessary.",
+        "el": "Το αποτέλεσμα της δοκιμής του μέτρου ελέγχου τεκμηριώνεται και αξιολογείται όπου απαιτείται."
+      },
+      "phrase": {
+        "de": "Kontrollergebnisse auswerten",
+        "en": "analyze control results",
+        "el": "αναλύω αποτελέσματα ελέγχων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Control review und control testing sind nicht identisch. Ein Review kann die Gestaltung und Angemessenheit betrachten, während ein Test die tatsächliche Funktionsweise untersucht.",
+      "exercise_de": "„Wir müssen die Kontrolle testen und das Ergebnis nachvollziehbar dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-832",
+      "number": 832,
+      "day": 278,
+      "date": "2026-10-05",
+      "topic": "Kontrollschwächen",
+      "de": "die Kontrollschwäche",
+      "en": "control weakness",
+      "el": "αδυναμία μέτρου ελέγχου",
+      "meaning_de": "Eine Schwäche in der Gestaltung oder Durchführung einer Kontrolle.",
+      "examples": {
+        "de": "Während der Überprüfung wurde eine Kontrollschwäche im Berechtigungsmanagement festgestellt.",
+        "en": "A control weakness was identified in access rights management during the review.",
+        "el": "Κατά την επανεξέταση εντοπίστηκε αδυναμία μέτρου ελέγχου στη διαχείριση δικαιωμάτων πρόσβασης."
+      },
+      "phrase": {
+        "de": "Kontrollschwäche identifizieren",
+        "en": "identify a control weakness",
+        "el": "εντοπίζω αδυναμία μέτρου ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Kontrollschwäche ist nicht automatisch eine Nichtkonformität. Für eine Nichtkonformität muss die Nichterfüllung einer festgelegten Anforderung festgestellt werden.",
+      "exercise_de": "„Wir müssen die Kontrollschwäche analysieren und geeignete Verbesserungen festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-833",
+      "number": 833,
+      "day": 278,
+      "date": "2026-10-05",
+      "topic": "Kontrollschwächen",
+      "de": "der Kontrollausfall",
+      "en": "control failure",
+      "el": "αστοχία μέτρου ελέγχου",
+      "meaning_de": "Eine Situation, in der eine Kontrolle nicht wie vorgesehen funktioniert.",
+      "examples": {
+        "de": "Ein Kontrollausfall kann das Risiko eines Sicherheitsvorfalls erhöhen.",
+        "en": "A control failure can increase the risk of a security incident.",
+        "el": "Μια αστοχία μέτρου ελέγχου μπορεί να αυξήσει τον κίνδυνο περιστατικού ασφάλειας."
+      },
+      "phrase": {
+        "de": "Kontrollausfall untersuchen",
+        "en": "investigate a control failure",
+        "el": "διερευνώ αστοχία μέτρου ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Kontrollschwäche ist nicht automatisch eine Nichtkonformität. Für eine Nichtkonformität muss die Nichterfüllung einer festgelegten Anforderung festgestellt werden.",
+      "exercise_de": "„Wir müssen die Kontrollschwäche analysieren und geeignete Verbesserungen festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-834",
+      "number": 834,
+      "day": 278,
+      "date": "2026-10-05",
+      "topic": "Kontrollschwächen",
+      "de": "die Kontrollverbesserung",
+      "en": "control improvement",
+      "el": "βελτίωση μέτρου ελέγχου",
+      "meaning_de": "Eine gezielte Anpassung zur Verbesserung der Wirksamkeit einer Kontrolle.",
+      "examples": {
+        "de": "Die Kontrollverbesserung soll die festgestellte Schwäche beheben.",
+        "en": "The control improvement is intended to address the identified weakness.",
+        "el": "Η βελτίωση του μέτρου ελέγχου αποσκοπεί στην αντιμετώπιση της διαπιστωμένης αδυναμίας."
+      },
+      "phrase": {
+        "de": "Kontrolle verbessern",
+        "en": "improve a control",
+        "el": "βελτιώνω ένα μέτρο ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Kontrollschwäche ist nicht automatisch eine Nichtkonformität. Für eine Nichtkonformität muss die Nichterfüllung einer festgelegten Anforderung festgestellt werden.",
+      "exercise_de": "„Wir müssen die Kontrollschwäche analysieren und geeignete Verbesserungen festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-835",
+      "number": 835,
+      "day": 279,
+      "date": "2026-10-06",
+      "topic": "Kompensierende Kontrollen",
+      "de": "die kompensierende Kontrolle",
+      "en": "compensating control",
+      "el": "αντισταθμιστικό μέτρο ελέγχου",
+      "meaning_de": "Eine alternative Kontrolle, die ein Risiko reduziert, wenn eine ursprünglich vorgesehene Kontrolle nicht oder nicht vollständig umgesetzt werden kann.",
+      "examples": {
+        "de": "Eine kompensierende Kontrolle kann erforderlich sein, wenn eine technische Sicherheitsmaßnahme vorübergehend nicht verfügbar ist.",
+        "en": "A compensating control may be necessary when a technical security measure is temporarily unavailable.",
+        "el": "Ένα αντισταθμιστικό μέτρο ελέγχου μπορεί να είναι απαραίτητο όταν ένα τεχνικό μέτρο ασφαλείας δεν είναι προσωρινά διαθέσιμο."
+      },
+      "phrase": {
+        "de": "kompensierende Kontrolle festlegen",
+        "en": "define a compensating control",
+        "el": "καθορίζω αντισταθμιστικό μέτρο ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine kompensierende Kontrolle ist nicht automatisch gleichwertig mit der ursprünglichen Kontrolle. Ihre Eignung und Wirksamkeit müssen bewertet werden.",
+      "exercise_de": "„Wir müssen prüfen, ob die alternative Maßnahme das identifizierte Risiko ausreichend reduziert.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-836",
+      "number": 836,
+      "day": 279,
+      "date": "2026-10-06",
+      "topic": "Kompensierende Kontrollen",
+      "de": "die Ersatzmaßnahme",
+      "en": "alternative measure / substitute control",
+      "el": "εναλλακτικό μέτρο",
+      "meaning_de": "Eine andere Maßnahme, die anstelle einer ursprünglich vorgesehenen Maßnahme eingesetzt wird.",
+      "examples": {
+        "de": "Die Ersatzmaßnahme muss hinsichtlich ihrer Wirksamkeit bewertet werden.",
+        "en": "The alternative measure must be assessed for effectiveness.",
+        "el": "Το εναλλακτικό μέτρο πρέπει να αξιολογηθεί ως προς την αποτελεσματικότητά του."
+      },
+      "phrase": {
+        "de": "Ersatzmaßnahme umsetzen",
+        "en": "implement an alternative measure",
+        "el": "εφαρμόζω εναλλακτικό μέτρο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine kompensierende Kontrolle ist nicht automatisch gleichwertig mit der ursprünglichen Kontrolle. Ihre Eignung und Wirksamkeit müssen bewertet werden.",
+      "exercise_de": "„Wir müssen prüfen, ob die alternative Maßnahme das identifizierte Risiko ausreichend reduziert.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-837",
+      "number": 837,
+      "day": 279,
+      "date": "2026-10-06",
+      "topic": "Kompensierende Kontrollen",
+      "de": "die Kontrollkompensation",
+      "en": "control compensation / compensating control arrangement",
+      "el": "αντιστάθμιση ελλείμματος ελέγχου",
+      "meaning_de": "Die Verringerung eines Kontrollmangels durch zusätzliche oder alternative Maßnahmen.",
+      "examples": {
+        "de": "Die Kontrollkompensation muss das verbleibende Risiko angemessen berücksichtigen.",
+        "en": "The compensating control arrangement must adequately address the residual risk.",
+        "el": "Η αντιστάθμιση του ελλείμματος ελέγχου πρέπει να αντιμετωπίζει κατάλληλα τον υπολειπόμενο κίνδυνο."
+      },
+      "phrase": {
+        "de": "Kontrollmangel kompensieren",
+        "en": "compensate for a control deficiency",
+        "el": "αντισταθμίζω μια ανεπάρκεια ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine kompensierende Kontrolle ist nicht automatisch gleichwertig mit der ursprünglichen Kontrolle. Ihre Eignung und Wirksamkeit müssen bewertet werden.",
+      "exercise_de": "„Wir müssen prüfen, ob die alternative Maßnahme das identifizierte Risiko ausreichend reduziert.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-838",
+      "number": 838,
+      "day": 280,
+      "date": "2026-10-07",
+      "topic": "Kontrollautomatisierung",
+      "de": "die Kontrollautomatisierung",
+      "en": "control automation",
+      "el": "αυτοματοποίηση μέτρων ελέγχου",
+      "meaning_de": "Die technische Unterstützung oder automatische Durchführung bestimmter Kontrollen.",
+      "examples": {
+        "de": "Die Kontrollautomatisierung kann den manuellen Prüfaufwand reduzieren.",
+        "en": "Control automation can reduce manual review effort.",
+        "el": "Η αυτοματοποίηση μέτρων ελέγχου μπορεί να μειώσει τον χειροκίνητο φόρτο ελέγχου."
+      },
+      "phrase": {
+        "de": "Kontrollen automatisieren",
+        "en": "automate controls",
+        "el": "αυτοματοποιώ μέτρα ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Automatisierung beseitigt nicht automatisch Kontrollrisiken. Fehlkonfigurationen oder ungeeignete Regeln können dazu führen, dass automatisierte Kontrollen falsche Ergebnisse liefern.",
+      "exercise_de": "„Wir möchten geeignete Kontrollen automatisieren, um den manuellen Aufwand zu reduzieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-839",
+      "number": 839,
+      "day": 280,
+      "date": "2026-10-07",
+      "topic": "Kontrollautomatisierung",
+      "de": "die manuelle Kontrolle",
+      "en": "manual control",
+      "el": "χειροκίνητο μέτρο ελέγχου",
+      "meaning_de": "Eine Kontrolle, die wesentlich durch menschliche Tätigkeiten durchgeführt wird.",
+      "examples": {
+        "de": "Die manuelle Kontrolle erfordert eine regelmäßige Überprüfung durch den zuständigen Mitarbeiter.",
+        "en": "The manual control requires regular review by the responsible employee.",
+        "el": "Το χειροκίνητο μέτρο ελέγχου απαιτεί τακτική επανεξέταση από τον αρμόδιο εργαζόμενο."
+      },
+      "phrase": {
+        "de": "manuelle Kontrolle durchführen",
+        "en": "perform a manual control",
+        "el": "εκτελώ χειροκίνητο μέτρο ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Automatisierung beseitigt nicht automatisch Kontrollrisiken. Fehlkonfigurationen oder ungeeignete Regeln können dazu führen, dass automatisierte Kontrollen falsche Ergebnisse liefern.",
+      "exercise_de": "„Wir möchten geeignete Kontrollen automatisieren, um den manuellen Aufwand zu reduzieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-840",
+      "number": 840,
+      "day": 280,
+      "date": "2026-10-07",
+      "topic": "Kontrollautomatisierung",
+      "de": "die automatisierte Kontrolle",
+      "en": "automated control",
+      "el": "αυτοματοποιημένο μέτρο ελέγχου",
+      "meaning_de": "Eine Kontrolle, die durch ein technisches System automatisch ausgeführt wird.",
+      "examples": {
+        "de": "Eine automatisierte Kontrolle kann ungewöhnliche Anmeldeversuche erkennen.",
+        "en": "An automated control can detect unusual login attempts.",
+        "el": "Ένα αυτοματοποιημένο μέτρο ελέγχου μπορεί να εντοπίζει ασυνήθιστες προσπάθειες σύνδεσης."
+      },
+      "phrase": {
+        "de": "automatisierte Kontrollen überwachen",
+        "en": "monitor automated controls",
+        "el": "παρακολουθώ αυτοματοποιημένα μέτρα ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Automatisierung beseitigt nicht automatisch Kontrollrisiken. Fehlkonfigurationen oder ungeeignete Regeln können dazu führen, dass automatisierte Kontrollen falsche Ergebnisse liefern.",
+      "exercise_de": "„Wir möchten geeignete Kontrollen automatisieren, um den manuellen Aufwand zu reduzieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-841",
+      "number": 841,
+      "day": 281,
+      "date": "2026-10-08",
+      "topic": "Sicherheitsereignisse",
+      "de": "das Informationssicherheitsereignis",
+      "en": "information security event",
+      "el": "συμβάν ασφάλειας πληροφοριών",
+      "meaning_de": "Ein beobachtetes Ereignis, das möglicherweise sicherheitsrelevant ist.",
+      "examples": {
+        "de": "Ein ungewöhnlicher Anmeldeversuch kann ein Informationssicherheitsereignis darstellen.",
+        "en": "An unusual login attempt may constitute an information security event.",
+        "el": "Μια ασυνήθιστη προσπάθεια σύνδεσης μπορεί να αποτελεί συμβάν ασφάλειας πληροφοριών."
+      },
+      "phrase": {
+        "de": "Sicherheitsereignis erkennen",
+        "en": "detect a security event",
+        "el": "εντοπίζω συμβάν ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes Informationssicherheitsereignis ist ein Sicherheitsvorfall. Die Einstufung muss anhand festgelegter Kriterien erfolgen.",
+      "exercise_de": "„Wir müssen das Ereignis bewerten und entscheiden, ob ein Sicherheitsvorfall vorliegt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-842",
+      "number": 842,
+      "day": 281,
+      "date": "2026-10-08",
+      "topic": "Sicherheitsereignisse",
+      "de": "die Ereignisbewertung",
+      "en": "event assessment",
+      "el": "αξιολόγηση συμβάντος",
+      "meaning_de": "Die Prüfung, ob ein Ereignis sicherheitsrelevant ist und weitere Maßnahmen erfordert.",
+      "examples": {
+        "de": "Die Ereignisbewertung hilft uns zu entscheiden, ob ein Sicherheitsvorfall vorliegt.",
+        "en": "The event assessment helps us determine whether a security incident has occurred.",
+        "el": "Η αξιολόγηση συμβάντος μας βοηθά να καθορίσουμε αν έχει συμβεί περιστατικό ασφάλειας."
+      },
+      "phrase": {
+        "de": "Ereignis bewerten",
+        "en": "assess an event",
+        "el": "αξιολογώ ένα συμβάν"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes Informationssicherheitsereignis ist ein Sicherheitsvorfall. Die Einstufung muss anhand festgelegter Kriterien erfolgen.",
+      "exercise_de": "„Wir müssen das Ereignis bewerten und entscheiden, ob ein Sicherheitsvorfall vorliegt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-843",
+      "number": 843,
+      "day": 281,
+      "date": "2026-10-08",
+      "topic": "Sicherheitsereignisse",
+      "de": "die Ereignisklassifizierung",
+      "en": "event classification",
+      "el": "ταξινόμηση συμβάντος",
+      "meaning_de": "Die Einordnung eines Ereignisses anhand festgelegter Kriterien.",
+      "examples": {
+        "de": "Die Ereignisklassifizierung erfolgt nach den Kriterien unseres Incident-Management-Prozesses.",
+        "en": "Event classification follows the criteria of our incident management process.",
+        "el": "Η ταξινόμηση συμβάντος πραγματοποιείται σύμφωνα με τα κριτήρια της διαδικασίας διαχείρισης περιστατικών μας."
+      },
+      "phrase": {
+        "de": "Ereignisse klassifizieren",
+        "en": "classify events",
+        "el": "ταξινομώ συμβάντα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes Informationssicherheitsereignis ist ein Sicherheitsvorfall. Die Einstufung muss anhand festgelegter Kriterien erfolgen.",
+      "exercise_de": "„Wir müssen das Ereignis bewerten und entscheiden, ob ein Sicherheitsvorfall vorliegt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-844",
+      "number": 844,
+      "day": 282,
+      "date": "2026-10-09",
+      "topic": "Sicherheitsvorfälle erkennen",
+      "de": "die Vorfallerkennung",
+      "en": "incident detection",
+      "el": "ανίχνευση περιστατικών",
+      "meaning_de": "Die Identifizierung eines möglichen Sicherheitsvorfalls.",
+      "examples": {
+        "de": "Eine schnelle Vorfallerkennung kann die Auswirkungen eines Cyberangriffs reduzieren.",
+        "en": "Rapid incident detection can reduce the impact of a cyberattack.",
+        "el": "Η γρήγορη ανίχνευση περιστατικών μπορεί να μειώσει τις επιπτώσεις μιας κυβερνοεπίθεσης."
+      },
+      "phrase": {
+        "de": "Vorfälle erkennen",
+        "en": "detect incidents",
+        "el": "ανιχνεύω περιστατικά"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine schnelle Meldung ist wichtig. Mitarbeiter sollten jedoch nicht verpflichtet werden, vor der Meldung selbst eine vollständige technische Analyse durchzuführen.",
+      "exercise_de": "„Mitarbeiter müssen wissen, wie sie einen vermuteten Sicherheitsvorfall melden können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-845",
+      "number": 845,
+      "day": 282,
+      "date": "2026-10-09",
+      "topic": "Sicherheitsvorfälle erkennen",
+      "de": "die Vorfallmeldung",
+      "en": "incident report / incident notification",
+      "el": "αναφορά περιστατικού",
+      "meaning_de": "Die Weitergabe von Informationen über einen vermuteten oder bestätigten Vorfall.",
+      "examples": {
+        "de": "Die Vorfallmeldung muss die wichtigsten bekannten Informationen enthalten.",
+        "en": "The incident report must contain the key information currently available.",
+        "el": "Η αναφορά περιστατικού πρέπει να περιλαμβάνει τις σημαντικότερες διαθέσιμες πληροφορίες."
+      },
+      "phrase": {
+        "de": "Sicherheitsvorfall melden",
+        "en": "report a security incident",
+        "el": "αναφέρω περιστατικό ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine schnelle Meldung ist wichtig. Mitarbeiter sollten jedoch nicht verpflichtet werden, vor der Meldung selbst eine vollständige technische Analyse durchzuführen.",
+      "exercise_de": "„Mitarbeiter müssen wissen, wie sie einen vermuteten Sicherheitsvorfall melden können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-846",
+      "number": 846,
+      "day": 282,
+      "date": "2026-10-09",
+      "topic": "Sicherheitsvorfälle erkennen",
+      "de": "der Meldeweg",
+      "en": "reporting channel / reporting procedure",
+      "el": "κανάλι αναφοράς",
+      "meaning_de": "Der festgelegte Weg zur Meldung eines Ereignisses oder Vorfalls.",
+      "examples": {
+        "de": "Der Meldeweg für Sicherheitsvorfälle muss den Mitarbeitern bekannt sein.",
+        "en": "The reporting channel for security incidents must be known to employees.",
+        "el": "Το κανάλι αναφοράς περιστατικών ασφάλειας πρέπει να είναι γνωστό στους εργαζομένους."
+      },
+      "phrase": {
+        "de": "Meldeweg festlegen",
+        "en": "define a reporting channel",
+        "el": "καθορίζω κανάλι αναφοράς"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine schnelle Meldung ist wichtig. Mitarbeiter sollten jedoch nicht verpflichtet werden, vor der Meldung selbst eine vollständige technische Analyse durchzuführen.",
+      "exercise_de": "„Mitarbeiter müssen wissen, wie sie einen vermuteten Sicherheitsvorfall melden können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-847",
+      "number": 847,
+      "day": 283,
+      "date": "2026-10-10",
+      "topic": "Incident Response",
+      "de": "die Vorfallreaktion",
+      "en": "incident response",
+      "el": "αντιμετώπιση περιστατικού",
+      "meaning_de": "Die koordinierten Maßnahmen zur Behandlung eines Sicherheitsvorfalls.",
+      "examples": {
+        "de": "Eine schnelle Vorfallreaktion kann den Schaden eines Cyberangriffs begrenzen.",
+        "en": "A rapid incident response can limit the damage caused by a cyberattack.",
+        "el": "Η γρήγορη αντιμετώπιση περιστατικού μπορεί να περιορίσει τη ζημιά που προκαλεί μια κυβερνοεπίθεση."
+      },
+      "phrase": {
+        "de": "auf Vorfälle reagieren",
+        "en": "respond to incidents",
+        "el": "ανταποκρίνομαι σε περιστατικά"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Incident-Response-Plan allein gewährleistet keine wirksame Vorfallbearbeitung. Zuständigkeiten, Übungen und verfügbare Ressourcen sind ebenfalls wichtig.",
+      "exercise_de": "„Bei einem kritischen Sicherheitsvorfall muss das Incident-Response-Team schnell reagieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-848",
+      "number": 848,
+      "day": 283,
+      "date": "2026-10-10",
+      "topic": "Incident Response",
+      "de": "das Incident-Response-Team",
+      "en": "incident response team",
+      "el": "ομάδα αντιμετώπισης περιστατικών",
+      "meaning_de": "Eine Gruppe von Personen, die für die koordinierte Bearbeitung von Sicherheitsvorfällen zuständig ist.",
+      "examples": {
+        "de": "Das Incident-Response-Team koordiniert die technischen und organisatorischen Maßnahmen.",
+        "en": "The incident response team coordinates the technical and organizational measures.",
+        "el": "Η ομάδα αντιμετώπισης περιστατικών συντονίζει τα τεχνικά και οργανωτικά μέτρα."
+      },
+      "phrase": {
+        "de": "Incident-Response-Team aktivieren",
+        "en": "activate the incident response team",
+        "el": "ενεργοποιώ την ομάδα αντιμετώπισης περιστατικών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Incident-Response-Plan allein gewährleistet keine wirksame Vorfallbearbeitung. Zuständigkeiten, Übungen und verfügbare Ressourcen sind ebenfalls wichtig.",
+      "exercise_de": "„Bei einem kritischen Sicherheitsvorfall muss das Incident-Response-Team schnell reagieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-849",
+      "number": 849,
+      "day": 283,
+      "date": "2026-10-10",
+      "topic": "Incident Response",
+      "de": "der Reaktionsplan",
+      "en": "response plan",
+      "el": "σχέδιο αντιμετώπισης",
+      "meaning_de": "Ein Plan, der die vorgesehenen Schritte bei einem Sicherheitsvorfall beschreibt.",
+      "examples": {
+        "de": "Der Reaktionsplan muss die wesentlichen Verantwortlichkeiten und Kommunikationswege enthalten.",
+        "en": "The response plan must include the key responsibilities and communication channels.",
+        "el": "Το σχέδιο αντιμετώπισης πρέπει να περιλαμβάνει τις βασικές αρμοδιότητες και τα κανάλια επικοινωνίας."
+      },
+      "phrase": {
+        "de": "Reaktionsplan aktivieren",
+        "en": "activate a response plan",
+        "el": "ενεργοποιώ σχέδιο αντιμετώπισης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Incident-Response-Plan allein gewährleistet keine wirksame Vorfallbearbeitung. Zuständigkeiten, Übungen und verfügbare Ressourcen sind ebenfalls wichtig.",
+      "exercise_de": "„Bei einem kritischen Sicherheitsvorfall muss das Incident-Response-Team schnell reagieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-850",
+      "number": 850,
+      "day": 284,
+      "date": "2026-10-11",
+      "topic": "Incident Triage",
+      "de": "die Vorfallersteinschätzung",
+      "en": "initial incident assessment / incident triage",
+      "el": "αρχική αξιολόγηση περιστατικού",
+      "meaning_de": "Die erste Bewertung eines Vorfalls zur Festlegung seiner Bedeutung und Dringlichkeit.",
+      "examples": {
+        "de": "Die Vorfallersteinschätzung bestimmt, welche weiteren Maßnahmen erforderlich sind.",
+        "en": "The initial incident assessment determines which further actions are required.",
+        "el": "Η αρχική αξιολόγηση περιστατικού καθορίζει ποιες περαιτέρω ενέργειες απαιτούνται."
+      },
+      "phrase": {
+        "de": "Vorfall zunächst bewerten",
+        "en": "perform initial incident triage",
+        "el": "πραγματοποιώ αρχική αξιολόγηση περιστατικού"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Severity und priority sind nicht identisch. Ein schwerwiegender Vorfall muss nicht in jedem Fall dieselbe Bearbeitungspriorität erhalten wie ein zeitkritischer Vorfall.",
+      "exercise_de": "„Wir müssen den Schweregrad des Vorfalls bewerten und die Bearbeitungspriorität festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-851",
+      "number": 851,
+      "day": 284,
+      "date": "2026-10-11",
+      "topic": "Incident Triage",
+      "de": "der Schweregrad",
+      "en": "severity level",
+      "el": "επίπεδο σοβαρότητας",
+      "meaning_de": "Die Einstufung eines Vorfalls anhand seiner möglichen oder tatsächlichen Auswirkungen.",
+      "examples": {
+        "de": "Der Schweregrad des Vorfalls wird anhand festgelegter Kriterien bestimmt.",
+        "en": "The severity level of the incident is determined using defined criteria.",
+        "el": "Το επίπεδο σοβαρότητας του περιστατικού καθορίζεται βάσει προκαθορισμένων κριτηρίων."
+      },
+      "phrase": {
+        "de": "Schweregrad bestimmen",
+        "en": "determine the severity level",
+        "el": "καθορίζω το επίπεδο σοβαρότητας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Severity und priority sind nicht identisch. Ein schwerwiegender Vorfall muss nicht in jedem Fall dieselbe Bearbeitungspriorität erhalten wie ein zeitkritischer Vorfall.",
+      "exercise_de": "„Wir müssen den Schweregrad des Vorfalls bewerten und die Bearbeitungspriorität festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-852",
+      "number": 852,
+      "day": 284,
+      "date": "2026-10-11",
+      "topic": "Incident Triage",
+      "de": "die Vorfallpriorität",
+      "en": "incident priority",
+      "el": "προτεραιότητα περιστατικού",
+      "meaning_de": "Die Dringlichkeit, mit der ein Vorfall bearbeitet werden soll.",
+      "examples": {
+        "de": "Die Vorfallpriorität berücksichtigt den Schweregrad und die Dringlichkeit.",
+        "en": "Incident priority considers severity and urgency.",
+        "el": "Η προτεραιότητα περιστατικού λαμβάνει υπόψη τη σοβαρότητα και το επείγον."
+      },
+      "phrase": {
+        "de": "Vorfall priorisieren",
+        "en": "prioritize an incident",
+        "el": "ιεραρχώ ένα περιστατικό"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Severity und priority sind nicht identisch. Ein schwerwiegender Vorfall muss nicht in jedem Fall dieselbe Bearbeitungspriorität erhalten wie ein zeitkritischer Vorfall.",
+      "exercise_de": "„Wir müssen den Schweregrad des Vorfalls bewerten und die Bearbeitungspriorität festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-853",
+      "number": 853,
+      "day": 285,
+      "date": "2026-10-12",
+      "topic": "Eindämmung von Vorfällen",
+      "de": "die Vorfalleindämmung",
+      "en": "incident containment",
+      "el": "περιορισμός περιστατικού",
+      "meaning_de": "Maßnahmen zur Begrenzung der Ausbreitung oder Auswirkungen eines Sicherheitsvorfalls.",
+      "examples": {
+        "de": "Die schnelle Vorfalleindämmung verhindert eine weitere Ausbreitung des Angriffs.",
+        "en": "Rapid incident containment prevents the attack from spreading further.",
+        "el": "Ο γρήγορος περιορισμός περιστατικού αποτρέπει την περαιτέρω εξάπλωση της επίθεσης."
+      },
+      "phrase": {
+        "de": "Vorfall eindämmen",
+        "en": "contain an incident",
+        "el": "περιορίζω ένα περιστατικό"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine sofortige Systemabschaltung ist nicht immer die beste Reaktion. Sie kann den Geschäftsbetrieb beeinträchtigen oder wichtige forensische Informationen verändern.",
+      "exercise_de": "„Wir müssen den Vorfall eindämmen, ohne unnötige zusätzliche Betriebsunterbrechungen zu verursachen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-854",
+      "number": 854,
+      "day": 285,
+      "date": "2026-10-12",
+      "topic": "Eindämmung von Vorfällen",
+      "de": "die Systemisolierung",
+      "en": "system isolation",
+      "el": "απομόνωση συστήματος",
+      "meaning_de": "Die Trennung eines Systems von anderen Systemen oder Netzwerken.",
+      "examples": {
+        "de": "Die Systemisolierung kann erforderlich sein, um die Ausbreitung von Schadsoftware zu verhindern.",
+        "en": "System isolation may be necessary to prevent malware from spreading.",
+        "el": "Η απομόνωση συστήματος μπορεί να είναι απαραίτητη για την αποτροπή εξάπλωσης κακόβουλου λογισμικού."
+      },
+      "phrase": {
+        "de": "System isolieren",
+        "en": "isolate a system",
+        "el": "απομονώνω ένα σύστημα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine sofortige Systemabschaltung ist nicht immer die beste Reaktion. Sie kann den Geschäftsbetrieb beeinträchtigen oder wichtige forensische Informationen verändern.",
+      "exercise_de": "„Wir müssen den Vorfall eindämmen, ohne unnötige zusätzliche Betriebsunterbrechungen zu verursachen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-855",
+      "number": 855,
+      "day": 285,
+      "date": "2026-10-12",
+      "topic": "Eindämmung von Vorfällen",
+      "de": "die Schadensbegrenzung",
+      "en": "damage limitation / impact mitigation",
+      "el": "περιορισμός ζημιών",
+      "meaning_de": "Maßnahmen zur Verringerung der negativen Auswirkungen eines Ereignisses.",
+      "examples": {
+        "de": "Die Schadensbegrenzung hat während eines kritischen Sicherheitsvorfalls hohe Priorität.",
+        "en": "Impact mitigation is a high priority during a critical security incident.",
+        "el": "Ο περιορισμός ζημιών έχει υψηλή προτεραιότητα κατά τη διάρκεια κρίσιμου περιστατικού ασφάλειας."
+      },
+      "phrase": {
+        "de": "Schaden begrenzen",
+        "en": "limit damage",
+        "el": "περιορίζω τη ζημιά"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine sofortige Systemabschaltung ist nicht immer die beste Reaktion. Sie kann den Geschäftsbetrieb beeinträchtigen oder wichtige forensische Informationen verändern.",
+      "exercise_de": "„Wir müssen den Vorfall eindämmen, ohne unnötige zusätzliche Betriebsunterbrechungen zu verursachen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-856",
+      "number": 856,
+      "day": 286,
+      "date": "2026-10-13",
+      "topic": "Incident Investigation",
+      "de": "die Vorfalluntersuchung",
+      "en": "incident investigation",
+      "el": "διερεύνηση περιστατικού",
+      "meaning_de": "Die systematische Analyse eines Sicherheitsvorfalls.",
+      "examples": {
+        "de": "Die Vorfalluntersuchung soll Ursache, Ablauf und Auswirkungen des Angriffs klären.",
+        "en": "The incident investigation aims to clarify the cause, sequence and impact of the attack.",
+        "el": "Η διερεύνηση περιστατικού αποσκοπεί στη διευκρίνιση της αιτίας, της εξέλιξης και των επιπτώσεων της επίθεσης."
+      },
+      "phrase": {
+        "de": "Vorfall untersuchen",
+        "en": "investigate an incident",
+        "el": "διερευνώ ένα περιστατικό"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Veränderung oder Löschung von Systemdaten kann die spätere Untersuchung erschweren. Deshalb sollten forensisch relevante Informationen angemessen gesichert werden.",
+      "exercise_de": "„Wir müssen die Ursache des Vorfalls untersuchen und relevante Beweise sichern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-857",
+      "number": 857,
+      "day": 286,
+      "date": "2026-10-13",
+      "topic": "Incident Investigation",
+      "de": "die digitale Forensik",
+      "en": "digital forensics",
+      "el": "ψηφιακή εγκληματολογική ανάλυση",
+      "meaning_de": "Die methodische Untersuchung digitaler Daten zur Rekonstruktion von Ereignissen.",
+      "examples": {
+        "de": "Die digitale Forensik kann bei der Untersuchung komplexer Sicherheitsvorfälle erforderlich sein.",
+        "en": "Digital forensics may be necessary when investigating complex security incidents.",
+        "el": "Η ψηφιακή εγκληματολογική ανάλυση μπορεί να είναι απαραίτητη κατά τη διερεύνηση σύνθετων περιστατικών ασφάλειας."
+      },
+      "phrase": {
+        "de": "forensische Analyse durchführen",
+        "en": "conduct a forensic analysis",
+        "el": "διενεργώ εγκληματολογική ανάλυση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Veränderung oder Löschung von Systemdaten kann die spätere Untersuchung erschweren. Deshalb sollten forensisch relevante Informationen angemessen gesichert werden.",
+      "exercise_de": "„Wir müssen die Ursache des Vorfalls untersuchen und relevante Beweise sichern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-858",
+      "number": 858,
+      "day": 286,
+      "date": "2026-10-13",
+      "topic": "Incident Investigation",
+      "de": "die Beweissicherung",
+      "en": "evidence preservation",
+      "el": "διατήρηση αποδεικτικών στοιχείων",
+      "meaning_de": "Die Sicherung relevanter Informationen, damit sie später zuverlässig untersucht werden können.",
+      "examples": {
+        "de": "Die Beweissicherung muss bei der Vorfalluntersuchung berücksichtigt werden.",
+        "en": "Evidence preservation must be considered during the incident investigation.",
+        "el": "Η διατήρηση αποδεικτικών στοιχείων πρέπει να λαμβάνεται υπόψη κατά τη διερεύνηση περιστατικού."
+      },
+      "phrase": {
+        "de": "Beweise sichern",
+        "en": "preserve evidence",
+        "el": "διατηρώ αποδεικτικά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Veränderung oder Löschung von Systemdaten kann die spätere Untersuchung erschweren. Deshalb sollten forensisch relevante Informationen angemessen gesichert werden.",
+      "exercise_de": "„Wir müssen die Ursache des Vorfalls untersuchen und relevante Beweise sichern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-859",
+      "number": 859,
+      "day": 287,
+      "date": "2026-10-14",
+      "topic": "Wiederherstellung nach Vorfällen",
+      "de": "die Systemwiederherstellung",
+      "en": "system recovery / system restoration",
+      "el": "αποκατάσταση συστήματος",
+      "meaning_de": "Die Wiederherstellung der vorgesehenen Funktionsfähigkeit eines Systems.",
+      "examples": {
+        "de": "Die Systemwiederherstellung beginnt nach der erfolgreichen Eindämmung des Vorfalls.",
+        "en": "System recovery begins after the incident has been successfully contained.",
+        "el": "Η αποκατάσταση συστήματος ξεκινά μετά τον επιτυχή περιορισμό του περιστατικού."
+      },
+      "phrase": {
+        "de": "System wiederherstellen",
+        "en": "restore a system",
+        "el": "αποκαθιστώ ένα σύστημα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die technische Wiederherstellung eines Systems bedeutet nicht automatisch, dass der gesamte Geschäftsprozess wieder vollständig funktioniert.",
+      "exercise_de": "„Vor der Wiederaufnahme des Betriebs müssen wir die Sicherheit und Funktionsfähigkeit des Systems überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-860",
+      "number": 860,
+      "day": 287,
+      "date": "2026-10-14",
+      "topic": "Wiederherstellung nach Vorfällen",
+      "de": "die Wiederanlaufprüfung",
+      "en": "recovery verification / restart test",
+      "el": "έλεγχος επαναλειτουργίας",
+      "meaning_de": "Die Prüfung, ob ein System nach einer Wiederherstellung ordnungsgemäß funktioniert.",
+      "examples": {
+        "de": "Vor der Betriebsfreigabe führen wir eine Wiederanlaufprüfung durch.",
+        "en": "We perform a recovery verification before approving the system for operation.",
+        "el": "Πραγματοποιούμε έλεγχο επαναλειτουργίας πριν από την έγκριση λειτουργίας του συστήματος."
+      },
+      "phrase": {
+        "de": "Wiederanlauf überprüfen",
+        "en": "verify system recovery",
+        "el": "επαληθεύω την αποκατάσταση συστήματος"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die technische Wiederherstellung eines Systems bedeutet nicht automatisch, dass der gesamte Geschäftsprozess wieder vollständig funktioniert.",
+      "exercise_de": "„Vor der Wiederaufnahme des Betriebs müssen wir die Sicherheit und Funktionsfähigkeit des Systems überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-861",
+      "number": 861,
+      "day": 287,
+      "date": "2026-10-14",
+      "topic": "Wiederherstellung nach Vorfällen",
+      "de": "die Betriebswiederaufnahme",
+      "en": "resumption of operations",
+      "el": "επανέναρξη λειτουργίας",
+      "meaning_de": "Die Wiederaufnahme betrieblicher Tätigkeiten nach einer Unterbrechung.",
+      "examples": {
+        "de": "Die Betriebswiederaufnahme erfolgt nach Abschluss der erforderlichen Sicherheitsprüfungen.",
+        "en": "The resumption of operations takes place after the required security checks have been completed.",
+        "el": "Η επανέναρξη λειτουργίας πραγματοποιείται μετά την ολοκλήρωση των απαιτούμενων ελέγχων ασφάλειας."
+      },
+      "phrase": {
+        "de": "Betrieb wieder aufnehmen",
+        "en": "resume operations",
+        "el": "επαναλαμβάνω τη λειτουργία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die technische Wiederherstellung eines Systems bedeutet nicht automatisch, dass der gesamte Geschäftsprozess wieder vollständig funktioniert.",
+      "exercise_de": "„Vor der Wiederaufnahme des Betriebs müssen wir die Sicherheit und Funktionsfähigkeit des Systems überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-862",
+      "number": 862,
+      "day": 288,
+      "date": "2026-10-15",
+      "topic": "Incident-Kommunikation",
+      "de": "die Vorfallkommunikation",
+      "en": "incident communication",
+      "el": "επικοινωνία περιστατικού",
+      "meaning_de": "Die strukturierte Weitergabe relevanter Informationen während eines Vorfalls.",
+      "examples": {
+        "de": "Eine klare Vorfallkommunikation unterstützt die koordinierte Bearbeitung kritischer Ereignisse.",
+        "en": "Clear incident communication supports the coordinated handling of critical events.",
+        "el": "Η σαφής επικοινωνία περιστατικού υποστηρίζει τη συντονισμένη διαχείριση κρίσιμων συμβάντων."
+      },
+      "phrase": {
+        "de": "über Vorfälle kommunizieren",
+        "en": "communicate about incidents",
+        "el": "επικοινωνώ σχετικά με περιστατικά"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Bei der Vorfallkommunikation müssen bestätigte Fakten, Annahmen und noch offene Fragen klar unterschieden werden.",
+      "exercise_de": "„Wir müssen das Management regelmäßig über den aktuellen Stand des Sicherheitsvorfalls informieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-863",
+      "number": 863,
+      "day": 288,
+      "date": "2026-10-15",
+      "topic": "Incident-Kommunikation",
+      "de": "die Lageinformation",
+      "en": "situation update / status update",
+      "el": "ενημέρωση κατάστασης",
+      "meaning_de": "Eine aktuelle Information über den Stand eines Ereignisses.",
+      "examples": {
+        "de": "Das Management erhält regelmäßig eine Lageinformation zum Sicherheitsvorfall.",
+        "en": "Management receives regular situation updates on the security incident.",
+        "el": "Η διοίκηση λαμβάνει τακτικές ενημερώσεις κατάστασης σχετικά με το περιστατικό ασφάλειας."
+      },
+      "phrase": {
+        "de": "Lageinformation bereitstellen",
+        "en": "provide a situation update",
+        "el": "παρέχω ενημέρωση κατάστασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Bei der Vorfallkommunikation müssen bestätigte Fakten, Annahmen und noch offene Fragen klar unterschieden werden.",
+      "exercise_de": "„Wir müssen das Management regelmäßig über den aktuellen Stand des Sicherheitsvorfalls informieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-864",
+      "number": 864,
+      "day": 288,
+      "date": "2026-10-15",
+      "topic": "Incident-Kommunikation",
+      "de": "die Kommunikationsfreigabe",
+      "en": "communication approval",
+      "el": "έγκριση επικοινωνίας",
+      "meaning_de": "Die Genehmigung einer vorgesehenen internen oder externen Kommunikation.",
+      "examples": {
+        "de": "Externe Aussagen über einen kritischen Vorfall können eine Kommunikationsfreigabe erfordern.",
+        "en": "External statements about a critical incident may require communication approval.",
+        "el": "Οι εξωτερικές δηλώσεις σχετικά με κρίσιμο περιστατικό μπορεί να απαιτούν έγκριση επικοινωνίας."
+      },
+      "phrase": {
+        "de": "Kommunikation freigeben",
+        "en": "approve communication",
+        "el": "εγκρίνω την επικοινωνία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Bei der Vorfallkommunikation müssen bestätigte Fakten, Annahmen und noch offene Fragen klar unterschieden werden.",
+      "exercise_de": "„Wir müssen das Management regelmäßig über den aktuellen Stand des Sicherheitsvorfalls informieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-865",
+      "number": 865,
+      "day": 289,
+      "date": "2026-10-16",
+      "topic": "Lessons Learned",
+      "de": "die Nachbesprechung des Vorfalls",
+      "en": "post-incident review",
+      "el": "ανασκόπηση μετά το περιστατικό",
+      "meaning_de": "Eine strukturierte Bewertung eines Vorfalls nach seiner Bearbeitung.",
+      "examples": {
+        "de": "Die Nachbesprechung des Vorfalls hilft uns, Verbesserungsmöglichkeiten zu erkennen.",
+        "en": "The post-incident review helps us identify opportunities for improvement.",
+        "el": "Η ανασκόπηση μετά το περιστατικό μας βοηθά να εντοπίσουμε δυνατότητες βελτίωσης."
+      },
+      "phrase": {
+        "de": "Vorfall nachbesprechen",
+        "en": "conduct a post-incident review",
+        "el": "πραγματοποιώ ανασκόπηση μετά το περιστατικό"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Lessons Learned sollten nicht nur dokumentiert werden. Entscheidend ist, ob daraus geeignete Verbesserungen abgeleitet und umgesetzt werden.",
+      "exercise_de": "„Nach dem Vorfall müssen wir die gewonnenen Erkenntnisse dokumentieren und geeignete Verbesserungen umsetzen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-866",
+      "number": 866,
+      "day": 289,
+      "date": "2026-10-16",
+      "topic": "Lessons Learned",
+      "de": "die gewonnene Erkenntnis",
+      "en": "lesson learned",
+      "el": "δίδαγμα",
+      "meaning_de": "Eine Erkenntnis aus einem Ereignis, die für zukünftige Verbesserungen genutzt werden kann.",
+      "examples": {
+        "de": "Eine wichtige gewonnene Erkenntnis ist, dass die Eskalationswege klarer beschrieben werden müssen.",
+        "en": "One important lesson learned is that the escalation paths need to be described more clearly.",
+        "el": "Ένα σημαντικό δίδαγμα είναι ότι οι διαδρομές κλιμάκωσης πρέπει να περιγράφονται με μεγαλύτερη σαφήνεια."
+      },
+      "phrase": {
+        "de": "Erkenntnisse dokumentieren",
+        "en": "document lessons learned",
+        "el": "τεκμηριώνω διδάγματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Lessons Learned sollten nicht nur dokumentiert werden. Entscheidend ist, ob daraus geeignete Verbesserungen abgeleitet und umgesetzt werden.",
+      "exercise_de": "„Nach dem Vorfall müssen wir die gewonnenen Erkenntnisse dokumentieren und geeignete Verbesserungen umsetzen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-867",
+      "number": 867,
+      "day": 289,
+      "date": "2026-10-16",
+      "topic": "Lessons Learned",
+      "de": "die Vorfallverbesserungsmaßnahme",
+      "en": "incident improvement action",
+      "el": "ενέργεια βελτίωσης μετά από περιστατικό",
+      "meaning_de": "Eine Maßnahme zur Verbesserung der Vorfallprävention oder Vorfallbearbeitung.",
+      "examples": {
+        "de": "Die Vorfallverbesserungsmaßnahme soll die Reaktionszeit bei zukünftigen Vorfällen reduzieren.",
+        "en": "The incident improvement action is intended to reduce response times for future incidents.",
+        "el": "Η ενέργεια βελτίωσης μετά από περιστατικό αποσκοπεί στη μείωση του χρόνου αντίδρασης σε μελλοντικά περιστατικά."
+      },
+      "phrase": {
+        "de": "Verbesserungsmaßnahme festlegen",
+        "en": "define an improvement action",
+        "el": "καθορίζω ενέργεια βελτίωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Lessons Learned sollten nicht nur dokumentiert werden. Entscheidend ist, ob daraus geeignete Verbesserungen abgeleitet und umgesetzt werden.",
+      "exercise_de": "„Nach dem Vorfall müssen wir die gewonnenen Erkenntnisse dokumentieren und geeignete Verbesserungen umsetzen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-868",
+      "number": 868,
+      "day": 290,
+      "date": "2026-10-17",
+      "topic": "Business Continuity Management",
+      "de": "das Business Continuity Management",
+      "en": "business continuity management (BCM)",
+      "el": "διαχείριση επιχειρησιακής συνέχειας",
+      "meaning_de": "Die systematische Vorbereitung einer Organisation auf Unterbrechungen wesentlicher Geschäftsaktivitäten.",
+      "examples": {
+        "de": "Ein wirksames Business Continuity Management unterstützt die Aufrechterhaltung kritischer Dienstleistungen.",
+        "en": "Effective business continuity management supports the continuity of critical services.",
+        "el": "Η αποτελεσματική διαχείριση επιχειρησιακής συνέχειας υποστηρίζει τη συνέχιση κρίσιμων υπηρεσιών."
+      },
+      "phrase": {
+        "de": "BCM etablieren",
+        "en": "establish business continuity management",
+        "el": "καθιερώνω διαχείριση επιχειρησιακής συνέχειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "BCM und Incident Management sind miteinander verbunden, aber nicht identisch. Incident Management behandelt Vorfälle, während BCM die Fortführung wesentlicher Geschäftsaktivitäten betrachtet.",
+      "exercise_de": "„Unser Business Continuity Management muss sicherstellen, dass kritische Dienstleistungen bei Störungen aufrechterhalten werden können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-869",
+      "number": 869,
+      "day": 290,
+      "date": "2026-10-17",
+      "topic": "Business Continuity Management",
+      "de": "der Geschäftskontinuitätsplan",
+      "en": "business continuity plan (BCP)",
+      "el": "σχέδιο επιχειρησιακής συνέχειας",
+      "meaning_de": "Ein Plan zur Aufrechterhaltung oder Wiederaufnahme kritischer Geschäftsaktivitäten bei einer Unterbrechung.",
+      "examples": {
+        "de": "Der Geschäftskontinuitätsplan beschreibt die vorgesehenen Maßnahmen bei einer Betriebsunterbrechung.",
+        "en": "The business continuity plan describes the planned actions during a business interruption.",
+        "el": "Το σχέδιο επιχειρησιακής συνέχειας περιγράφει τις προβλεπόμενες ενέργειες κατά τη διάρκεια διακοπής επιχειρησιακής λειτουργίας."
+      },
+      "phrase": {
+        "de": "BCP aktivieren",
+        "en": "activate the business continuity plan",
+        "el": "ενεργοποιώ το σχέδιο επιχειρησιακής συνέχειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "BCM und Incident Management sind miteinander verbunden, aber nicht identisch. Incident Management behandelt Vorfälle, während BCM die Fortführung wesentlicher Geschäftsaktivitäten betrachtet.",
+      "exercise_de": "„Unser Business Continuity Management muss sicherstellen, dass kritische Dienstleistungen bei Störungen aufrechterhalten werden können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-870",
+      "number": 870,
+      "day": 290,
+      "date": "2026-10-17",
+      "topic": "Business Continuity Management",
+      "de": "die Kontinuitätsstrategie",
+      "en": "business continuity strategy",
+      "el": "στρατηγική επιχειρησιακής συνέχειας",
+      "meaning_de": "Ein Ansatz zur Aufrechterhaltung oder Wiederherstellung wesentlicher Geschäftsaktivitäten.",
+      "examples": {
+        "de": "Unsere Kontinuitätsstrategie berücksichtigt die Anforderungen kritischer Services.",
+        "en": "Our business continuity strategy considers the requirements of critical services.",
+        "el": "Η στρατηγική επιχειρησιακής συνέχειας λαμβάνει υπόψη τις απαιτήσεις κρίσιμων υπηρεσιών."
+      },
+      "phrase": {
+        "de": "Kontinuitätsstrategie entwickeln",
+        "en": "develop a business continuity strategy",
+        "el": "αναπτύσσω στρατηγική επιχειρησιακής συνέχειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "BCM und Incident Management sind miteinander verbunden, aber nicht identisch. Incident Management behandelt Vorfälle, während BCM die Fortführung wesentlicher Geschäftsaktivitäten betrachtet.",
+      "exercise_de": "„Unser Business Continuity Management muss sicherstellen, dass kritische Dienstleistungen bei Störungen aufrechterhalten werden können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-871",
+      "number": 871,
+      "day": 291,
+      "date": "2026-10-18",
+      "topic": "Business Impact Analysis",
+      "de": "die Business-Impact-Analyse",
+      "en": "business impact analysis (BIA)",
+      "el": "ανάλυση επιχειρησιακών επιπτώσεων",
+      "meaning_de": "Eine strukturierte Analyse der Auswirkungen von Unterbrechungen auf Geschäftsaktivitäten.",
+      "examples": {
+        "de": "Die Business-Impact-Analyse identifiziert die Auswirkungen eines längeren Ausfalls kritischer Services.",
+        "en": "The business impact analysis identifies the consequences of prolonged outages of critical services.",
+        "el": "Η ανάλυση επιχειρησιακών επιπτώσεων εντοπίζει τις συνέπειες παρατεταμένων διακοπών κρίσιμων υπηρεσιών."
+      },
+      "phrase": {
+        "de": "BIA durchführen",
+        "en": "conduct a business impact analysis",
+        "el": "διενεργώ ανάλυση επιχειρησιακών επιπτώσεων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine BIA ist nicht dasselbe wie eine Risikobewertung. Sie betrachtet insbesondere die Auswirkungen von Unterbrechungen und die Anforderungen an die Wiederaufnahme von Aktivitäten.",
+      "exercise_de": "„Die Business-Impact-Analyse hilft uns, kritische Geschäftsaktivitäten und ihre Wiederherstellungsprioritäten zu bestimmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-872",
+      "number": 872,
+      "day": 291,
+      "date": "2026-10-18",
+      "topic": "Business Impact Analysis",
+      "de": "die maximale tolerierbare Unterbrechungsdauer",
+      "en": "maximum tolerable period of disruption (MTPD)",
+      "el": "μέγιστη ανεκτή διάρκεια διακοπής",
+      "meaning_de": "Die Zeitspanne, nach der die Auswirkungen einer Unterbrechung für die Organisation nicht mehr tolerierbar sind.",
+      "examples": {
+        "de": "Die maximale tolerierbare Unterbrechungsdauer muss für relevante Geschäftsaktivitäten bestimmt werden.",
+        "en": "The maximum tolerable period of disruption must be determined for relevant business activities.",
+        "el": "Η μέγιστη ανεκτή διάρκεια διακοπής πρέπει να καθορίζεται για σχετικές επιχειρησιακές δραστηριότητες."
+      },
+      "phrase": {
+        "de": "tolerierbare Unterbrechungsdauer bestimmen",
+        "en": "determine the MTPD",
+        "el": "καθορίζω τη μέγιστη ανεκτή διάρκεια διακοπής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine BIA ist nicht dasselbe wie eine Risikobewertung. Sie betrachtet insbesondere die Auswirkungen von Unterbrechungen und die Anforderungen an die Wiederaufnahme von Aktivitäten.",
+      "exercise_de": "„Die Business-Impact-Analyse hilft uns, kritische Geschäftsaktivitäten und ihre Wiederherstellungsprioritäten zu bestimmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-873",
+      "number": 873,
+      "day": 291,
+      "date": "2026-10-18",
+      "topic": "Business Impact Analysis",
+      "de": "die Wiederherstellungspriorität",
+      "en": "recovery priority",
+      "el": "προτεραιότητα αποκατάστασης",
+      "meaning_de": "Die Reihenfolge, in der Geschäftsaktivitäten oder Systeme wiederhergestellt werden sollen.",
+      "examples": {
+        "de": "Die Wiederherstellungspriorität richtet sich nach den Auswirkungen einer Unterbrechung.",
+        "en": "Recovery priority is based on the consequences of a disruption.",
+        "el": "Η προτεραιότητα αποκατάστασης βασίζεται στις συνέπειες μιας διακοπής."
+      },
+      "phrase": {
+        "de": "Wiederherstellungsprioritäten festlegen",
+        "en": "define recovery priorities",
+        "el": "καθορίζω προτεραιότητες αποκατάστασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine BIA ist nicht dasselbe wie eine Risikobewertung. Sie betrachtet insbesondere die Auswirkungen von Unterbrechungen und die Anforderungen an die Wiederaufnahme von Aktivitäten.",
+      "exercise_de": "„Die Business-Impact-Analyse hilft uns, kritische Geschäftsaktivitäten und ihre Wiederherstellungsprioritäten zu bestimmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-874",
+      "number": 874,
+      "day": 292,
+      "date": "2026-10-19",
+      "topic": "Wiederherstellungsziele",
+      "de": "das Wiederherstellungszeitziel",
+      "en": "recovery time objective (RTO)",
+      "el": "στόχος χρόνου αποκατάστασης",
+      "meaning_de": "Der angestrebte Zeitraum, innerhalb dessen eine Aktivität oder ein System nach einer Unterbrechung wiederhergestellt werden soll.",
+      "examples": {
+        "de": "Das Wiederherstellungszeitziel für kritische Services muss festgelegt werden.",
+        "en": "The recovery time objective for critical services must be defined.",
+        "el": "Ο στόχος χρόνου αποκατάστασης για κρίσιμες υπηρεσίες πρέπει να καθοριστεί."
+      },
+      "phrase": {
+        "de": "RTO festlegen",
+        "en": "define the recovery time objective",
+        "el": "καθορίζω τον στόχο χρόνου αποκατάστασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "RTO und RPO sind unterschiedlich. RTO beschreibt ein zeitliches Wiederherstellungsziel, RPO den tolerierten Datenverlust in zeitlicher Hinsicht.",
+      "exercise_de": "„Wir müssen für kritische Systeme geeignete RTO- und RPO-Werte festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-875",
+      "number": 875,
+      "day": 292,
+      "date": "2026-10-19",
+      "topic": "Wiederherstellungsziele",
+      "de": "das Wiederherstellungspunktziel",
+      "en": "recovery point objective (RPO)",
+      "el": "στόχος σημείου αποκατάστασης",
+      "meaning_de": "Der angestrebte Zeitpunkt, bis zu dem Daten nach einer Unterbrechung wiederhergestellt werden können sollen.",
+      "examples": {
+        "de": "Das Wiederherstellungspunktziel beeinflusst die Anforderungen an die Datensicherung.",
+        "en": "The recovery point objective influences backup requirements.",
+        "el": "Ο στόχος σημείου αποκατάστασης επηρεάζει τις απαιτήσεις δημιουργίας αντιγράφων ασφαλείας."
+      },
+      "phrase": {
+        "de": "RPO bestimmen",
+        "en": "determine the recovery point objective",
+        "el": "καθορίζω τον στόχο σημείου αποκατάστασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "RTO und RPO sind unterschiedlich. RTO beschreibt ein zeitliches Wiederherstellungsziel, RPO den tolerierten Datenverlust in zeitlicher Hinsicht.",
+      "exercise_de": "„Wir müssen für kritische Systeme geeignete RTO- und RPO-Werte festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-876",
+      "number": 876,
+      "day": 292,
+      "date": "2026-10-19",
+      "topic": "Wiederherstellungsziele",
+      "de": "die Wiederherstellungskapazität",
+      "en": "recovery capacity",
+      "el": "ικανότητα αποκατάστασης",
+      "meaning_de": "Die verfügbaren Ressourcen und Fähigkeiten zur Wiederherstellung von Systemen oder Aktivitäten.",
+      "examples": {
+        "de": "Die Wiederherstellungskapazität muss ausreichen, um die festgelegten Ziele zu unterstützen.",
+        "en": "Recovery capacity must be sufficient to support the defined objectives.",
+        "el": "Η ικανότητα αποκατάστασης πρέπει να επαρκεί για την υποστήριξη των καθορισμένων στόχων."
+      },
+      "phrase": {
+        "de": "Wiederherstellungskapazität bewerten",
+        "en": "assess recovery capacity",
+        "el": "αξιολογώ την ικανότητα αποκατάστασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "RTO und RPO sind unterschiedlich. RTO beschreibt ein zeitliches Wiederherstellungsziel, RPO den tolerierten Datenverlust in zeitlicher Hinsicht.",
+      "exercise_de": "„Wir müssen für kritische Systeme geeignete RTO- und RPO-Werte festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-877",
+      "number": 877,
+      "day": 293,
+      "date": "2026-10-20",
+      "topic": "Notfallmanagement",
+      "de": "das Notfallmanagement",
+      "en": "emergency management",
+      "el": "διαχείριση έκτακτων καταστάσεων",
+      "meaning_de": "Die Vorbereitung und koordinierte Bewältigung von Notfällen.",
+      "examples": {
+        "de": "Ein wirksames Notfallmanagement unterstützt die schnelle Reaktion auf kritische Ereignisse.",
+        "en": "Effective emergency management supports a rapid response to critical events.",
+        "el": "Η αποτελεσματική διαχείριση έκτακτων καταστάσεων υποστηρίζει την ταχεία αντίδραση σε κρίσιμα συμβάντα."
+      },
+      "phrase": {
+        "de": "Notfallmanagement verbessern",
+        "en": "improve emergency management",
+        "el": "βελτιώνω τη διαχείριση έκτακτων καταστάσεων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Notfallplan sollte regelmäßig überprüft und angemessen erprobt werden. Seine bloße Existenz ist kein Nachweis tatsächlicher Notfallbereitschaft.",
+      "exercise_de": "„Wir müssen unseren Notfallplan regelmäßig überprüfen und geeignete Übungen durchführen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-878",
+      "number": 878,
+      "day": 293,
+      "date": "2026-10-20",
+      "topic": "Notfallmanagement",
+      "de": "der Notfallplan",
+      "en": "emergency plan",
+      "el": "σχέδιο έκτακτης ανάγκης",
+      "meaning_de": "Ein Plan mit vorgesehenen Maßnahmen für bestimmte Notfallsituationen.",
+      "examples": {
+        "de": "Der Notfallplan beschreibt die ersten Maßnahmen bei einem kritischen Stromausfall.",
+        "en": "The emergency plan describes the initial actions in the event of a critical power outage.",
+        "el": "Το σχέδιο έκτακτης ανάγκης περιγράφει τις αρχικές ενέργειες σε περίπτωση κρίσιμης διακοπής ρεύματος."
+      },
+      "phrase": {
+        "de": "Notfallplan aktivieren",
+        "en": "activate an emergency plan",
+        "el": "ενεργοποιώ σχέδιο έκτακτης ανάγκης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Notfallplan sollte regelmäßig überprüft und angemessen erprobt werden. Seine bloße Existenz ist kein Nachweis tatsächlicher Notfallbereitschaft.",
+      "exercise_de": "„Wir müssen unseren Notfallplan regelmäßig überprüfen und geeignete Übungen durchführen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-879",
+      "number": 879,
+      "day": 293,
+      "date": "2026-10-20",
+      "topic": "Notfallmanagement",
+      "de": "die Notfallübung",
+      "en": "emergency exercise",
+      "el": "άσκηση έκτακτης ανάγκης",
+      "meaning_de": "Eine geplante Übung zur Überprüfung der Notfallbereitschaft.",
+      "examples": {
+        "de": "Die Notfallübung überprüft, ob die vorgesehenen Abläufe funktionieren.",
+        "en": "The emergency exercise tests whether the planned procedures work.",
+        "el": "Η άσκηση έκτακτης ανάγκης ελέγχει αν οι προβλεπόμενες διαδικασίες λειτουργούν."
+      },
+      "phrase": {
+        "de": "Notfallübung durchführen",
+        "en": "conduct an emergency exercise",
+        "el": "πραγματοποιώ άσκηση έκτακτης ανάγκης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Notfallplan sollte regelmäßig überprüft und angemessen erprobt werden. Seine bloße Existenz ist kein Nachweis tatsächlicher Notfallbereitschaft.",
+      "exercise_de": "„Wir müssen unseren Notfallplan regelmäßig überprüfen und geeignete Übungen durchführen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-880",
+      "number": 880,
+      "day": 294,
+      "date": "2026-10-21",
+      "topic": "Krisenmanagement",
+      "de": "das Krisenmanagement",
+      "en": "crisis management",
+      "el": "διαχείριση κρίσεων",
+      "meaning_de": "Die strategische und organisatorische Bewältigung außergewöhnlicher Situationen mit erheblichen Auswirkungen.",
+      "examples": {
+        "de": "Das Krisenmanagement koordiniert Entscheidungen bei schwerwiegenden Betriebsunterbrechungen.",
+        "en": "Crisis management coordinates decisions during severe business disruptions.",
+        "el": "Η διαχείριση κρίσεων συντονίζει τις αποφάσεις κατά τη διάρκεια σοβαρών επιχειρησιακών διακοπών."
+      },
+      "phrase": {
+        "de": "Krise bewältigen",
+        "en": "manage a crisis",
+        "el": "διαχειρίζομαι μια κρίση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jeder Sicherheitsvorfall ist automatisch eine Krise. Die Aktivierung des Krisenmanagements sollte anhand festgelegter Kriterien erfolgen.",
+      "exercise_de": "„Bei einer schwerwiegenden Betriebsunterbrechung kann die Aktivierung des Krisenstabs erforderlich sein.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-881",
+      "number": 881,
+      "day": 294,
+      "date": "2026-10-21",
+      "topic": "Krisenmanagement",
+      "de": "der Krisenstab",
+      "en": "crisis management team",
+      "el": "ομάδα διαχείρισης κρίσεων",
+      "meaning_de": "Eine Gruppe, die während einer Krise wesentliche Entscheidungen und Maßnahmen koordiniert.",
+      "examples": {
+        "de": "Der Krisenstab bewertet die aktuelle Lage und legt weitere Maßnahmen fest.",
+        "en": "The crisis management team assesses the current situation and determines further actions.",
+        "el": "Η ομάδα διαχείρισης κρίσεων αξιολογεί την τρέχουσα κατάσταση και καθορίζει περαιτέρω ενέργειες."
+      },
+      "phrase": {
+        "de": "Krisenstab aktivieren",
+        "en": "activate the crisis management team",
+        "el": "ενεργοποιώ την ομάδα διαχείρισης κρίσεων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jeder Sicherheitsvorfall ist automatisch eine Krise. Die Aktivierung des Krisenmanagements sollte anhand festgelegter Kriterien erfolgen.",
+      "exercise_de": "„Bei einer schwerwiegenden Betriebsunterbrechung kann die Aktivierung des Krisenstabs erforderlich sein.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-882",
+      "number": 882,
+      "day": 294,
+      "date": "2026-10-21",
+      "topic": "Krisenmanagement",
+      "de": "die Krisenkommunikation",
+      "en": "crisis communication",
+      "el": "επικοινωνία κρίσεων",
+      "meaning_de": "Die koordinierte Kommunikation mit relevanten Stakeholdern während einer Krise.",
+      "examples": {
+        "de": "Eine klare Krisenkommunikation unterstützt das Vertrauen von Kunden und Mitarbeitern.",
+        "en": "Clear crisis communication supports the trust of customers and employees.",
+        "el": "Η σαφής επικοινωνία κρίσεων υποστηρίζει την εμπιστοσύνη πελατών και εργαζομένων."
+      },
+      "phrase": {
+        "de": "Krisenkommunikation koordinieren",
+        "en": "coordinate crisis communication",
+        "el": "συντονίζω την επικοινωνία κρίσεων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jeder Sicherheitsvorfall ist automatisch eine Krise. Die Aktivierung des Krisenmanagements sollte anhand festgelegter Kriterien erfolgen.",
+      "exercise_de": "„Bei einer schwerwiegenden Betriebsunterbrechung kann die Aktivierung des Krisenstabs erforderlich sein.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-883",
+      "number": 883,
+      "day": 295,
+      "date": "2026-10-22",
+      "topic": "Sicherheitsbetrieb",
+      "de": "der Sicherheitsbetrieb",
+      "en": "security operations",
+      "el": "λειτουργίες ασφάλειας",
+      "meaning_de": "Die laufenden Tätigkeiten zur Überwachung und Aufrechterhaltung der Informationssicherheit.",
+      "examples": {
+        "de": "Der Sicherheitsbetrieb umfasst die Überwachung sicherheitsrelevanter Ereignisse.",
+        "en": "Security operations include monitoring security-related events.",
+        "el": "Οι λειτουργίες ασφάλειας περιλαμβάνουν την παρακολούθηση συμβάντων που σχετίζονται με την ασφάλεια."
+      },
+      "phrase": {
+        "de": "Sicherheitsbetrieb verbessern",
+        "en": "improve security operations",
+        "el": "βελτιώνω τις λειτουργίες ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein SOC ist nicht automatisch eine gesetzliche oder normative Pflicht für jede Organisation. Entscheidend sind die relevanten Anforderungen, Risiken und benötigten Sicherheitsfähigkeiten.",
+      "exercise_de": "„Der Sicherheitsbetrieb muss verdächtige Aktivitäten erkennen und relevante Vorfälle rechtzeitig eskalieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-884",
+      "number": 884,
+      "day": 295,
+      "date": "2026-10-22",
+      "topic": "Sicherheitsbetrieb",
+      "de": "das Security Operations Center",
+      "en": "security operations center (SOC)",
+      "el": "κέντρο επιχειρήσεων ασφάλειας",
+      "meaning_de": "Eine organisatorische oder technische Funktion zur Überwachung und Bearbeitung von Sicherheitsereignissen.",
+      "examples": {
+        "de": "Ein Security Operations Center kann Sicherheitswarnungen analysieren und Vorfälle eskalieren.",
+        "en": "A security operations center can analyze security alerts and escalate incidents.",
+        "el": "Ένα κέντρο επιχειρήσεων ασφάλειας μπορεί να αναλύει ειδοποιήσεις ασφάλειας και να κλιμακώνει περιστατικά."
+      },
+      "phrase": {
+        "de": "SOC betreiben",
+        "en": "operate a SOC",
+        "el": "λειτουργώ κέντρο επιχειρήσεων ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein SOC ist nicht automatisch eine gesetzliche oder normative Pflicht für jede Organisation. Entscheidend sind die relevanten Anforderungen, Risiken und benötigten Sicherheitsfähigkeiten.",
+      "exercise_de": "„Der Sicherheitsbetrieb muss verdächtige Aktivitäten erkennen und relevante Vorfälle rechtzeitig eskalieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-885",
+      "number": 885,
+      "day": 295,
+      "date": "2026-10-22",
+      "topic": "Sicherheitsbetrieb",
+      "de": "die Sicherheitsanalyse",
+      "en": "security analysis",
+      "el": "ανάλυση ασφάλειας",
+      "meaning_de": "Die Untersuchung sicherheitsrelevanter Informationen zur Erkennung von Risiken oder Vorfällen.",
+      "examples": {
+        "de": "Die Sicherheitsanalyse unterstützt die Bewertung ungewöhnlicher Systemaktivitäten.",
+        "en": "Security analysis supports the assessment of unusual system activities.",
+        "el": "Η ανάλυση ασφάλειας υποστηρίζει την αξιολόγηση ασυνήθιστων δραστηριοτήτων συστημάτων."
+      },
+      "phrase": {
+        "de": "Sicherheitsdaten analysieren",
+        "en": "analyze security data",
+        "el": "αναλύω δεδομένα ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein SOC ist nicht automatisch eine gesetzliche oder normative Pflicht für jede Organisation. Entscheidend sind die relevanten Anforderungen, Risiken und benötigten Sicherheitsfähigkeiten.",
+      "exercise_de": "„Der Sicherheitsbetrieb muss verdächtige Aktivitäten erkennen und relevante Vorfälle rechtzeitig eskalieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-886",
+      "number": 886,
+      "day": 296,
+      "date": "2026-10-23",
+      "topic": "Sicherheitswarnungen",
+      "de": "die Alarmierung",
+      "en": "alerting",
+      "el": "ενεργοποίηση ειδοποίησης",
+      "meaning_de": "Die automatische oder manuelle Auslösung einer Warnung bei bestimmten Ereignissen.",
+      "examples": {
+        "de": "Eine zuverlässige Alarmierung unterstützt die schnelle Reaktion auf kritische Sicherheitsereignisse.",
+        "en": "Reliable alerting supports a rapid response to critical security events.",
+        "el": "Η αξιόπιστη ενεργοποίηση ειδοποιήσεων υποστηρίζει την ταχεία αντίδραση σε κρίσιμα συμβάντα ασφάλειας."
+      },
+      "phrase": {
+        "de": "Alarmierung konfigurieren",
+        "en": "configure alerting",
+        "el": "ρυθμίζω την ενεργοποίηση ειδοποιήσεων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Mehr Sicherheitswarnungen bedeuten nicht automatisch bessere Angriffserkennung. Die Qualität und Relevanz der Warnungen sind entscheidend.",
+      "exercise_de": "„Wir müssen die Alarmregeln optimieren, um Fehlalarme und unnötige Belastungen zu reduzieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-887",
+      "number": 887,
+      "day": 296,
+      "date": "2026-10-23",
+      "topic": "Sicherheitswarnungen",
+      "de": "die Alarmregel",
+      "en": "alert rule",
+      "el": "κανόνας ειδοποίησης",
+      "meaning_de": "Eine technische Regel, die festlegt, wann eine Warnung ausgelöst wird.",
+      "examples": {
+        "de": "Die Alarmregel erkennt wiederholte fehlgeschlagene Anmeldeversuche.",
+        "en": "The alert rule detects repeated failed login attempts.",
+        "el": "Ο κανόνας ειδοποίησης εντοπίζει επαναλαμβανόμενες αποτυχημένες προσπάθειες σύνδεσης."
+      },
+      "phrase": {
+        "de": "Alarmregeln definieren",
+        "en": "define alert rules",
+        "el": "καθορίζω κανόνες ειδοποίησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Mehr Sicherheitswarnungen bedeuten nicht automatisch bessere Angriffserkennung. Die Qualität und Relevanz der Warnungen sind entscheidend.",
+      "exercise_de": "„Wir müssen die Alarmregeln optimieren, um Fehlalarme und unnötige Belastungen zu reduzieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-888",
+      "number": 888,
+      "day": 296,
+      "date": "2026-10-23",
+      "topic": "Sicherheitswarnungen",
+      "de": "die Alarmmüdigkeit",
+      "en": "alert fatigue",
+      "el": "κόπωση από ειδοποιήσεις",
+      "meaning_de": "Eine nachlassende Aufmerksamkeit aufgrund einer hohen Anzahl von Warnungen.",
+      "examples": {
+        "de": "Zu viele Fehlalarme können zu Alarmmüdigkeit führen.",
+        "en": "Too many false positives can lead to alert fatigue.",
+        "el": "Πάρα πολλές ψευδώς θετικές ειδοποιήσεις μπορούν να οδηγήσουν σε κόπωση από ειδοποιήσεις."
+      },
+      "phrase": {
+        "de": "Alarmmüdigkeit reduzieren",
+        "en": "reduce alert fatigue",
+        "el": "μειώνω την κόπωση από ειδοποιήσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Mehr Sicherheitswarnungen bedeuten nicht automatisch bessere Angriffserkennung. Die Qualität und Relevanz der Warnungen sind entscheidend.",
+      "exercise_de": "„Wir müssen die Alarmregeln optimieren, um Fehlalarme und unnötige Belastungen zu reduzieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-889",
+      "number": 889,
+      "day": 297,
+      "date": "2026-10-24",
+      "topic": "Sicherheitskennzahlen",
+      "de": "die Erkennungszeit",
+      "en": "detection time / time to detect",
+      "el": "χρόνος ανίχνευσης",
+      "meaning_de": "Die Zeitspanne bis zur Erkennung eines Sicherheitsvorfalls.",
+      "examples": {
+        "de": "Eine kurze Erkennungszeit kann helfen, die Auswirkungen eines Angriffs zu begrenzen.",
+        "en": "A short detection time can help limit the impact of an attack.",
+        "el": "Ένας σύντομος χρόνος ανίχνευσης μπορεί να βοηθήσει στον περιορισμό των επιπτώσεων μιας επίθεσης."
+      },
+      "phrase": {
+        "de": "Erkennungszeit reduzieren",
+        "en": "reduce detection time",
+        "el": "μειώνω τον χρόνο ανίχνευσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Erkennungszeit, Reaktionszeit und Behebungszeit messen unterschiedliche Phasen. Ihre Start- und Endpunkte müssen eindeutig definiert sein, damit Kennzahlen vergleichbar sind.",
+      "exercise_de": "„Wir müssen die Erkennungs- und Reaktionszeiten messen, um unser Incident Management zu verbessern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-890",
+      "number": 890,
+      "day": 297,
+      "date": "2026-10-24",
+      "topic": "Sicherheitskennzahlen",
+      "de": "die Reaktionszeit",
+      "en": "response time",
+      "el": "χρόνος απόκρισης",
+      "meaning_de": "Die Zeitspanne bis zur Einleitung einer Reaktion auf ein Ereignis.",
+      "examples": {
+        "de": "Die Reaktionszeit bei kritischen Sicherheitsvorfällen muss überwacht werden.",
+        "en": "Response time for critical security incidents must be monitored.",
+        "el": "Ο χρόνος απόκρισης σε κρίσιμα περιστατικά ασφάλειας πρέπει να παρακολουθείται."
+      },
+      "phrase": {
+        "de": "Reaktionszeit verbessern",
+        "en": "improve response time",
+        "el": "βελτιώνω τον χρόνο απόκρισης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Erkennungszeit, Reaktionszeit und Behebungszeit messen unterschiedliche Phasen. Ihre Start- und Endpunkte müssen eindeutig definiert sein, damit Kennzahlen vergleichbar sind.",
+      "exercise_de": "„Wir müssen die Erkennungs- und Reaktionszeiten messen, um unser Incident Management zu verbessern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-891",
+      "number": 891,
+      "day": 297,
+      "date": "2026-10-24",
+      "topic": "Sicherheitskennzahlen",
+      "de": "die Behebungszeit",
+      "en": "resolution time / remediation time",
+      "el": "χρόνος επίλυσης",
+      "meaning_de": "Die Zeitspanne bis zur Behebung eines Problems oder Vorfalls.",
+      "examples": {
+        "de": "Die durchschnittliche Behebungszeit kann als Kennzahl für das Incident Management verwendet werden.",
+        "en": "Average resolution time can be used as a metric for incident management.",
+        "el": "Ο μέσος χρόνος επίλυσης μπορεί να χρησιμοποιηθεί ως δείκτης διαχείρισης περιστατικών."
+      },
+      "phrase": {
+        "de": "Behebungszeit messen",
+        "en": "measure resolution time",
+        "el": "μετρώ τον χρόνο επίλυσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Erkennungszeit, Reaktionszeit und Behebungszeit messen unterschiedliche Phasen. Ihre Start- und Endpunkte müssen eindeutig definiert sein, damit Kennzahlen vergleichbar sind.",
+      "exercise_de": "„Wir müssen die Erkennungs- und Reaktionszeiten messen, um unser Incident Management zu verbessern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-892",
+      "number": 892,
+      "day": 298,
+      "date": "2026-10-25",
+      "topic": "Sicherheitsverantwortung",
+      "de": "die Sicherheitsverantwortung",
+      "en": "security responsibility",
+      "el": "ευθύνη ασφάλειας",
+      "meaning_de": "Die Verantwortung für bestimmte Aufgaben oder Entscheidungen im Bereich der Sicherheit.",
+      "examples": {
+        "de": "Die Sicherheitsverantwortung muss zwischen GRC, IT und den Fachbereichen klar verteilt sein.",
+        "en": "Security responsibilities must be clearly allocated between GRC, IT and the departments.",
+        "el": "Οι ευθύνες ασφάλειας πρέπει να κατανέμονται με σαφήνεια μεταξύ GRC, IT και των τμημάτων."
+      },
+      "phrase": {
+        "de": "Sicherheitsverantwortung zuweisen",
+        "en": "assign security responsibility",
+        "el": "αναθέτω ευθύνη ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "GRC sollte operative Sicherheitsverantwortung nicht automatisch übernehmen. Eine klare Trennung zwischen Durchführung, Überwachung und unabhängiger Prüfung unterstützt eine wirksame Governance.",
+      "exercise_de": "„Wir müssen klar festlegen, wer die Sicherheitskontrollen durchführt und wer ihre Wirksamkeit überwacht.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-893",
+      "number": 893,
+      "day": 298,
+      "date": "2026-10-25",
+      "topic": "Sicherheitsverantwortung",
+      "de": "die operative Sicherheitsverantwortung",
+      "en": "operational security responsibility",
+      "el": "επιχειρησιακή ευθύνη ασφάλειας",
+      "meaning_de": "Die Verantwortung für die praktische Durchführung und Aufrechterhaltung von Sicherheitsmaßnahmen.",
+      "examples": {
+        "de": "Die operative Sicherheitsverantwortung für die Firewall-Konfiguration liegt bei der zuständigen IT-Funktion.",
+        "en": "Operational security responsibility for firewall configuration lies with the responsible IT function.",
+        "el": "Η επιχειρησιακή ευθύνη ασφάλειας για τη διαμόρφωση του firewall ανήκει στην αρμόδια λειτουργία IT."
+      },
+      "phrase": {
+        "de": "operative Verantwortung übernehmen",
+        "en": "assume operational responsibility",
+        "el": "αναλαμβάνω επιχειρησιακή ευθύνη"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "GRC sollte operative Sicherheitsverantwortung nicht automatisch übernehmen. Eine klare Trennung zwischen Durchführung, Überwachung und unabhängiger Prüfung unterstützt eine wirksame Governance.",
+      "exercise_de": "„Wir müssen klar festlegen, wer die Sicherheitskontrollen durchführt und wer ihre Wirksamkeit überwacht.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-894",
+      "number": 894,
+      "day": 298,
+      "date": "2026-10-25",
+      "topic": "Sicherheitsverantwortung",
+      "de": "die Sicherheitsaufsicht",
+      "en": "security oversight",
+      "el": "εποπτεία ασφάλειας",
+      "meaning_de": "Die übergeordnete Überwachung von Sicherheitsaktivitäten und deren Ergebnissen.",
+      "examples": {
+        "de": "Die Sicherheitsaufsicht unterstützt die Bewertung der Wirksamkeit unseres Sicherheitsmanagements.",
+        "en": "Security oversight supports the assessment of our security management effectiveness.",
+        "el": "Η εποπτεία ασφάλειας υποστηρίζει την αξιολόγηση της αποτελεσματικότητας της διαχείρισης ασφάλειας."
+      },
+      "phrase": {
+        "de": "Sicherheitsaktivitäten überwachen",
+        "en": "oversee security activities",
+        "el": "εποπτεύω δραστηριότητες ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "GRC sollte operative Sicherheitsverantwortung nicht automatisch übernehmen. Eine klare Trennung zwischen Durchführung, Überwachung und unabhängiger Prüfung unterstützt eine wirksame Governance.",
+      "exercise_de": "„Wir müssen klar festlegen, wer die Sicherheitskontrollen durchführt und wer ihre Wirksamkeit überwacht.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-895",
+      "number": 895,
+      "day": 299,
+      "date": "2026-10-26",
+      "topic": "Sicherheitsanforderungen in der Praxis",
+      "de": "die Anforderungserfüllung",
+      "en": "fulfilment of requirements / compliance with requirements",
+      "el": "εκπλήρωση απαιτήσεων",
+      "meaning_de": "Die tatsächliche Erfüllung festgelegter Anforderungen.",
+      "examples": {
+        "de": "Die Anforderungserfüllung muss anhand geeigneter Informationen überprüft werden.",
+        "en": "Compliance with requirements must be verified using appropriate information.",
+        "el": "Η εκπλήρωση απαιτήσεων πρέπει να επαληθεύεται βάσει κατάλληλων πληροφοριών."
+      },
+      "phrase": {
+        "de": "Anforderungen erfüllen",
+        "en": "meet requirements",
+        "el": "πληρώ απαιτήσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Erfüllung einer Anforderung und ihr Nachweis sind unterschiedliche Aspekte. Eine Maßnahme kann tatsächlich umgesetzt sein, obwohl die Nachweisführung unzureichend ist.",
+      "exercise_de": "„Wir müssen die Anforderungen erfüllen und geeignete Nachweise für das Audit bereitstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-896",
+      "number": 896,
+      "day": 299,
+      "date": "2026-10-26",
+      "topic": "Sicherheitsanforderungen in der Praxis",
+      "de": "die Maßnahmenzuverlässigkeit",
+      "en": "control reliability",
+      "el": "αξιοπιστία μέτρου ελέγχου",
+      "meaning_de": "Die Fähigkeit einer Maßnahme, ihre vorgesehene Funktion zuverlässig zu erfüllen.",
+      "examples": {
+        "de": "Die Maßnahmenzuverlässigkeit muss bei kritischen Sicherheitskontrollen berücksichtigt werden.",
+        "en": "Control reliability must be considered for critical security controls.",
+        "el": "Η αξιοπιστία των μέτρων ελέγχου πρέπει να λαμβάνεται υπόψη για κρίσιμα μέτρα ασφαλείας."
+      },
+      "phrase": {
+        "de": "Zuverlässigkeit bewerten",
+        "en": "assess reliability",
+        "el": "αξιολογώ την αξιοπιστία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Erfüllung einer Anforderung und ihr Nachweis sind unterschiedliche Aspekte. Eine Maßnahme kann tatsächlich umgesetzt sein, obwohl die Nachweisführung unzureichend ist.",
+      "exercise_de": "„Wir müssen die Anforderungen erfüllen und geeignete Nachweise für das Audit bereitstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-897",
+      "number": 897,
+      "day": 299,
+      "date": "2026-10-26",
+      "topic": "Sicherheitsanforderungen in der Praxis",
+      "de": "die Nachweiserbringung",
+      "en": "provision of evidence / demonstration of compliance",
+      "el": "παροχή αποδεικτικών στοιχείων",
+      "meaning_de": "Die Bereitstellung geeigneter Informationen zum Nachweis eines Sachverhalts.",
+      "examples": {
+        "de": "Eine strukturierte Nachweiserbringung erleichtert die Vorbereitung auf Audits.",
+        "en": "Structured provision of evidence makes audit preparation easier.",
+        "el": "Η οργανωμένη παροχή αποδεικτικών στοιχείων διευκολύνει την προετοιμασία για ελέγχους."
+      },
+      "phrase": {
+        "de": "Nachweise erbringen",
+        "en": "provide evidence",
+        "el": "παρέχω αποδεικτικά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Erfüllung einer Anforderung und ihr Nachweis sind unterschiedliche Aspekte. Eine Maßnahme kann tatsächlich umgesetzt sein, obwohl die Nachweisführung unzureichend ist.",
+      "exercise_de": "„Wir müssen die Anforderungen erfüllen und geeignete Nachweise für das Audit bereitstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-898",
+      "number": 898,
+      "day": 300,
+      "date": "2026-10-27",
+      "topic": "Schwachstellen und Bedrohungen",
+      "de": "die Bedrohungserkennung",
+      "en": "threat detection",
+      "el": "ανίχνευση απειλών",
+      "meaning_de": "Die Identifizierung möglicher Sicherheitsbedrohungen.",
+      "examples": {
+        "de": "Eine wirksame Bedrohungserkennung unterstützt die frühzeitige Reaktion auf Angriffe.",
+        "en": "Effective threat detection supports an early response to attacks.",
+        "el": "Η αποτελεσματική ανίχνευση απειλών υποστηρίζει την έγκαιρη αντίδραση σε επιθέσεις."
+      },
+      "phrase": {
+        "de": "Bedrohungen erkennen",
+        "en": "detect threats",
+        "el": "ανιχνεύω απειλές"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Schwachstelle mit hohem technischem Schweregrad verursacht nicht automatisch das höchste Geschäftsrisiko. Die konkrete Exposition und mögliche Auswirkungen sind ebenfalls relevant.",
+      "exercise_de": "„Wir müssen die Ausnutzbarkeit der Schwachstelle und ihre möglichen Auswirkungen bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-899",
+      "number": 899,
+      "day": 300,
+      "date": "2026-10-27",
+      "topic": "Schwachstellen und Bedrohungen",
+      "de": "die Schwachstellenbewertung",
+      "en": "vulnerability assessment",
+      "el": "αξιολόγηση ευπαθειών",
+      "meaning_de": "Die Untersuchung und Bewertung identifizierter Schwachstellen.",
+      "examples": {
+        "de": "Die Schwachstellenbewertung berücksichtigt die Kritikalität der betroffenen Systeme.",
+        "en": "The vulnerability assessment considers the criticality of the affected systems.",
+        "el": "Η αξιολόγηση ευπαθειών λαμβάνει υπόψη την κρισιμότητα των επηρεαζόμενων συστημάτων."
+      },
+      "phrase": {
+        "de": "Schwachstellen bewerten",
+        "en": "assess vulnerabilities",
+        "el": "αξιολογώ ευπάθειες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Schwachstelle mit hohem technischem Schweregrad verursacht nicht automatisch das höchste Geschäftsrisiko. Die konkrete Exposition und mögliche Auswirkungen sind ebenfalls relevant.",
+      "exercise_de": "„Wir müssen die Ausnutzbarkeit der Schwachstelle und ihre möglichen Auswirkungen bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-900",
+      "number": 900,
+      "day": 300,
+      "date": "2026-10-27",
+      "topic": "Schwachstellen und Bedrohungen",
+      "de": "die Ausnutzbarkeit",
+      "en": "exploitability",
+      "el": "δυνατότητα εκμετάλλευσης",
+      "meaning_de": "Das Ausmaß, in dem eine Schwachstelle durch einen Angreifer ausgenutzt werden kann.",
+      "examples": {
+        "de": "Die Ausnutzbarkeit einer Schwachstelle beeinflusst ihre Risikobewertung.",
+        "en": "The exploitability of a vulnerability influences its risk assessment.",
+        "el": "Η δυνατότητα εκμετάλλευσης μιας ευπάθειας επηρεάζει την αξιολόγηση κινδύνου της."
+      },
+      "phrase": {
+        "de": "Ausnutzbarkeit bewerten",
+        "en": "assess exploitability",
+        "el": "αξιολογώ τη δυνατότητα εκμετάλλευσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Schwachstelle mit hohem technischem Schweregrad verursacht nicht automatisch das höchste Geschäftsrisiko. Die konkrete Exposition und mögliche Auswirkungen sind ebenfalls relevant.",
+      "exercise_de": "„Wir müssen die Ausnutzbarkeit der Schwachstelle und ihre möglichen Auswirkungen bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-901",
+      "number": 901,
+      "day": 301,
+      "date": "2026-10-28",
+      "topic": "Risikobasierte Sicherheitsentscheidungen",
+      "de": "die Sicherheitsrisikobewertung",
+      "en": "security risk assessment",
+      "el": "αξιολόγηση κινδύνων ασφάλειας",
+      "meaning_de": "Die systematische Bewertung sicherheitsbezogener Risiken.",
+      "examples": {
+        "de": "Die Sicherheitsrisikobewertung bildet die Grundlage für die Auswahl geeigneter Kontrollen.",
+        "en": "The security risk assessment provides the basis for selecting appropriate controls.",
+        "el": "Η αξιολόγηση κινδύνων ασφάλειας αποτελεί τη βάση για την επιλογή κατάλληλων μέτρων ελέγχου."
+      },
+      "phrase": {
+        "de": "Sicherheitsrisiken bewerten",
+        "en": "assess security risks",
+        "el": "αξιολογώ κινδύνους ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine risikobasierte Priorisierung darf nicht dazu führen, dass verbindliche gesetzliche oder regulatorische Mindestanforderungen ignoriert werden.",
+      "exercise_de": "„Wir müssen die Sicherheitsmaßnahmen anhand der Risiken und ihrer geschäftlichen Auswirkungen priorisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-902",
+      "number": 902,
+      "day": 301,
+      "date": "2026-10-28",
+      "topic": "Risikobasierte Sicherheitsentscheidungen",
+      "de": "die risikobasierte Priorisierung",
+      "en": "risk-based prioritization",
+      "el": "ιεράρχηση βάσει κινδύνου",
+      "meaning_de": "Die Festlegung von Prioritäten anhand der Bedeutung identifizierter Risiken.",
+      "examples": {
+        "de": "Eine risikobasierte Priorisierung hilft uns, kritische Maßnahmen zuerst umzusetzen.",
+        "en": "Risk-based prioritization helps us implement critical controls first.",
+        "el": "Η ιεράρχηση βάσει κινδύνου μας βοηθά να εφαρμόζουμε πρώτα τα κρίσιμα μέτρα ελέγχου."
+      },
+      "phrase": {
+        "de": "risikobasiert priorisieren",
+        "en": "prioritize based on risk",
+        "el": "ιεραρχώ βάσει κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine risikobasierte Priorisierung darf nicht dazu führen, dass verbindliche gesetzliche oder regulatorische Mindestanforderungen ignoriert werden.",
+      "exercise_de": "„Wir müssen die Sicherheitsmaßnahmen anhand der Risiken und ihrer geschäftlichen Auswirkungen priorisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-903",
+      "number": 903,
+      "day": 301,
+      "date": "2026-10-28",
+      "topic": "Risikobasierte Sicherheitsentscheidungen",
+      "de": "die Sicherheitsentscheidung",
+      "en": "security decision",
+      "el": "απόφαση ασφάλειας",
+      "meaning_de": "Eine Entscheidung über den Umgang mit Sicherheitsrisiken oder Sicherheitsmaßnahmen.",
+      "examples": {
+        "de": "Die Sicherheitsentscheidung muss die betrieblichen Auswirkungen berücksichtigen.",
+        "en": "The security decision must consider the operational impacts.",
+        "el": "Η απόφαση ασφάλειας πρέπει να λαμβάνει υπόψη τις λειτουργικές επιπτώσεις."
+      },
+      "phrase": {
+        "de": "Sicherheitsentscheidung begründen",
+        "en": "justify a security decision",
+        "el": "αιτιολογώ απόφαση ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine risikobasierte Priorisierung darf nicht dazu führen, dass verbindliche gesetzliche oder regulatorische Mindestanforderungen ignoriert werden.",
+      "exercise_de": "„Wir müssen die Sicherheitsmaßnahmen anhand der Risiken und ihrer geschäftlichen Auswirkungen priorisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-904",
+      "number": 904,
+      "day": 302,
+      "date": "2026-10-29",
+      "topic": "Sicherheitsabweichungen",
+      "de": "die Sicherheitsabweichung",
+      "en": "security deviation / security nonconformity",
+      "el": "απόκλιση ασφάλειας",
+      "meaning_de": "Eine Abweichung von einem festgelegten Sicherheitszustand oder einer Sicherheitsanforderung.",
+      "examples": {
+        "de": "Die Sicherheitsabweichung muss bewertet und angemessen behandelt werden.",
+        "en": "The security deviation must be assessed and appropriately addressed.",
+        "el": "Η απόκλιση ασφάλειας πρέπει να αξιολογείται και να αντιμετωπίζεται κατάλληλα."
+      },
+      "phrase": {
+        "de": "Sicherheitsabweichung feststellen",
+        "en": "identify a security deviation",
+        "el": "εντοπίζω απόκλιση ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine intern genehmigte Sicherheitsausnahme kann keine verbindliche gesetzliche Verpflichtung außer Kraft setzen.",
+      "exercise_de": "„Wir müssen prüfen, ob die Sicherheitsausnahme weiterhin erforderlich und angemessen ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-905",
+      "number": 905,
+      "day": 302,
+      "date": "2026-10-29",
+      "topic": "Sicherheitsabweichungen",
+      "de": "die Sicherheitsausnahme",
+      "en": "security exception",
+      "el": "εξαίρεση ασφάλειας",
+      "meaning_de": "Eine genehmigte Abweichung von einer internen Sicherheitsanforderung.",
+      "examples": {
+        "de": "Eine Sicherheitsausnahme muss angemessen begründet und genehmigt werden.",
+        "en": "A security exception must be appropriately justified and approved.",
+        "el": "Μια εξαίρεση ασφάλειας πρέπει να αιτιολογείται και να εγκρίνεται κατάλληλα."
+      },
+      "phrase": {
+        "de": "Sicherheitsausnahme genehmigen",
+        "en": "approve a security exception",
+        "el": "εγκρίνω εξαίρεση ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine intern genehmigte Sicherheitsausnahme kann keine verbindliche gesetzliche Verpflichtung außer Kraft setzen.",
+      "exercise_de": "„Wir müssen prüfen, ob die Sicherheitsausnahme weiterhin erforderlich und angemessen ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-906",
+      "number": 906,
+      "day": 302,
+      "date": "2026-10-29",
+      "topic": "Sicherheitsabweichungen",
+      "de": "die Ausnahmeüberprüfung",
+      "en": "exception review",
+      "el": "επανεξέταση εξαίρεσης",
+      "meaning_de": "Die Prüfung, ob eine genehmigte Ausnahme weiterhin erforderlich und angemessen ist.",
+      "examples": {
+        "de": "Die Ausnahmeüberprüfung muss das aktuelle Risiko berücksichtigen.",
+        "en": "The exception review must consider the current risk.",
+        "el": "Η επανεξέταση εξαίρεσης πρέπει να λαμβάνει υπόψη τον τρέχοντα κίνδυνο."
+      },
+      "phrase": {
+        "de": "Ausnahme überprüfen",
+        "en": "review an exception",
+        "el": "επανεξετάζω μια εξαίρεση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine intern genehmigte Sicherheitsausnahme kann keine verbindliche gesetzliche Verpflichtung außer Kraft setzen.",
+      "exercise_de": "„Wir müssen prüfen, ob die Sicherheitsausnahme weiterhin erforderlich und angemessen ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-907",
+      "number": 907,
+      "day": 303,
+      "date": "2026-10-30",
+      "topic": "Sicherheitsmanagement verbessern",
+      "de": "die Sicherheitsprozessverbesserung",
+      "en": "security process improvement",
+      "el": "βελτίωση διαδικασιών ασφάλειας",
+      "meaning_de": "Die gezielte Weiterentwicklung sicherheitsrelevanter Prozesse.",
+      "examples": {
+        "de": "Die Sicherheitsprozessverbesserung soll die Bearbeitung von Sicherheitsvorfällen beschleunigen.",
+        "en": "Security process improvement is intended to speed up the handling of security incidents.",
+        "el": "Η βελτίωση διαδικασιών ασφάλειας αποσκοπεί στην επιτάχυνση της διαχείρισης περιστατικών ασφάλειας."
+      },
+      "phrase": {
+        "de": "Sicherheitsprozesse verbessern",
+        "en": "improve security processes",
+        "el": "βελτιώνω διαδικασίες ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Mehr Sicherheitskontrollen bedeuten nicht automatisch mehr Sicherheit. Entscheidend sind die relevanten Risiken und die tatsächliche Wirksamkeit der Maßnahmen.",
+      "exercise_de": "„Wir möchten unsere Sicherheitsprozesse vereinfachen und gleichzeitig ihre Wirksamkeit verbessern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-908",
+      "number": 908,
+      "day": 303,
+      "date": "2026-10-30",
+      "topic": "Sicherheitsmanagement verbessern",
+      "de": "die Kontrolloptimierung",
+      "en": "control optimization",
+      "el": "βελτιστοποίηση μέτρων ελέγχου",
+      "meaning_de": "Die Verbesserung einer Kontrolle hinsichtlich ihrer Wirksamkeit oder Effizienz.",
+      "examples": {
+        "de": "Die Kontrolloptimierung soll unnötigen Aufwand reduzieren, ohne das Sicherheitsniveau zu beeinträchtigen.",
+        "en": "Control optimization is intended to reduce unnecessary effort without compromising the level of security.",
+        "el": "Η βελτιστοποίηση μέτρων ελέγχου αποσκοπεί στη μείωση περιττής προσπάθειας χωρίς να επηρεάζεται το επίπεδο ασφάλειας."
+      },
+      "phrase": {
+        "de": "Kontrollen optimieren",
+        "en": "optimize controls",
+        "el": "βελτιστοποιώ μέτρα ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Mehr Sicherheitskontrollen bedeuten nicht automatisch mehr Sicherheit. Entscheidend sind die relevanten Risiken und die tatsächliche Wirksamkeit der Maßnahmen.",
+      "exercise_de": "„Wir möchten unsere Sicherheitsprozesse vereinfachen und gleichzeitig ihre Wirksamkeit verbessern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-909",
+      "number": 909,
+      "day": 303,
+      "date": "2026-10-30",
+      "topic": "Sicherheitsmanagement verbessern",
+      "de": "die Sicherheitsprozessreife",
+      "en": "security process maturity",
+      "el": "ωριμότητα διαδικασιών ασφάλειας",
+      "meaning_de": "Der Entwicklungsstand sicherheitsrelevanter Prozesse.",
+      "examples": {
+        "de": "Wir möchten die Sicherheitsprozessreife unserer Organisation schrittweise verbessern.",
+        "en": "We want to gradually improve our organization's security process maturity.",
+        "el": "Θέλουμε να βελτιώσουμε σταδιακά την ωριμότητα διαδικασιών ασφάλειας του οργανισμού μας."
+      },
+      "phrase": {
+        "de": "Prozessreife bewerten",
+        "en": "assess process maturity",
+        "el": "αξιολογώ την ωριμότητα διαδικασιών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Mehr Sicherheitskontrollen bedeuten nicht automatisch mehr Sicherheit. Entscheidend sind die relevanten Risiken und die tatsächliche Wirksamkeit der Maßnahmen.",
+      "exercise_de": "„Wir möchten unsere Sicherheitsprozesse vereinfachen und gleichzeitig ihre Wirksamkeit verbessern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-910",
+      "number": 910,
+      "day": 304,
+      "date": "2026-10-31",
+      "topic": "Sicherheitsmanagement als Business Partner",
+      "de": "die Sicherheitsberatung",
+      "en": "security advisory support",
+      "el": "συμβουλευτική υποστήριξη ασφάλειας",
+      "meaning_de": "Die fachliche Unterstützung bei sicherheitsbezogenen Fragen und Entscheidungen.",
+      "examples": {
+        "de": "Unsere Sicherheitsberatung unterstützt die Fachbereiche bei der Auswahl geeigneter Maßnahmen.",
+        "en": "Our security advisory support helps departments select appropriate controls.",
+        "el": "Η συμβουλευτική υποστήριξη ασφάλειας μας βοηθά τα τμήματα να επιλέγουν κατάλληλα μέτρα ελέγχου."
+      },
+      "phrase": {
+        "de": "Fachbereiche beraten",
+        "en": "advise departments",
+        "el": "συμβουλεύω τα τμήματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein guter GRC Business Partner beschreibt nicht nur Sicherheitsprobleme. Er erläutert die geschäftlichen Auswirkungen, zeigt realistische Optionen auf und begründet seine Empfehlung.",
+      "exercise_de": "„Wir müssen dem Management die Sicherheitsrisiken erläutern und geeignete Handlungsoptionen vorschlagen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-911",
+      "number": 911,
+      "day": 304,
+      "date": "2026-10-31",
+      "topic": "Sicherheitsmanagement als Business Partner",
+      "de": "die Sicherheitsargumentation",
+      "en": "security rationale / security justification",
+      "el": "τεκμηριωμένη αιτιολόγηση ασφάλειας",
+      "meaning_de": "Die nachvollziehbare Begründung einer Sicherheitsanforderung oder Maßnahme.",
+      "examples": {
+        "de": "Eine klare Sicherheitsargumentation hilft dem Management, die Notwendigkeit einer Maßnahme zu verstehen.",
+        "en": "A clear security rationale helps management understand why a control is necessary.",
+        "el": "Μια σαφής τεκμηριωμένη αιτιολόγηση ασφάλειας βοηθά τη διοίκηση να κατανοήσει γιατί ένα μέτρο ελέγχου είναι απαραίτητο."
+      },
+      "phrase": {
+        "de": "Sicherheitsmaßnahme begründen",
+        "en": "justify a security control",
+        "el": "αιτιολογώ ένα μέτρο ασφαλείας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein guter GRC Business Partner beschreibt nicht nur Sicherheitsprobleme. Er erläutert die geschäftlichen Auswirkungen, zeigt realistische Optionen auf und begründet seine Empfehlung.",
+      "exercise_de": "„Wir müssen dem Management die Sicherheitsrisiken erläutern und geeignete Handlungsoptionen vorschlagen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-912",
+      "number": 912,
+      "day": 304,
+      "date": "2026-10-31",
+      "topic": "Sicherheitsmanagement als Business Partner",
+      "de": "die Sicherheitsentscheidungsvorlage",
+      "en": "security decision paper",
+      "el": "εισήγηση απόφασης για την ασφάλεια",
+      "meaning_de": "Eine strukturierte Darstellung von Sicherheitsrisiken, Handlungsoptionen und Empfehlungen für Entscheidungsträger.",
+      "examples": {
+        "de": "Ein wirksames Sicherheitsmanagement kombiniert präventive, detektive und korrektive Kontrollen mit einer strukturierten Vorfallbearbeitung und geeigneten Notfallmaßnahmen, um Informationssicherheitsrisiken zu reduzieren und die Geschäftskontinuität zu unterstützen.",
+        "en": "Effective security management combines preventive, detective and corrective controls with structured incident response and appropriate emergency measures to reduce information security risks and support business continuity.",
+        "el": "Η αποτελεσματική διαχείριση ασφάλειας συνδυάζει προληπτικά, ανιχνευτικά και διορθωτικά μέτρα ελέγχου με οργανωμένη αντιμετώπιση περιστατικών και κατάλληλα μέτρα έκτακτης ανάγκης, ώστε να μειώνονται οι κίνδυνοι ασφάλειας πληροφοριών και να υποστηρίζεται η επιχειρησιακή συνέχεια."
+      },
+      "phrase": {
+        "de": "Entscheidungsvorlage erstellen",
+        "en": "prepare a decision paper",
+        "el": "συντάσσω εισήγηση απόφασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein guter GRC Business Partner beschreibt nicht nur Sicherheitsprobleme. Er erläutert die geschäftlichen Auswirkungen, zeigt realistische Optionen auf und begründet seine Empfehlung.",
+      "exercise_de": "„Wir müssen dem Management die Sicherheitsrisiken erläutern und geeignete Handlungsoptionen vorschlagen.“",
+      "exercise_solution_en": null
+    }
+  ]
+}

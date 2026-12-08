@@ -1,0 +1,2541 @@
+{
+  "metadata": {
+    "month": "2026-04",
+    "entries": 90,
+    "days": 30,
+    "sequential_ids": true,
+    "three_per_day": true,
+    "issue_counts": {
+      "exercise_solution_not_in_source": 90
+    },
+    "review_scope": "automated structural validation; manual legal and translation validation outstanding",
+    "items_requiring_attention": [],
+    "editorial_observations": [
+      "Review recurring governance and management terminology across months.",
+      "Decision paper and decision-making authority are context-dependent translations.",
+      "Exercise answer keys are not present in the source and must be authored and reviewed."
+    ]
+  },
+  "entries": [
+    {
+      "id": "VOC-2026-271",
+      "number": 271,
+      "day": 91,
+      "date": "2026-04-01",
+      "topic": "Sicherheitsziele und Sicherheitskonzepte",
+      "de": "das Sicherheitskonzept",
+      "en": "security concept / security plan",
+      "el": "σχέδιο ασφάλειας",
+      "meaning_de": "Eine strukturierte Beschreibung der Sicherheitsziele, Risiken und vorgesehenen Schutzmaßnahmen.",
+      "examples": {
+        "de": "Das Sicherheitskonzept beschreibt, wie wir unsere kritischen Systeme schützen.",
+        "en": "The security plan describes how we protect our critical systems.",
+        "el": "Το σχέδιο ασφάλειας περιγράφει πώς προστατεύουμε τα κρίσιμα συστήματά μας."
+      },
+      "phrase": {
+        "de": "Sicherheitskonzept entwickeln",
+        "en": "develop a security plan",
+        "el": "αναπτύσσω ένα σχέδιο ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Sicherheitskonzept beschreibt die geplante Absicherung. Es beweist nicht automatisch, dass alle Maßnahmen umgesetzt und wirksam sind.",
+      "exercise_de": "Übersetze ins Englische:\n„Wir müssen überprüfen, ob unser Sicherheitskonzept die festgelegten Anforderungen erfüllt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-272",
+      "number": 272,
+      "day": 91,
+      "date": "2026-04-01",
+      "topic": "Sicherheitsziele und Sicherheitskonzepte",
+      "de": "das Sicherheitsniveau",
+      "en": "security level / level of security",
+      "el": "επίπεδο ασφάλειας",
+      "meaning_de": "Das Ausmaß des erreichten Schutzes gegenüber bestimmten Risiken.",
+      "examples": {
+        "de": "Wir müssen prüfen, ob das bestehende Sicherheitsniveau angemessen ist.",
+        "en": "We must assess whether the current level of security is adequate.",
+        "el": "Πρέπει να αξιολογήσουμε αν το υφιστάμενο επίπεδο ασφάλειας είναι επαρκές."
+      },
+      "phrase": {
+        "de": "Sicherheitsniveau bewerten",
+        "en": "assess the security level",
+        "el": "αξιολογώ το επίπεδο ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Sicherheitskonzept beschreibt die geplante Absicherung. Es beweist nicht automatisch, dass alle Maßnahmen umgesetzt und wirksam sind.",
+      "exercise_de": "Übersetze ins Englische:\n„Wir müssen überprüfen, ob unser Sicherheitskonzept die festgelegten Anforderungen erfüllt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-273",
+      "number": 273,
+      "day": 91,
+      "date": "2026-04-01",
+      "topic": "Sicherheitsziele und Sicherheitskonzepte",
+      "de": "die Sicherheitsanforderung",
+      "en": "security requirement",
+      "el": "απαίτηση ασφάλειας",
+      "meaning_de": "Eine Anforderung, die zum Schutz von Informationen, Systemen oder Einrichtungen erfüllt werden soll.",
+      "examples": {
+        "de": "Neue IT-Systeme müssen die festgelegten Sicherheitsanforderungen erfüllen.",
+        "en": "New IT systems must meet the defined security requirements.",
+        "el": "Τα νέα συστήματα πληροφορικής πρέπει να πληρούν τις καθορισμένες απαιτήσεις ασφάλειας."
+      },
+      "phrase": {
+        "de": "Sicherheitsanforderungen festlegen",
+        "en": "define security requirements",
+        "el": "καθορίζω απαιτήσεις ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Sicherheitskonzept beschreibt die geplante Absicherung. Es beweist nicht automatisch, dass alle Maßnahmen umgesetzt und wirksam sind.",
+      "exercise_de": "Übersetze ins Englische:\n„Wir müssen überprüfen, ob unser Sicherheitskonzept die festgelegten Anforderungen erfüllt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-274",
+      "number": 274,
+      "day": 92,
+      "date": "2026-04-02",
+      "topic": "Sicherheitsarchitektur",
+      "de": "die Sicherheitsarchitektur",
+      "en": "security architecture",
+      "el": "αρχιτεκτονική ασφάλειας",
+      "meaning_de": "Der strukturierte Aufbau von Sicherheitsmechanismen innerhalb einer IT-Umgebung.",
+      "examples": {
+        "de": "Die Sicherheitsarchitektur muss die wichtigsten Informationssicherheitsrisiken berücksichtigen.",
+        "en": "The security architecture must address the key information security risks.",
+        "el": "Η αρχιτεκτονική ασφάλειας πρέπει να λαμβάνει υπόψη τους σημαντικότερους κινδύνους ασφάλειας πληροφοριών."
+      },
+      "phrase": {
+        "de": "Sicherheitsarchitektur überprüfen",
+        "en": "review the security architecture",
+        "el": "επανεξετάζω την αρχιτεκτονική ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Sicherheitsarchitektur ist mehr als die Summe einzelner Sicherheitsprodukte. Entscheidend ist, wie die Komponenten zusammenwirken.",
+      "exercise_de": "„Die Sicherheitsarchitektur muss regelmäßig überprüft und bei Bedarf angepasst werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-275",
+      "number": 275,
+      "day": 92,
+      "date": "2026-04-02",
+      "topic": "Sicherheitsarchitektur",
+      "de": "die Sicherheitskomponente",
+      "en": "security component",
+      "el": "στοιχείο ασφάλειας",
+      "meaning_de": "Ein technischer oder organisatorischer Bestandteil einer Sicherheitslösung.",
+      "examples": {
+        "de": "Die Firewall ist eine wichtige Sicherheitskomponente unserer IT-Infrastruktur.",
+        "en": "The firewall is an important security component of our IT infrastructure.",
+        "el": "Το firewall αποτελεί σημαντικό στοιχείο ασφάλειας της υποδομής πληροφορικής μας."
+      },
+      "phrase": {
+        "de": "Sicherheitskomponenten konfigurieren",
+        "en": "configure security components",
+        "el": "ρυθμίζω στοιχεία ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Sicherheitsarchitektur ist mehr als die Summe einzelner Sicherheitsprodukte. Entscheidend ist, wie die Komponenten zusammenwirken.",
+      "exercise_de": "„Die Sicherheitsarchitektur muss regelmäßig überprüft und bei Bedarf angepasst werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-276",
+      "number": 276,
+      "day": 92,
+      "date": "2026-04-02",
+      "topic": "Sicherheitsarchitektur",
+      "de": "die Sicherheitsintegration",
+      "en": "security integration",
+      "el": "ενσωμάτωση ασφάλειας",
+      "meaning_de": "Die Einbindung von Sicherheitsanforderungen und -mechanismen in bestehende Systeme oder Prozesse.",
+      "examples": {
+        "de": "Die Sicherheitsintegration muss bereits bei der Systemplanung berücksichtigt werden.",
+        "en": "Security integration must be considered during system planning.",
+        "el": "Η ενσωμάτωση ασφάλειας πρέπει να λαμβάνεται υπόψη κατά τον σχεδιασμό των συστημάτων."
+      },
+      "phrase": {
+        "de": "Sicherheit integrieren",
+        "en": "integrate security",
+        "el": "ενσωματώνω την ασφάλεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Sicherheitsarchitektur ist mehr als die Summe einzelner Sicherheitsprodukte. Entscheidend ist, wie die Komponenten zusammenwirken.",
+      "exercise_de": "„Die Sicherheitsarchitektur muss regelmäßig überprüft und bei Bedarf angepasst werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-277",
+      "number": 277,
+      "day": 93,
+      "date": "2026-04-03",
+      "topic": "Sicherheitsprinzipien",
+      "de": "das Minimalprinzip",
+      "en": "principle of least privilege",
+      "el": "αρχή των ελάχιστων δικαιωμάτων",
+      "meaning_de": "Benutzer erhalten nur die Berechtigungen, die sie für ihre Aufgaben benötigen.",
+      "examples": {
+        "de": "Wir vergeben Zugriffsrechte nach dem Minimalprinzip.",
+        "en": "We grant access rights according to the principle of least privilege.",
+        "el": "Παρέχουμε δικαιώματα πρόσβασης σύμφωνα με την αρχή των ελάχιστων δικαιωμάτων."
+      },
+      "phrase": {
+        "de": "Minimalprinzip anwenden",
+        "en": "apply the principle of least privilege",
+        "el": "εφαρμόζω την αρχή των ελάχιστων δικαιωμάτων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Funktionstrennung und Vier-Augen-Prinzip sind nicht identisch. Das Vier-Augen-Prinzip ist eine mögliche Kontrollform, während Funktionstrennung Verantwortlichkeiten auf unterschiedliche Rollen verteilt.",
+      "exercise_de": "„Für kritische Änderungen sollten wir das Vier-Augen-Prinzip anwenden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-278",
+      "number": 278,
+      "day": 93,
+      "date": "2026-04-03",
+      "topic": "Sicherheitsprinzipien",
+      "de": "die Funktionstrennung",
+      "en": "segregation of duties",
+      "el": "διαχωρισμός καθηκόντων",
+      "meaning_de": "Die Verteilung kritischer Aufgaben auf unterschiedliche Personen oder Rollen.",
+      "examples": {
+        "de": "Die Funktionstrennung reduziert das Risiko unkontrollierter Änderungen.",
+        "en": "Segregation of duties reduces the risk of uncontrolled changes.",
+        "el": "Ο διαχωρισμός καθηκόντων μειώνει τον κίνδυνο ανεξέλεγκτων αλλαγών."
+      },
+      "phrase": {
+        "de": "Funktionstrennung sicherstellen",
+        "en": "ensure segregation of duties",
+        "el": "διασφαλίζω τον διαχωρισμό καθηκόντων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Funktionstrennung und Vier-Augen-Prinzip sind nicht identisch. Das Vier-Augen-Prinzip ist eine mögliche Kontrollform, während Funktionstrennung Verantwortlichkeiten auf unterschiedliche Rollen verteilt.",
+      "exercise_de": "„Für kritische Änderungen sollten wir das Vier-Augen-Prinzip anwenden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-279",
+      "number": 279,
+      "day": 93,
+      "date": "2026-04-03",
+      "topic": "Sicherheitsprinzipien",
+      "de": "das Vier-Augen-Prinzip",
+      "en": "four-eyes principle / dual control",
+      "el": "αρχή των τεσσάρων ματιών / διπλός έλεγχος",
+      "meaning_de": "Eine kritische Tätigkeit oder Entscheidung wird von mindestens zwei Personen kontrolliert.",
+      "examples": {
+        "de": "Kritische Systemänderungen können dem Vier-Augen-Prinzip unterliegen.",
+        "en": "Critical system changes may be subject to the four-eyes principle.",
+        "el": "Οι κρίσιμες αλλαγές συστημάτων μπορεί να υπόκεινται στην αρχή των τεσσάρων ματιών."
+      },
+      "phrase": {
+        "de": "Vier-Augen-Prinzip anwenden",
+        "en": "apply dual control",
+        "el": "εφαρμόζω διπλό έλεγχο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Funktionstrennung und Vier-Augen-Prinzip sind nicht identisch. Das Vier-Augen-Prinzip ist eine mögliche Kontrollform, während Funktionstrennung Verantwortlichkeiten auf unterschiedliche Rollen verteilt.",
+      "exercise_de": "„Für kritische Änderungen sollten wir das Vier-Augen-Prinzip anwenden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-280",
+      "number": 280,
+      "day": 94,
+      "date": "2026-04-04",
+      "topic": "Sicherheitsrichtlinien",
+      "de": "die Sicherheitsrichtlinie",
+      "en": "security policy",
+      "el": "πολιτική ασφάλειας",
+      "meaning_de": "Eine übergeordnete Festlegung von Sicherheitsgrundsätzen und Anforderungen.",
+      "examples": {
+        "de": "Die Sicherheitsrichtlinie definiert die grundlegenden Regeln zum Schutz unserer Informationen.",
+        "en": "The security policy defines the fundamental rules for protecting our information.",
+        "el": "Η πολιτική ασφάλειας καθορίζει τους βασικούς κανόνες προστασίας των πληροφοριών μας."
+      },
+      "phrase": {
+        "de": "Sicherheitsrichtlinie aktualisieren",
+        "en": "update the security policy",
+        "el": "επικαιροποιώ την πολιτική ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine interne Sicherheitsrichtlinie ist nicht automatisch ein internationaler Sicherheitsstandard. Die Herkunft der Anforderungen muss klar bleiben.",
+      "exercise_de": "„Unsere Sicherheitsrichtlinie muss regelmäßig überprüft werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-281",
+      "number": 281,
+      "day": 94,
+      "date": "2026-04-04",
+      "topic": "Sicherheitsrichtlinien",
+      "de": "der Sicherheitsstandard",
+      "en": "security standard",
+      "el": "πρότυπο ασφάλειας",
+      "meaning_de": "Ein festgelegter Maßstab oder eine Sammlung von Anforderungen zur Informationssicherheit.",
+      "examples": {
+        "de": "Der interne Sicherheitsstandard legt Anforderungen an die Systemkonfiguration fest.",
+        "en": "The internal security standard defines requirements for system configuration.",
+        "el": "Το εσωτερικό πρότυπο ασφάλειας καθορίζει απαιτήσεις για τη διαμόρφωση συστημάτων."
+      },
+      "phrase": {
+        "de": "Sicherheitsstandards anwenden",
+        "en": "apply security standards",
+        "el": "εφαρμόζω πρότυπα ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine interne Sicherheitsrichtlinie ist nicht automatisch ein internationaler Sicherheitsstandard. Die Herkunft der Anforderungen muss klar bleiben.",
+      "exercise_de": "„Unsere Sicherheitsrichtlinie muss regelmäßig überprüft werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-282",
+      "number": 282,
+      "day": 94,
+      "date": "2026-04-04",
+      "topic": "Sicherheitsrichtlinien",
+      "de": "die Sicherheitsvorgabe",
+      "en": "security requirement / security rule",
+      "el": "κανόνας ασφάλειας / απαίτηση ασφάλειας",
+      "meaning_de": "Eine konkrete Festlegung, die bei einer Tätigkeit einzuhalten ist.",
+      "examples": {
+        "de": "Alle Administratoren müssen die geltenden Sicherheitsvorgaben beachten.",
+        "en": "All administrators must follow the applicable security rules.",
+        "el": "Όλοι οι διαχειριστές πρέπει να τηρούν τους ισχύοντες κανόνες ασφάλειας."
+      },
+      "phrase": {
+        "de": "Sicherheitsvorgaben einhalten",
+        "en": "comply with security requirements",
+        "el": "συμμορφώνομαι με απαιτήσεις ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine interne Sicherheitsrichtlinie ist nicht automatisch ein internationaler Sicherheitsstandard. Die Herkunft der Anforderungen muss klar bleiben.",
+      "exercise_de": "„Unsere Sicherheitsrichtlinie muss regelmäßig überprüft werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-283",
+      "number": 283,
+      "day": 95,
+      "date": "2026-04-05",
+      "topic": "Sicherheitsbewertung",
+      "de": "die Sicherheitsbewertung",
+      "en": "security assessment",
+      "el": "αξιολόγηση ασφάλειας",
+      "meaning_de": "Die strukturierte Beurteilung des Sicherheitszustands eines Systems oder Prozesses.",
+      "examples": {
+        "de": "Vor der Inbetriebnahme führen wir eine Sicherheitsbewertung durch.",
+        "en": "We conduct a security assessment before putting the system into operation.",
+        "el": "Πραγματοποιούμε αξιολόγηση ασφάλειας πριν θέσουμε το σύστημα σε λειτουργία."
+      },
+      "phrase": {
+        "de": "Sicherheitsbewertung durchführen",
+        "en": "conduct a security assessment",
+        "el": "διενεργώ αξιολόγηση ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Security assessment, security review und security testing beschreiben unterschiedliche Aktivitäten. Ein Review ersetzt nicht automatisch technische Sicherheitstests.",
+      "exercise_de": "„Wir müssen den Sicherheitsstatus unserer kritischen Systeme bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-284",
+      "number": 284,
+      "day": 95,
+      "date": "2026-04-05",
+      "topic": "Sicherheitsbewertung",
+      "de": "die Sicherheitsprüfung",
+      "en": "security review / security test",
+      "el": "έλεγχος ασφάλειας",
+      "meaning_de": "Eine Prüfung bestimmter Sicherheitsanforderungen oder -mechanismen.",
+      "examples": {
+        "de": "Die Sicherheitsprüfung soll mögliche Schwachstellen identifizieren.",
+        "en": "The security review is intended to identify potential vulnerabilities.",
+        "el": "Ο έλεγχος ασφάλειας αποσκοπεί στον εντοπισμό πιθανών ευπαθειών."
+      },
+      "phrase": {
+        "de": "Sicherheitsprüfung durchführen",
+        "en": "perform a security review",
+        "el": "διενεργώ έλεγχο ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Security assessment, security review und security testing beschreiben unterschiedliche Aktivitäten. Ein Review ersetzt nicht automatisch technische Sicherheitstests.",
+      "exercise_de": "„Wir müssen den Sicherheitsstatus unserer kritischen Systeme bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-285",
+      "number": 285,
+      "day": 95,
+      "date": "2026-04-05",
+      "topic": "Sicherheitsbewertung",
+      "de": "der Sicherheitsstatus",
+      "en": "security status / security posture",
+      "el": "κατάσταση ασφάλειας",
+      "meaning_de": "Der aktuelle Zustand der Sicherheit eines Systems oder einer Organisation.",
+      "examples": {
+        "de": "Der aktuelle Sicherheitsstatus wird regelmäßig an das Management berichtet.",
+        "en": "The current security posture is regularly reported to management.",
+        "el": "Η τρέχουσα κατάσταση ασφάλειας αναφέρεται τακτικά στη διοίκηση."
+      },
+      "phrase": {
+        "de": "Sicherheitsstatus bewerten",
+        "en": "assess the security posture",
+        "el": "αξιολογώ την κατάσταση ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Security assessment, security review und security testing beschreiben unterschiedliche Aktivitäten. Ein Review ersetzt nicht automatisch technische Sicherheitstests.",
+      "exercise_de": "„Wir müssen den Sicherheitsstatus unserer kritischen Systeme bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-286",
+      "number": 286,
+      "day": 96,
+      "date": "2026-04-06",
+      "topic": "Sicherheitskonfiguration",
+      "de": "die Sicherheitskonfiguration",
+      "en": "security configuration",
+      "el": "ρύθμιση ασφάλειας",
+      "meaning_de": "Die sicherheitsrelevanten Einstellungen eines Systems.",
+      "examples": {
+        "de": "Die Sicherheitskonfiguration des Servers muss dokumentiert werden.",
+        "en": "The server's security configuration must be documented.",
+        "el": "Η ρύθμιση ασφάλειας του διακομιστή πρέπει να τεκμηριώνεται."
+      },
+      "phrase": {
+        "de": "Sicherheitskonfiguration überprüfen",
+        "en": "review security configuration",
+        "el": "ελέγχω τις ρυθμίσεις ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine sichere Ausgangskonfiguration garantiert nicht, dass ein System dauerhaft sicher bleibt. Änderungen und neue Schwachstellen können das Sicherheitsniveau beeinflussen.",
+      "exercise_de": "„Wir müssen Fehlkonfigurationen erkennen und unsere Systeme angemessen härten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-287",
+      "number": 287,
+      "day": 96,
+      "date": "2026-04-06",
+      "topic": "Sicherheitskonfiguration",
+      "de": "die Fehlkonfiguration",
+      "en": "misconfiguration",
+      "el": "λανθασμένη ρύθμιση",
+      "meaning_de": "Eine fehlerhafte oder unsichere Systemeinstellung.",
+      "examples": {
+        "de": "Eine Fehlkonfiguration kann unbefugten Zugriff ermöglichen.",
+        "en": "A misconfiguration can enable unauthorized access.",
+        "el": "Μια λανθασμένη ρύθμιση μπορεί να επιτρέψει μη εξουσιοδοτημένη πρόσβαση."
+      },
+      "phrase": {
+        "de": "Fehlkonfiguration beheben",
+        "en": "fix a misconfiguration",
+        "el": "διορθώνω μια λανθασμένη ρύθμιση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine sichere Ausgangskonfiguration garantiert nicht, dass ein System dauerhaft sicher bleibt. Änderungen und neue Schwachstellen können das Sicherheitsniveau beeinflussen.",
+      "exercise_de": "„Wir müssen Fehlkonfigurationen erkennen und unsere Systeme angemessen härten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-288",
+      "number": 288,
+      "day": 96,
+      "date": "2026-04-06",
+      "topic": "Sicherheitskonfiguration",
+      "de": "die Systemhärtung",
+      "en": "system hardening",
+      "el": "σκλήρυνση συστήματος",
+      "meaning_de": "Die Verringerung möglicher Angriffsflächen durch sichere Konfigurationen.",
+      "examples": {
+        "de": "Die Systemhärtung reduziert unnötige Dienste und potenzielle Schwachstellen.",
+        "en": "System hardening reduces unnecessary services and potential vulnerabilities.",
+        "el": "Η σκλήρυνση συστήματος μειώνει τις περιττές υπηρεσίες και τις πιθανές ευπάθειες."
+      },
+      "phrase": {
+        "de": "Systeme härten",
+        "en": "harden systems",
+        "el": "εφαρμόζω σκλήρυνση συστημάτων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine sichere Ausgangskonfiguration garantiert nicht, dass ein System dauerhaft sicher bleibt. Änderungen und neue Schwachstellen können das Sicherheitsniveau beeinflussen.",
+      "exercise_de": "„Wir müssen Fehlkonfigurationen erkennen und unsere Systeme angemessen härten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-289",
+      "number": 289,
+      "day": 97,
+      "date": "2026-04-07",
+      "topic": "Angriffsflächen",
+      "de": "die Angriffsfläche",
+      "en": "attack surface",
+      "el": "επιφάνεια επίθεσης",
+      "meaning_de": "Die Gesamtheit der möglichen Angriffspunkte eines Systems.",
+      "examples": {
+        "de": "Nicht benötigte Dienste erhöhen die Angriffsfläche eines Servers.",
+        "en": "Unnecessary services increase a server's attack surface.",
+        "el": "Οι περιττές υπηρεσίες αυξάνουν την επιφάνεια επίθεσης ενός διακομιστή."
+      },
+      "phrase": {
+        "de": "Angriffsfläche reduzieren",
+        "en": "reduce the attack surface",
+        "el": "μειώνω την επιφάνεια επίθεσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Angriffsfläche, Angriffsvektor und Angriffspfad beschreiben unterschiedliche Aspekte eines möglichen Angriffs.",
+      "exercise_de": "„Wir müssen die Angriffsfläche unserer kritischen Systeme reduzieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-290",
+      "number": 290,
+      "day": 97,
+      "date": "2026-04-07",
+      "topic": "Angriffsflächen",
+      "de": "der Angriffsvektor",
+      "en": "attack vector",
+      "el": "διάνυσμα επίθεσης",
+      "meaning_de": "Ein Weg oder eine Methode, über die ein Angreifer ein System kompromittieren kann.",
+      "examples": {
+        "de": "Phishing ist ein häufiger Angriffsvektor.",
+        "en": "Phishing is a common attack vector.",
+        "el": "Το phishing αποτελεί συνηθισμένο διάνυσμα επίθεσης."
+      },
+      "phrase": {
+        "de": "Angriffsvektoren analysieren",
+        "en": "analyze attack vectors",
+        "el": "αναλύω διανύσματα επίθεσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Angriffsfläche, Angriffsvektor und Angriffspfad beschreiben unterschiedliche Aspekte eines möglichen Angriffs.",
+      "exercise_de": "„Wir müssen die Angriffsfläche unserer kritischen Systeme reduzieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-291",
+      "number": 291,
+      "day": 97,
+      "date": "2026-04-07",
+      "topic": "Angriffsflächen",
+      "de": "der Angriffspfad",
+      "en": "attack path",
+      "el": "διαδρομή επίθεσης",
+      "meaning_de": "Eine mögliche Abfolge von Schritten, über die ein Angreifer ein Ziel erreicht.",
+      "examples": {
+        "de": "Die Analyse möglicher Angriffspfade unterstützt die Verbesserung unserer Sicherheitsmaßnahmen.",
+        "en": "Analyzing potential attack paths supports the improvement of our security controls.",
+        "el": "Η ανάλυση πιθανών διαδρομών επίθεσης υποστηρίζει τη βελτίωση των μέτρων ασφαλείας μας."
+      },
+      "phrase": {
+        "de": "Angriffspfade identifizieren",
+        "en": "identify attack paths",
+        "el": "εντοπίζω διαδρομές επίθεσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Angriffsfläche, Angriffsvektor und Angriffspfad beschreiben unterschiedliche Aspekte eines möglichen Angriffs.",
+      "exercise_de": "„Wir müssen die Angriffsfläche unserer kritischen Systeme reduzieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-292",
+      "number": 292,
+      "day": 98,
+      "date": "2026-04-08",
+      "topic": "Identitätsmanagement",
+      "de": "das Identitätsmanagement",
+      "en": "identity management",
+      "el": "διαχείριση ταυτοτήτων",
+      "meaning_de": "Die Verwaltung digitaler Identitäten über ihren Lebenszyklus.",
+      "examples": {
+        "de": "Ein wirksames Identitätsmanagement unterstützt die sichere Benutzerverwaltung.",
+        "en": "Effective identity management supports secure user administration.",
+        "el": "Η αποτελεσματική διαχείριση ταυτοτήτων υποστηρίζει την ασφαλή διαχείριση χρηστών."
+      },
+      "phrase": {
+        "de": "Identitäten verwalten",
+        "en": "manage identities",
+        "el": "διαχειρίζομαι ταυτότητες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Benutzeridentität ist nicht automatisch eine natürliche Person. Auch technische Konten können eigene Identitäten besitzen.",
+      "exercise_de": "„Wir müssen sicherstellen, dass alle Benutzerkonten einer eindeutigen Identität zugeordnet sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-293",
+      "number": 293,
+      "day": 98,
+      "date": "2026-04-08",
+      "topic": "Identitätsmanagement",
+      "de": "das Benutzerkonto",
+      "en": "user account",
+      "el": "λογαριασμός χρήστη",
+      "meaning_de": "Ein digitaler Zugang, der einer Person oder technischen Identität zugeordnet ist.",
+      "examples": {
+        "de": "Nicht mehr benötigte Benutzerkonten müssen deaktiviert werden.",
+        "en": "User accounts that are no longer needed must be disabled.",
+        "el": "Οι λογαριασμοί χρηστών που δεν χρειάζονται πλέον πρέπει να απενεργοποιούνται."
+      },
+      "phrase": {
+        "de": "Benutzerkonto deaktivieren",
+        "en": "disable a user account",
+        "el": "απενεργοποιώ λογαριασμό χρήστη"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Benutzeridentität ist nicht automatisch eine natürliche Person. Auch technische Konten können eigene Identitäten besitzen.",
+      "exercise_de": "„Wir müssen sicherstellen, dass alle Benutzerkonten einer eindeutigen Identität zugeordnet sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-294",
+      "number": 294,
+      "day": 98,
+      "date": "2026-04-08",
+      "topic": "Identitätsmanagement",
+      "de": "die Benutzeridentität",
+      "en": "user identity",
+      "el": "ταυτότητα χρήστη",
+      "meaning_de": "Die eindeutige Zuordnung eines Benutzers innerhalb eines Systems.",
+      "examples": {
+        "de": "Jede Benutzeridentität muss eindeutig zugeordnet werden können.",
+        "en": "Every user identity must be uniquely identifiable.",
+        "el": "Κάθε ταυτότητα χρήστη πρέπει να μπορεί να ταυτοποιείται με μοναδικό τρόπο."
+      },
+      "phrase": {
+        "de": "Benutzeridentität überprüfen",
+        "en": "verify user identity",
+        "el": "επαληθεύω την ταυτότητα χρήστη"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Benutzeridentität ist nicht automatisch eine natürliche Person. Auch technische Konten können eigene Identitäten besitzen.",
+      "exercise_de": "„Wir müssen sicherstellen, dass alle Benutzerkonten einer eindeutigen Identität zugeordnet sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-295",
+      "number": 295,
+      "day": 99,
+      "date": "2026-04-09",
+      "topic": "Berechtigungsverwaltung",
+      "de": "die Berechtigungsverwaltung",
+      "en": "access rights management",
+      "el": "διαχείριση δικαιωμάτων πρόσβασης",
+      "meaning_de": "Die Vergabe, Änderung, Überprüfung und Entziehung von Zugriffsrechten.",
+      "examples": {
+        "de": "Die Berechtigungsverwaltung muss sicherstellen, dass Mitarbeiter nur erforderliche Rechte erhalten.",
+        "en": "Access rights management must ensure that employees receive only the permissions they need.",
+        "el": "Η διαχείριση δικαιωμάτων πρόσβασης πρέπει να διασφαλίζει ότι οι εργαζόμενοι λαμβάνουν μόνο τα απαραίτητα δικαιώματα."
+      },
+      "phrase": {
+        "de": "Berechtigungen verwalten",
+        "en": "manage access rights",
+        "el": "διαχειρίζομαι δικαιώματα πρόσβασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Deaktivierung eines Benutzerkontos und der Entzug einzelner Berechtigungen sind unterschiedliche Maßnahmen.",
+      "exercise_de": "„Bei einem Rollenwechsel müssen die bestehenden Berechtigungen überprüft und angepasst werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-296",
+      "number": 296,
+      "day": 99,
+      "date": "2026-04-09",
+      "topic": "Berechtigungsverwaltung",
+      "de": "die Rechtevergabe",
+      "en": "granting of access rights",
+      "el": "χορήγηση δικαιωμάτων πρόσβασης",
+      "meaning_de": "Die Zuweisung bestimmter Berechtigungen an Benutzer.",
+      "examples": {
+        "de": "Die Rechtevergabe muss auf einer genehmigten Anfrage basieren.",
+        "en": "The granting of access rights must be based on an approved request.",
+        "el": "Η χορήγηση δικαιωμάτων πρόσβασης πρέπει να βασίζεται σε εγκεκριμένο αίτημα."
+      },
+      "phrase": {
+        "de": "Zugriffsrechte vergeben",
+        "en": "grant access rights",
+        "el": "χορηγώ δικαιώματα πρόσβασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Deaktivierung eines Benutzerkontos und der Entzug einzelner Berechtigungen sind unterschiedliche Maßnahmen.",
+      "exercise_de": "„Bei einem Rollenwechsel müssen die bestehenden Berechtigungen überprüft und angepasst werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-297",
+      "number": 297,
+      "day": 99,
+      "date": "2026-04-09",
+      "topic": "Berechtigungsverwaltung",
+      "de": "der Rechteentzug",
+      "en": "revocation of access rights",
+      "el": "ανάκληση δικαιωμάτων πρόσβασης",
+      "meaning_de": "Die Entfernung zuvor gewährter Berechtigungen.",
+      "examples": {
+        "de": "Beim Austritt eines Mitarbeiters muss der Rechteentzug rechtzeitig erfolgen.",
+        "en": "When an employee leaves, the revocation of access rights must take place promptly.",
+        "el": "Όταν ένας εργαζόμενος αποχωρεί, η ανάκληση δικαιωμάτων πρόσβασης πρέπει να πραγματοποιείται έγκαιρα."
+      },
+      "phrase": {
+        "de": "Rechte entziehen",
+        "en": "revoke access rights",
+        "el": "ανακαλώ δικαιώματα πρόσβασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Deaktivierung eines Benutzerkontos und der Entzug einzelner Berechtigungen sind unterschiedliche Maßnahmen.",
+      "exercise_de": "„Bei einem Rollenwechsel müssen die bestehenden Berechtigungen überprüft und angepasst werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-298",
+      "number": 298,
+      "day": 100,
+      "date": "2026-04-10",
+      "topic": "Privilegierte Zugriffe",
+      "de": "das privilegierte Benutzerkonto",
+      "en": "privileged account",
+      "el": "λογαριασμός με αυξημένα δικαιώματα",
+      "meaning_de": "Ein Konto mit erweiterten Berechtigungen zur Verwaltung von Systemen.",
+      "examples": {
+        "de": "Privilegierte Benutzerkonten müssen besonders geschützt werden.",
+        "en": "Privileged accounts must be protected with additional security measures.",
+        "el": "Οι λογαριασμοί με αυξημένα δικαιώματα πρέπει να προστατεύονται με πρόσθετα μέτρα ασφαλείας."
+      },
+      "phrase": {
+        "de": "privilegierte Konten überwachen",
+        "en": "monitor privileged accounts",
+        "el": "παρακολουθώ λογαριασμούς με αυξημένα δικαιώματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Privilege escalation bezeichnet häufig eine unerlaubte Ausweitung von Rechten. Die reguläre Vergabe zusätzlicher Berechtigungen sollte davon sprachlich unterschieden werden.",
+      "exercise_de": "„Privilegierte Benutzerkonten müssen regelmäßig überprüft und besonders geschützt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-299",
+      "number": 299,
+      "day": 100,
+      "date": "2026-04-10",
+      "topic": "Privilegierte Zugriffe",
+      "de": "der Administratorzugriff",
+      "en": "administrative access",
+      "el": "πρόσβαση διαχειριστή",
+      "meaning_de": "Ein Zugriff mit erweiterten Rechten zur Systemverwaltung.",
+      "examples": {
+        "de": "Der Administratorzugriff darf nur autorisierten Personen gewährt werden.",
+        "en": "Administrative access may only be granted to authorized persons.",
+        "el": "Η πρόσβαση διαχειριστή επιτρέπεται να παρέχεται μόνο σε εξουσιοδοτημένα άτομα."
+      },
+      "phrase": {
+        "de": "Administratorzugriff beschränken",
+        "en": "restrict administrative access",
+        "el": "περιορίζω την πρόσβαση διαχειριστή"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Privilege escalation bezeichnet häufig eine unerlaubte Ausweitung von Rechten. Die reguläre Vergabe zusätzlicher Berechtigungen sollte davon sprachlich unterschieden werden.",
+      "exercise_de": "„Privilegierte Benutzerkonten müssen regelmäßig überprüft und besonders geschützt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-300",
+      "number": 300,
+      "day": 100,
+      "date": "2026-04-10",
+      "topic": "Privilegierte Zugriffe",
+      "de": "die Rechteausweitung",
+      "en": "privilege escalation",
+      "el": "κλιμάκωση δικαιωμάτων",
+      "meaning_de": "Die Erweiterung von Berechtigungen, insbesondere wenn diese unbefugt erfolgt.",
+      "examples": {
+        "de": "Eine unbefugte Rechteausweitung kann zu schwerwiegenden Sicherheitsvorfällen führen.",
+        "en": "Unauthorized privilege escalation can lead to serious security incidents.",
+        "el": "Η μη εξουσιοδοτημένη κλιμάκωση δικαιωμάτων μπορεί να οδηγήσει σε σοβαρά περιστατικά ασφάλειας."
+      },
+      "phrase": {
+        "de": "Rechteausweitung erkennen",
+        "en": "detect privilege escalation",
+        "el": "εντοπίζω κλιμάκωση δικαιωμάτων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Privilege escalation bezeichnet häufig eine unerlaubte Ausweitung von Rechten. Die reguläre Vergabe zusätzlicher Berechtigungen sollte davon sprachlich unterschieden werden.",
+      "exercise_de": "„Privilegierte Benutzerkonten müssen regelmäßig überprüft und besonders geschützt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-301",
+      "number": 301,
+      "day": 101,
+      "date": "2026-04-11",
+      "topic": "Passwortsicherheit",
+      "de": "die Passwortrichtlinie",
+      "en": "password policy",
+      "el": "πολιτική κωδικών πρόσβασης",
+      "meaning_de": "Eine Regelung für die sichere Verwendung und Verwaltung von Passwörtern.",
+      "examples": {
+        "de": "Unsere Passwortrichtlinie legt Anforderungen an sichere Passwörter fest.",
+        "en": "Our password policy defines requirements for secure passwords.",
+        "el": "Η πολιτική κωδικών πρόσβασης καθορίζει απαιτήσεις για ασφαλείς κωδικούς."
+      },
+      "phrase": {
+        "de": "Passwortrichtlinie umsetzen",
+        "en": "implement a password policy",
+        "el": "εφαρμόζω πολιτική κωδικών πρόσβασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Hohe Passwortkomplexität allein garantiert keine ausreichende Sicherheit. Passwortlänge, Schutz vor kompromittierten Passwörtern und Mehrfaktor-Authentifizierung sind ebenfalls relevant.",
+      "exercise_de": "„Wir sollten sichere Passwörter verwenden und diese nicht mehrfach einsetzen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-302",
+      "number": 302,
+      "day": 101,
+      "date": "2026-04-11",
+      "topic": "Passwortsicherheit",
+      "de": "die Passwortkomplexität",
+      "en": "password complexity",
+      "el": "πολυπλοκότητα κωδικού πρόσβασης",
+      "meaning_de": "Anforderungen an die Zusammensetzung eines Passworts.",
+      "examples": {
+        "de": "Die Passwortkomplexität ist ein möglicher Bestandteil unserer Sicherheitsanforderungen.",
+        "en": "Password complexity is one possible element of our security requirements.",
+        "el": "Η πολυπλοκότητα κωδικού πρόσβασης αποτελεί πιθανό στοιχείο των απαιτήσεων ασφαλείας μας."
+      },
+      "phrase": {
+        "de": "Passwortanforderungen definieren",
+        "en": "define password requirements",
+        "el": "καθορίζω απαιτήσεις κωδικών πρόσβασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Hohe Passwortkomplexität allein garantiert keine ausreichende Sicherheit. Passwortlänge, Schutz vor kompromittierten Passwörtern und Mehrfaktor-Authentifizierung sind ebenfalls relevant.",
+      "exercise_de": "„Wir sollten sichere Passwörter verwenden und diese nicht mehrfach einsetzen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-303",
+      "number": 303,
+      "day": 101,
+      "date": "2026-04-11",
+      "topic": "Passwortsicherheit",
+      "de": "der Passwortmanager",
+      "en": "password manager",
+      "el": "διαχειριστής κωδικών πρόσβασης",
+      "meaning_de": "Eine Anwendung zur sicheren Verwaltung von Zugangsdaten.",
+      "examples": {
+        "de": "Ein Passwortmanager kann die sichere Verwendung unterschiedlicher Passwörter erleichtern.",
+        "en": "A password manager can make it easier to use different passwords securely.",
+        "el": "Ένας διαχειριστής κωδικών πρόσβασης μπορεί να διευκολύνει την ασφαλή χρήση διαφορετικών κωδικών."
+      },
+      "phrase": {
+        "de": "Passwortmanager verwenden",
+        "en": "use a password manager",
+        "el": "χρησιμοποιώ διαχειριστή κωδικών πρόσβασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Hohe Passwortkomplexität allein garantiert keine ausreichende Sicherheit. Passwortlänge, Schutz vor kompromittierten Passwörtern und Mehrfaktor-Authentifizierung sind ebenfalls relevant.",
+      "exercise_de": "„Wir sollten sichere Passwörter verwenden und diese nicht mehrfach einsetzen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-304",
+      "number": 304,
+      "day": 102,
+      "date": "2026-04-12",
+      "topic": "Mehrfaktor-Authentifizierung",
+      "de": "die Mehrfaktor-Authentifizierung",
+      "en": "multi-factor authentication (MFA)",
+      "el": "πολυπαραγοντικός έλεγχος ταυτότητας",
+      "meaning_de": "Ein Verfahren zur Identitätsprüfung mit mindestens zwei unterschiedlichen Authentifizierungsfaktoren.",
+      "examples": {
+        "de": "Die Mehrfaktor-Authentifizierung erhöht den Schutz unserer Benutzerkonten.",
+        "en": "Multi-factor authentication increases the protection of our user accounts.",
+        "el": "Ο πολυπαραγοντικός έλεγχος ταυτότητας ενισχύει την προστασία των λογαριασμών χρηστών μας."
+      },
+      "phrase": {
+        "de": "MFA aktivieren",
+        "en": "enable MFA",
+        "el": "ενεργοποιώ τον πολυπαραγοντικό έλεγχο ταυτότητας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Zwei Passwörter sind keine echte Zwei-Faktor-Authentifizierung, da beide demselben Faktor „Wissen“ zugeordnet werden.",
+      "exercise_de": "„Die Mehrfaktor-Authentifizierung reduziert das Risiko eines unbefugten Kontozugriffs.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-305",
+      "number": 305,
+      "day": 102,
+      "date": "2026-04-12",
+      "topic": "Mehrfaktor-Authentifizierung",
+      "de": "der Authentifizierungsfaktor",
+      "en": "authentication factor",
+      "el": "παράγοντας αυθεντικοποίησης",
+      "meaning_de": "Ein Merkmal, das zur Identitätsprüfung verwendet wird.",
+      "examples": {
+        "de": "Ein Passwort ist ein wissensbasierter Authentifizierungsfaktor.",
+        "en": "A password is a knowledge-based authentication factor.",
+        "el": "Ένας κωδικός πρόσβασης είναι παράγοντας αυθεντικοποίησης που βασίζεται στη γνώση."
+      },
+      "phrase": {
+        "de": "Authentifizierungsfaktoren kombinieren",
+        "en": "combine authentication factors",
+        "el": "συνδυάζω παράγοντες αυθεντικοποίησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Zwei Passwörter sind keine echte Zwei-Faktor-Authentifizierung, da beide demselben Faktor „Wissen“ zugeordnet werden.",
+      "exercise_de": "„Die Mehrfaktor-Authentifizierung reduziert das Risiko eines unbefugten Kontozugriffs.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-306",
+      "number": 306,
+      "day": 102,
+      "date": "2026-04-12",
+      "topic": "Mehrfaktor-Authentifizierung",
+      "de": "die Identitätsprüfung",
+      "en": "identity verification",
+      "el": "επαλήθευση ταυτότητας",
+      "meaning_de": "Die Überprüfung, ob eine Person tatsächlich die behauptete Identität besitzt.",
+      "examples": {
+        "de": "Vor der Vergabe kritischer Berechtigungen ist eine zuverlässige Identitätsprüfung erforderlich.",
+        "en": "Reliable identity verification is required before granting critical access rights.",
+        "el": "Απαιτείται αξιόπιστη επαλήθευση ταυτότητας πριν από τη χορήγηση κρίσιμων δικαιωμάτων πρόσβασης."
+      },
+      "phrase": {
+        "de": "Identität überprüfen",
+        "en": "verify identity",
+        "el": "επαληθεύω την ταυτότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Zwei Passwörter sind keine echte Zwei-Faktor-Authentifizierung, da beide demselben Faktor „Wissen“ zugeordnet werden.",
+      "exercise_de": "„Die Mehrfaktor-Authentifizierung reduziert das Risiko eines unbefugten Kontozugriffs.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-307",
+      "number": 307,
+      "day": 103,
+      "date": "2026-04-13",
+      "topic": "Netzwerksicherheit",
+      "de": "die Netzwerksicherheit",
+      "en": "network security",
+      "el": "ασφάλεια δικτύου",
+      "meaning_de": "Der Schutz von Netzwerken und ihrer Kommunikation vor Sicherheitsbedrohungen.",
+      "examples": {
+        "de": "Die Netzwerksicherheit ist ein wichtiger Bestandteil unserer Informationssicherheit.",
+        "en": "Network security is an important part of our information security.",
+        "el": "Η ασφάλεια δικτύου αποτελεί σημαντικό μέρος της ασφάλειας πληροφοριών μας."
+      },
+      "phrase": {
+        "de": "Netzwerksicherheit verbessern",
+        "en": "improve network security",
+        "el": "βελτιώνω την ασφάλεια δικτύου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Netzwerksegmentierung reduziert mögliche Angriffswege, verhindert aber nicht automatisch jede Kommunikation zwischen Netzwerkbereichen.",
+      "exercise_de": "„Wir müssen prüfen, ob unsere Netzwerksegmentierung angemessen umgesetzt wurde.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-308",
+      "number": 308,
+      "day": 103,
+      "date": "2026-04-13",
+      "topic": "Netzwerksicherheit",
+      "de": "die Netzwerksegmentierung",
+      "en": "network segmentation",
+      "el": "τμηματοποίηση δικτύου",
+      "meaning_de": "Die Aufteilung eines Netzwerks in getrennte Bereiche.",
+      "examples": {
+        "de": "Die Netzwerksegmentierung kann die Ausbreitung eines Sicherheitsvorfalls begrenzen.",
+        "en": "Network segmentation can limit the spread of a security incident.",
+        "el": "Η τμηματοποίηση δικτύου μπορεί να περιορίσει την εξάπλωση ενός περιστατικού ασφάλειας."
+      },
+      "phrase": {
+        "de": "Netzwerk segmentieren",
+        "en": "segment a network",
+        "el": "τμηματοποιώ ένα δίκτυο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Netzwerksegmentierung reduziert mögliche Angriffswege, verhindert aber nicht automatisch jede Kommunikation zwischen Netzwerkbereichen.",
+      "exercise_de": "„Wir müssen prüfen, ob unsere Netzwerksegmentierung angemessen umgesetzt wurde.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-309",
+      "number": 309,
+      "day": 103,
+      "date": "2026-04-13",
+      "topic": "Netzwerksicherheit",
+      "de": "die Netzwerkzone",
+      "en": "network zone",
+      "el": "ζώνη δικτύου",
+      "meaning_de": "Ein logisch oder technisch abgegrenzter Netzwerkbereich.",
+      "examples": {
+        "de": "Kritische Systeme werden in einer gesonderten Netzwerkzone betrieben.",
+        "en": "Critical systems are operated in a separate network zone.",
+        "el": "Τα κρίσιμα συστήματα λειτουργούν σε ξεχωριστή ζώνη δικτύου."
+      },
+      "phrase": {
+        "de": "Netzwerkzonen definieren",
+        "en": "define network zones",
+        "el": "καθορίζω ζώνες δικτύου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Netzwerksegmentierung reduziert mögliche Angriffswege, verhindert aber nicht automatisch jede Kommunikation zwischen Netzwerkbereichen.",
+      "exercise_de": "„Wir müssen prüfen, ob unsere Netzwerksegmentierung angemessen umgesetzt wurde.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-310",
+      "number": 310,
+      "day": 104,
+      "date": "2026-04-14",
+      "topic": "Firewalls und Netzwerkverkehr",
+      "de": "die Firewall",
+      "en": "firewall",
+      "el": "τείχος προστασίας",
+      "meaning_de": "Ein Sicherheitsmechanismus zur Kontrolle von Netzwerkverbindungen.",
+      "examples": {
+        "de": "Die Firewall kontrolliert den Netzwerkverkehr anhand festgelegter Regeln.",
+        "en": "The firewall controls network traffic based on defined rules.",
+        "el": "Το τείχος προστασίας ελέγχει την κυκλοφορία δικτύου βάσει καθορισμένων κανόνων."
+      },
+      "phrase": {
+        "de": "Firewall konfigurieren",
+        "en": "configure a firewall",
+        "el": "ρυθμίζω ένα τείχος προστασίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Firewall allein garantiert keine Netzwerksicherheit. Auch Fehlkonfigurationen, erlaubte Verbindungen und kompromittierte Systeme können Risiken verursachen.",
+      "exercise_de": "„Die Firewall-Regeln müssen regelmäßig auf ihre Notwendigkeit überprüft werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-311",
+      "number": 311,
+      "day": 104,
+      "date": "2026-04-14",
+      "topic": "Firewalls und Netzwerkverkehr",
+      "de": "die Firewall-Regel",
+      "en": "firewall rule",
+      "el": "κανόνας τείχους προστασίας",
+      "meaning_de": "Eine Festlegung, welche Netzwerkverbindungen erlaubt oder blockiert werden.",
+      "examples": {
+        "de": "Nicht mehr benötigte Firewall-Regeln müssen überprüft werden.",
+        "en": "Firewall rules that are no longer needed must be reviewed.",
+        "el": "Οι κανόνες τείχους προστασίας που δεν χρειάζονται πλέον πρέπει να επανεξετάζονται."
+      },
+      "phrase": {
+        "de": "Firewall-Regeln überprüfen",
+        "en": "review firewall rules",
+        "el": "ελέγχω κανόνες τείχους προστασίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Firewall allein garantiert keine Netzwerksicherheit. Auch Fehlkonfigurationen, erlaubte Verbindungen und kompromittierte Systeme können Risiken verursachen.",
+      "exercise_de": "„Die Firewall-Regeln müssen regelmäßig auf ihre Notwendigkeit überprüft werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-312",
+      "number": 312,
+      "day": 104,
+      "date": "2026-04-14",
+      "topic": "Firewalls und Netzwerkverkehr",
+      "de": "der Netzwerkverkehr",
+      "en": "network traffic",
+      "el": "κυκλοφορία δικτύου",
+      "meaning_de": "Die Übertragung von Daten innerhalb eines Netzwerks.",
+      "examples": {
+        "de": "Ungewöhnlicher Netzwerkverkehr kann auf einen Sicherheitsvorfall hinweisen.",
+        "en": "Unusual network traffic may indicate a security incident.",
+        "el": "Η ασυνήθιστη κυκλοφορία δικτύου μπορεί να υποδηλώνει περιστατικό ασφάλειας."
+      },
+      "phrase": {
+        "de": "Netzwerkverkehr überwachen",
+        "en": "monitor network traffic",
+        "el": "παρακολουθώ την κυκλοφορία δικτύου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Firewall allein garantiert keine Netzwerksicherheit. Auch Fehlkonfigurationen, erlaubte Verbindungen und kompromittierte Systeme können Risiken verursachen.",
+      "exercise_de": "„Die Firewall-Regeln müssen regelmäßig auf ihre Notwendigkeit überprüft werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-313",
+      "number": 313,
+      "day": 105,
+      "date": "2026-04-15",
+      "topic": "Verschlüsselung",
+      "de": "die Datenverschlüsselung",
+      "en": "data encryption",
+      "el": "κρυπτογράφηση δεδομένων",
+      "meaning_de": "Die Umwandlung von Daten in eine Form, die ohne geeigneten Schlüssel nicht ohne Weiteres lesbar ist.",
+      "examples": {
+        "de": "Die Datenverschlüsselung schützt vertrauliche Informationen vor unbefugtem Zugriff.",
+        "en": "Data encryption protects confidential information against unauthorized access.",
+        "el": "Η κρυπτογράφηση δεδομένων προστατεύει εμπιστευτικές πληροφορίες από μη εξουσιοδοτημένη πρόσβαση."
+      },
+      "phrase": {
+        "de": "Daten verschlüsseln",
+        "en": "encrypt data",
+        "el": "κρυπτογραφώ δεδομένα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Verschlüsselung ist nur so sicher wie ihre Implementierung und das zugehörige Schlüsselmanagement. Sie ersetzt keine Zugriffskontrolle.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Verschlüsselungsschlüssel angemessen geschützt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-314",
+      "number": 314,
+      "day": 105,
+      "date": "2026-04-15",
+      "topic": "Verschlüsselung",
+      "de": "der Verschlüsselungsschlüssel",
+      "en": "encryption key",
+      "el": "κλειδί κρυπτογράφησης",
+      "meaning_de": "Ein kryptografischer Wert, der zur Verschlüsselung oder Entschlüsselung verwendet wird.",
+      "examples": {
+        "de": "Der Verschlüsselungsschlüssel muss angemessen geschützt werden.",
+        "en": "The encryption key must be adequately protected.",
+        "el": "Το κλειδί κρυπτογράφησης πρέπει να προστατεύεται κατάλληλα."
+      },
+      "phrase": {
+        "de": "Schlüssel schützen",
+        "en": "protect encryption keys",
+        "el": "προστατεύω κλειδιά κρυπτογράφησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Verschlüsselung ist nur so sicher wie ihre Implementierung und das zugehörige Schlüsselmanagement. Sie ersetzt keine Zugriffskontrolle.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Verschlüsselungsschlüssel angemessen geschützt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-315",
+      "number": 315,
+      "day": 105,
+      "date": "2026-04-15",
+      "topic": "Verschlüsselung",
+      "de": "das Schlüsselmanagement",
+      "en": "key management",
+      "el": "διαχείριση κλειδιών",
+      "meaning_de": "Die sichere Erstellung, Speicherung, Verwendung und Verwaltung kryptografischer Schlüssel.",
+      "examples": {
+        "de": "Ein wirksames Schlüsselmanagement ist für den sicheren Einsatz von Verschlüsselung erforderlich.",
+        "en": "Effective key management is required for the secure use of encryption.",
+        "el": "Η αποτελεσματική διαχείριση κλειδιών είναι απαραίτητη για την ασφαλή χρήση της κρυπτογράφησης."
+      },
+      "phrase": {
+        "de": "Schlüssel verwalten",
+        "en": "manage encryption keys",
+        "el": "διαχειρίζομαι κλειδιά κρυπτογράφησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Verschlüsselung ist nur so sicher wie ihre Implementierung und das zugehörige Schlüsselmanagement. Sie ersetzt keine Zugriffskontrolle.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Verschlüsselungsschlüssel angemessen geschützt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-316",
+      "number": 316,
+      "day": 106,
+      "date": "2026-04-16",
+      "topic": "Datensicherung",
+      "de": "das Sicherungskonzept",
+      "en": "backup strategy / backup plan",
+      "el": "σχέδιο δημιουργίας αντιγράφων ασφαλείας",
+      "meaning_de": "Eine strukturierte Festlegung, wie Daten gesichert und wiederhergestellt werden sollen.",
+      "examples": {
+        "de": "Das Sicherungskonzept muss die Anforderungen kritischer Systeme berücksichtigen.",
+        "en": "The backup strategy must consider the requirements of critical systems.",
+        "el": "Το σχέδιο δημιουργίας αντιγράφων ασφαλείας πρέπει να λαμβάνει υπόψη τις απαιτήσεις κρίσιμων συστημάτων."
+      },
+      "phrase": {
+        "de": "Sicherungskonzept erstellen",
+        "en": "develop a backup strategy",
+        "el": "αναπτύσσω στρατηγική αντιγράφων ασφαλείας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine erfolgreiche Datensicherung beweist nicht automatisch, dass eine Wiederherstellung innerhalb der erforderlichen Zeit möglich ist.",
+      "exercise_de": "„Wir müssen regelmäßig testen, ob unsere Sicherungskopien wiederhergestellt werden können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-317",
+      "number": 317,
+      "day": 106,
+      "date": "2026-04-16",
+      "topic": "Datensicherung",
+      "de": "die Sicherungskopie",
+      "en": "backup copy",
+      "el": "αντίγραφο ασφαλείας",
+      "meaning_de": "Eine Kopie von Daten, die für eine spätere Wiederherstellung verwendet werden kann.",
+      "examples": {
+        "de": "Die Sicherungskopie muss vor unbefugten Änderungen geschützt werden.",
+        "en": "The backup copy must be protected against unauthorized modifications.",
+        "el": "Το αντίγραφο ασφαλείας πρέπει να προστατεύεται από μη εξουσιοδοτημένες τροποποιήσεις."
+      },
+      "phrase": {
+        "de": "Sicherungskopie erstellen",
+        "en": "create a backup copy",
+        "el": "δημιουργώ αντίγραφο ασφαλείας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine erfolgreiche Datensicherung beweist nicht automatisch, dass eine Wiederherstellung innerhalb der erforderlichen Zeit möglich ist.",
+      "exercise_de": "„Wir müssen regelmäßig testen, ob unsere Sicherungskopien wiederhergestellt werden können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-318",
+      "number": 318,
+      "day": 106,
+      "date": "2026-04-16",
+      "topic": "Datensicherung",
+      "de": "der Wiederherstellungstest",
+      "en": "recovery test / restore test",
+      "el": "δοκιμή αποκατάστασης",
+      "meaning_de": "Eine Prüfung, ob gesicherte Daten tatsächlich wiederhergestellt werden können.",
+      "examples": {
+        "de": "Regelmäßige Wiederherstellungstests überprüfen die Nutzbarkeit unserer Datensicherungen.",
+        "en": "Regular recovery tests verify that our backups can be restored.",
+        "el": "Οι τακτικές δοκιμές αποκατάστασης επαληθεύουν ότι τα αντίγραφα ασφαλείας μπορούν να αποκατασταθούν."
+      },
+      "phrase": {
+        "de": "Wiederherstellung testen",
+        "en": "test data recovery",
+        "el": "δοκιμάζω την αποκατάσταση δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine erfolgreiche Datensicherung beweist nicht automatisch, dass eine Wiederherstellung innerhalb der erforderlichen Zeit möglich ist.",
+      "exercise_de": "„Wir müssen regelmäßig testen, ob unsere Sicherungskopien wiederhergestellt werden können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-319",
+      "number": 319,
+      "day": 107,
+      "date": "2026-04-17",
+      "topic": "Schwachstellenmanagement",
+      "de": "das Schwachstellenmanagement",
+      "en": "vulnerability management",
+      "el": "διαχείριση ευπαθειών",
+      "meaning_de": "Der Prozess zur Identifizierung, Bewertung, Behandlung und Überwachung von Schwachstellen.",
+      "examples": {
+        "de": "Ein wirksames Schwachstellenmanagement reduziert bekannte Sicherheitsrisiken.",
+        "en": "Effective vulnerability management reduces known security risks.",
+        "el": "Η αποτελεσματική διαχείριση ευπαθειών μειώνει γνωστούς κινδύνους ασφάλειας."
+      },
+      "phrase": {
+        "de": "Schwachstellenmanagement verbessern",
+        "en": "improve vulnerability management",
+        "el": "βελτιώνω τη διαχείριση ευπαθειών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Schwachstellenscan identifiziert nicht zwangsläufig alle Schwachstellen. Außerdem können Ergebnisse Fehlalarme enthalten.",
+      "exercise_de": "„Wir müssen die Ergebnisse des Schwachstellenscans bewerten und kritische Schwachstellen priorisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-320",
+      "number": 320,
+      "day": 107,
+      "date": "2026-04-17",
+      "topic": "Schwachstellenmanagement",
+      "de": "der Schwachstellenscan",
+      "en": "vulnerability scan",
+      "el": "σάρωση ευπαθειών",
+      "meaning_de": "Eine technische Überprüfung auf bekannte Schwachstellen.",
+      "examples": {
+        "de": "Der regelmäßige Schwachstellenscan identifiziert mögliche Sicherheitsprobleme.",
+        "en": "Regular vulnerability scans identify potential security issues.",
+        "el": "Οι τακτικές σαρώσεις ευπαθειών εντοπίζουν πιθανά προβλήματα ασφάλειας."
+      },
+      "phrase": {
+        "de": "Schwachstellenscan durchführen",
+        "en": "perform a vulnerability scan",
+        "el": "πραγματοποιώ σάρωση ευπαθειών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Schwachstellenscan identifiziert nicht zwangsläufig alle Schwachstellen. Außerdem können Ergebnisse Fehlalarme enthalten.",
+      "exercise_de": "„Wir müssen die Ergebnisse des Schwachstellenscans bewerten und kritische Schwachstellen priorisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-321",
+      "number": 321,
+      "day": 107,
+      "date": "2026-04-17",
+      "topic": "Schwachstellenmanagement",
+      "de": "der Schwachstellenbericht",
+      "en": "vulnerability report",
+      "el": "έκθεση ευπαθειών",
+      "meaning_de": "Eine Dokumentation identifizierter Schwachstellen und ihrer Bewertung.",
+      "examples": {
+        "de": "Der Schwachstellenbericht enthält die identifizierten Schwachstellen und ihre Kritikalität.",
+        "en": "The vulnerability report contains the identified vulnerabilities and their criticality.",
+        "el": "Η έκθεση ευπαθειών περιλαμβάνει τις εντοπισμένες ευπάθειες και την κρισιμότητά τους."
+      },
+      "phrase": {
+        "de": "Schwachstellenbericht auswerten",
+        "en": "analyze a vulnerability report",
+        "el": "αναλύω έκθεση ευπαθειών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Schwachstellenscan identifiziert nicht zwangsläufig alle Schwachstellen. Außerdem können Ergebnisse Fehlalarme enthalten.",
+      "exercise_de": "„Wir müssen die Ergebnisse des Schwachstellenscans bewerten und kritische Schwachstellen priorisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-322",
+      "number": 322,
+      "day": 108,
+      "date": "2026-04-18",
+      "topic": "Patchmanagement",
+      "de": "das Patchmanagement",
+      "en": "patch management",
+      "el": "διαχείριση ενημερώσεων ασφαλείας",
+      "meaning_de": "Die geregelte Bewertung, Prüfung und Installation von Softwarekorrekturen.",
+      "examples": {
+        "de": "Ein wirksames Patchmanagement hilft, bekannte Sicherheitslücken zu schließen.",
+        "en": "Effective patch management helps address known security vulnerabilities.",
+        "el": "Η αποτελεσματική διαχείριση ενημερώσεων ασφαλείας βοηθά στην αντιμετώπιση γνωστών ευπαθειών."
+      },
+      "phrase": {
+        "de": "Patchmanagement etablieren",
+        "en": "establish patch management",
+        "el": "καθιερώνω διαχείριση ενημερώσεων ασφαλείας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Patch sollte nicht ohne Berücksichtigung möglicher Betriebsrisiken installiert werden. Kritikalität, Tests und gegebenenfalls Rückfallmöglichkeiten sind relevant.",
+      "exercise_de": "„Wir müssen kritische Sicherheitspatches priorisieren und geeignete Wartungsfenster festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-323",
+      "number": 323,
+      "day": 108,
+      "date": "2026-04-18",
+      "topic": "Patchmanagement",
+      "de": "der Sicherheitspatch",
+      "en": "security patch",
+      "el": "ενημέρωση ασφαλείας",
+      "meaning_de": "Eine Softwarekorrektur zur Behebung eines Sicherheitsproblems.",
+      "examples": {
+        "de": "Der kritische Sicherheitspatch muss zeitnah installiert werden.",
+        "en": "The critical security patch must be installed promptly.",
+        "el": "Η κρίσιμη ενημέρωση ασφαλείας πρέπει να εγκατασταθεί έγκαιρα."
+      },
+      "phrase": {
+        "de": "Sicherheitspatch installieren",
+        "en": "install a security patch",
+        "el": "εγκαθιστώ ενημέρωση ασφαλείας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Patch sollte nicht ohne Berücksichtigung möglicher Betriebsrisiken installiert werden. Kritikalität, Tests und gegebenenfalls Rückfallmöglichkeiten sind relevant.",
+      "exercise_de": "„Wir müssen kritische Sicherheitspatches priorisieren und geeignete Wartungsfenster festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-324",
+      "number": 324,
+      "day": 108,
+      "date": "2026-04-18",
+      "topic": "Patchmanagement",
+      "de": "das Patchfenster",
+      "en": "maintenance window / patching window",
+      "el": "χρονικό παράθυρο συντήρησης",
+      "meaning_de": "Ein geplanter Zeitraum für die Installation von Updates.",
+      "examples": {
+        "de": "Die Installation des Patches erfolgt während des vereinbarten Patchfensters.",
+        "en": "The patch will be installed during the agreed maintenance window.",
+        "el": "Η εγκατάσταση της ενημέρωσης θα πραγματοποιηθεί κατά το συμφωνημένο χρονικό παράθυρο συντήρησης."
+      },
+      "phrase": {
+        "de": "Patchfenster planen",
+        "en": "schedule a maintenance window",
+        "el": "προγραμματίζω παράθυρο συντήρησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Patch sollte nicht ohne Berücksichtigung möglicher Betriebsrisiken installiert werden. Kritikalität, Tests und gegebenenfalls Rückfallmöglichkeiten sind relevant.",
+      "exercise_de": "„Wir müssen kritische Sicherheitspatches priorisieren und geeignete Wartungsfenster festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-325",
+      "number": 325,
+      "day": 109,
+      "date": "2026-04-19",
+      "topic": "Malware-Schutz",
+      "de": "die Schadsoftware",
+      "en": "malware",
+      "el": "κακόβουλο λογισμικό",
+      "meaning_de": "Software, die entwickelt wurde, um Systeme oder Daten zu schädigen oder zu kompromittieren.",
+      "examples": {
+        "de": "Schadsoftware kann die Verfügbarkeit und Integrität unserer Systeme beeinträchtigen.",
+        "en": "Malware can affect the availability and integrity of our systems.",
+        "el": "Το κακόβουλο λογισμικό μπορεί να επηρεάσει τη διαθεσιμότητα και την ακεραιότητα των συστημάτων μας."
+      },
+      "phrase": {
+        "de": "Schadsoftware erkennen",
+        "en": "detect malware",
+        "el": "εντοπίζω κακόβουλο λογισμικό"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ransomware verursacht nicht ausschließlich Verschlüsselung. Angreifer können zusätzlich Daten stehlen oder mit ihrer Veröffentlichung drohen.",
+      "exercise_de": "„Wir müssen geeignete Maßnahmen zum Schutz vor Schadsoftware umsetzen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-326",
+      "number": 326,
+      "day": 109,
+      "date": "2026-04-19",
+      "topic": "Malware-Schutz",
+      "de": "die Ransomware",
+      "en": "ransomware",
+      "el": "λυτρισμικό / λογισμικό εκβίασης",
+      "meaning_de": "Schadsoftware, die beispielsweise Daten verschlüsselt und eine Zahlung zur Wiederherstellung verlangt.",
+      "examples": {
+        "de": "Ein Ransomware-Angriff kann erhebliche Betriebsunterbrechungen verursachen.",
+        "en": "A ransomware attack can cause significant business interruptions.",
+        "el": "Μια επίθεση λυτρισμικού μπορεί να προκαλέσει σημαντικές διακοπές επιχειρησιακής λειτουργίας."
+      },
+      "phrase": {
+        "de": "Ransomware-Angriff verhindern",
+        "en": "prevent a ransomware attack",
+        "el": "αποτρέπω επίθεση λυτρισμικού"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ransomware verursacht nicht ausschließlich Verschlüsselung. Angreifer können zusätzlich Daten stehlen oder mit ihrer Veröffentlichung drohen.",
+      "exercise_de": "„Wir müssen geeignete Maßnahmen zum Schutz vor Schadsoftware umsetzen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-327",
+      "number": 327,
+      "day": 109,
+      "date": "2026-04-19",
+      "topic": "Malware-Schutz",
+      "de": "der Malware-Schutz",
+      "en": "malware protection / anti-malware protection",
+      "el": "προστασία από κακόβουλο λογισμικό",
+      "meaning_de": "Maßnahmen zur Erkennung, Verhinderung und Behandlung von Schadsoftware.",
+      "examples": {
+        "de": "Der Malware-Schutz muss regelmäßig aktualisiert werden.",
+        "en": "Malware protection must be updated regularly.",
+        "el": "Η προστασία από κακόβουλο λογισμικό πρέπει να ενημερώνεται τακτικά."
+      },
+      "phrase": {
+        "de": "Malware-Schutz aktualisieren",
+        "en": "update malware protection",
+        "el": "ενημερώνω την προστασία από κακόβουλο λογισμικό"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ransomware verursacht nicht ausschließlich Verschlüsselung. Angreifer können zusätzlich Daten stehlen oder mit ihrer Veröffentlichung drohen.",
+      "exercise_de": "„Wir müssen geeignete Maßnahmen zum Schutz vor Schadsoftware umsetzen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-328",
+      "number": 328,
+      "day": 110,
+      "date": "2026-04-20",
+      "topic": "Sicherheitsüberwachung",
+      "de": "die Sicherheitsüberwachung",
+      "en": "security monitoring",
+      "el": "παρακολούθηση ασφάλειας",
+      "meaning_de": "Die kontinuierliche oder regelmäßige Beobachtung sicherheitsrelevanter Ereignisse.",
+      "examples": {
+        "de": "Die Sicherheitsüberwachung unterstützt die frühzeitige Erkennung von Angriffen.",
+        "en": "Security monitoring supports the early detection of attacks.",
+        "el": "Η παρακολούθηση ασφάλειας υποστηρίζει τον έγκαιρο εντοπισμό επιθέσεων."
+      },
+      "phrase": {
+        "de": "Sicherheit überwachen",
+        "en": "monitor security",
+        "el": "παρακολουθώ την ασφάλεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das bloße Sammeln von Protokolldaten bedeutet nicht, dass Sicherheitsvorfälle zuverlässig erkannt werden. Auswertung, Alarmierung und Reaktion sind ebenfalls erforderlich.",
+      "exercise_de": "„Wir müssen sicherheitsrelevante Ereignisse protokollieren und regelmäßig auswerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-329",
+      "number": 329,
+      "day": 110,
+      "date": "2026-04-20",
+      "topic": "Sicherheitsüberwachung",
+      "de": "das Sicherheitsprotokoll",
+      "en": "security log",
+      "el": "αρχείο καταγραφής συμβάντων ασφάλειας",
+      "meaning_de": "Eine Aufzeichnung sicherheitsrelevanter Systemereignisse.",
+      "examples": {
+        "de": "Die Sicherheitsprotokolle werden auf verdächtige Aktivitäten überprüft.",
+        "en": "The security logs are reviewed for suspicious activities.",
+        "el": "Τα αρχεία καταγραφής συμβάντων ασφάλειας ελέγχονται για ύποπτες δραστηριότητες."
+      },
+      "phrase": {
+        "de": "Sicherheitsprotokolle analysieren",
+        "en": "analyze security logs",
+        "el": "αναλύω αρχεία καταγραφής ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das bloße Sammeln von Protokolldaten bedeutet nicht, dass Sicherheitsvorfälle zuverlässig erkannt werden. Auswertung, Alarmierung und Reaktion sind ebenfalls erforderlich.",
+      "exercise_de": "„Wir müssen sicherheitsrelevante Ereignisse protokollieren und regelmäßig auswerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-330",
+      "number": 330,
+      "day": 110,
+      "date": "2026-04-20",
+      "topic": "Sicherheitsüberwachung",
+      "de": "die Protokollauswertung",
+      "en": "log analysis",
+      "el": "ανάλυση αρχείων καταγραφής",
+      "meaning_de": "Die Untersuchung aufgezeichneter Ereignisse zur Identifizierung relevanter Muster oder Auffälligkeiten.",
+      "examples": {
+        "de": "Die Protokollauswertung kann Hinweise auf unbefugte Zugriffe liefern.",
+        "en": "Log analysis can provide indications of unauthorized access.",
+        "el": "Η ανάλυση αρχείων καταγραφής μπορεί να παρέχει ενδείξεις μη εξουσιοδοτημένης πρόσβασης."
+      },
+      "phrase": {
+        "de": "Protokolle auswerten",
+        "en": "analyze logs",
+        "el": "αναλύω αρχεία καταγραφής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das bloße Sammeln von Protokolldaten bedeutet nicht, dass Sicherheitsvorfälle zuverlässig erkannt werden. Auswertung, Alarmierung und Reaktion sind ebenfalls erforderlich.",
+      "exercise_de": "„Wir müssen sicherheitsrelevante Ereignisse protokollieren und regelmäßig auswerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-331",
+      "number": 331,
+      "day": 111,
+      "date": "2026-04-21",
+      "topic": "Angriffserkennung",
+      "de": "die Angriffserkennung",
+      "en": "attack detection",
+      "el": "ανίχνευση επιθέσεων",
+      "meaning_de": "Die Identifizierung möglicher Angriffe auf Systeme oder Netzwerke.",
+      "examples": {
+        "de": "Eine wirksame Angriffserkennung unterstützt die schnelle Reaktion auf Sicherheitsvorfälle.",
+        "en": "Effective attack detection supports a rapid response to security incidents.",
+        "el": "Η αποτελεσματική ανίχνευση επιθέσεων υποστηρίζει την ταχεία αντίδραση σε περιστατικά ασφάλειας."
+      },
+      "phrase": {
+        "de": "Angriffe erkennen",
+        "en": "detect attacks",
+        "el": "ανιχνεύω επιθέσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Sicherheitswarnung ist ein bestätigter Sicherheitsvorfall. Eine geeignete Analyse ist erforderlich, um die Meldung einzuordnen.",
+      "exercise_de": "„Die Sicherheitswarnung muss untersucht werden, bevor wir einen Sicherheitsvorfall bestätigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-332",
+      "number": 332,
+      "day": 111,
+      "date": "2026-04-21",
+      "topic": "Angriffserkennung",
+      "de": "die Sicherheitswarnung",
+      "en": "security alert",
+      "el": "ειδοποίηση ασφάλειας",
+      "meaning_de": "Eine Meldung über ein mögliches Sicherheitsproblem.",
+      "examples": {
+        "de": "Eine kritische Sicherheitswarnung muss zeitnah untersucht werden.",
+        "en": "A critical security alert must be investigated promptly.",
+        "el": "Μια κρίσιμη ειδοποίηση ασφάλειας πρέπει να διερευνάται έγκαιρα."
+      },
+      "phrase": {
+        "de": "Sicherheitswarnung bearbeiten",
+        "en": "handle a security alert",
+        "el": "διαχειρίζομαι ειδοποίηση ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Sicherheitswarnung ist ein bestätigter Sicherheitsvorfall. Eine geeignete Analyse ist erforderlich, um die Meldung einzuordnen.",
+      "exercise_de": "„Die Sicherheitswarnung muss untersucht werden, bevor wir einen Sicherheitsvorfall bestätigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-333",
+      "number": 333,
+      "day": 111,
+      "date": "2026-04-21",
+      "topic": "Angriffserkennung",
+      "de": "der Fehlalarm",
+      "en": "false positive / false alarm",
+      "el": "ψευδώς θετική ένδειξη / ψευδής συναγερμός",
+      "meaning_de": "Eine Warnung, bei der kein tatsächlicher Sicherheitsvorfall vorliegt.",
+      "examples": {
+        "de": "Die Untersuchung hat ergeben, dass es sich um einen Fehlalarm handelte.",
+        "en": "The investigation confirmed that the alert was a false positive.",
+        "el": "Η διερεύνηση επιβεβαίωσε ότι η ειδοποίηση ήταν ψευδώς θετική ένδειξη."
+      },
+      "phrase": {
+        "de": "Fehlalarm identifizieren",
+        "en": "identify a false positive",
+        "el": "εντοπίζω ψευδώς θετική ένδειξη"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Sicherheitswarnung ist ein bestätigter Sicherheitsvorfall. Eine geeignete Analyse ist erforderlich, um die Meldung einzuordnen.",
+      "exercise_de": "„Die Sicherheitswarnung muss untersucht werden, bevor wir einen Sicherheitsvorfall bestätigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-334",
+      "number": 334,
+      "day": 112,
+      "date": "2026-04-22",
+      "topic": "Physische Sicherheit",
+      "de": "die physische Sicherheit",
+      "en": "physical security",
+      "el": "φυσική ασφάλεια",
+      "meaning_de": "Der Schutz von Personen, Gebäuden, Anlagen und technischen Einrichtungen vor physischen Bedrohungen.",
+      "examples": {
+        "de": "Die physische Sicherheit ist für den Betrieb eines Rechenzentrums besonders wichtig.",
+        "en": "Physical security is particularly important for data center operations.",
+        "el": "Η φυσική ασφάλεια είναι ιδιαίτερα σημαντική για τη λειτουργία ενός κέντρου δεδομένων."
+      },
+      "phrase": {
+        "de": "physische Sicherheit gewährleisten",
+        "en": "ensure physical security",
+        "el": "διασφαλίζω τη φυσική ασφάλεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Im Deutschen unterscheiden wir zwischen physischem Zutritt und logischem Zugriff. Im Englischen wird für beide häufig access verwendet. Der Kontext muss daher eindeutig sein.",
+      "exercise_de": "„Nur autorisierte Personen dürfen die Sicherheitszone betreten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-335",
+      "number": 335,
+      "day": 112,
+      "date": "2026-04-22",
+      "topic": "Physische Sicherheit",
+      "de": "die Sicherheitszone",
+      "en": "security zone",
+      "el": "ζώνη ασφάλειας",
+      "meaning_de": "Ein Bereich mit festgelegten Sicherheitsanforderungen und Zutrittsbeschränkungen.",
+      "examples": {
+        "de": "Der Zugang zur Sicherheitszone ist auf autorisierte Personen beschränkt.",
+        "en": "Access to the security zone is restricted to authorized persons.",
+        "el": "Η πρόσβαση στη ζώνη ασφάλειας περιορίζεται σε εξουσιοδοτημένα άτομα."
+      },
+      "phrase": {
+        "de": "Sicherheitszonen definieren",
+        "en": "define security zones",
+        "el": "καθορίζω ζώνες ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Im Deutschen unterscheiden wir zwischen physischem Zutritt und logischem Zugriff. Im Englischen wird für beide häufig access verwendet. Der Kontext muss daher eindeutig sein.",
+      "exercise_de": "„Nur autorisierte Personen dürfen die Sicherheitszone betreten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-336",
+      "number": 336,
+      "day": 112,
+      "date": "2026-04-22",
+      "topic": "Physische Sicherheit",
+      "de": "die Zutrittsbeschränkung",
+      "en": "access restriction",
+      "el": "περιορισμός φυσικής πρόσβασης",
+      "meaning_de": "Eine Regelung, die den physischen Zutritt zu bestimmten Bereichen begrenzt.",
+      "examples": {
+        "de": "Die Zutrittsbeschränkung schützt kritische technische Räume.",
+        "en": "The access restriction protects critical technical rooms.",
+        "el": "Ο περιορισμός φυσικής πρόσβασης προστατεύει κρίσιμους τεχνικούς χώρους."
+      },
+      "phrase": {
+        "de": "Zutritt beschränken",
+        "en": "restrict physical access",
+        "el": "περιορίζω τη φυσική πρόσβαση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Im Deutschen unterscheiden wir zwischen physischem Zutritt und logischem Zugriff. Im Englischen wird für beide häufig access verwendet. Der Kontext muss daher eindeutig sein.",
+      "exercise_de": "„Nur autorisierte Personen dürfen die Sicherheitszone betreten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-337",
+      "number": 337,
+      "day": 113,
+      "date": "2026-04-23",
+      "topic": "Zutrittsmanagement",
+      "de": "die Zutrittsberechtigung",
+      "en": "physical access authorization",
+      "el": "άδεια φυσικής πρόσβασης",
+      "meaning_de": "Die Erlaubnis, einen bestimmten physischen Bereich zu betreten.",
+      "examples": {
+        "de": "Die Zutrittsberechtigungen müssen regelmäßig überprüft werden.",
+        "en": "Physical access authorizations must be reviewed regularly.",
+        "el": "Οι άδειες φυσικής πρόσβασης πρέπει να ελέγχονται τακτικά."
+      },
+      "phrase": {
+        "de": "Zutrittsberechtigungen überprüfen",
+        "en": "review physical access rights",
+        "el": "ελέγχω δικαιώματα φυσικής πρόσβασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Zutrittsprotokolle können personenbezogene Daten enthalten. Ihre Verarbeitung und Aufbewahrung müssen datenschutzrechtlich berücksichtigt werden.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Zutrittsberechtigungen regelmäßig überprüft werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-338",
+      "number": 338,
+      "day": 113,
+      "date": "2026-04-23",
+      "topic": "Zutrittsmanagement",
+      "de": "das Zutrittskontrollsystem",
+      "en": "physical access control system",
+      "el": "σύστημα ελέγχου φυσικής πρόσβασης",
+      "meaning_de": "Ein System zur Steuerung und Überwachung des Zutritts zu Gebäuden oder Bereichen.",
+      "examples": {
+        "de": "Das Zutrittskontrollsystem dokumentiert den Zugang zu geschützten Bereichen.",
+        "en": "The physical access control system records access to protected areas.",
+        "el": "Το σύστημα ελέγχου φυσικής πρόσβασης καταγράφει την πρόσβαση σε προστατευόμενους χώρους."
+      },
+      "phrase": {
+        "de": "Zutrittskontrollsystem betreiben",
+        "en": "operate an access control system",
+        "el": "λειτουργώ σύστημα ελέγχου πρόσβασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Zutrittsprotokolle können personenbezogene Daten enthalten. Ihre Verarbeitung und Aufbewahrung müssen datenschutzrechtlich berücksichtigt werden.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Zutrittsberechtigungen regelmäßig überprüft werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-339",
+      "number": 339,
+      "day": 113,
+      "date": "2026-04-23",
+      "topic": "Zutrittsmanagement",
+      "de": "das Zutrittsprotokoll",
+      "en": "access log / physical access log",
+      "el": "αρχείο καταγραφής φυσικής πρόσβασης",
+      "meaning_de": "Eine Aufzeichnung darüber, wann und gegebenenfalls durch wen ein Bereich betreten wurde.",
+      "examples": {
+        "de": "Das Zutrittsprotokoll kann bei der Untersuchung eines Sicherheitsvorfalls relevant sein.",
+        "en": "The physical access log may be relevant when investigating a security incident.",
+        "el": "Το αρχείο καταγραφής φυσικής πρόσβασης μπορεί να είναι σημαντικό κατά τη διερεύνηση περιστατικού ασφάλειας."
+      },
+      "phrase": {
+        "de": "Zutrittsprotokolle überprüfen",
+        "en": "review physical access logs",
+        "el": "ελέγχω αρχεία καταγραφής φυσικής πρόσβασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Zutrittsprotokolle können personenbezogene Daten enthalten. Ihre Verarbeitung und Aufbewahrung müssen datenschutzrechtlich berücksichtigt werden.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Zutrittsberechtigungen regelmäßig überprüft werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-340",
+      "number": 340,
+      "day": 114,
+      "date": "2026-04-24",
+      "topic": "Besucher und Dienstleister",
+      "de": "das Besuchermanagement",
+      "en": "visitor management",
+      "el": "διαχείριση επισκεπτών",
+      "meaning_de": "Die geregelte Anmeldung, Identifizierung und Betreuung von Besuchern.",
+      "examples": {
+        "de": "Das Besuchermanagement unterstützt die Kontrolle des Zutritts zu sensiblen Bereichen.",
+        "en": "Visitor management supports the control of access to sensitive areas.",
+        "el": "Η διαχείριση επισκεπτών υποστηρίζει τον έλεγχο πρόσβασης σε ευαίσθητους χώρους."
+      },
+      "phrase": {
+        "de": "Besucher verwalten",
+        "en": "manage visitors",
+        "el": "διαχειρίζομαι επισκέπτες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Registrierung eines Besuchers bedeutet nicht automatisch, dass er Zugang zu allen Bereichen erhalten darf.",
+      "exercise_de": "„Besucher müssen vor dem Zutritt registriert und gegebenenfalls begleitet werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-341",
+      "number": 341,
+      "day": 114,
+      "date": "2026-04-24",
+      "topic": "Besucher und Dienstleister",
+      "de": "die Besucherregistrierung",
+      "en": "visitor registration",
+      "el": "καταγραφή επισκεπτών",
+      "meaning_de": "Die Erfassung erforderlicher Informationen über Besucher.",
+      "examples": {
+        "de": "Die Besucherregistrierung erfolgt vor dem Zutritt zum geschützten Bereich.",
+        "en": "Visitor registration takes place before access to the protected area is granted.",
+        "el": "Η καταγραφή επισκεπτών πραγματοποιείται πριν επιτραπεί η πρόσβαση στον προστατευόμενο χώρο."
+      },
+      "phrase": {
+        "de": "Besucher registrieren",
+        "en": "register visitors",
+        "el": "καταγράφω επισκέπτες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Registrierung eines Besuchers bedeutet nicht automatisch, dass er Zugang zu allen Bereichen erhalten darf.",
+      "exercise_de": "„Besucher müssen vor dem Zutritt registriert und gegebenenfalls begleitet werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-342",
+      "number": 342,
+      "day": 114,
+      "date": "2026-04-24",
+      "topic": "Besucher und Dienstleister",
+      "de": "die Besucherbegleitung",
+      "en": "visitor escorting",
+      "el": "συνοδεία επισκεπτών",
+      "meaning_de": "Die Begleitung von Besuchern durch autorisierte Personen.",
+      "examples": {
+        "de": "In bestimmten Sicherheitsbereichen ist eine Besucherbegleitung erforderlich.",
+        "en": "Visitor escorting is required in certain security areas.",
+        "el": "Σε ορισμένες ζώνες ασφάλειας απαιτείται συνοδεία επισκεπτών."
+      },
+      "phrase": {
+        "de": "Besucher begleiten",
+        "en": "escort visitors",
+        "el": "συνοδεύω επισκέπτες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Registrierung eines Besuchers bedeutet nicht automatisch, dass er Zugang zu allen Bereichen erhalten darf.",
+      "exercise_de": "„Besucher müssen vor dem Zutritt registriert und gegebenenfalls begleitet werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-343",
+      "number": 343,
+      "day": 115,
+      "date": "2026-04-25",
+      "topic": "Videoüberwachung",
+      "de": "die Videoüberwachung",
+      "en": "video surveillance / CCTV monitoring",
+      "el": "βιντεοεπιτήρηση",
+      "meaning_de": "Die Beobachtung bestimmter Bereiche mithilfe von Kameras.",
+      "examples": {
+        "de": "Die Videoüberwachung kann zur Erkennung unbefugter Zutritte beitragen.",
+        "en": "Video surveillance can help detect unauthorized physical access.",
+        "el": "Η βιντεοεπιτήρηση μπορεί να συμβάλει στον εντοπισμό μη εξουσιοδοτημένης φυσικής πρόσβασης."
+      },
+      "phrase": {
+        "de": "Videoüberwachung einsetzen",
+        "en": "use video surveillance",
+        "el": "χρησιμοποιώ βιντεοεπιτήρηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Videoüberwachung ist nicht allein aufgrund eines Sicherheitsinteresses automatisch zulässig. Rechtsgrundlage, Erforderlichkeit, Verhältnismäßigkeit und Informationspflichten müssen berücksichtigt werden.",
+      "exercise_de": "„Wir müssen prüfen, ob die Videoüberwachung erforderlich und datenschutzrechtlich zulässig ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-344",
+      "number": 344,
+      "day": 115,
+      "date": "2026-04-25",
+      "topic": "Videoüberwachung",
+      "de": "die Kameraaufzeichnung",
+      "en": "camera recording / video footage",
+      "el": "καταγραφή κάμερας / βιντεοληπτικό υλικό",
+      "meaning_de": "Die gespeicherte Aufnahme einer Überwachungskamera.",
+      "examples": {
+        "de": "Die Kameraaufzeichnungen dürfen nur entsprechend den festgelegten Berechtigungen eingesehen werden.",
+        "en": "Video footage may only be accessed in accordance with the defined authorizations.",
+        "el": "Το βιντεοληπτικό υλικό επιτρέπεται να προβάλλεται μόνο σύμφωνα με τις καθορισμένες εξουσιοδοτήσεις."
+      },
+      "phrase": {
+        "de": "Aufzeichnungen überprüfen",
+        "en": "review video footage",
+        "el": "ελέγχω βιντεοληπτικό υλικό"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Videoüberwachung ist nicht allein aufgrund eines Sicherheitsinteresses automatisch zulässig. Rechtsgrundlage, Erforderlichkeit, Verhältnismäßigkeit und Informationspflichten müssen berücksichtigt werden.",
+      "exercise_de": "„Wir müssen prüfen, ob die Videoüberwachung erforderlich und datenschutzrechtlich zulässig ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-345",
+      "number": 345,
+      "day": 115,
+      "date": "2026-04-25",
+      "topic": "Videoüberwachung",
+      "de": "die Überwachungsanlage",
+      "en": "surveillance system",
+      "el": "σύστημα επιτήρησης",
+      "meaning_de": "Eine technische Einrichtung zur Überwachung bestimmter Bereiche.",
+      "examples": {
+        "de": "Die Überwachungsanlage muss regelmäßig auf ihre Funktionsfähigkeit überprüft werden.",
+        "en": "The surveillance system must be regularly checked to ensure that it functions properly.",
+        "el": "Το σύστημα επιτήρησης πρέπει να ελέγχεται τακτικά για να διασφαλίζεται η σωστή λειτουργία του."
+      },
+      "phrase": {
+        "de": "Überwachungsanlage warten",
+        "en": "maintain a surveillance system",
+        "el": "συντηρώ σύστημα επιτήρησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Videoüberwachung ist nicht allein aufgrund eines Sicherheitsinteresses automatisch zulässig. Rechtsgrundlage, Erforderlichkeit, Verhältnismäßigkeit und Informationspflichten müssen berücksichtigt werden.",
+      "exercise_de": "„Wir müssen prüfen, ob die Videoüberwachung erforderlich und datenschutzrechtlich zulässig ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-346",
+      "number": 346,
+      "day": 116,
+      "date": "2026-04-26",
+      "topic": "Stromversorgung",
+      "de": "die Stromversorgung",
+      "en": "power supply",
+      "el": "παροχή ηλεκτρικής ενέργειας",
+      "meaning_de": "Die Bereitstellung elektrischer Energie für technische Systeme.",
+      "examples": {
+        "de": "Eine zuverlässige Stromversorgung ist für den Rechenzentrumsbetrieb entscheidend.",
+        "en": "A reliable power supply is essential for data center operations.",
+        "el": "Η αξιόπιστη παροχή ηλεκτρικής ενέργειας είναι απαραίτητη για τη λειτουργία ενός κέντρου δεδομένων."
+      },
+      "phrase": {
+        "de": "Stromversorgung sicherstellen",
+        "en": "ensure power supply",
+        "el": "διασφαλίζω την παροχή ηλεκτρικής ενέργειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "USV und Notstromversorgung erfüllen unterschiedliche Funktionen. Eine USV überbrückt typischerweise kurzfristige Unterbrechungen, während eine Notstromanlage längere Ausfälle abdecken kann.",
+      "exercise_de": "„Die Notstromversorgung muss regelmäßig getestet werden, um ihre Funktionsfähigkeit sicherzustellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-347",
+      "number": 347,
+      "day": 116,
+      "date": "2026-04-26",
+      "topic": "Stromversorgung",
+      "de": "die unterbrechungsfreie Stromversorgung",
+      "en": "uninterruptible power supply (UPS)",
+      "el": "σύστημα αδιάλειπτης παροχής ρεύματος",
+      "meaning_de": "Ein System, das bei bestimmten Störungen der Stromversorgung vorübergehend elektrische Energie bereitstellt.",
+      "examples": {
+        "de": "Die unterbrechungsfreie Stromversorgung schützt kritische Systeme vor kurzfristigen Stromunterbrechungen.",
+        "en": "The uninterruptible power supply protects critical systems against short power interruptions.",
+        "el": "Το σύστημα αδιάλειπτης παροχής ρεύματος προστατεύει κρίσιμα συστήματα από σύντομες διακοπές ρεύματος."
+      },
+      "phrase": {
+        "de": "USV-System überprüfen",
+        "en": "inspect the UPS system",
+        "el": "ελέγχω το σύστημα αδιάλειπτης παροχής ρεύματος"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "USV und Notstromversorgung erfüllen unterschiedliche Funktionen. Eine USV überbrückt typischerweise kurzfristige Unterbrechungen, während eine Notstromanlage längere Ausfälle abdecken kann.",
+      "exercise_de": "„Die Notstromversorgung muss regelmäßig getestet werden, um ihre Funktionsfähigkeit sicherzustellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-348",
+      "number": 348,
+      "day": 116,
+      "date": "2026-04-26",
+      "topic": "Stromversorgung",
+      "de": "die Notstromversorgung",
+      "en": "emergency power supply / backup power supply",
+      "el": "εφεδρική παροχή ηλεκτρικής ενέργειας",
+      "meaning_de": "Eine alternative Energieversorgung bei Ausfall der regulären Stromversorgung.",
+      "examples": {
+        "de": "Die Notstromversorgung unterstützt den Weiterbetrieb bei einem Ausfall der regulären Stromversorgung.",
+        "en": "The emergency power supply supports continued operations during a failure of the main power supply.",
+        "el": "Η εφεδρική παροχή ηλεκτρικής ενέργειας υποστηρίζει τη συνέχιση της λειτουργίας σε περίπτωση διακοπής της κύριας παροχής."
+      },
+      "phrase": {
+        "de": "Notstromversorgung testen",
+        "en": "test emergency power supply",
+        "el": "δοκιμάζω την εφεδρική παροχή ηλεκτρικής ενέργειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "USV und Notstromversorgung erfüllen unterschiedliche Funktionen. Eine USV überbrückt typischerweise kurzfristige Unterbrechungen, während eine Notstromanlage längere Ausfälle abdecken kann.",
+      "exercise_de": "„Die Notstromversorgung muss regelmäßig getestet werden, um ihre Funktionsfähigkeit sicherzustellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-349",
+      "number": 349,
+      "day": 117,
+      "date": "2026-04-27",
+      "topic": "Kühlung und Umgebungsbedingungen",
+      "de": "die Kühlanlage",
+      "en": "cooling system",
+      "el": "σύστημα ψύξης",
+      "meaning_de": "Eine technische Einrichtung zur Regulierung der Temperatur.",
+      "examples": {
+        "de": "Die Kühlanlage muss die erforderlichen Umgebungsbedingungen im Rechenzentrum sicherstellen.",
+        "en": "The cooling system must maintain the required environmental conditions in the data center.",
+        "el": "Το σύστημα ψύξης πρέπει να διατηρεί τις απαιτούμενες περιβαλλοντικές συνθήκες στο κέντρο δεδομένων."
+      },
+      "phrase": {
+        "de": "Kühlanlage warten",
+        "en": "maintain the cooling system",
+        "el": "συντηρώ το σύστημα ψύξης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Geeignete Temperatur- und Feuchtigkeitsbereiche hängen von den technischen Anforderungen der eingesetzten Systeme ab. Es gibt keinen universellen Sollwert für jede Rechenzentrumsumgebung.",
+      "exercise_de": "„Wir müssen Temperatur und Luftfeuchtigkeit regelmäßig überwachen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-350",
+      "number": 350,
+      "day": 117,
+      "date": "2026-04-27",
+      "topic": "Kühlung und Umgebungsbedingungen",
+      "de": "die Temperaturüberwachung",
+      "en": "temperature monitoring",
+      "el": "παρακολούθηση θερμοκρασίας",
+      "meaning_de": "Die kontinuierliche oder regelmäßige Kontrolle von Temperaturwerten.",
+      "examples": {
+        "de": "Die Temperaturüberwachung hilft, kritische Veränderungen frühzeitig zu erkennen.",
+        "en": "Temperature monitoring helps identify critical changes at an early stage.",
+        "el": "Η παρακολούθηση θερμοκρασίας βοηθά στον έγκαιρο εντοπισμό κρίσιμων μεταβολών."
+      },
+      "phrase": {
+        "de": "Temperatur überwachen",
+        "en": "monitor temperature",
+        "el": "παρακολουθώ τη θερμοκρασία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Geeignete Temperatur- und Feuchtigkeitsbereiche hängen von den technischen Anforderungen der eingesetzten Systeme ab. Es gibt keinen universellen Sollwert für jede Rechenzentrumsumgebung.",
+      "exercise_de": "„Wir müssen Temperatur und Luftfeuchtigkeit regelmäßig überwachen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-351",
+      "number": 351,
+      "day": 117,
+      "date": "2026-04-27",
+      "topic": "Kühlung und Umgebungsbedingungen",
+      "de": "die Luftfeuchtigkeit",
+      "en": "humidity",
+      "el": "υγρασία",
+      "meaning_de": "Der Feuchtigkeitsgehalt der Luft.",
+      "examples": {
+        "de": "Die Luftfeuchtigkeit muss innerhalb der festgelegten Betriebsgrenzen bleiben.",
+        "en": "Humidity must remain within the defined operating limits.",
+        "el": "Η υγρασία πρέπει να παραμένει εντός των καθορισμένων ορίων λειτουργίας."
+      },
+      "phrase": {
+        "de": "Luftfeuchtigkeit kontrollieren",
+        "en": "monitor humidity",
+        "el": "παρακολουθώ την υγρασία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Geeignete Temperatur- und Feuchtigkeitsbereiche hängen von den technischen Anforderungen der eingesetzten Systeme ab. Es gibt keinen universellen Sollwert für jede Rechenzentrumsumgebung.",
+      "exercise_de": "„Wir müssen Temperatur und Luftfeuchtigkeit regelmäßig überwachen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-352",
+      "number": 352,
+      "day": 118,
+      "date": "2026-04-28",
+      "topic": "Brand- und Umweltschutz",
+      "de": "der Brandschutz",
+      "en": "fire protection",
+      "el": "πυροπροστασία",
+      "meaning_de": "Maßnahmen zur Verhinderung, Erkennung und Begrenzung von Bränden.",
+      "examples": {
+        "de": "Der Brandschutz ist ein wesentlicher Bestandteil der physischen Sicherheit.",
+        "en": "Fire protection is an essential part of physical security.",
+        "el": "Η πυροπροστασία αποτελεί βασικό μέρος της φυσικής ασφάλειας."
+      },
+      "phrase": {
+        "de": "Brandschutzmaßnahmen umsetzen",
+        "en": "implement fire protection measures",
+        "el": "εφαρμόζω μέτρα πυροπροστασίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Brandmeldeanlagen und Brandbekämpfungssysteme haben unterschiedliche Aufgaben. Die Erkennung eines Brandes bedeutet nicht automatisch, dass dieser gelöscht wird.",
+      "exercise_de": "„Die Brandmeldeanlage und die Brandbekämpfungssysteme müssen regelmäßig überprüft werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-353",
+      "number": 353,
+      "day": 118,
+      "date": "2026-04-28",
+      "topic": "Brand- und Umweltschutz",
+      "de": "die Brandmeldeanlage",
+      "en": "fire detection and alarm system",
+      "el": "σύστημα πυρανίχνευσης και συναγερμού",
+      "meaning_de": "Ein System zur Erkennung und Meldung von Bränden.",
+      "examples": {
+        "de": "Die Brandmeldeanlage muss regelmäßig auf ihre Funktionsfähigkeit geprüft werden.",
+        "en": "The fire detection and alarm system must be regularly tested to ensure proper operation.",
+        "el": "Το σύστημα πυρανίχνευσης και συναγερμού πρέπει να ελέγχεται τακτικά για τη σωστή λειτουργία του."
+      },
+      "phrase": {
+        "de": "Brandmeldeanlage testen",
+        "en": "test the fire alarm system",
+        "el": "δοκιμάζω το σύστημα πυρανίχνευσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Brandmeldeanlagen und Brandbekämpfungssysteme haben unterschiedliche Aufgaben. Die Erkennung eines Brandes bedeutet nicht automatisch, dass dieser gelöscht wird.",
+      "exercise_de": "„Die Brandmeldeanlage und die Brandbekämpfungssysteme müssen regelmäßig überprüft werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-354",
+      "number": 354,
+      "day": 118,
+      "date": "2026-04-28",
+      "topic": "Brand- und Umweltschutz",
+      "de": "die Brandbekämpfung",
+      "en": "fire suppression / firefighting",
+      "el": "κατάσβεση πυρκαγιάς",
+      "meaning_de": "Maßnahmen zur Bekämpfung oder Unterdrückung eines Brandes.",
+      "examples": {
+        "de": "Geeignete Systeme zur Brandbekämpfung können Schäden an kritischer Infrastruktur begrenzen.",
+        "en": "Appropriate fire suppression systems can limit damage to critical infrastructure.",
+        "el": "Κατάλληλα συστήματα κατάσβεσης πυρκαγιάς μπορούν να περιορίσουν ζημιές σε κρίσιμες υποδομές."
+      },
+      "phrase": {
+        "de": "Brandbekämpfungssystem warten",
+        "en": "maintain a fire suppression system",
+        "el": "συντηρώ σύστημα κατάσβεσης πυρκαγιάς"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Brandmeldeanlagen und Brandbekämpfungssysteme haben unterschiedliche Aufgaben. Die Erkennung eines Brandes bedeutet nicht automatisch, dass dieser gelöscht wird.",
+      "exercise_de": "„Die Brandmeldeanlage und die Brandbekämpfungssysteme müssen regelmäßig überprüft werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-355",
+      "number": 355,
+      "day": 119,
+      "date": "2026-04-29",
+      "topic": "Wartung und Instandhaltung",
+      "de": "die vorbeugende Wartung",
+      "en": "preventive maintenance",
+      "el": "προληπτική συντήρηση",
+      "meaning_de": "Geplante Wartungsarbeiten zur Verringerung der Wahrscheinlichkeit technischer Ausfälle.",
+      "examples": {
+        "de": "Die vorbeugende Wartung reduziert das Risiko ungeplanter Systemausfälle.",
+        "en": "Preventive maintenance reduces the risk of unplanned system failures.",
+        "el": "Η προληπτική συντήρηση μειώνει τον κίνδυνο απρογραμμάτιστων βλαβών συστημάτων."
+      },
+      "phrase": {
+        "de": "vorbeugende Wartung durchführen",
+        "en": "perform preventive maintenance",
+        "el": "πραγματοποιώ προληπτική συντήρηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Wartungsplan ist kein Nachweis dafür, dass die Wartung tatsächlich durchgeführt wurde. Planung und Durchführung müssen getrennt nachvollziehbar sein.",
+      "exercise_de": "„Wir benötigen die Wartungsnachweise, um die Durchführung der geplanten Arbeiten zu bestätigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-356",
+      "number": 356,
+      "day": 119,
+      "date": "2026-04-29",
+      "topic": "Wartung und Instandhaltung",
+      "de": "der Wartungsplan",
+      "en": "maintenance plan",
+      "el": "πρόγραμμα συντήρησης",
+      "meaning_de": "Eine Übersicht geplanter Wartungsarbeiten und ihrer Termine.",
+      "examples": {
+        "de": "Der Wartungsplan muss die Kritikalität der technischen Anlagen berücksichtigen.",
+        "en": "The maintenance plan must consider the criticality of the technical equipment.",
+        "el": "Το πρόγραμμα συντήρησης πρέπει να λαμβάνει υπόψη την κρισιμότητα του τεχνικού εξοπλισμού."
+      },
+      "phrase": {
+        "de": "Wartungsplan erstellen",
+        "en": "develop a maintenance plan",
+        "el": "καταρτίζω πρόγραμμα συντήρησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Wartungsplan ist kein Nachweis dafür, dass die Wartung tatsächlich durchgeführt wurde. Planung und Durchführung müssen getrennt nachvollziehbar sein.",
+      "exercise_de": "„Wir benötigen die Wartungsnachweise, um die Durchführung der geplanten Arbeiten zu bestätigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-357",
+      "number": 357,
+      "day": 119,
+      "date": "2026-04-29",
+      "topic": "Wartung und Instandhaltung",
+      "de": "der Wartungsnachweis",
+      "en": "maintenance record / maintenance evidence",
+      "el": "αποδεικτικό συντήρησης / αρχείο συντήρησης",
+      "meaning_de": "Eine Aufzeichnung, die die Durchführung einer Wartung belegt.",
+      "examples": {
+        "de": "Der Wartungsnachweis dokumentiert die durchgeführten Arbeiten.",
+        "en": "The maintenance record documents the work performed.",
+        "el": "Το αρχείο συντήρησης τεκμηριώνει τις εργασίες που πραγματοποιήθηκαν."
+      },
+      "phrase": {
+        "de": "Wartungsnachweise bereitstellen",
+        "en": "provide maintenance records",
+        "el": "παρέχω αρχεία συντήρησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Wartungsplan ist kein Nachweis dafür, dass die Wartung tatsächlich durchgeführt wurde. Planung und Durchführung müssen getrennt nachvollziehbar sein.",
+      "exercise_de": "„Wir benötigen die Wartungsnachweise, um die Durchführung der geplanten Arbeiten zu bestätigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-358",
+      "number": 358,
+      "day": 120,
+      "date": "2026-04-30",
+      "topic": "Sicherheitsmanagement und kontinuierliche Verbesserung",
+      "de": "die Sicherheitsleistung",
+      "en": "security performance",
+      "el": "απόδοση ασφάλειας",
+      "meaning_de": "Die messbaren Ergebnisse der Sicherheitsaktivitäten und -maßnahmen einer Organisation.",
+      "examples": {
+        "de": "Wir bewerten regelmäßig die Sicherheitsleistung unserer Organisation.",
+        "en": "We regularly assess our organization's security performance.",
+        "el": "Αξιολογούμε τακτικά την απόδοση ασφάλειας του οργανισμού μας."
+      },
+      "phrase": {
+        "de": "Sicherheitsleistung bewerten",
+        "en": "assess security performance",
+        "el": "αξιολογώ την απόδοση ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine hohe Anzahl umgesetzter Sicherheitsmaßnahmen bedeutet nicht automatisch ein hohes Sicherheitsniveau. Entscheidend ist, ob die Maßnahmen relevante Risiken wirksam reduzieren.",
+      "exercise_de": "„Wir müssen geeignete Sicherheitskennzahlen verwenden, um die Wirksamkeit unserer Maßnahmen zu bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-359",
+      "number": 359,
+      "day": 120,
+      "date": "2026-04-30",
+      "topic": "Sicherheitsmanagement und kontinuierliche Verbesserung",
+      "de": "die Sicherheitskennzahl",
+      "en": "security metric / security KPI",
+      "el": "δείκτης ασφάλειας",
+      "meaning_de": "Eine Kennzahl zur Bewertung bestimmter Aspekte der Informationssicherheit.",
+      "examples": {
+        "de": "Die Anzahl überfälliger Sicherheitsmaßnahmen kann als Sicherheitskennzahl verwendet werden.",
+        "en": "The number of overdue security actions can be used as a security metric.",
+        "el": "Ο αριθμός εκπρόθεσμων ενεργειών ασφάλειας μπορεί να χρησιμοποιηθεί ως δείκτης ασφάλειας."
+      },
+      "phrase": {
+        "de": "Sicherheitskennzahlen definieren",
+        "en": "define security metrics",
+        "el": "καθορίζω δείκτες ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine hohe Anzahl umgesetzter Sicherheitsmaßnahmen bedeutet nicht automatisch ein hohes Sicherheitsniveau. Entscheidend ist, ob die Maßnahmen relevante Risiken wirksam reduzieren.",
+      "exercise_de": "„Wir müssen geeignete Sicherheitskennzahlen verwenden, um die Wirksamkeit unserer Maßnahmen zu bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-360",
+      "number": 360,
+      "day": 120,
+      "date": "2026-04-30",
+      "topic": "Sicherheitsmanagement und kontinuierliche Verbesserung",
+      "de": "die Sicherheitsverbesserung",
+      "en": "security improvement",
+      "el": "βελτίωση ασφάλειας",
+      "meaning_de": "Eine gezielte Veränderung zur Verbesserung des Sicherheitsniveaus oder der Wirksamkeit von Sicherheitsmaßnahmen.",
+      "examples": {
+        "de": "Wir müssen technische, organisatorische und physische Sicherheitsmaßnahmen angemessen umsetzen und ihre Wirksamkeit regelmäßig überprüfen, um die Informationssicherheitsrisiken unserer Organisation zu reduzieren.",
+        "en": "We must appropriately implement technical, organizational and physical security controls and regularly review their effectiveness to reduce our organization's information security risks.",
+        "el": "Πρέπει να εφαρμόζουμε κατάλληλα τεχνικά, οργανωτικά και φυσικά μέτρα ασφαλείας και να ελέγχουμε τακτικά την αποτελεσματικότητά τους, ώστε να μειώνουμε τους κινδύνους ασφάλειας πληροφοριών του οργανισμού μας."
+      },
+      "phrase": {
+        "de": "Sicherheitsverbesserungen umsetzen",
+        "en": "implement security improvements",
+        "el": "εφαρμόζω βελτιώσεις ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine hohe Anzahl umgesetzter Sicherheitsmaßnahmen bedeutet nicht automatisch ein hohes Sicherheitsniveau. Entscheidend ist, ob die Maßnahmen relevante Risiken wirksam reduzieren.",
+      "exercise_de": "„Wir müssen geeignete Sicherheitskennzahlen verwenden, um die Wirksamkeit unserer Maßnahmen zu bewerten.“",
+      "exercise_solution_en": null
+    }
+  ]
+}

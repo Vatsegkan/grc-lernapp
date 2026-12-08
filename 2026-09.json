@@ -1,0 +1,2541 @@
+{
+  "metadata": {
+    "month": "2026-09",
+    "entries": 90,
+    "days": 30,
+    "sequential_ids": true,
+    "three_per_day": true,
+    "issue_counts": {
+      "exercise_solution_not_in_source": 90
+    },
+    "review_scope": "automated structural validation; manual legal and translation validation outstanding",
+    "items_requiring_attention": [],
+    "editorial_observations": [
+      "Review recurring governance and management terminology across months.",
+      "Decision paper and decision-making authority are context-dependent translations.",
+      "Exercise answer keys are not present in the source and must be authored and reviewed."
+    ]
+  },
+  "entries": [
+    {
+      "id": "VOC-2026-730",
+      "number": 730,
+      "day": 244,
+      "date": "2026-09-01",
+      "topic": "Assetmanagement verstehen",
+      "de": "das Assetmanagement",
+      "en": "asset management",
+      "el": "διαχείριση περιουσιακών στοιχείων",
+      "meaning_de": "Die systematische Verwaltung von Assets über ihren Lebenszyklus, um ihren Nutzen zu erhalten und damit verbundene Risiken zu steuern.",
+      "examples": {
+        "de": "Ein wirksames Assetmanagement unterstützt den sicheren und wirtschaftlichen Betrieb unseres Rechenzentrums.",
+        "en": "Effective asset management supports the secure and cost-efficient operation of our data center.",
+        "el": "Η αποτελεσματική διαχείριση περιουσιακών στοιχείων υποστηρίζει την ασφαλή και οικονομικά αποδοτική λειτουργία του κέντρου δεδομένων μας."
+      },
+      "phrase": {
+        "de": "Assets verwalten",
+        "en": "manage assets",
+        "el": "διαχειρίζομαι περιουσιακά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Asset management ist nicht automatisch mit IT asset management gleichzusetzen. Der tatsächliche Umfang hängt von den Zielen und dem Geltungsbereich des Assetmanagements ab.",
+      "exercise_de": "„Wir müssen sicherstellen, dass alle relevanten Assets identifiziert und angemessen verwaltet werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-731",
+      "number": 731,
+      "day": 244,
+      "date": "2026-09-01",
+      "topic": "Assetmanagement verstehen",
+      "de": "der Vermögenswert",
+      "en": "asset",
+      "el": "περιουσιακό στοιχείο",
+      "meaning_de": "Eine Ressource oder ein Gegenstand, der für eine Organisation einen Wert besitzt.",
+      "examples": {
+        "de": "Auch Informationen können einen wichtigen Vermögenswert für ein Unternehmen darstellen.",
+        "en": "Information can also represent an important asset for a company.",
+        "el": "Οι πληροφορίες μπορούν επίσης να αποτελούν σημαντικό περιουσιακό στοιχείο για μια επιχείρηση."
+      },
+      "phrase": {
+        "de": "Vermögenswerte identifizieren",
+        "en": "identify assets",
+        "el": "εντοπίζω περιουσιακά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Asset management ist nicht automatisch mit IT asset management gleichzusetzen. Der tatsächliche Umfang hängt von den Zielen und dem Geltungsbereich des Assetmanagements ab.",
+      "exercise_de": "„Wir müssen sicherstellen, dass alle relevanten Assets identifiziert und angemessen verwaltet werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-732",
+      "number": 732,
+      "day": 244,
+      "date": "2026-09-01",
+      "topic": "Assetmanagement verstehen",
+      "de": "der Assetbestand",
+      "en": "asset inventory / asset base",
+      "el": "σύνολο καταγεγραμμένων περιουσιακών στοιχείων",
+      "meaning_de": "Die Gesamtheit der erfassten Assets einer Organisation oder eines bestimmten Bereichs.",
+      "examples": {
+        "de": "Der Assetbestand muss ausreichend aktuell sein, um relevante Risiken bewerten zu können.",
+        "en": "The asset inventory must be sufficiently up to date to assess relevant risks.",
+        "el": "Το σύνολο των καταγεγραμμένων περιουσιακών στοιχείων πρέπει να είναι επαρκώς ενημερωμένο ώστε να μπορούν να αξιολογούνται οι σχετικοί κίνδυνοι."
+      },
+      "phrase": {
+        "de": "Assetbestand aktualisieren",
+        "en": "update the asset inventory",
+        "el": "ενημερώνω το μητρώο περιουσιακών στοιχείων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Asset management ist nicht automatisch mit IT asset management gleichzusetzen. Der tatsächliche Umfang hängt von den Zielen und dem Geltungsbereich des Assetmanagements ab.",
+      "exercise_de": "„Wir müssen sicherstellen, dass alle relevanten Assets identifiziert und angemessen verwaltet werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-733",
+      "number": 733,
+      "day": 245,
+      "date": "2026-09-02",
+      "topic": "Assetidentifikation",
+      "de": "die Assetidentifikation",
+      "en": "asset identification",
+      "el": "αναγνώριση περιουσιακών στοιχείων",
+      "meaning_de": "Die systematische Ermittlung der Assets, die für eine Organisation relevant sind.",
+      "examples": {
+        "de": "Die Assetidentifikation bildet die Grundlage für eine nachvollziehbare Assetverwaltung.",
+        "en": "Asset identification provides the basis for traceable asset management.",
+        "el": "Η αναγνώριση περιουσιακών στοιχείων αποτελεί τη βάση για την ιχνηλάσιμη διαχείρισή τους."
+      },
+      "phrase": {
+        "de": "Assets identifizieren",
+        "en": "identify assets",
+        "el": "εντοπίζω περιουσιακά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jeder einzelne Gegenstand muss zwangsläufig als eigenständiges Asset erfasst werden. Die Erfassungstiefe sollte sich an Wert, Risiken und organisatorischem Nutzen orientieren.",
+      "exercise_de": "„Wir müssen Kriterien festlegen, anhand derer die Fachbereiche ihre relevanten Assets identifizieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-734",
+      "number": 734,
+      "day": 245,
+      "date": "2026-09-02",
+      "topic": "Assetidentifikation",
+      "de": "die Assetabgrenzung",
+      "en": "asset scoping / asset delimitation",
+      "el": "οριοθέτηση περιουσιακών στοιχείων",
+      "meaning_de": "Die Festlegung, welche Ressourcen als eigenständige Assets betrachtet werden.",
+      "examples": {
+        "de": "Eine klare Assetabgrenzung verhindert unnötige Doppelungen im Assetregister.",
+        "en": "Clear asset scoping prevents unnecessary duplication in the asset register.",
+        "el": "Η σαφής οριοθέτηση περιουσιακών στοιχείων αποτρέπει περιττές διπλές καταχωρίσεις στο μητρώο."
+      },
+      "phrase": {
+        "de": "Assets abgrenzen",
+        "en": "define asset boundaries",
+        "el": "καθορίζω τα όρια των περιουσιακών στοιχείων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jeder einzelne Gegenstand muss zwangsläufig als eigenständiges Asset erfasst werden. Die Erfassungstiefe sollte sich an Wert, Risiken und organisatorischem Nutzen orientieren.",
+      "exercise_de": "„Wir müssen Kriterien festlegen, anhand derer die Fachbereiche ihre relevanten Assets identifizieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-735",
+      "number": 735,
+      "day": 245,
+      "date": "2026-09-02",
+      "topic": "Assetidentifikation",
+      "de": "das Identifikationskriterium",
+      "en": "identification criterion",
+      "el": "κριτήριο αναγνώρισης",
+      "meaning_de": "Ein Merkmal, anhand dessen entschieden wird, ob eine Ressource erfasst werden soll.",
+      "examples": {
+        "de": "Die Identifikationskriterien müssen für die beteiligten Fachbereiche verständlich sein.",
+        "en": "The identification criteria must be understandable to the departments involved.",
+        "el": "Τα κριτήρια αναγνώρισης πρέπει να είναι κατανοητά στα εμπλεκόμενα τμήματα."
+      },
+      "phrase": {
+        "de": "Kriterien festlegen",
+        "en": "establish criteria",
+        "el": "καθορίζω κριτήρια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jeder einzelne Gegenstand muss zwangsläufig als eigenständiges Asset erfasst werden. Die Erfassungstiefe sollte sich an Wert, Risiken und organisatorischem Nutzen orientieren.",
+      "exercise_de": "„Wir müssen Kriterien festlegen, anhand derer die Fachbereiche ihre relevanten Assets identifizieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-736",
+      "number": 736,
+      "day": 246,
+      "date": "2026-09-03",
+      "topic": "Assetarten",
+      "de": "das Informationsasset",
+      "en": "information asset",
+      "el": "πληροφοριακό περιουσιακό στοιχείο",
+      "meaning_de": "Eine Information oder Informationssammlung, die für die Organisation einen Wert besitzt.",
+      "examples": {
+        "de": "Kundendokumentationen können wichtige Informationsassets darstellen.",
+        "en": "Customer documentation can represent important information assets.",
+        "el": "Η τεκμηρίωση πελατών μπορεί να αποτελεί σημαντικό πληροφοριακό περιουσιακό στοιχείο."
+      },
+      "phrase": {
+        "de": "Informationsassets schützen",
+        "en": "protect information assets",
+        "el": "προστατεύω πληροφοριακά περιουσιακά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Einordnung als Asset im Informationssicherheitsmanagement ist nicht automatisch identisch mit der bilanziellen Behandlung als Vermögenswert.",
+      "exercise_de": "„Unser Assetmanagement muss sowohl physische als auch nicht physische Assets berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-737",
+      "number": 737,
+      "day": 246,
+      "date": "2026-09-03",
+      "topic": "Assetarten",
+      "de": "das physische Asset",
+      "en": "physical asset",
+      "el": "φυσικό περιουσιακό στοιχείο",
+      "meaning_de": "Ein materieller Gegenstand oder eine technische Anlage mit Wert für die Organisation.",
+      "examples": {
+        "de": "Generatoren und Kühlsysteme können kritische physische Assets eines Rechenzentrums sein.",
+        "en": "Generators and cooling systems can be critical physical assets in a data center.",
+        "el": "Οι γεννήτριες και τα συστήματα ψύξης μπορούν να αποτελούν κρίσιμα φυσικά περιουσιακά στοιχεία ενός κέντρου δεδομένων."
+      },
+      "phrase": {
+        "de": "physische Assets erfassen",
+        "en": "record physical assets",
+        "el": "καταγράφω φυσικά περιουσιακά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Einordnung als Asset im Informationssicherheitsmanagement ist nicht automatisch identisch mit der bilanziellen Behandlung als Vermögenswert.",
+      "exercise_de": "„Unser Assetmanagement muss sowohl physische als auch nicht physische Assets berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-738",
+      "number": 738,
+      "day": 246,
+      "date": "2026-09-03",
+      "topic": "Assetarten",
+      "de": "das immaterielle Asset",
+      "en": "intangible asset",
+      "el": "άυλο περιουσιακό στοιχείο",
+      "meaning_de": "Ein nicht körperlicher Wert, beispielsweise bestimmte Rechte, Lizenzen oder geistiges Eigentum.",
+      "examples": {
+        "de": "Softwarelizenzen können relevante immaterielle Assets darstellen.",
+        "en": "Software licences can represent relevant intangible assets.",
+        "el": "Οι άδειες λογισμικού μπορούν να αποτελούν σημαντικά άυλα περιουσιακά στοιχεία."
+      },
+      "phrase": {
+        "de": "immaterielle Assets bewerten",
+        "en": "assess intangible assets",
+        "el": "αξιολογώ άυλα περιουσιακά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Einordnung als Asset im Informationssicherheitsmanagement ist nicht automatisch identisch mit der bilanziellen Behandlung als Vermögenswert.",
+      "exercise_de": "„Unser Assetmanagement muss sowohl physische als auch nicht physische Assets berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-739",
+      "number": 739,
+      "day": 247,
+      "date": "2026-09-04",
+      "topic": "Assetbewertung",
+      "de": "die Assetbewertung",
+      "en": "asset assessment / asset valuation",
+      "el": "αξιολόγηση περιουσιακών στοιχείων",
+      "meaning_de": "Die Beurteilung eines Assets anhand festgelegter Kriterien, beispielsweise seiner Bedeutung, Kritikalität oder seines Werts.",
+      "examples": {
+        "de": "Die Assetbewertung berücksichtigt die Bedeutung des Assets für unsere Geschäftsprozesse.",
+        "en": "The asset assessment considers the asset's importance to our business processes.",
+        "el": "Η αξιολόγηση περιουσιακών στοιχείων λαμβάνει υπόψη τη σημασία του στοιχείου για τις επιχειρησιακές διαδικασίες μας."
+      },
+      "phrase": {
+        "de": "Assets bewerten",
+        "en": "assess assets",
+        "el": "αξιολογώ περιουσιακά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Asset valuation bezeichnet häufig eine Wertermittlung, insbesondere finanziell. Für eine fachliche Bewertung von Bedeutung und Risiken ist asset assessment häufig passender.",
+      "exercise_de": "„Wir müssen die Bedeutung des Assets für den Geschäftsbetrieb bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-740",
+      "number": 740,
+      "day": 247,
+      "date": "2026-09-04",
+      "topic": "Assetbewertung",
+      "de": "der Assetwert",
+      "en": "asset value",
+      "el": "αξία περιουσιακού στοιχείου",
+      "meaning_de": "Der Wert eines Assets für eine Organisation.",
+      "examples": {
+        "de": "Der Assetwert kann sich aus seiner Bedeutung für den Geschäftsbetrieb ergeben.",
+        "en": "The asset value may be derived from its importance to business operations.",
+        "el": "Η αξία ενός περιουσιακού στοιχείου μπορεί να προκύπτει από τη σημασία του για τις επιχειρησιακές λειτουργίες."
+      },
+      "phrase": {
+        "de": "Assetwert bestimmen",
+        "en": "determine asset value",
+        "el": "καθορίζω την αξία περιουσιακού στοιχείου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Asset valuation bezeichnet häufig eine Wertermittlung, insbesondere finanziell. Für eine fachliche Bewertung von Bedeutung und Risiken ist asset assessment häufig passender.",
+      "exercise_de": "„Wir müssen die Bedeutung des Assets für den Geschäftsbetrieb bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-741",
+      "number": 741,
+      "day": 247,
+      "date": "2026-09-04",
+      "topic": "Assetbewertung",
+      "de": "die Geschäftskritikalität",
+      "en": "business criticality",
+      "el": "επιχειρησιακή κρισιμότητα",
+      "meaning_de": "Die Bedeutung eines Assets oder Prozesses für die Aufrechterhaltung wesentlicher Geschäftsaktivitäten.",
+      "examples": {
+        "de": "Die Geschäftskritikalität beeinflusst die Priorisierung von Schutzmaßnahmen.",
+        "en": "Business criticality influences the prioritization of protective measures.",
+        "el": "Η επιχειρησιακή κρισιμότητα επηρεάζει την ιεράρχηση των μέτρων προστασίας."
+      },
+      "phrase": {
+        "de": "Geschäftskritikalität bewerten",
+        "en": "assess business criticality",
+        "el": "αξιολογώ την επιχειρησιακή κρισιμότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Asset valuation bezeichnet häufig eine Wertermittlung, insbesondere finanziell. Für eine fachliche Bewertung von Bedeutung und Risiken ist asset assessment häufig passender.",
+      "exercise_de": "„Wir müssen die Bedeutung des Assets für den Geschäftsbetrieb bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-742",
+      "number": 742,
+      "day": 248,
+      "date": "2026-09-05",
+      "topic": "Schutzbedarf",
+      "de": "die Schutzbedarfsfeststellung",
+      "en": "determination of protection requirements",
+      "el": "προσδιορισμός αναγκών προστασίας",
+      "meaning_de": "Die Festlegung, welches Schutzniveau für ein Asset oder eine Information erforderlich ist.",
+      "examples": {
+        "de": "Die Schutzbedarfsfeststellung berücksichtigt mögliche Auswirkungen auf Vertraulichkeit, Integrität und Verfügbarkeit.",
+        "en": "The determination of protection requirements considers potential impacts on confidentiality, integrity and availability.",
+        "el": "Ο προσδιορισμός αναγκών προστασίας λαμβάνει υπόψη πιθανές επιπτώσεις στην εμπιστευτικότητα, την ακεραιότητα και τη διαθεσιμότητα."
+      },
+      "phrase": {
+        "de": "Schutzbedarf bestimmen",
+        "en": "determine protection requirements",
+        "el": "καθορίζω τις ανάγκες προστασίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Schutzbedarfskategorien „normal“, „hoch“ und „sehr hoch“ sind insbesondere aus der BSI-IT-Grundschutz-Methodik bekannt. Sie sind keine universell vorgeschriebene Klassifizierung für jedes Assetmanagementsystem.",
+      "exercise_de": "„Der Schutzbedarf muss anhand nachvollziehbarer Kriterien bestimmt und dokumentiert werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-743",
+      "number": 743,
+      "day": 248,
+      "date": "2026-09-05",
+      "topic": "Schutzbedarf",
+      "de": "die Schutzbedarfskategorie",
+      "en": "protection requirement category",
+      "el": "κατηγορία ανάγκης προστασίας",
+      "meaning_de": "Eine Kategorie zur Einordnung des erforderlichen Schutzes.",
+      "examples": {
+        "de": "Die Schutzbedarfskategorie wird anhand festgelegter Kriterien bestimmt.",
+        "en": "The protection requirement category is determined using defined criteria.",
+        "el": "Η κατηγορία ανάγκης προστασίας καθορίζεται βάσει προκαθορισμένων κριτηρίων."
+      },
+      "phrase": {
+        "de": "Schutzbedarf kategorisieren",
+        "en": "categorize protection requirements",
+        "el": "κατηγοριοποιώ ανάγκες προστασίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Schutzbedarfskategorien „normal“, „hoch“ und „sehr hoch“ sind insbesondere aus der BSI-IT-Grundschutz-Methodik bekannt. Sie sind keine universell vorgeschriebene Klassifizierung für jedes Assetmanagementsystem.",
+      "exercise_de": "„Der Schutzbedarf muss anhand nachvollziehbarer Kriterien bestimmt und dokumentiert werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-744",
+      "number": 744,
+      "day": 248,
+      "date": "2026-09-05",
+      "topic": "Schutzbedarf",
+      "de": "die Schutzbedarfsbegründung",
+      "en": "justification of protection requirements",
+      "el": "αιτιολόγηση αναγκών προστασίας",
+      "meaning_de": "Die nachvollziehbare Erklärung, warum ein bestimmtes Schutzniveau erforderlich ist.",
+      "examples": {
+        "de": "Die Schutzbedarfsbegründung muss die möglichen geschäftlichen Auswirkungen berücksichtigen.",
+        "en": "The justification of protection requirements must consider potential business impacts.",
+        "el": "Η αιτιολόγηση των αναγκών προστασίας πρέπει να λαμβάνει υπόψη τις πιθανές επιχειρησιακές επιπτώσεις."
+      },
+      "phrase": {
+        "de": "Schutzbedarf begründen",
+        "en": "justify protection requirements",
+        "el": "αιτιολογώ τις ανάγκες προστασίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Schutzbedarfskategorien „normal“, „hoch“ und „sehr hoch“ sind insbesondere aus der BSI-IT-Grundschutz-Methodik bekannt. Sie sind keine universell vorgeschriebene Klassifizierung für jedes Assetmanagementsystem.",
+      "exercise_de": "„Der Schutzbedarf muss anhand nachvollziehbarer Kriterien bestimmt und dokumentiert werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-745",
+      "number": 745,
+      "day": 249,
+      "date": "2026-09-06",
+      "topic": "Assetklassifizierung",
+      "de": "die Assetklassifizierung",
+      "en": "asset classification",
+      "el": "ταξινόμηση περιουσιακών στοιχείων",
+      "meaning_de": "Die Einordnung von Assets in festgelegte Kategorien.",
+      "examples": {
+        "de": "Die Assetklassifizierung unterstützt die Auswahl geeigneter Sicherheitsmaßnahmen.",
+        "en": "Asset classification supports the selection of appropriate security controls.",
+        "el": "Η ταξινόμηση περιουσιακών στοιχείων υποστηρίζει την επιλογή κατάλληλων μέτρων ασφαλείας."
+      },
+      "phrase": {
+        "de": "Assets klassifizieren",
+        "en": "classify assets",
+        "el": "ταξινομώ περιουσιακά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Assetklassifizierung und Schutzbedarfsfeststellung sind miteinander verbunden, aber nicht zwangsläufig identische Tätigkeiten.",
+      "exercise_de": "„Wir müssen klare Klassifizierungsregeln festlegen und die relevanten Assets entsprechend einstufen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-746",
+      "number": 746,
+      "day": 249,
+      "date": "2026-09-06",
+      "topic": "Assetklassifizierung",
+      "de": "die Klassifizierungsregel",
+      "en": "classification rule",
+      "el": "κανόνας ταξινόμησης",
+      "meaning_de": "Eine Festlegung, anhand welcher Kriterien Assets einer Kategorie zugeordnet werden.",
+      "examples": {
+        "de": "Die Klassifizierungsregeln müssen für die Fachbereiche verständlich sein.",
+        "en": "The classification rules must be understandable to the departments.",
+        "el": "Οι κανόνες ταξινόμησης πρέπει να είναι κατανοητοί στα τμήματα."
+      },
+      "phrase": {
+        "de": "Klassifizierungsregeln festlegen",
+        "en": "establish classification rules",
+        "el": "καθορίζω κανόνες ταξινόμησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Assetklassifizierung und Schutzbedarfsfeststellung sind miteinander verbunden, aber nicht zwangsläufig identische Tätigkeiten.",
+      "exercise_de": "„Wir müssen klare Klassifizierungsregeln festlegen und die relevanten Assets entsprechend einstufen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-747",
+      "number": 747,
+      "day": 249,
+      "date": "2026-09-06",
+      "topic": "Assetklassifizierung",
+      "de": "die Klassifizierungskennzeichnung",
+      "en": "classification label",
+      "el": "σήμανση ταξινόμησης",
+      "meaning_de": "Eine Kennzeichnung, die die festgelegte Klassifizierung eines Assets oder einer Information sichtbar macht.",
+      "examples": {
+        "de": "Die Klassifizierungskennzeichnung erleichtert den angemessenen Umgang mit vertraulichen Informationen.",
+        "en": "The classification label makes it easier to handle confidential information appropriately.",
+        "el": "Η σήμανση ταξινόμησης διευκολύνει τον κατάλληλο χειρισμό εμπιστευτικών πληροφοριών."
+      },
+      "phrase": {
+        "de": "Klassifizierung kennzeichnen",
+        "en": "apply a classification label",
+        "el": "εφαρμόζω σήμανση ταξινόμησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Assetklassifizierung und Schutzbedarfsfeststellung sind miteinander verbunden, aber nicht zwangsläufig identische Tätigkeiten.",
+      "exercise_de": "„Wir müssen klare Klassifizierungsregeln festlegen und die relevanten Assets entsprechend einstufen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-748",
+      "number": 748,
+      "day": 250,
+      "date": "2026-09-07",
+      "topic": "Assetverantwortung",
+      "de": "der Assetverantwortliche",
+      "en": "asset owner",
+      "el": "υπεύθυνος περιουσιακού στοιχείου",
+      "meaning_de": "Eine Person oder Rolle, die für bestimmte Entscheidungen und Anforderungen bezüglich eines Assets verantwortlich ist.",
+      "examples": {
+        "de": "Für jedes relevante Asset muss die Assetverantwortung eindeutig zugeordnet werden.",
+        "en": "Asset ownership must be clearly assigned for each relevant asset.",
+        "el": "Η ευθύνη για κάθε σχετικό περιουσιακό στοιχείο πρέπει να ανατίθεται με σαφήνεια."
+      },
+      "phrase": {
+        "de": "Assetverantwortlichen benennen",
+        "en": "assign an asset owner",
+        "el": "ορίζω υπεύθυνο περιουσιακού στοιχείου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein asset owner muss nicht der rechtliche Eigentümer des Assets sein. Der Begriff bezeichnet im Informationssicherheitskontext häufig eine organisatorisch verantwortliche Rolle.",
+      "exercise_de": "„Wir müssen zwischen der Verantwortung für das Asset und der Verantwortung für seinen operativen Betrieb unterscheiden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-749",
+      "number": 749,
+      "day": 250,
+      "date": "2026-09-07",
+      "topic": "Assetverantwortung",
+      "de": "die Assetzuständigkeit",
+      "en": "asset responsibility / asset ownership assignment",
+      "el": "αρμοδιότητα για περιουσιακό στοιχείο",
+      "meaning_de": "Die organisatorische Zuordnung bestimmter Aufgaben im Zusammenhang mit einem Asset.",
+      "examples": {
+        "de": "Die Assetzuständigkeit muss bei organisatorischen Änderungen überprüft werden.",
+        "en": "Asset responsibility must be reviewed when organizational changes occur.",
+        "el": "Η αρμοδιότητα για το περιουσιακό στοιχείο πρέπει να επανεξετάζεται όταν προκύπτουν οργανωτικές αλλαγές."
+      },
+      "phrase": {
+        "de": "Zuständigkeit festlegen",
+        "en": "assign responsibility",
+        "el": "αναθέτω αρμοδιότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein asset owner muss nicht der rechtliche Eigentümer des Assets sein. Der Begriff bezeichnet im Informationssicherheitskontext häufig eine organisatorisch verantwortliche Rolle.",
+      "exercise_de": "„Wir müssen zwischen der Verantwortung für das Asset und der Verantwortung für seinen operativen Betrieb unterscheiden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-750",
+      "number": 750,
+      "day": 250,
+      "date": "2026-09-07",
+      "topic": "Assetverantwortung",
+      "de": "die Betreiberverantwortung",
+      "en": "operational responsibility",
+      "el": "ευθύνη λειτουργίας",
+      "meaning_de": "Die Verantwortung für den sicheren und ordnungsgemäßen Betrieb eines Assets.",
+      "examples": {
+        "de": "Die Betreiberverantwortung für die technische Anlage liegt beim zuständigen Fachbereich.",
+        "en": "Operational responsibility for the technical equipment lies with the responsible department.",
+        "el": "Η ευθύνη λειτουργίας του τεχνικού εξοπλισμού ανήκει στο αρμόδιο τμήμα."
+      },
+      "phrase": {
+        "de": "Betreiberverantwortung übernehmen",
+        "en": "assume operational responsibility",
+        "el": "αναλαμβάνω ευθύνη λειτουργίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein asset owner muss nicht der rechtliche Eigentümer des Assets sein. Der Begriff bezeichnet im Informationssicherheitskontext häufig eine organisatorisch verantwortliche Rolle.",
+      "exercise_de": "„Wir müssen zwischen der Verantwortung für das Asset und der Verantwortung für seinen operativen Betrieb unterscheiden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-751",
+      "number": 751,
+      "day": 251,
+      "date": "2026-09-08",
+      "topic": "Assetregister",
+      "de": "das Assetregister",
+      "en": "asset register / asset inventory",
+      "el": "μητρώο περιουσιακών στοιχείων",
+      "meaning_de": "Eine strukturierte Übersicht über die relevanten Assets einer Organisation.",
+      "examples": {
+        "de": "Das Assetregister enthält die erforderlichen Informationen zur Identifizierung und Verwaltung der Assets.",
+        "en": "The asset register contains the information required to identify and manage assets.",
+        "el": "Το μητρώο περιουσιακών στοιχείων περιλαμβάνει τις πληροφορίες που απαιτούνται για την αναγνώριση και τη διαχείριση των στοιχείων."
+      },
+      "phrase": {
+        "de": "Assetregister pflegen",
+        "en": "maintain an asset register",
+        "el": "συντηρώ μητρώο περιουσιακών στοιχείων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Assetregister muss nicht zwangsläufig eine einzige zentrale Excel-Tabelle sein. Entscheidend sind Vollständigkeit, Aktualität und die zuverlässige Verfügbarkeit der relevanten Informationen.",
+      "exercise_de": "„Wir müssen sicherstellen, dass alle relevanten Assets im Assetregister erfasst sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-752",
+      "number": 752,
+      "day": 251,
+      "date": "2026-09-08",
+      "topic": "Assetregister",
+      "de": "der Assetdatensatz",
+      "en": "asset record",
+      "el": "εγγραφή περιουσιακού στοιχείου",
+      "meaning_de": "Ein einzelner Eintrag mit Informationen über ein bestimmtes Asset.",
+      "examples": {
+        "de": "Jeder Assetdatensatz muss die erforderlichen Identifikationsinformationen enthalten.",
+        "en": "Each asset record must contain the required identification information.",
+        "el": "Κάθε εγγραφή περιουσιακού στοιχείου πρέπει να περιλαμβάνει τις απαιτούμενες πληροφορίες αναγνώρισης."
+      },
+      "phrase": {
+        "de": "Assetdatensatz aktualisieren",
+        "en": "update an asset record",
+        "el": "ενημερώνω εγγραφή περιουσιακού στοιχείου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Assetregister muss nicht zwangsläufig eine einzige zentrale Excel-Tabelle sein. Entscheidend sind Vollständigkeit, Aktualität und die zuverlässige Verfügbarkeit der relevanten Informationen.",
+      "exercise_de": "„Wir müssen sicherstellen, dass alle relevanten Assets im Assetregister erfasst sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-753",
+      "number": 753,
+      "day": 251,
+      "date": "2026-09-08",
+      "topic": "Assetregister",
+      "de": "die Assetregistrierung",
+      "en": "asset registration",
+      "el": "καταχώριση περιουσιακού στοιχείου",
+      "meaning_de": "Die erstmalige Erfassung eines Assets in einem Register oder Verwaltungssystem.",
+      "examples": {
+        "de": "Die Assetregistrierung erfolgt nach den festgelegten Kriterien.",
+        "en": "Asset registration is performed according to the defined criteria.",
+        "el": "Η καταχώριση περιουσιακού στοιχείου πραγματοποιείται σύμφωνα με τα καθορισμένα κριτήρια."
+      },
+      "phrase": {
+        "de": "Asset registrieren",
+        "en": "register an asset",
+        "el": "καταχωρίζω περιουσιακό στοιχείο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Assetregister muss nicht zwangsläufig eine einzige zentrale Excel-Tabelle sein. Entscheidend sind Vollständigkeit, Aktualität und die zuverlässige Verfügbarkeit der relevanten Informationen.",
+      "exercise_de": "„Wir müssen sicherstellen, dass alle relevanten Assets im Assetregister erfasst sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-754",
+      "number": 754,
+      "day": 252,
+      "date": "2026-09-09",
+      "topic": "Assetidentifikationsdaten",
+      "de": "die Assetkennung",
+      "en": "asset identifier / asset ID",
+      "el": "αναγνωριστικό περιουσιακού στοιχείου",
+      "meaning_de": "Eine Kennzeichnung zur eindeutigen Identifizierung eines Assets.",
+      "examples": {
+        "de": "Jedes registrierte Asset erhält eine eindeutige Assetkennung.",
+        "en": "Each registered asset receives a unique asset identifier.",
+        "el": "Κάθε καταχωρισμένο περιουσιακό στοιχείο λαμβάνει ένα μοναδικό αναγνωριστικό περιουσιακού στοιχείου."
+      },
+      "phrase": {
+        "de": "Assetkennung vergeben",
+        "en": "assign an asset ID",
+        "el": "αποδίδω αναγνωριστικό περιουσιακού στοιχείου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes Asset besitzt eine Seriennummer oder einen physischen Standort. Die erforderlichen Informationsfelder müssen zur jeweiligen Assetart passen.",
+      "exercise_de": "„Wir müssen die Assetkennung, den Standort und die zuständige Abteilung dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-755",
+      "number": 755,
+      "day": 252,
+      "date": "2026-09-09",
+      "topic": "Assetidentifikationsdaten",
+      "de": "die Seriennummer",
+      "en": "serial number",
+      "el": "σειριακός αριθμός",
+      "meaning_de": "Eine vom Hersteller vergebene Kennzeichnung zur Identifizierung eines Produkts.",
+      "examples": {
+        "de": "Die Seriennummer kann zur eindeutigen Identifizierung technischer Geräte verwendet werden.",
+        "en": "The serial number can be used to uniquely identify technical equipment.",
+        "el": "Ο σειριακός αριθμός μπορεί να χρησιμοποιηθεί για τη μοναδική αναγνώριση τεχνικού εξοπλισμού."
+      },
+      "phrase": {
+        "de": "Seriennummer erfassen",
+        "en": "record the serial number",
+        "el": "καταγράφω τον σειριακό αριθμό"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes Asset besitzt eine Seriennummer oder einen physischen Standort. Die erforderlichen Informationsfelder müssen zur jeweiligen Assetart passen.",
+      "exercise_de": "„Wir müssen die Assetkennung, den Standort und die zuständige Abteilung dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-756",
+      "number": 756,
+      "day": 252,
+      "date": "2026-09-09",
+      "topic": "Assetidentifikationsdaten",
+      "de": "die Standortinformation",
+      "en": "location information",
+      "el": "πληροφορία τοποθεσίας",
+      "meaning_de": "Eine Information darüber, wo sich ein Asset befindet.",
+      "examples": {
+        "de": "Die Standortinformation muss bei einer Verlagerung des Assets aktualisiert werden.",
+        "en": "The location information must be updated when the asset is relocated.",
+        "el": "Η πληροφορία τοποθεσίας πρέπει να ενημερώνεται όταν το περιουσιακό στοιχείο μεταφέρεται."
+      },
+      "phrase": {
+        "de": "Standort dokumentieren",
+        "en": "document the location",
+        "el": "τεκμηριώνω την τοποθεσία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes Asset besitzt eine Seriennummer oder einen physischen Standort. Die erforderlichen Informationsfelder müssen zur jeweiligen Assetart passen.",
+      "exercise_de": "„Wir müssen die Assetkennung, den Standort und die zuständige Abteilung dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-757",
+      "number": 757,
+      "day": 253,
+      "date": "2026-09-10",
+      "topic": "Assetinformationen",
+      "de": "das Assetmerkmal",
+      "en": "asset attribute",
+      "el": "χαρακτηριστικό περιουσιακού στοιχείου",
+      "meaning_de": "Eine Eigenschaft, die ein Asset beschreibt.",
+      "examples": {
+        "de": "Die erforderlichen Assetmerkmale hängen von der jeweiligen Assetkategorie ab.",
+        "en": "The required asset attributes depend on the respective asset category.",
+        "el": "Τα απαιτούμενα χαρακτηριστικά περιουσιακού στοιχείου εξαρτώνται από την αντίστοιχη κατηγορία."
+      },
+      "phrase": {
+        "de": "Assetmerkmale definieren",
+        "en": "define asset attributes",
+        "el": "καθορίζω χαρακτηριστικά περιουσιακών στοιχείων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Assetregister mit vielen Datenfeldern ist nicht automatisch besser. Unnötige Informationen erhöhen den Pflegeaufwand und können die Datenqualität verschlechtern.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Assetinformationen vollständig, aktuell und widerspruchsfrei sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-758",
+      "number": 758,
+      "day": 253,
+      "date": "2026-09-10",
+      "topic": "Assetinformationen",
+      "de": "die Datenvollständigkeit",
+      "en": "data completeness",
+      "el": "πληρότητα δεδομένων",
+      "meaning_de": "Das Ausmaß, in dem alle erforderlichen Informationen vorhanden sind.",
+      "examples": {
+        "de": "Die Datenvollständigkeit des Assetregisters wird regelmäßig überprüft.",
+        "en": "The data completeness of the asset register is reviewed regularly.",
+        "el": "Η πληρότητα δεδομένων του μητρώου περιουσιακών στοιχείων ελέγχεται τακτικά."
+      },
+      "phrase": {
+        "de": "Datenvollständigkeit prüfen",
+        "en": "check data completeness",
+        "el": "ελέγχω την πληρότητα δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Assetregister mit vielen Datenfeldern ist nicht automatisch besser. Unnötige Informationen erhöhen den Pflegeaufwand und können die Datenqualität verschlechtern.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Assetinformationen vollständig, aktuell und widerspruchsfrei sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-759",
+      "number": 759,
+      "day": 253,
+      "date": "2026-09-10",
+      "topic": "Assetinformationen",
+      "de": "die Datenkonsistenz",
+      "en": "data consistency",
+      "el": "συνέπεια δεδομένων",
+      "meaning_de": "Die Widerspruchsfreiheit von Informationen innerhalb eines Systems oder zwischen verschiedenen Datenquellen.",
+      "examples": {
+        "de": "Eine hohe Datenkonsistenz erleichtert die zuverlässige Auswertung des Assetregisters.",
+        "en": "High data consistency makes reliable analysis of the asset register easier.",
+        "el": "Η υψηλή συνέπεια δεδομένων διευκολύνει την αξιόπιστη ανάλυση του μητρώου περιουσιακών στοιχείων."
+      },
+      "phrase": {
+        "de": "Datenkonsistenz sicherstellen",
+        "en": "ensure data consistency",
+        "el": "διασφαλίζω τη συνέπεια δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Assetregister mit vielen Datenfeldern ist nicht automatisch besser. Unnötige Informationen erhöhen den Pflegeaufwand und können die Datenqualität verschlechtern.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Assetinformationen vollständig, aktuell und widerspruchsfrei sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-760",
+      "number": 760,
+      "day": 254,
+      "date": "2026-09-11",
+      "topic": "Assetbeziehungen",
+      "de": "die Assetabhängigkeit",
+      "en": "asset dependency",
+      "el": "εξάρτηση περιουσιακού στοιχείου",
+      "meaning_de": "Eine Beziehung, bei der die Funktion eines Assets von einem anderen Asset abhängt.",
+      "examples": {
+        "de": "Die Assetabhängigkeit zwischen Servern und Stromversorgung muss bei der Risikobewertung berücksichtigt werden.",
+        "en": "The asset dependency between servers and power supply must be considered during the risk assessment.",
+        "el": "Η εξάρτηση περιουσιακού στοιχείου μεταξύ διακομιστών και παροχής ρεύματος πρέπει να λαμβάνεται υπόψη κατά την αξιολόγηση κινδύνου."
+      },
+      "phrase": {
+        "de": "Assetabhängigkeiten identifizieren",
+        "en": "identify asset dependencies",
+        "el": "εντοπίζω εξαρτήσεις περιουσιακών στοιχείων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Assetbeziehung muss detailliert dokumentiert werden. Entscheidend sind die Beziehungen, die für Betrieb, Risiken und Entscheidungen relevant sind.",
+      "exercise_de": "„Wir müssen verstehen, welche kritischen Services von welchen technischen Anlagen abhängen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-761",
+      "number": 761,
+      "day": 254,
+      "date": "2026-09-11",
+      "topic": "Assetbeziehungen",
+      "de": "die Assetbeziehung",
+      "en": "asset relationship",
+      "el": "σχέση περιουσιακών στοιχείων",
+      "meaning_de": "Eine Verbindung zwischen Assets, beispielsweise durch gemeinsame Nutzung oder technische Abhängigkeiten.",
+      "examples": {
+        "de": "Die Assetbeziehungen helfen uns, mögliche Auswirkungen eines Ausfalls besser zu verstehen.",
+        "en": "Asset relationships help us better understand the potential consequences of a failure.",
+        "el": "Οι σχέσεις περιουσιακών στοιχείων μας βοηθούν να κατανοήσουμε καλύτερα τις πιθανές συνέπειες μιας βλάβης."
+      },
+      "phrase": {
+        "de": "Assetbeziehungen dokumentieren",
+        "en": "document asset relationships",
+        "el": "τεκμηριώνω σχέσεις περιουσιακών στοιχείων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Assetbeziehung muss detailliert dokumentiert werden. Entscheidend sind die Beziehungen, die für Betrieb, Risiken und Entscheidungen relevant sind.",
+      "exercise_de": "„Wir müssen verstehen, welche kritischen Services von welchen technischen Anlagen abhängen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-762",
+      "number": 762,
+      "day": 254,
+      "date": "2026-09-11",
+      "topic": "Assetbeziehungen",
+      "de": "die Infrastrukturabhängigkeit",
+      "en": "infrastructure dependency",
+      "el": "εξάρτηση από υποδομή",
+      "meaning_de": "Die Abhängigkeit eines Assets oder Services von einer bestimmten Infrastruktur.",
+      "examples": {
+        "de": "Die Infrastrukturabhängigkeit muss bei der Bewertung kritischer Services berücksichtigt werden.",
+        "en": "Infrastructure dependencies must be considered when assessing critical services.",
+        "el": "Οι εξαρτήσεις από υποδομές πρέπει να λαμβάνονται υπόψη κατά την αξιολόγηση κρίσιμων υπηρεσιών."
+      },
+      "phrase": {
+        "de": "Infrastrukturabhängigkeiten analysieren",
+        "en": "analyze infrastructure dependencies",
+        "el": "αναλύω εξαρτήσεις από υποδομές"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Assetbeziehung muss detailliert dokumentiert werden. Entscheidend sind die Beziehungen, die für Betrieb, Risiken und Entscheidungen relevant sind.",
+      "exercise_de": "„Wir müssen verstehen, welche kritischen Services von welchen technischen Anlagen abhängen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-763",
+      "number": 763,
+      "day": 255,
+      "date": "2026-09-12",
+      "topic": "Asset-Lebenszyklus",
+      "de": "der Asset-Lebenszyklus",
+      "en": "asset lifecycle",
+      "el": "κύκλος ζωής περιουσιακού στοιχείου",
+      "meaning_de": "Die verschiedenen Phasen eines Assets von der Planung bis zur Stilllegung oder Entsorgung.",
+      "examples": {
+        "de": "Unser Assetmanagement berücksichtigt den gesamten Asset-Lebenszyklus.",
+        "en": "Our asset management covers the entire asset lifecycle.",
+        "el": "Η διαχείριση περιουσιακών στοιχείων μας καλύπτει ολόκληρο τον κύκλο ζωής περιουσιακού στοιχείου."
+      },
+      "phrase": {
+        "de": "Asset-Lebenszyklus steuern",
+        "en": "manage the asset lifecycle",
+        "el": "διαχειρίζομαι τον κύκλο ζωής περιουσιακού στοιχείου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes Asset durchläuft dieselben Lebenszyklusphasen. Beispielsweise unterscheiden sich Informationsassets und technische Anlagen erheblich.",
+      "exercise_de": "„Unser Verfahren muss die relevanten Anforderungen über den gesamten Asset-Lebenszyklus beschreiben.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-764",
+      "number": 764,
+      "day": 255,
+      "date": "2026-09-12",
+      "topic": "Asset-Lebenszyklus",
+      "de": "die Lebenszyklusphase",
+      "en": "lifecycle phase",
+      "el": "φάση κύκλου ζωής",
+      "meaning_de": "Ein bestimmter Abschnitt innerhalb des Lebenszyklus eines Assets.",
+      "examples": {
+        "de": "Für jede relevante Lebenszyklusphase müssen geeignete Anforderungen berücksichtigt werden.",
+        "en": "Appropriate requirements must be considered for each relevant lifecycle phase.",
+        "el": "Πρέπει να λαμβάνονται υπόψη κατάλληλες απαιτήσεις για κάθε σχετική φάση κύκλου ζωής."
+      },
+      "phrase": {
+        "de": "Lebenszyklusphasen definieren",
+        "en": "define lifecycle phases",
+        "el": "καθορίζω φάσεις κύκλου ζωής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes Asset durchläuft dieselben Lebenszyklusphasen. Beispielsweise unterscheiden sich Informationsassets und technische Anlagen erheblich.",
+      "exercise_de": "„Unser Verfahren muss die relevanten Anforderungen über den gesamten Asset-Lebenszyklus beschreiben.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-765",
+      "number": 765,
+      "day": 255,
+      "date": "2026-09-12",
+      "topic": "Asset-Lebenszyklus",
+      "de": "der Lebenszyklusübergang",
+      "en": "lifecycle transition",
+      "el": "μετάβαση μεταξύ φάσεων κύκλου ζωής",
+      "meaning_de": "Der Übergang eines Assets von einer Lebenszyklusphase in die nächste.",
+      "examples": {
+        "de": "Beim Lebenszyklusübergang müssen die relevanten Informationen aktualisiert werden.",
+        "en": "Relevant information must be updated during a lifecycle transition.",
+        "el": "Οι σχετικές πληροφορίες πρέπει να ενημερώνονται κατά τη μετάβαση μεταξύ φάσεων κύκλου ζωής."
+      },
+      "phrase": {
+        "de": "Übergang dokumentieren",
+        "en": "document a lifecycle transition",
+        "el": "τεκμηριώνω μετάβαση φάσης κύκλου ζωής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes Asset durchläuft dieselben Lebenszyklusphasen. Beispielsweise unterscheiden sich Informationsassets und technische Anlagen erheblich.",
+      "exercise_de": "„Unser Verfahren muss die relevanten Anforderungen über den gesamten Asset-Lebenszyklus beschreiben.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-766",
+      "number": 766,
+      "day": 256,
+      "date": "2026-09-13",
+      "topic": "Assetplanung",
+      "de": "die Assetplanung",
+      "en": "asset planning",
+      "el": "σχεδιασμός περιουσιακών στοιχείων",
+      "meaning_de": "Die Planung des Bedarfs, der Anforderungen und der vorgesehenen Nutzung eines Assets.",
+      "examples": {
+        "de": "Die Assetplanung berücksichtigt den betrieblichen Bedarf und mögliche Risiken.",
+        "en": "Asset planning considers operational needs and potential risks.",
+        "el": "Ο σχεδιασμός περιουσιακών στοιχείων λαμβάνει υπόψη τις λειτουργικές ανάγκες και τους πιθανούς κινδύνους."
+      },
+      "phrase": {
+        "de": "Assets planen",
+        "en": "plan assets",
+        "el": "σχεδιάζω περιουσιακά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine fachlich gute Assetplanung berücksichtigt nicht nur den Anschaffungspreis, sondern auch Betriebskosten, Wartung, Risiken und spätere Entsorgung.",
+      "exercise_de": "„Vor der Beschaffung müssen wir den Bedarf und die Sicherheitsanforderungen bestimmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-767",
+      "number": 767,
+      "day": 256,
+      "date": "2026-09-13",
+      "topic": "Assetplanung",
+      "de": "die Bedarfsermittlung",
+      "en": "needs assessment / requirements identification",
+      "el": "προσδιορισμός αναγκών",
+      "meaning_de": "Die systematische Feststellung, welche Ressourcen benötigt werden.",
+      "examples": {
+        "de": "Vor der Beschaffung führen wir eine Bedarfsermittlung durch.",
+        "en": "We conduct a needs assessment before procurement.",
+        "el": "Πραγματοποιούμε προσδιορισμό αναγκών πριν από την προμήθεια."
+      },
+      "phrase": {
+        "de": "Bedarf ermitteln",
+        "en": "determine requirements",
+        "el": "προσδιορίζω ανάγκες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine fachlich gute Assetplanung berücksichtigt nicht nur den Anschaffungspreis, sondern auch Betriebskosten, Wartung, Risiken und spätere Entsorgung.",
+      "exercise_de": "„Vor der Beschaffung müssen wir den Bedarf und die Sicherheitsanforderungen bestimmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-768",
+      "number": 768,
+      "day": 256,
+      "date": "2026-09-13",
+      "topic": "Assetplanung",
+      "de": "die Beschaffungsanforderung",
+      "en": "procurement requirement",
+      "el": "απαίτηση προμήθειας",
+      "meaning_de": "Eine Anforderung, die bei der Beschaffung eines Assets erfüllt werden soll.",
+      "examples": {
+        "de": "Die Beschaffungsanforderungen müssen relevante Sicherheitskriterien berücksichtigen.",
+        "en": "The procurement requirements must consider relevant security criteria.",
+        "el": "Οι απαιτήσεις προμήθειας πρέπει να λαμβάνουν υπόψη σχετικά κριτήρια ασφάλειας."
+      },
+      "phrase": {
+        "de": "Beschaffungsanforderungen definieren",
+        "en": "define procurement requirements",
+        "el": "καθορίζω απαιτήσεις προμήθειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine fachlich gute Assetplanung berücksichtigt nicht nur den Anschaffungspreis, sondern auch Betriebskosten, Wartung, Risiken und spätere Entsorgung.",
+      "exercise_de": "„Vor der Beschaffung müssen wir den Bedarf und die Sicherheitsanforderungen bestimmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-769",
+      "number": 769,
+      "day": 257,
+      "date": "2026-09-14",
+      "topic": "Assetbeschaffung",
+      "de": "die Assetbeschaffung",
+      "en": "asset procurement / asset acquisition",
+      "el": "προμήθεια περιουσιακών στοιχείων",
+      "meaning_de": "Der Erwerb oder die Bereitstellung eines benötigten Assets.",
+      "examples": {
+        "de": "Die Assetbeschaffung muss die festgelegten technischen und sicherheitsrelevanten Anforderungen berücksichtigen.",
+        "en": "Asset procurement must consider the defined technical and security requirements.",
+        "el": "Η προμήθεια περιουσιακών στοιχείων πρέπει να λαμβάνει υπόψη τις καθορισμένες τεχνικές απαιτήσεις και απαιτήσεις ασφάλειας."
+      },
+      "phrase": {
+        "de": "Assets beschaffen",
+        "en": "procure assets",
+        "el": "προμηθεύομαι περιουσιακά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Genehmigung einer Beschaffung bedeutet nicht automatisch, dass alle Sicherheitsanforderungen erfüllt wurden. Die erforderlichen Prüfungen müssen entsprechend dem Beschaffungsprozess erfolgen.",
+      "exercise_de": "„Wir müssen sicherstellen, dass neue Assets die festgelegten Sicherheitsanforderungen erfüllen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-770",
+      "number": 770,
+      "day": 257,
+      "date": "2026-09-14",
+      "topic": "Assetbeschaffung",
+      "de": "die Lieferantenanforderung",
+      "en": "supplier requirement",
+      "el": "απαίτηση προμηθευτή",
+      "meaning_de": "Eine Anforderung, die ein Lieferant erfüllen muss.",
+      "examples": {
+        "de": "Die Lieferantenanforderungen müssen vor der Beauftragung festgelegt werden.",
+        "en": "The supplier requirements must be defined before engaging the supplier.",
+        "el": "Οι απαιτήσεις προς τον προμηθευτή πρέπει να καθορίζονται πριν από την ανάθεση."
+      },
+      "phrase": {
+        "de": "Lieferantenanforderungen festlegen",
+        "en": "define supplier requirements",
+        "el": "καθορίζω απαιτήσεις προς προμηθευτές"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Genehmigung einer Beschaffung bedeutet nicht automatisch, dass alle Sicherheitsanforderungen erfüllt wurden. Die erforderlichen Prüfungen müssen entsprechend dem Beschaffungsprozess erfolgen.",
+      "exercise_de": "„Wir müssen sicherstellen, dass neue Assets die festgelegten Sicherheitsanforderungen erfüllen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-771",
+      "number": 771,
+      "day": 257,
+      "date": "2026-09-14",
+      "topic": "Assetbeschaffung",
+      "de": "die Beschaffungsfreigabe",
+      "en": "procurement approval",
+      "el": "έγκριση προμήθειας",
+      "meaning_de": "Die formelle Genehmigung einer geplanten Beschaffung.",
+      "examples": {
+        "de": "Die Beschaffungsfreigabe erfolgt durch die dafür zuständige Rolle.",
+        "en": "Procurement approval is granted by the authorized role.",
+        "el": "Η έγκριση προμήθειας παρέχεται από τον εξουσιοδοτημένο ρόλο."
+      },
+      "phrase": {
+        "de": "Beschaffung genehmigen",
+        "en": "approve procurement",
+        "el": "εγκρίνω προμήθεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Genehmigung einer Beschaffung bedeutet nicht automatisch, dass alle Sicherheitsanforderungen erfüllt wurden. Die erforderlichen Prüfungen müssen entsprechend dem Beschaffungsprozess erfolgen.",
+      "exercise_de": "„Wir müssen sicherstellen, dass neue Assets die festgelegten Sicherheitsanforderungen erfüllen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-772",
+      "number": 772,
+      "day": 258,
+      "date": "2026-09-15",
+      "topic": "Assetannahme",
+      "de": "die Warenannahme",
+      "en": "goods receipt",
+      "el": "παραλαβή αγαθών",
+      "meaning_de": "Die Entgegennahme gelieferter Waren oder technischer Geräte.",
+      "examples": {
+        "de": "Bei der Warenannahme wird geprüft, ob die Lieferung vollständig ist.",
+        "en": "During goods receipt, the delivery is checked for completeness.",
+        "el": "Κατά την παραλαβή αγαθών, ελέγχεται αν η παράδοση είναι πλήρης."
+      },
+      "phrase": {
+        "de": "Lieferung annehmen",
+        "en": "receive a delivery",
+        "el": "παραλαμβάνω μια παράδοση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine vollständige Lieferung bedeutet nicht automatisch, dass das Asset technisch geeignet oder sicher konfiguriert ist.",
+      "exercise_de": "„Bei der Warenannahme müssen wir prüfen, ob die gelieferten Assets den Bestellanforderungen entsprechen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-773",
+      "number": 773,
+      "day": 258,
+      "date": "2026-09-15",
+      "topic": "Assetannahme",
+      "de": "die Eingangsprüfung",
+      "en": "incoming inspection",
+      "el": "έλεγχος παραλαβής",
+      "meaning_de": "Die Prüfung eines gelieferten Assets vor seiner weiteren Verwendung.",
+      "examples": {
+        "de": "Die Eingangsprüfung kann sichtbare Schäden oder Abweichungen erkennen.",
+        "en": "The incoming inspection can identify visible damage or discrepancies.",
+        "el": "Ο έλεγχος παραλαβής μπορεί να εντοπίσει εμφανείς ζημιές ή αποκλίσεις."
+      },
+      "phrase": {
+        "de": "Eingangsprüfung durchführen",
+        "en": "perform an incoming inspection",
+        "el": "διενεργώ έλεγχο παραλαβής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine vollständige Lieferung bedeutet nicht automatisch, dass das Asset technisch geeignet oder sicher konfiguriert ist.",
+      "exercise_de": "„Bei der Warenannahme müssen wir prüfen, ob die gelieferten Assets den Bestellanforderungen entsprechen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-774",
+      "number": 774,
+      "day": 258,
+      "date": "2026-09-15",
+      "topic": "Assetannahme",
+      "de": "die Lieferabweichung",
+      "en": "delivery discrepancy",
+      "el": "απόκλιση παράδοσης",
+      "meaning_de": "Eine Abweichung zwischen der vereinbarten und der tatsächlichen Lieferung.",
+      "examples": {
+        "de": "Eine Lieferabweichung muss vor der weiteren Verwendung des Assets geklärt werden.",
+        "en": "A delivery discrepancy must be clarified before the asset is used.",
+        "el": "Μια απόκλιση παράδοσης πρέπει να διευκρινιστεί πριν από τη χρήση του περιουσιακού στοιχείου."
+      },
+      "phrase": {
+        "de": "Lieferabweichung melden",
+        "en": "report a delivery discrepancy",
+        "el": "αναφέρω απόκλιση παράδοσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine vollständige Lieferung bedeutet nicht automatisch, dass das Asset technisch geeignet oder sicher konfiguriert ist.",
+      "exercise_de": "„Bei der Warenannahme müssen wir prüfen, ob die gelieferten Assets den Bestellanforderungen entsprechen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-775",
+      "number": 775,
+      "day": 259,
+      "date": "2026-09-16",
+      "topic": "Inbetriebnahme",
+      "de": "die Inbetriebnahme",
+      "en": "commissioning / putting into operation",
+      "el": "θέση σε λειτουργία",
+      "meaning_de": "Die erstmalige Aufnahme des vorgesehenen Betriebs eines Assets.",
+      "examples": {
+        "de": "Vor der Inbetriebnahme müssen die erforderlichen Sicherheitsprüfungen abgeschlossen sein.",
+        "en": "The required security checks must be completed before commissioning.",
+        "el": "Οι απαιτούμενοι έλεγχοι ασφάλειας πρέπει να έχουν ολοκληρωθεί πριν από τη θέση σε λειτουργία."
+      },
+      "phrase": {
+        "de": "Asset in Betrieb nehmen",
+        "en": "put an asset into operation",
+        "el": "θέτω ένα περιουσιακό στοιχείο σε λειτουργία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Commissioning wird besonders bei technischen Anlagen verwendet. Für Software ist je nach Kontext deployment, go-live oder putting into operation natürlicher.",
+      "exercise_de": "„Vor der Inbetriebnahme müssen wir prüfen, ob alle relevanten Sicherheitsanforderungen erfüllt sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-776",
+      "number": 776,
+      "day": 259,
+      "date": "2026-09-16",
+      "topic": "Inbetriebnahme",
+      "de": "die Inbetriebnahmeprüfung",
+      "en": "commissioning inspection / commissioning test",
+      "el": "έλεγχος θέσης σε λειτουργία",
+      "meaning_de": "Die Prüfung, ob ein Asset vor der Nutzung die relevanten Anforderungen erfüllt.",
+      "examples": {
+        "de": "Die Inbetriebnahmeprüfung bestätigt, ob die technischen Voraussetzungen erfüllt sind.",
+        "en": "The commissioning test verifies whether the technical requirements have been met.",
+        "el": "Ο έλεγχος θέσης σε λειτουργία επαληθεύει αν έχουν εκπληρωθεί οι τεχνικές απαιτήσεις."
+      },
+      "phrase": {
+        "de": "Inbetriebnahmeprüfung durchführen",
+        "en": "perform a commissioning test",
+        "el": "διενεργώ έλεγχο θέσης σε λειτουργία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Commissioning wird besonders bei technischen Anlagen verwendet. Für Software ist je nach Kontext deployment, go-live oder putting into operation natürlicher.",
+      "exercise_de": "„Vor der Inbetriebnahme müssen wir prüfen, ob alle relevanten Sicherheitsanforderungen erfüllt sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-777",
+      "number": 777,
+      "day": 259,
+      "date": "2026-09-16",
+      "topic": "Inbetriebnahme",
+      "de": "die Betriebsfreigabe",
+      "en": "approval for operation / operational release",
+      "el": "έγκριση λειτουργίας",
+      "meaning_de": "Die Genehmigung, ein Asset für seinen vorgesehenen Zweck zu betreiben.",
+      "examples": {
+        "de": "Die Betriebsfreigabe erfolgt nach Abschluss der erforderlichen Prüfungen.",
+        "en": "Approval for operation is granted after the required checks have been completed.",
+        "el": "Η έγκριση λειτουργίας παρέχεται μετά την ολοκλήρωση των απαιτούμενων ελέγχων."
+      },
+      "phrase": {
+        "de": "Betrieb freigeben",
+        "en": "approve operation",
+        "el": "εγκρίνω τη λειτουργία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Commissioning wird besonders bei technischen Anlagen verwendet. Für Software ist je nach Kontext deployment, go-live oder putting into operation natürlicher.",
+      "exercise_de": "„Vor der Inbetriebnahme müssen wir prüfen, ob alle relevanten Sicherheitsanforderungen erfüllt sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-778",
+      "number": 778,
+      "day": 260,
+      "date": "2026-09-17",
+      "topic": "Assetbetrieb",
+      "de": "der Assetbetrieb",
+      "en": "asset operation",
+      "el": "λειτουργία περιουσιακού στοιχείου",
+      "meaning_de": "Die vorgesehene Nutzung eines Assets im operativen Geschäft.",
+      "examples": {
+        "de": "Der sichere Assetbetrieb erfordert geeignete Wartungs- und Überwachungsmaßnahmen.",
+        "en": "Secure asset operation requires appropriate maintenance and monitoring measures.",
+        "el": "Η ασφαλής λειτουργία περιουσιακού στοιχείου απαιτεί κατάλληλα μέτρα συντήρησης και παρακολούθησης."
+      },
+      "phrase": {
+        "de": "Assets betreiben",
+        "en": "operate assets",
+        "el": "λειτουργώ περιουσιακά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes Asset benötigt dieselbe Intensität der Betriebsüberwachung. Sie sollte sich an Kritikalität, Risiken und technischen Anforderungen orientieren.",
+      "exercise_de": "„Wir müssen den Betrieb kritischer Assets überwachen und relevante Störungen frühzeitig erkennen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-779",
+      "number": 779,
+      "day": 260,
+      "date": "2026-09-17",
+      "topic": "Assetbetrieb",
+      "de": "die Betriebsanforderung",
+      "en": "operational requirement",
+      "el": "λειτουργική απαίτηση",
+      "meaning_de": "Eine Anforderung, die während des Betriebs eines Assets erfüllt werden muss.",
+      "examples": {
+        "de": "Die Betriebsanforderungen müssen bei der Nutzung kritischer Anlagen berücksichtigt werden.",
+        "en": "The operational requirements must be considered when using critical equipment.",
+        "el": "Οι λειτουργικές απαιτήσεις πρέπει να λαμβάνονται υπόψη κατά τη χρήση κρίσιμου εξοπλισμού."
+      },
+      "phrase": {
+        "de": "Betriebsanforderungen erfüllen",
+        "en": "meet operational requirements",
+        "el": "πληρώ λειτουργικές απαιτήσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes Asset benötigt dieselbe Intensität der Betriebsüberwachung. Sie sollte sich an Kritikalität, Risiken und technischen Anforderungen orientieren.",
+      "exercise_de": "„Wir müssen den Betrieb kritischer Assets überwachen und relevante Störungen frühzeitig erkennen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-780",
+      "number": 780,
+      "day": 260,
+      "date": "2026-09-17",
+      "topic": "Assetbetrieb",
+      "de": "die Betriebsüberwachung",
+      "en": "operational monitoring",
+      "el": "παρακολούθηση λειτουργίας",
+      "meaning_de": "Die Beobachtung des Betriebszustands eines Assets.",
+      "examples": {
+        "de": "Die Betriebsüberwachung hilft, technische Probleme frühzeitig zu erkennen.",
+        "en": "Operational monitoring helps identify technical problems at an early stage.",
+        "el": "Η παρακολούθηση λειτουργίας βοηθά στον έγκαιρο εντοπισμό τεχνικών προβλημάτων."
+      },
+      "phrase": {
+        "de": "Betrieb überwachen",
+        "en": "monitor operations",
+        "el": "παρακολουθώ τη λειτουργία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes Asset benötigt dieselbe Intensität der Betriebsüberwachung. Sie sollte sich an Kritikalität, Risiken und technischen Anforderungen orientieren.",
+      "exercise_de": "„Wir müssen den Betrieb kritischer Assets überwachen und relevante Störungen frühzeitig erkennen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-781",
+      "number": 781,
+      "day": 261,
+      "date": "2026-09-18",
+      "topic": "Assetwartung",
+      "de": "die Assetwartung",
+      "en": "asset maintenance",
+      "el": "συντήρηση περιουσιακού στοιχείου",
+      "meaning_de": "Tätigkeiten zur Erhaltung der vorgesehenen Funktion eines Assets.",
+      "examples": {
+        "de": "Die regelmäßige Assetwartung unterstützt die Verfügbarkeit kritischer Anlagen.",
+        "en": "Regular asset maintenance supports the availability of critical equipment.",
+        "el": "Η τακτική συντήρηση περιουσιακών στοιχείων υποστηρίζει τη διαθεσιμότητα κρίσιμου εξοπλισμού."
+      },
+      "phrase": {
+        "de": "Assets warten",
+        "en": "maintain assets",
+        "el": "συντηρώ περιουσιακά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Wartung und Instandsetzung sind nicht identisch. Wartung dient der Erhaltung eines Zustands, während Instandsetzung die Wiederherstellung einer beeinträchtigten Funktion betrifft.",
+      "exercise_de": "„Wir müssen geeignete Wartungsintervalle festlegen und die Verantwortlichkeiten dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-782",
+      "number": 782,
+      "day": 261,
+      "date": "2026-09-18",
+      "topic": "Assetwartung",
+      "de": "das Wartungsintervall",
+      "en": "maintenance interval",
+      "el": "διάστημα συντήρησης",
+      "meaning_de": "Der zeitliche Abstand zwischen vorgesehenen Wartungsarbeiten.",
+      "examples": {
+        "de": "Das Wartungsintervall muss die technischen Anforderungen der Anlage berücksichtigen.",
+        "en": "The maintenance interval must consider the equipment's technical requirements.",
+        "el": "Το διάστημα συντήρησης πρέπει να λαμβάνει υπόψη τις τεχνικές απαιτήσεις του εξοπλισμού."
+      },
+      "phrase": {
+        "de": "Wartungsintervalle festlegen",
+        "en": "define maintenance intervals",
+        "el": "καθορίζω διαστήματα συντήρησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Wartung und Instandsetzung sind nicht identisch. Wartung dient der Erhaltung eines Zustands, während Instandsetzung die Wiederherstellung einer beeinträchtigten Funktion betrifft.",
+      "exercise_de": "„Wir müssen geeignete Wartungsintervalle festlegen und die Verantwortlichkeiten dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-783",
+      "number": 783,
+      "day": 261,
+      "date": "2026-09-18",
+      "topic": "Assetwartung",
+      "de": "die Wartungsverantwortung",
+      "en": "maintenance responsibility",
+      "el": "ευθύνη συντήρησης",
+      "meaning_de": "Die Verantwortung für die Planung oder Durchführung von Wartungsarbeiten.",
+      "examples": {
+        "de": "Die Wartungsverantwortung muss für kritische Anlagen eindeutig geregelt sein.",
+        "en": "Maintenance responsibility must be clearly defined for critical equipment.",
+        "el": "Η ευθύνη συντήρησης πρέπει να καθορίζεται με σαφήνεια για κρίσιμο εξοπλισμό."
+      },
+      "phrase": {
+        "de": "Wartungsverantwortung zuweisen",
+        "en": "assign maintenance responsibility",
+        "el": "αναθέτω ευθύνη συντήρησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Wartung und Instandsetzung sind nicht identisch. Wartung dient der Erhaltung eines Zustands, während Instandsetzung die Wiederherstellung einer beeinträchtigten Funktion betrifft.",
+      "exercise_de": "„Wir müssen geeignete Wartungsintervalle festlegen und die Verantwortlichkeiten dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-784",
+      "number": 784,
+      "day": 262,
+      "date": "2026-09-19",
+      "topic": "Instandhaltung",
+      "de": "die Instandhaltung",
+      "en": "maintenance / upkeep",
+      "el": "συντήρηση και αποκατάσταση",
+      "meaning_de": "Die Gesamtheit von Maßnahmen zur Erhaltung oder Wiederherstellung der Funktionsfähigkeit eines Assets.",
+      "examples": {
+        "de": "Eine strukturierte Instandhaltung reduziert das Risiko ungeplanter Ausfälle.",
+        "en": "Structured maintenance reduces the risk of unplanned failures.",
+        "el": "Η οργανωμένη συντήρηση και αποκατάσταση μειώνει τον κίνδυνο απρογραμμάτιστων βλαβών."
+      },
+      "phrase": {
+        "de": "Instandhaltung planen",
+        "en": "plan maintenance",
+        "el": "σχεδιάζω τη συντήρηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Begriffe maintenance, inspection und repair sollten je nach Tätigkeit präzise verwendet werden. Eine Inspektion ist nicht automatisch eine Reparatur.",
+      "exercise_de": "„Bei der Inspektion wurde ein Defekt festgestellt, der eine Instandsetzung erforderlich macht.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-785",
+      "number": 785,
+      "day": 262,
+      "date": "2026-09-19",
+      "topic": "Instandhaltung",
+      "de": "die Instandsetzung",
+      "en": "repair / corrective maintenance",
+      "el": "επισκευή / αποκατάσταση βλάβης",
+      "meaning_de": "Maßnahmen zur Wiederherstellung der Funktionsfähigkeit eines beschädigten oder ausgefallenen Assets.",
+      "examples": {
+        "de": "Die Instandsetzung der defekten Komponente wurde abgeschlossen.",
+        "en": "The repair of the defective component has been completed.",
+        "el": "Η επισκευή του ελαττωματικού εξαρτήματος έχει ολοκληρωθεί."
+      },
+      "phrase": {
+        "de": "Anlage instand setzen",
+        "en": "repair equipment",
+        "el": "επισκευάζω εξοπλισμό"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Begriffe maintenance, inspection und repair sollten je nach Tätigkeit präzise verwendet werden. Eine Inspektion ist nicht automatisch eine Reparatur.",
+      "exercise_de": "„Bei der Inspektion wurde ein Defekt festgestellt, der eine Instandsetzung erforderlich macht.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-786",
+      "number": 786,
+      "day": 262,
+      "date": "2026-09-19",
+      "topic": "Instandhaltung",
+      "de": "die Inspektion",
+      "en": "inspection",
+      "el": "επιθεώρηση",
+      "meaning_de": "Die systematische Prüfung des Zustands eines Assets.",
+      "examples": {
+        "de": "Die regelmäßige Inspektion hilft, mögliche Schäden frühzeitig zu erkennen.",
+        "en": "Regular inspection helps identify potential damage at an early stage.",
+        "el": "Η τακτική επιθεώρηση βοηθά στον έγκαιρο εντοπισμό πιθανών ζημιών."
+      },
+      "phrase": {
+        "de": "Inspektion durchführen",
+        "en": "perform an inspection",
+        "el": "πραγματοποιώ επιθεώρηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Begriffe maintenance, inspection und repair sollten je nach Tätigkeit präzise verwendet werden. Eine Inspektion ist nicht automatisch eine Reparatur.",
+      "exercise_de": "„Bei der Inspektion wurde ein Defekt festgestellt, der eine Instandsetzung erforderlich macht.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-787",
+      "number": 787,
+      "day": 263,
+      "date": "2026-09-20",
+      "topic": "Assetänderungen",
+      "de": "die Assetänderung",
+      "en": "asset change / asset modification",
+      "el": "τροποποίηση περιουσιακού στοιχείου",
+      "meaning_de": "Eine Veränderung eines Assets oder seiner relevanten Eigenschaften.",
+      "examples": {
+        "de": "Jede wesentliche Assetänderung muss hinsichtlich ihrer Auswirkungen bewertet werden.",
+        "en": "Every significant asset change must be assessed for its potential impacts.",
+        "el": "Κάθε σημαντική τροποποίηση περιουσιακού στοιχείου πρέπει να αξιολογείται ως προς τις πιθανές επιπτώσεις της."
+      },
+      "phrase": {
+        "de": "Assetänderungen bewerten",
+        "en": "assess asset changes",
+        "el": "αξιολογώ τροποποιήσεις περιουσιακών στοιχείων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede geringfügige Änderung benötigt denselben Genehmigungsprozess. Umfang und Tiefe der Änderungssteuerung sollten risikoorientiert festgelegt werden.",
+      "exercise_de": "„Vor einer wesentlichen Änderung müssen wir die möglichen Auswirkungen auf Sicherheit und Betrieb bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-788",
+      "number": 788,
+      "day": 263,
+      "date": "2026-09-20",
+      "topic": "Assetänderungen",
+      "de": "die Konfigurationsänderung",
+      "en": "configuration change",
+      "el": "αλλαγή διαμόρφωσης",
+      "meaning_de": "Eine Änderung technischer oder funktionaler Einstellungen eines Assets.",
+      "examples": {
+        "de": "Eine Konfigurationsänderung kann neue Sicherheitsrisiken verursachen.",
+        "en": "A configuration change can introduce new security risks.",
+        "el": "Μια αλλαγή διαμόρφωσης μπορεί να δημιουργήσει νέους κινδύνους ασφάλειας."
+      },
+      "phrase": {
+        "de": "Konfiguration ändern",
+        "en": "change the configuration",
+        "el": "αλλάζω τη διαμόρφωση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede geringfügige Änderung benötigt denselben Genehmigungsprozess. Umfang und Tiefe der Änderungssteuerung sollten risikoorientiert festgelegt werden.",
+      "exercise_de": "„Vor einer wesentlichen Änderung müssen wir die möglichen Auswirkungen auf Sicherheit und Betrieb bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-789",
+      "number": 789,
+      "day": 263,
+      "date": "2026-09-20",
+      "topic": "Assetänderungen",
+      "de": "die Änderungsdokumentation",
+      "en": "change documentation",
+      "el": "τεκμηρίωση αλλαγών",
+      "meaning_de": "Die nachvollziehbare Erfassung relevanter Änderungen.",
+      "examples": {
+        "de": "Die Änderungsdokumentation muss die wesentlichen Anpassungen am Asset enthalten.",
+        "en": "The change documentation must include the significant modifications to the asset.",
+        "el": "Η τεκμηρίωση αλλαγών πρέπει να περιλαμβάνει τις σημαντικές τροποποιήσεις του περιουσιακού στοιχείου."
+      },
+      "phrase": {
+        "de": "Änderungen dokumentieren",
+        "en": "document changes",
+        "el": "τεκμηριώνω αλλαγές"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede geringfügige Änderung benötigt denselben Genehmigungsprozess. Umfang und Tiefe der Änderungssteuerung sollten risikoorientiert festgelegt werden.",
+      "exercise_de": "„Vor einer wesentlichen Änderung müssen wir die möglichen Auswirkungen auf Sicherheit und Betrieb bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-790",
+      "number": 790,
+      "day": 264,
+      "date": "2026-09-21",
+      "topic": "Assetverlagerung",
+      "de": "die Assetverlagerung",
+      "en": "asset relocation",
+      "el": "μεταφορά περιουσιακού στοιχείου",
+      "meaning_de": "Die Verbringung eines Assets an einen anderen Standort oder in einen anderen Bereich.",
+      "examples": {
+        "de": "Eine Assetverlagerung muss im Assetregister berücksichtigt werden.",
+        "en": "An asset relocation must be reflected in the asset register.",
+        "el": "Μια μεταφορά περιουσιακού στοιχείου πρέπει να αποτυπώνεται στο μητρώο περιουσιακών στοιχείων."
+      },
+      "phrase": {
+        "de": "Asset verlagern",
+        "en": "relocate an asset",
+        "el": "μεταφέρω περιουσιακό στοιχείο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Standortänderung bedeutet nicht automatisch einen Wechsel der Assetverantwortung. Standort, Nutzer und Verantwortlicher können unterschiedliche Informationen sein.",
+      "exercise_de": "„Nach der Verlagerung müssen wir den Standort aktualisieren und die Übergabe dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-791",
+      "number": 791,
+      "day": 264,
+      "date": "2026-09-21",
+      "topic": "Assetverlagerung",
+      "de": "die Standortänderung",
+      "en": "location change",
+      "el": "αλλαγή τοποθεσίας",
+      "meaning_de": "Die Änderung des dokumentierten Standorts eines Assets.",
+      "examples": {
+        "de": "Nach einer Standortänderung müssen die relevanten Assetinformationen aktualisiert werden.",
+        "en": "After a location change, the relevant asset information must be updated.",
+        "el": "Μετά από μια αλλαγή τοποθεσίας, οι σχετικές πληροφορίες του περιουσιακού στοιχείου πρέπει να ενημερώνονται."
+      },
+      "phrase": {
+        "de": "Standort aktualisieren",
+        "en": "update the location",
+        "el": "ενημερώνω την τοποθεσία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Standortänderung bedeutet nicht automatisch einen Wechsel der Assetverantwortung. Standort, Nutzer und Verantwortlicher können unterschiedliche Informationen sein.",
+      "exercise_de": "„Nach der Verlagerung müssen wir den Standort aktualisieren und die Übergabe dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-792",
+      "number": 792,
+      "day": 264,
+      "date": "2026-09-21",
+      "topic": "Assetverlagerung",
+      "de": "die Assetübergabe",
+      "en": "asset handover",
+      "el": "παράδοση περιουσιακού στοιχείου",
+      "meaning_de": "Die Übergabe eines Assets zwischen Personen, Abteilungen oder Organisationen.",
+      "examples": {
+        "de": "Bei der Assetübergabe müssen relevante Informationen und Verantwortlichkeiten geklärt werden.",
+        "en": "During the asset handover, relevant information and responsibilities must be clarified.",
+        "el": "Κατά την παράδοση περιουσιακού στοιχείου, πρέπει να διευκρινίζονται οι σχετικές πληροφορίες και αρμοδιότητες."
+      },
+      "phrase": {
+        "de": "Asset übergeben",
+        "en": "hand over an asset",
+        "el": "παραδίδω περιουσιακό στοιχείο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Standortänderung bedeutet nicht automatisch einen Wechsel der Assetverantwortung. Standort, Nutzer und Verantwortlicher können unterschiedliche Informationen sein.",
+      "exercise_de": "„Nach der Verlagerung müssen wir den Standort aktualisieren und die Übergabe dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-793",
+      "number": 793,
+      "day": 265,
+      "date": "2026-09-22",
+      "topic": "Assetstilllegung",
+      "de": "die Assetstilllegung",
+      "en": "asset decommissioning",
+      "el": "θέση περιουσιακού στοιχείου εκτός λειτουργίας",
+      "meaning_de": "Die geplante Beendigung der aktiven Nutzung eines Assets.",
+      "examples": {
+        "de": "Vor der Assetstilllegung müssen mögliche Auswirkungen auf andere Systeme bewertet werden.",
+        "en": "Before asset decommissioning, potential impacts on other systems must be assessed.",
+        "el": "Πριν από τη θέση περιουσιακού στοιχείου εκτός λειτουργίας, πρέπει να αξιολογηθούν οι πιθανές επιπτώσεις σε άλλα συστήματα."
+      },
+      "phrase": {
+        "de": "Asset stilllegen",
+        "en": "decommission an asset",
+        "el": "θέτω περιουσιακό στοιχείο εκτός λειτουργίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Stilllegung eines Systems bedeutet nicht automatisch, dass die darauf gespeicherten Daten gelöscht wurden oder dass alle Abhängigkeiten beseitigt sind.",
+      "exercise_de": "„Vor der Stilllegung müssen wir prüfen, ob das Asset noch von anderen Systemen benötigt wird.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-794",
+      "number": 794,
+      "day": 265,
+      "date": "2026-09-22",
+      "topic": "Assetstilllegung",
+      "de": "die Außerbetriebnahme",
+      "en": "taking out of service / decommissioning",
+      "el": "απόσυρση από λειτουργία",
+      "meaning_de": "Die Beendigung des Betriebs eines technischen Systems oder einer Anlage.",
+      "examples": {
+        "de": "Die Außerbetriebnahme des alten Servers muss mit der IT abgestimmt werden.",
+        "en": "Taking the old server out of service must be coordinated with IT.",
+        "el": "Η απόσυρση του παλιού διακομιστή από τη λειτουργία πρέπει να συντονιστεί με το τμήμα IT."
+      },
+      "phrase": {
+        "de": "System außer Betrieb nehmen",
+        "en": "take a system out of service",
+        "el": "θέτω σύστημα εκτός λειτουργίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Stilllegung eines Systems bedeutet nicht automatisch, dass die darauf gespeicherten Daten gelöscht wurden oder dass alle Abhängigkeiten beseitigt sind.",
+      "exercise_de": "„Vor der Stilllegung müssen wir prüfen, ob das Asset noch von anderen Systemen benötigt wird.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-795",
+      "number": 795,
+      "day": 265,
+      "date": "2026-09-22",
+      "topic": "Assetstilllegung",
+      "de": "die Stilllegungsplanung",
+      "en": "decommissioning planning",
+      "el": "σχεδιασμός απόσυρσης από λειτουργία",
+      "meaning_de": "Die Vorbereitung der sicheren Beendigung der Nutzung eines Assets.",
+      "examples": {
+        "de": "Die Stilllegungsplanung muss die Datenlöschung und bestehende Abhängigkeiten berücksichtigen.",
+        "en": "Decommissioning planning must consider data deletion and existing dependencies.",
+        "el": "Ο σχεδιασμός απόσυρσης από λειτουργία πρέπει να λαμβάνει υπόψη τη διαγραφή δεδομένων και τις υπάρχουσες εξαρτήσεις."
+      },
+      "phrase": {
+        "de": "Stilllegung planen",
+        "en": "plan decommissioning",
+        "el": "σχεδιάζω την απόσυρση από λειτουργία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Stilllegung eines Systems bedeutet nicht automatisch, dass die darauf gespeicherten Daten gelöscht wurden oder dass alle Abhängigkeiten beseitigt sind.",
+      "exercise_de": "„Vor der Stilllegung müssen wir prüfen, ob das Asset noch von anderen Systemen benötigt wird.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-796",
+      "number": 796,
+      "day": 266,
+      "date": "2026-09-23",
+      "topic": "Assetentsorgung",
+      "de": "die Assetentsorgung",
+      "en": "asset disposal",
+      "el": "διάθεση / απόρριψη περιουσιακού στοιχείου",
+      "meaning_de": "Die geregelte Entfernung eines Assets aus dem Bestand, beispielsweise durch Entsorgung oder Verwertung.",
+      "examples": {
+        "de": "Die Assetentsorgung muss Sicherheits- und Umweltanforderungen berücksichtigen.",
+        "en": "Asset disposal must consider security and environmental requirements.",
+        "el": "Η απόρριψη περιουσιακού στοιχείου πρέπει να λαμβάνει υπόψη απαιτήσεις ασφάλειας και περιβάλλοντος."
+      },
+      "phrase": {
+        "de": "Assets entsorgen",
+        "en": "dispose of assets",
+        "el": "απορρίπτω περιουσιακά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Entsorgungsnachweis und ein Datenvernichtungsnachweis können unterschiedliche Sachverhalte belegen. Die ordnungsgemäße Entsorgung eines Geräts beweist nicht automatisch die sichere Löschung seiner Daten.",
+      "exercise_de": "„Wir müssen sicherstellen, dass ausgemusterte Geräte sicher entsorgt und die erforderlichen Nachweise aufbewahrt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-797",
+      "number": 797,
+      "day": 266,
+      "date": "2026-09-23",
+      "topic": "Assetentsorgung",
+      "de": "die Wiederverwertung",
+      "en": "recycling / recovery",
+      "el": "ανακύκλωση / αξιοποίηση",
+      "meaning_de": "Die Nutzung von Materialien oder Bestandteilen eines nicht mehr benötigten Assets.",
+      "examples": {
+        "de": "Bei der Wiederverwertung technischer Geräte müssen mögliche Informationssicherheitsrisiken berücksichtigt werden.",
+        "en": "Information security risks must be considered when recycling technical equipment.",
+        "el": "Πρέπει να λαμβάνονται υπόψη οι κίνδυνοι ασφάλειας πληροφοριών κατά την ανακύκλωση τεχνικού εξοπλισμού."
+      },
+      "phrase": {
+        "de": "Geräte wiederverwerten",
+        "en": "recycle equipment",
+        "el": "ανακυκλώνω εξοπλισμό"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Entsorgungsnachweis und ein Datenvernichtungsnachweis können unterschiedliche Sachverhalte belegen. Die ordnungsgemäße Entsorgung eines Geräts beweist nicht automatisch die sichere Löschung seiner Daten.",
+      "exercise_de": "„Wir müssen sicherstellen, dass ausgemusterte Geräte sicher entsorgt und die erforderlichen Nachweise aufbewahrt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-798",
+      "number": 798,
+      "day": 266,
+      "date": "2026-09-23",
+      "topic": "Assetentsorgung",
+      "de": "der Entsorgungsnachweis",
+      "en": "disposal record / proof of disposal",
+      "el": "αποδεικτικό διάθεσης",
+      "meaning_de": "Ein Dokument, das die Durchführung einer Entsorgung belegt.",
+      "examples": {
+        "de": "Der Entsorgungsnachweis wird entsprechend den geltenden Anforderungen aufbewahrt.",
+        "en": "The disposal record is retained in accordance with applicable requirements.",
+        "el": "Το αποδεικτικό διάθεσης διατηρείται σύμφωνα με τις ισχύουσες απαιτήσεις."
+      },
+      "phrase": {
+        "de": "Entsorgung nachweisen",
+        "en": "provide proof of disposal",
+        "el": "παρέχω αποδεικτικό διάθεσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Entsorgungsnachweis und ein Datenvernichtungsnachweis können unterschiedliche Sachverhalte belegen. Die ordnungsgemäße Entsorgung eines Geräts beweist nicht automatisch die sichere Löschung seiner Daten.",
+      "exercise_de": "„Wir müssen sicherstellen, dass ausgemusterte Geräte sicher entsorgt und die erforderlichen Nachweise aufbewahrt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-799",
+      "number": 799,
+      "day": 267,
+      "date": "2026-09-24",
+      "topic": "Assetausmusterung",
+      "de": "die Ausmusterung",
+      "en": "retirement / withdrawal from service",
+      "el": "απόσυρση εξοπλισμού",
+      "meaning_de": "Die Entscheidung, ein Asset dauerhaft aus der aktiven Nutzung zu entfernen.",
+      "examples": {
+        "de": "Die Ausmusterung des alten Geräts wurde aufgrund seines technischen Zustands beschlossen.",
+        "en": "The retirement of the old device was decided based on its technical condition.",
+        "el": "Η απόσυρση του παλιού εξοπλισμού αποφασίστηκε λόγω της τεχνικής του κατάστασης."
+      },
+      "phrase": {
+        "de": "Asset ausmustern",
+        "en": "retire an asset",
+        "el": "αποσύρω περιουσιακό στοιχείο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Ende der regulären Nutzungsdauer bedeutet nicht automatisch, dass ein Asset technisch unbrauchbar ist. Sicherheitsrisiken und wirtschaftliche Aspekte müssen gemeinsam bewertet werden.",
+      "exercise_de": "„Wir müssen prüfen, ob das Asset weiterverwendet oder endgültig ausgemustert werden soll.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-800",
+      "number": 800,
+      "day": 267,
+      "date": "2026-09-24",
+      "topic": "Assetausmusterung",
+      "de": "das Nutzungsende",
+      "en": "end of use",
+      "el": "τέλος χρήσης",
+      "meaning_de": "Der Zeitpunkt, an dem ein Asset nicht mehr für seinen vorgesehenen Zweck verwendet wird.",
+      "examples": {
+        "de": "Das Nutzungsende muss im Assetmanagement berücksichtigt werden.",
+        "en": "The end of use must be considered in asset management.",
+        "el": "Το τέλος χρήσης πρέπει να λαμβάνεται υπόψη στη διαχείριση περιουσιακών στοιχείων."
+      },
+      "phrase": {
+        "de": "Nutzungsende feststellen",
+        "en": "determine the end of use",
+        "el": "καθορίζω το τέλος χρήσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Ende der regulären Nutzungsdauer bedeutet nicht automatisch, dass ein Asset technisch unbrauchbar ist. Sicherheitsrisiken und wirtschaftliche Aspekte müssen gemeinsam bewertet werden.",
+      "exercise_de": "„Wir müssen prüfen, ob das Asset weiterverwendet oder endgültig ausgemustert werden soll.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-801",
+      "number": 801,
+      "day": 267,
+      "date": "2026-09-24",
+      "topic": "Assetausmusterung",
+      "de": "die Restnutzung",
+      "en": "remaining useful life / continued use",
+      "el": "υπολειπόμενη ωφέλιμη ζωή",
+      "meaning_de": "Die noch mögliche Nutzungsdauer oder weitere Verwendung eines Assets.",
+      "examples": {
+        "de": "Vor der Ausmusterung prüfen wir, ob eine wirtschaftlich sinnvolle Restnutzung möglich ist.",
+        "en": "Before retiring the asset, we assess whether continued use would be economically reasonable.",
+        "el": "Πριν από την απόσυρση του στοιχείου, αξιολογούμε αν η συνέχιση της χρήσης του είναι οικονομικά συμφέρουσα."
+      },
+      "phrase": {
+        "de": "Restnutzung bewerten",
+        "en": "assess remaining useful life",
+        "el": "αξιολογώ την υπολειπόμενη ωφέλιμη ζωή"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Ende der regulären Nutzungsdauer bedeutet nicht automatisch, dass ein Asset technisch unbrauchbar ist. Sicherheitsrisiken und wirtschaftliche Aspekte müssen gemeinsam bewertet werden.",
+      "exercise_de": "„Wir müssen prüfen, ob das Asset weiterverwendet oder endgültig ausgemustert werden soll.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-802",
+      "number": 802,
+      "day": 268,
+      "date": "2026-09-25",
+      "topic": "Assetüberprüfung",
+      "de": "die Assetüberprüfung",
+      "en": "asset review",
+      "el": "επανεξέταση περιουσιακών στοιχείων",
+      "meaning_de": "Die regelmäßige Prüfung, ob Assetinformationen und Bewertungen weiterhin korrekt sind.",
+      "examples": {
+        "de": "Die Assetüberprüfung stellt sicher, dass die dokumentierten Informationen aktuell bleiben.",
+        "en": "The asset review helps ensure that documented information remains up to date.",
+        "el": "Η επανεξέταση περιουσιακών στοιχείων συμβάλλει στη διατήρηση των τεκμηριωμένων πληροφοριών ενημερωμένων."
+      },
+      "phrase": {
+        "de": "Assets überprüfen",
+        "en": "review assets",
+        "el": "επανεξετάζω περιουσιακά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine regelmäßige Bestandsprüfung ist nicht für jede Assetart in derselben Form sinnvoll. Bei Informationsassets können andere Überprüfungsmethoden erforderlich sein als bei physischen Geräten.",
+      "exercise_de": "„Wir müssen regelmäßig prüfen, ob die dokumentierten Assets mit dem tatsächlichen Bestand übereinstimmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-803",
+      "number": 803,
+      "day": 268,
+      "date": "2026-09-25",
+      "topic": "Assetüberprüfung",
+      "de": "die Bestandsprüfung",
+      "en": "inventory verification / stocktaking",
+      "el": "επαλήθευση απογραφής",
+      "meaning_de": "Die Überprüfung, ob der dokumentierte Bestand mit dem tatsächlichen Bestand übereinstimmt.",
+      "examples": {
+        "de": "Bei der Bestandsprüfung vergleichen wir die vorhandenen Geräte mit dem Assetregister.",
+        "en": "During inventory verification, we compare the existing equipment with the asset register.",
+        "el": "Κατά την επαλήθευση απογραφής, συγκρίνουμε τον υπάρχοντα εξοπλισμό με το μητρώο περιουσιακών στοιχείων."
+      },
+      "phrase": {
+        "de": "Bestand überprüfen",
+        "en": "verify the inventory",
+        "el": "επαληθεύω την απογραφή"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine regelmäßige Bestandsprüfung ist nicht für jede Assetart in derselben Form sinnvoll. Bei Informationsassets können andere Überprüfungsmethoden erforderlich sein als bei physischen Geräten.",
+      "exercise_de": "„Wir müssen regelmäßig prüfen, ob die dokumentierten Assets mit dem tatsächlichen Bestand übereinstimmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-804",
+      "number": 804,
+      "day": 268,
+      "date": "2026-09-25",
+      "topic": "Assetüberprüfung",
+      "de": "die Bestandsabweichung",
+      "en": "inventory discrepancy",
+      "el": "απόκλιση απογραφής",
+      "meaning_de": "Eine Abweichung zwischen dokumentiertem und tatsächlichem Assetbestand.",
+      "examples": {
+        "de": "Eine Bestandsabweichung muss untersucht und angemessen korrigiert werden.",
+        "en": "An inventory discrepancy must be investigated and appropriately corrected.",
+        "el": "Μια απόκλιση απογραφής πρέπει να διερευνάται και να διορθώνεται κατάλληλα."
+      },
+      "phrase": {
+        "de": "Bestandsabweichung klären",
+        "en": "resolve an inventory discrepancy",
+        "el": "επιλύω απόκλιση απογραφής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine regelmäßige Bestandsprüfung ist nicht für jede Assetart in derselben Form sinnvoll. Bei Informationsassets können andere Überprüfungsmethoden erforderlich sein als bei physischen Geräten.",
+      "exercise_de": "„Wir müssen regelmäßig prüfen, ob die dokumentierten Assets mit dem tatsächlichen Bestand übereinstimmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-805",
+      "number": 805,
+      "day": 269,
+      "date": "2026-09-26",
+      "topic": "Assetrisiken",
+      "de": "das Assetrisiko",
+      "en": "asset-related risk",
+      "el": "κίνδυνος σχετικός με περιουσιακό στοιχείο",
+      "meaning_de": "Ein Risiko, das mit einem Asset oder seiner Nutzung verbunden ist.",
+      "examples": {
+        "de": "Die Risiken kritischer Assets müssen bei der Informationssicherheitsbewertung berücksichtigt werden.",
+        "en": "Risks associated with critical assets must be considered during the information security assessment.",
+        "el": "Οι κίνδυνοι που σχετίζονται με κρίσιμα περιουσιακά στοιχεία πρέπει να λαμβάνονται υπόψη κατά την αξιολόγηση ασφάλειας πληροφοριών."
+      },
+      "phrase": {
+        "de": "Assetrisiken bewerten",
+        "en": "assess asset-related risks",
+        "el": "αξιολογώ κινδύνους περιουσιακών στοιχείων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein hoher Assetwert bedeutet nicht automatisch ein hohes Informationssicherheitsrisiko. Für die Risikobewertung müssen mögliche Ereignisse, Auswirkungen und bestehende Kontrollen betrachtet werden.",
+      "exercise_de": "„Wir müssen die Risiken kritischer Assets bewerten und geeignete Schutzmaßnahmen festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-806",
+      "number": 806,
+      "day": 269,
+      "date": "2026-09-26",
+      "topic": "Assetrisiken",
+      "de": "die Assetgefährdung",
+      "en": "threat to an asset / asset exposure",
+      "el": "απειλή για περιουσιακό στοιχείο",
+      "meaning_de": "Eine mögliche Beeinträchtigung eines Assets durch eine Bedrohung.",
+      "examples": {
+        "de": "Eine unzureichende Kühlung kann eine Gefährdung für kritische IT-Assets darstellen.",
+        "en": "Inadequate cooling can represent a threat to critical IT assets.",
+        "el": "Η ανεπαρκής ψύξη μπορεί να αποτελεί απειλή για κρίσιμα περιουσιακά στοιχεία πληροφορικής."
+      },
+      "phrase": {
+        "de": "Gefährdungen identifizieren",
+        "en": "identify threats to assets",
+        "el": "εντοπίζω απειλές για περιουσιακά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein hoher Assetwert bedeutet nicht automatisch ein hohes Informationssicherheitsrisiko. Für die Risikobewertung müssen mögliche Ereignisse, Auswirkungen und bestehende Kontrollen betrachtet werden.",
+      "exercise_de": "„Wir müssen die Risiken kritischer Assets bewerten und geeignete Schutzmaßnahmen festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-807",
+      "number": 807,
+      "day": 269,
+      "date": "2026-09-26",
+      "topic": "Assetrisiken",
+      "de": "die Assetschutzmaßnahme",
+      "en": "asset protection measure / asset security control",
+      "el": "μέτρο προστασίας περιουσιακού στοιχείου",
+      "meaning_de": "Eine Maßnahme zum Schutz eines Assets vor relevanten Risiken.",
+      "examples": {
+        "de": "Die geeignete Assetschutzmaßnahme hängt vom Schutzbedarf und den identifizierten Risiken ab.",
+        "en": "The appropriate asset protection measure depends on the protection requirements and identified risks.",
+        "el": "Το κατάλληλο μέτρο προστασίας περιουσιακού στοιχείου εξαρτάται από τις ανάγκες προστασίας και τους εντοπισμένους κινδύνους."
+      },
+      "phrase": {
+        "de": "Assets schützen",
+        "en": "protect assets",
+        "el": "προστατεύω περιουσιακά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein hoher Assetwert bedeutet nicht automatisch ein hohes Informationssicherheitsrisiko. Für die Risikobewertung müssen mögliche Ereignisse, Auswirkungen und bestehende Kontrollen betrachtet werden.",
+      "exercise_de": "„Wir müssen die Risiken kritischer Assets bewerten und geeignete Schutzmaßnahmen festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-808",
+      "number": 808,
+      "day": 270,
+      "date": "2026-09-27",
+      "topic": "Asset-Compliance",
+      "de": "die Asset-Compliance",
+      "en": "asset compliance / compliance of assets",
+      "el": "συμμόρφωση περιουσιακών στοιχείων",
+      "meaning_de": "Die Einhaltung relevanter Anforderungen bei der Verwaltung und Nutzung von Assets.",
+      "examples": {
+        "de": "Die Asset-Compliance umfasst die Einhaltung relevanter Sicherheits- und Betriebsanforderungen.",
+        "en": "Asset compliance includes meeting relevant security and operational requirements.",
+        "el": "Η συμμόρφωση περιουσιακών στοιχείων περιλαμβάνει την τήρηση σχετικών απαιτήσεων ασφάλειας και λειτουργίας."
+      },
+      "phrase": {
+        "de": "Asset-Compliance bewerten",
+        "en": "assess asset compliance",
+        "el": "αξιολογώ τη συμμόρφωση περιουσιακών στοιχείων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Assetregister allein beweist nicht, dass sämtliche Sicherheits- und Betriebsanforderungen erfüllt werden. Je nach Anforderung können weitere Nachweise notwendig sein.",
+      "exercise_de": "„Wir müssen nachweisen können, dass die relevanten Anforderungen über den Asset-Lebenszyklus berücksichtigt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-809",
+      "number": 809,
+      "day": 270,
+      "date": "2026-09-27",
+      "topic": "Asset-Compliance",
+      "de": "die Assetanforderung",
+      "en": "asset requirement",
+      "el": "απαίτηση περιουσιακού στοιχείου",
+      "meaning_de": "Eine Anforderung, die für ein bestimmtes Asset oder eine Assetkategorie gilt.",
+      "examples": {
+        "de": "Die Assetanforderungen müssen bei Beschaffung, Betrieb und Stilllegung berücksichtigt werden.",
+        "en": "Asset requirements must be considered during procurement, operation and decommissioning.",
+        "el": "Οι απαιτήσεις περιουσιακών στοιχείων πρέπει να λαμβάνονται υπόψη κατά την προμήθεια, τη λειτουργία και την απόσυρση."
+      },
+      "phrase": {
+        "de": "Assetanforderungen festlegen",
+        "en": "define asset requirements",
+        "el": "καθορίζω απαιτήσεις περιουσιακών στοιχείων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Assetregister allein beweist nicht, dass sämtliche Sicherheits- und Betriebsanforderungen erfüllt werden. Je nach Anforderung können weitere Nachweise notwendig sein.",
+      "exercise_de": "„Wir müssen nachweisen können, dass die relevanten Anforderungen über den Asset-Lebenszyklus berücksichtigt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-810",
+      "number": 810,
+      "day": 270,
+      "date": "2026-09-27",
+      "topic": "Asset-Compliance",
+      "de": "der Assetnachweis",
+      "en": "asset record / evidence relating to an asset",
+      "el": "αποδεικτικό στοιχείο περιουσιακού στοιχείου",
+      "meaning_de": "Eine Information, die einen relevanten Sachverhalt über ein Asset belegt.",
+      "examples": {
+        "de": "Für die Wartung kritischer Anlagen müssen geeignete Assetnachweise verfügbar sein.",
+        "en": "Appropriate asset records must be available for the maintenance of critical equipment.",
+        "el": "Πρέπει να υπάρχουν κατάλληλα αποδεικτικά στοιχεία περιουσιακών στοιχείων σχετικά με τη συντήρηση κρίσιμου εξοπλισμού."
+      },
+      "phrase": {
+        "de": "Nachweise bereitstellen",
+        "en": "provide evidence",
+        "el": "παρέχω αποδεικτικά στοιχεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Assetregister allein beweist nicht, dass sämtliche Sicherheits- und Betriebsanforderungen erfüllt werden. Je nach Anforderung können weitere Nachweise notwendig sein.",
+      "exercise_de": "„Wir müssen nachweisen können, dass die relevanten Anforderungen über den Asset-Lebenszyklus berücksichtigt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-811",
+      "number": 811,
+      "day": 271,
+      "date": "2026-09-28",
+      "topic": "Assetmanagementverfahren",
+      "de": "das Assetmanagementverfahren",
+      "en": "asset management procedure",
+      "el": "διαδικασία διαχείρισης περιουσιακών στοιχείων",
+      "meaning_de": "Eine festgelegte Vorgehensweise oder ein organisatorischer Rahmen für die Verwaltung von Assets.",
+      "examples": {
+        "de": "Unser Assetmanagementverfahren definiert gemeinsame Anforderungen für die beteiligten Fachbereiche.",
+        "en": "Our asset management procedure defines common requirements for the departments involved.",
+        "el": "Η διαδικασία διαχείρισης περιουσιακών στοιχείων μας καθορίζει κοινές απαιτήσεις για τα εμπλεκόμενα τμήματα."
+      },
+      "phrase": {
+        "de": "Assetmanagementverfahren entwickeln",
+        "en": "develop an asset management procedure",
+        "el": "αναπτύσσω διαδικασία διαχείρισης περιουσιακών στοιχείων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein übergeordnetes Assetmanagementverfahren sollte nicht sämtliche operativen Arbeitsschritte der Fachbereiche vorgeben. Die richtige Dokumentenebene ist entscheidend, um Doppelungen und unnötige Bürokratie zu vermeiden.",
+      "exercise_de": "„Das Verfahren definiert den gemeinsamen Rahmen, während die Fachbereiche ihre operativen Prozesse selbst gestalten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-812",
+      "number": 812,
+      "day": 271,
+      "date": "2026-09-28",
+      "topic": "Assetmanagementverfahren",
+      "de": "der übergeordnete Rahmen",
+      "en": "overarching framework",
+      "el": "γενικό πλαίσιο",
+      "meaning_de": "Eine gemeinsame Struktur aus Grundsätzen und Anforderungen, die für mehrere Bereiche gilt.",
+      "examples": {
+        "de": "Das Verfahren soll einen übergeordneten Rahmen für die Assetverwaltung bereitstellen.",
+        "en": "The procedure is intended to provide an overarching framework for asset management.",
+        "el": "Η διαδικασία αποσκοπεί στην παροχή ενός γενικού πλαισίου για τη διαχείριση περιουσιακών στοιχείων."
+      },
+      "phrase": {
+        "de": "Rahmen festlegen",
+        "en": "establish a framework",
+        "el": "καθορίζω ένα πλαίσιο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein übergeordnetes Assetmanagementverfahren sollte nicht sämtliche operativen Arbeitsschritte der Fachbereiche vorgeben. Die richtige Dokumentenebene ist entscheidend, um Doppelungen und unnötige Bürokratie zu vermeiden.",
+      "exercise_de": "„Das Verfahren definiert den gemeinsamen Rahmen, während die Fachbereiche ihre operativen Prozesse selbst gestalten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-813",
+      "number": 813,
+      "day": 271,
+      "date": "2026-09-28",
+      "topic": "Assetmanagementverfahren",
+      "de": "die bereichsspezifische Umsetzung",
+      "en": "department-specific implementation",
+      "el": "εφαρμογή προσαρμοσμένη στο τμήμα",
+      "meaning_de": "Die praktische Umsetzung gemeinsamer Anforderungen entsprechend den Aufgaben eines Fachbereichs.",
+      "examples": {
+        "de": "Die bereichsspezifische Umsetzung erfolgt durch die jeweils zuständigen Abteilungen.",
+        "en": "Department-specific implementation is carried out by the respective responsible departments.",
+        "el": "Η εφαρμογή προσαρμοσμένη στο τμήμα πραγματοποιείται από τα αντίστοιχα αρμόδια τμήματα."
+      },
+      "phrase": {
+        "de": "Anforderungen bereichsspezifisch umsetzen",
+        "en": "implement requirements at department level",
+        "el": "εφαρμόζω απαιτήσεις σε επίπεδο τμήματος"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein übergeordnetes Assetmanagementverfahren sollte nicht sämtliche operativen Arbeitsschritte der Fachbereiche vorgeben. Die richtige Dokumentenebene ist entscheidend, um Doppelungen und unnötige Bürokratie zu vermeiden.",
+      "exercise_de": "„Das Verfahren definiert den gemeinsamen Rahmen, während die Fachbereiche ihre operativen Prozesse selbst gestalten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-814",
+      "number": 814,
+      "day": 272,
+      "date": "2026-09-29",
+      "topic": "Assetmanagementqualität",
+      "de": "die Assetdatenqualität",
+      "en": "asset data quality",
+      "el": "ποιότητα δεδομένων περιουσιακών στοιχείων",
+      "meaning_de": "Die Zuverlässigkeit, Vollständigkeit und Aktualität der Informationen über Assets.",
+      "examples": {
+        "de": "Eine hohe Assetdatenqualität unterstützt fundierte Entscheidungen im Risikomanagement.",
+        "en": "High asset data quality supports informed risk management decisions.",
+        "el": "Η υψηλή ποιότητα δεδομένων περιουσιακών στοιχείων υποστηρίζει τεκμηριωμένες αποφάσεις διαχείρισης κινδύνων."
+      },
+      "phrase": {
+        "de": "Assetdatenqualität verbessern",
+        "en": "improve asset data quality",
+        "el": "βελτιώνω την ποιότητα δεδομένων περιουσιακών στοιχείων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine hohe Anzahl registrierter Assets bedeutet nicht automatisch ein wirksames Assetmanagement. Entscheidend ist, ob die Informationen für Betrieb, Risikomanagement und Entscheidungen geeignet sind.",
+      "exercise_de": "„Wir müssen die Qualität unserer Assetinformationen verbessern und die Wirksamkeit des Assetmanagements überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-815",
+      "number": 815,
+      "day": 272,
+      "date": "2026-09-29",
+      "topic": "Assetmanagementqualität",
+      "de": "die Assetmanagementkennzahl",
+      "en": "asset management metric",
+      "el": "δείκτης διαχείρισης περιουσιακών στοιχείων",
+      "meaning_de": "Eine Kennzahl zur Bewertung bestimmter Aspekte des Assetmanagements.",
+      "examples": {
+        "de": "Der Anteil vollständig erfasster kritischer Assets kann eine Assetmanagementkennzahl sein.",
+        "en": "The proportion of fully recorded critical assets can be an asset management metric.",
+        "el": "Το ποσοστό των πλήρως καταγεγραμμένων κρίσιμων περιουσιακών στοιχείων μπορεί να αποτελεί δείκτη διαχείρισης περιουσιακών στοιχείων."
+      },
+      "phrase": {
+        "de": "Kennzahlen definieren",
+        "en": "define metrics",
+        "el": "καθορίζω δείκτες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine hohe Anzahl registrierter Assets bedeutet nicht automatisch ein wirksames Assetmanagement. Entscheidend ist, ob die Informationen für Betrieb, Risikomanagement und Entscheidungen geeignet sind.",
+      "exercise_de": "„Wir müssen die Qualität unserer Assetinformationen verbessern und die Wirksamkeit des Assetmanagements überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-816",
+      "number": 816,
+      "day": 272,
+      "date": "2026-09-29",
+      "topic": "Assetmanagementqualität",
+      "de": "die Assetmanagementwirksamkeit",
+      "en": "asset management effectiveness",
+      "el": "αποτελεσματικότητα διαχείρισης περιουσιακών στοιχείων",
+      "meaning_de": "Das Ausmaß, in dem das Assetmanagement seine vorgesehenen Ziele erreicht.",
+      "examples": {
+        "de": "Wir überprüfen regelmäßig die Assetmanagementwirksamkeit anhand geeigneter Kriterien.",
+        "en": "We regularly assess asset management effectiveness using appropriate criteria.",
+        "el": "Αξιολογούμε τακτικά την αποτελεσματικότητα διαχείρισης περιουσιακών στοιχείων βάσει κατάλληλων κριτηρίων."
+      },
+      "phrase": {
+        "de": "Wirksamkeit bewerten",
+        "en": "assess effectiveness",
+        "el": "αξιολογώ την αποτελεσματικότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine hohe Anzahl registrierter Assets bedeutet nicht automatisch ein wirksames Assetmanagement. Entscheidend ist, ob die Informationen für Betrieb, Risikomanagement und Entscheidungen geeignet sind.",
+      "exercise_de": "„Wir müssen die Qualität unserer Assetinformationen verbessern und die Wirksamkeit des Assetmanagements überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-817",
+      "number": 817,
+      "day": 273,
+      "date": "2026-09-30",
+      "topic": "Kontinuierliche Verbesserung des Assetmanagements",
+      "de": "die Assetmanagementverbesserung",
+      "en": "asset management improvement",
+      "el": "βελτίωση διαχείρισης περιουσιακών στοιχείων",
+      "meaning_de": "Eine gezielte Weiterentwicklung der Prozesse und Maßnahmen des Assetmanagements.",
+      "examples": {
+        "de": "Die Assetmanagementverbesserung soll die Transparenz und Nachvollziehbarkeit unserer Assetinformationen erhöhen.",
+        "en": "Asset management improvement is intended to increase the transparency and traceability of our asset information.",
+        "el": "Η βελτίωση διαχείρισης περιουσιακών στοιχείων αποσκοπεί στην αύξηση της διαφάνειας και της ιχνηλασιμότητας των πληροφοριών μας."
+      },
+      "phrase": {
+        "de": "Assetmanagement verbessern",
+        "en": "improve asset management",
+        "el": "βελτιώνω τη διαχείριση περιουσιακών στοιχείων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein hoher Reifegrad bedeutet nicht, möglichst viele Prozesse und Dokumente zu besitzen. Entscheidend ist, dass die erforderlichen Tätigkeiten zuverlässig, wirtschaftlich und nachvollziehbar durchgeführt werden.",
+      "exercise_de": "„Wir möchten unser Assetmanagement vereinfachen und gleichzeitig die Qualität und Nachvollziehbarkeit verbessern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-818",
+      "number": 818,
+      "day": 273,
+      "date": "2026-09-30",
+      "topic": "Kontinuierliche Verbesserung des Assetmanagements",
+      "de": "die Prozessvereinfachung",
+      "en": "process simplification",
+      "el": "απλοποίηση διαδικασιών",
+      "meaning_de": "Die Reduzierung unnötiger Arbeitsschritte und Komplexität innerhalb eines Prozesses.",
+      "examples": {
+        "de": "Eine gezielte Prozessvereinfachung kann den administrativen Aufwand im Assetmanagement reduzieren.",
+        "en": "Targeted process simplification can reduce administrative effort in asset management.",
+        "el": "Η στοχευμένη απλοποίηση διαδικασιών μπορεί να μειώσει τον διοικητικό φόρτο στη διαχείριση περιουσιακών στοιχείων."
+      },
+      "phrase": {
+        "de": "Prozesse vereinfachen",
+        "en": "simplify processes",
+        "el": "απλοποιώ διαδικασίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein hoher Reifegrad bedeutet nicht, möglichst viele Prozesse und Dokumente zu besitzen. Entscheidend ist, dass die erforderlichen Tätigkeiten zuverlässig, wirtschaftlich und nachvollziehbar durchgeführt werden.",
+      "exercise_de": "„Wir möchten unser Assetmanagement vereinfachen und gleichzeitig die Qualität und Nachvollziehbarkeit verbessern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-819",
+      "number": 819,
+      "day": 273,
+      "date": "2026-09-30",
+      "topic": "Kontinuierliche Verbesserung des Assetmanagements",
+      "de": "die Assetmanagementreife",
+      "en": "asset management maturity",
+      "el": "ωριμότητα διαχείρισης περιουσιακών στοιχείων",
+      "meaning_de": "Der Entwicklungsstand der Assetmanagementprozesse und ihrer organisatorischen Integration.",
+      "examples": {
+        "de": "Ein wirksames Assetmanagement stellt sicher, dass relevante Assets identifiziert, angemessen bewertet, über ihren Lebenszyklus verwaltet und entsprechend ihren Risiken und Schutzanforderungen geschützt werden.",
+        "en": "Effective asset management ensures that relevant assets are identified, appropriately assessed, managed throughout their lifecycle and protected according to their risks and protection requirements.",
+        "el": "Η αποτελεσματική διαχείριση περιουσιακών στοιχείων διασφαλίζει ότι τα σχετικά περιουσιακά στοιχεία αναγνωρίζονται, αξιολογούνται κατάλληλα, διαχειρίζονται σε όλο τον κύκλο ζωής τους και προστατεύονται σύμφωνα με τους κινδύνους και τις απαιτήσεις προστασίας τους."
+      },
+      "phrase": {
+        "de": "Reifegrad bewerten",
+        "en": "assess maturity",
+        "el": "αξιολογώ το επίπεδο ωριμότητας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein hoher Reifegrad bedeutet nicht, möglichst viele Prozesse und Dokumente zu besitzen. Entscheidend ist, dass die erforderlichen Tätigkeiten zuverlässig, wirtschaftlich und nachvollziehbar durchgeführt werden.",
+      "exercise_de": "„Wir möchten unser Assetmanagement vereinfachen und gleichzeitig die Qualität und Nachvollziehbarkeit verbessern.“",
+      "exercise_solution_en": null
+    }
+  ]
+}

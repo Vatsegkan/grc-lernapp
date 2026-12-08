@@ -1,0 +1,2625 @@
+{
+  "metadata": {
+    "month": "2026-05",
+    "entries": 93,
+    "days": 31,
+    "sequential_ids": true,
+    "three_per_day": true,
+    "issue_counts": {
+      "exercise_solution_not_in_source": 93
+    },
+    "review_scope": "automated structural validation; manual legal and translation validation outstanding",
+    "items_requiring_attention": [],
+    "editorial_observations": [
+      "Review recurring governance and management terminology across months.",
+      "Decision paper and decision-making authority are context-dependent translations.",
+      "Exercise answer keys are not present in the source and must be authored and reviewed."
+    ]
+  },
+  "entries": [
+    {
+      "id": "VOC-2026-361",
+      "number": 361,
+      "day": 121,
+      "date": "2026-05-01",
+      "topic": "Informationssicherheitsmanagement",
+      "de": "das Informationssicherheitsmanagementsystem",
+      "en": "information security management system (ISMS)",
+      "el": "σύστημα διαχείρισης ασφάλειας πληροφοριών",
+      "meaning_de": "Ein Managementsystem zur systematischen Steuerung und kontinuierlichen Verbesserung der Informationssicherheit.",
+      "examples": {
+        "de": "Unser Informationssicherheitsmanagementsystem unterstützt die systematische Behandlung von Informationssicherheitsrisiken.",
+        "en": "Our information security management system supports the systematic treatment of information security risks.",
+        "el": "Το σύστημα διαχείρισης ασφάλειας πληροφοριών μας υποστηρίζει τη συστηματική αντιμετώπιση κινδύνων ασφάλειας πληροφοριών."
+      },
+      "phrase": {
+        "de": "ein ISMS betreiben",
+        "en": "operate an ISMS",
+        "el": "λειτουργώ ένα σύστημα διαχείρισης ασφάλειας πληροφοριών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein ISMS ist nicht einfach eine Sammlung von Richtlinien. Entscheidend ist das Zusammenspiel von Führung, Prozessen, Risikomanagement, Kontrollen und Verbesserung.",
+      "exercise_de": "„Unser ISMS soll sicherstellen, dass Informationssicherheitsrisiken systematisch behandelt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-362",
+      "number": 362,
+      "day": 121,
+      "date": "2026-05-01",
+      "topic": "Informationssicherheitsmanagement",
+      "de": "der Managementsystemansatz",
+      "en": "management system approach",
+      "el": "προσέγγιση συστήματος διαχείρισης",
+      "meaning_de": "Eine strukturierte Vorgehensweise, bei der Ziele, Prozesse, Verantwortlichkeiten und Verbesserungen miteinander verbunden werden.",
+      "examples": {
+        "de": "Der Managementsystemansatz hilft uns, Informationssicherheit in die Unternehmensprozesse zu integrieren.",
+        "en": "The management system approach helps us integrate information security into business processes.",
+        "el": "Η προσέγγιση συστήματος διαχείρισης μας βοηθά να ενσωματώσουμε την ασφάλεια πληροφοριών στις επιχειρησιακές διαδικασίες."
+      },
+      "phrase": {
+        "de": "Managementsystemansatz anwenden",
+        "en": "apply a management system approach",
+        "el": "εφαρμόζω προσέγγιση συστήματος διαχείρισης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein ISMS ist nicht einfach eine Sammlung von Richtlinien. Entscheidend ist das Zusammenspiel von Führung, Prozessen, Risikomanagement, Kontrollen und Verbesserung.",
+      "exercise_de": "„Unser ISMS soll sicherstellen, dass Informationssicherheitsrisiken systematisch behandelt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-363",
+      "number": 363,
+      "day": 121,
+      "date": "2026-05-01",
+      "topic": "Informationssicherheitsmanagement",
+      "de": "die Systematik",
+      "en": "systematic approach / structured methodology",
+      "el": "συστηματική προσέγγιση",
+      "meaning_de": "Eine nachvollziehbare und einheitliche Vorgehensweise.",
+      "examples": {
+        "de": "Eine klare Systematik erleichtert die Umsetzung und Überprüfung unserer Sicherheitsanforderungen.",
+        "en": "A systematic approach makes it easier to implement and review our security requirements.",
+        "el": "Μια σαφής συστηματική προσέγγιση διευκολύνει την εφαρμογή και την επανεξέταση των απαιτήσεων ασφαλείας μας."
+      },
+      "phrase": {
+        "de": "systematisch vorgehen",
+        "en": "take a systematic approach",
+        "el": "ενεργώ συστηματικά"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein ISMS ist nicht einfach eine Sammlung von Richtlinien. Entscheidend ist das Zusammenspiel von Führung, Prozessen, Risikomanagement, Kontrollen und Verbesserung.",
+      "exercise_de": "„Unser ISMS soll sicherstellen, dass Informationssicherheitsrisiken systematisch behandelt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-364",
+      "number": 364,
+      "day": 122,
+      "date": "2026-05-02",
+      "topic": "Kontext der Organisation",
+      "de": "der Organisationskontext",
+      "en": "organizational context / context of the organization",
+      "el": "πλαίσιο του οργανισμού",
+      "meaning_de": "Die internen und externen Umstände, die die Organisation und ihre Ziele beeinflussen.",
+      "examples": {
+        "de": "Der Organisationskontext muss bei der Gestaltung des ISMS berücksichtigt werden.",
+        "en": "The organizational context must be considered when designing the ISMS.",
+        "el": "Το πλαίσιο του οργανισμού πρέπει να λαμβάνεται υπόψη κατά τον σχεδιασμό του ISMS."
+      },
+      "phrase": {
+        "de": "Organisationskontext bestimmen",
+        "en": "determine the organizational context",
+        "el": "καθορίζω το πλαίσιο του οργανισμού"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 4.1, verlangt die Bestimmung relevanter interner und externer Themen. Das bedeutet nicht automatisch, dass eine umfangreiche SWOT-Analyse vorgeschrieben ist.",
+      "exercise_de": "„Wir müssen interne und externe Themen identifizieren, die unser ISMS beeinflussen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-365",
+      "number": 365,
+      "day": 122,
+      "date": "2026-05-02",
+      "topic": "Kontext der Organisation",
+      "de": "das interne Thema",
+      "en": "internal issue",
+      "el": "εσωτερικό ζήτημα",
+      "meaning_de": "Ein organisationsinterner Umstand, der die Zielerreichung beeinflussen kann.",
+      "examples": {
+        "de": "Begrenzte personelle Ressourcen können ein relevantes internes Thema für unser ISMS sein.",
+        "en": "Limited staffing can be a relevant internal issue for our ISMS.",
+        "el": "Οι περιορισμένοι ανθρώπινοι πόροι μπορεί να αποτελούν σημαντικό εσωτερικό ζήτημα για το ISMS μας."
+      },
+      "phrase": {
+        "de": "interne Themen identifizieren",
+        "en": "identify internal issues",
+        "el": "εντοπίζω εσωτερικά ζητήματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 4.1, verlangt die Bestimmung relevanter interner und externer Themen. Das bedeutet nicht automatisch, dass eine umfangreiche SWOT-Analyse vorgeschrieben ist.",
+      "exercise_de": "„Wir müssen interne und externe Themen identifizieren, die unser ISMS beeinflussen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-366",
+      "number": 366,
+      "day": 122,
+      "date": "2026-05-02",
+      "topic": "Kontext der Organisation",
+      "de": "das externe Thema",
+      "en": "external issue",
+      "el": "εξωτερικό ζήτημα",
+      "meaning_de": "Ein außerhalb der Organisation liegender Umstand, der ihre Ziele beeinflussen kann.",
+      "examples": {
+        "de": "Neue regulatorische Entwicklungen können ein relevantes externes Thema darstellen.",
+        "en": "New regulatory developments can represent a relevant external issue.",
+        "el": "Νέες κανονιστικές εξελίξεις μπορεί να αποτελούν σημαντικό εξωτερικό ζήτημα."
+      },
+      "phrase": {
+        "de": "externe Themen bewerten",
+        "en": "assess external issues",
+        "el": "αξιολογώ εξωτερικά ζητήματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 4.1, verlangt die Bestimmung relevanter interner und externer Themen. Das bedeutet nicht automatisch, dass eine umfangreiche SWOT-Analyse vorgeschrieben ist.",
+      "exercise_de": "„Wir müssen interne und externe Themen identifizieren, die unser ISMS beeinflussen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-367",
+      "number": 367,
+      "day": 123,
+      "date": "2026-05-03",
+      "topic": "Interessierte Parteien",
+      "de": "die interessierte Partei",
+      "en": "interested party",
+      "el": "ενδιαφερόμενο μέρος",
+      "meaning_de": "Eine Person oder Organisation, die Entscheidungen oder Tätigkeiten beeinflussen kann oder davon betroffen ist.",
+      "examples": {
+        "de": "Kunden und Aufsichtsbehörden können relevante interessierte Parteien unseres ISMS sein.",
+        "en": "Customers and regulatory authorities can be relevant interested parties of our ISMS.",
+        "el": "Οι πελάτες και οι εποπτικές αρχές μπορεί να αποτελούν σχετικά ενδιαφερόμενα μέρη του ISMS μας."
+      },
+      "phrase": {
+        "de": "interessierte Parteien bestimmen",
+        "en": "determine interested parties",
+        "el": "προσδιορίζω ενδιαφερόμενα μέρη"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Erwartung einer interessierten Partei wird automatisch zu einer verbindlichen Anforderung. Die Organisation muss bestimmen, welche Anforderungen für das ISMS relevant sind.",
+      "exercise_de": "„Wir müssen die relevanten interessierten Parteien und ihre Anforderungen bestimmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-368",
+      "number": 368,
+      "day": 123,
+      "date": "2026-05-03",
+      "topic": "Interessierte Parteien",
+      "de": "das Erfordernis",
+      "en": "need",
+      "el": "ανάγκη",
+      "meaning_de": "Etwas, das eine interessierte Partei benötigt.",
+      "examples": {
+        "de": "Wir müssen die relevanten Erfordernisse unserer Kunden verstehen.",
+        "en": "We must understand the relevant needs of our customers.",
+        "el": "Πρέπει να κατανοήσουμε τις σχετικές ανάγκες των πελατών μας."
+      },
+      "phrase": {
+        "de": "Erfordernisse ermitteln",
+        "en": "identify needs",
+        "el": "εντοπίζω ανάγκες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Erwartung einer interessierten Partei wird automatisch zu einer verbindlichen Anforderung. Die Organisation muss bestimmen, welche Anforderungen für das ISMS relevant sind.",
+      "exercise_de": "„Wir müssen die relevanten interessierten Parteien und ihre Anforderungen bestimmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-369",
+      "number": 369,
+      "day": 123,
+      "date": "2026-05-03",
+      "topic": "Interessierte Parteien",
+      "de": "die Anspruchsgruppe",
+      "en": "stakeholder group",
+      "el": "ομάδα ενδιαφερομένων μερών",
+      "meaning_de": "Eine Gruppe mit gemeinsamen Interessen oder Erwartungen gegenüber einer Organisation.",
+      "examples": {
+        "de": "Unterschiedliche Anspruchsgruppen können unterschiedliche Sicherheitsanforderungen haben.",
+        "en": "Different stakeholder groups may have different security requirements.",
+        "el": "Διαφορετικές ομάδες ενδιαφερομένων μερών μπορεί να έχουν διαφορετικές απαιτήσεις ασφάλειας."
+      },
+      "phrase": {
+        "de": "Anspruchsgruppen berücksichtigen",
+        "en": "consider stakeholder groups",
+        "el": "λαμβάνω υπόψη ομάδες ενδιαφερομένων μερών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Erwartung einer interessierten Partei wird automatisch zu einer verbindlichen Anforderung. Die Organisation muss bestimmen, welche Anforderungen für das ISMS relevant sind.",
+      "exercise_de": "„Wir müssen die relevanten interessierten Parteien und ihre Anforderungen bestimmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-370",
+      "number": 370,
+      "day": 124,
+      "date": "2026-05-04",
+      "topic": "Geltungsbereich des ISMS",
+      "de": "die Geltungsbereichsdefinition",
+      "en": "scope definition",
+      "el": "καθορισμός πεδίου εφαρμογής",
+      "meaning_de": "Die Festlegung, welche Organisationseinheiten, Tätigkeiten und Bereiche vom Managementsystem umfasst werden.",
+      "examples": {
+        "de": "Die Geltungsbereichsdefinition muss die relevanten Schnittstellen berücksichtigen.",
+        "en": "The scope definition must consider the relevant interfaces.",
+        "el": "Ο καθορισμός του πεδίου εφαρμογής πρέπει να λαμβάνει υπόψη τα σχετικά σημεία διασύνδεσης."
+      },
+      "phrase": {
+        "de": "Geltungsbereich definieren",
+        "en": "define the scope",
+        "el": "καθορίζω το πεδίο εφαρμογής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein ISMS-Geltungsbereich darf nicht allein danach festgelegt werden, welche Bereiche besonders leicht zu zertifizieren sind. Relevante Schnittstellen und Abhängigkeiten müssen berücksichtigt werden.",
+      "exercise_de": "„Der Geltungsbereich muss eindeutig definiert und dokumentiert werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-371",
+      "number": 371,
+      "day": 124,
+      "date": "2026-05-04",
+      "topic": "Geltungsbereich des ISMS",
+      "de": "die Systemgrenze",
+      "en": "system boundary",
+      "el": "όριο συστήματος",
+      "meaning_de": "Eine Abgrenzung, die beschreibt, welche Bestandteile zu einem betrachteten System gehören.",
+      "examples": {
+        "de": "Die Systemgrenze muss bei der Risikobewertung eindeutig sein.",
+        "en": "The system boundary must be clearly defined during the risk assessment.",
+        "el": "Το όριο του συστήματος πρέπει να είναι σαφώς καθορισμένο κατά την αξιολόγηση κινδύνου."
+      },
+      "phrase": {
+        "de": "Systemgrenzen festlegen",
+        "en": "define system boundaries",
+        "el": "καθορίζω όρια συστήματος"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein ISMS-Geltungsbereich darf nicht allein danach festgelegt werden, welche Bereiche besonders leicht zu zertifizieren sind. Relevante Schnittstellen und Abhängigkeiten müssen berücksichtigt werden.",
+      "exercise_de": "„Der Geltungsbereich muss eindeutig definiert und dokumentiert werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-372",
+      "number": 372,
+      "day": 124,
+      "date": "2026-05-04",
+      "topic": "Geltungsbereich des ISMS",
+      "de": "die Abgrenzung",
+      "en": "delimitation / distinction / scope boundary",
+      "el": "οριοθέτηση / διάκριση",
+      "meaning_de": "Die eindeutige Unterscheidung zwischen Bereichen, Aufgaben oder Verantwortlichkeiten.",
+      "examples": {
+        "de": "Eine klare Abgrenzung der Verantwortlichkeiten verhindert Missverständnisse.",
+        "en": "A clear distinction between responsibilities prevents misunderstandings.",
+        "el": "Η σαφής διάκριση των αρμοδιοτήτων αποτρέπει παρεξηγήσεις."
+      },
+      "phrase": {
+        "de": "Verantwortlichkeiten abgrenzen",
+        "en": "distinguish responsibilities",
+        "el": "διαχωρίζω αρμοδιότητες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein ISMS-Geltungsbereich darf nicht allein danach festgelegt werden, welche Bereiche besonders leicht zu zertifizieren sind. Relevante Schnittstellen und Abhängigkeiten müssen berücksichtigt werden.",
+      "exercise_de": "„Der Geltungsbereich muss eindeutig definiert und dokumentiert werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-373",
+      "number": 373,
+      "day": 125,
+      "date": "2026-05-05",
+      "topic": "Führung und Verpflichtung",
+      "de": "die Führungsverantwortung",
+      "en": "leadership responsibility",
+      "el": "ευθύνη ηγεσίας",
+      "meaning_de": "Die Verantwortung der Führung für die Ausrichtung und Unterstützung des Managementsystems.",
+      "examples": {
+        "de": "Die Führungsverantwortung ist ein wesentlicher Bestandteil eines wirksamen ISMS.",
+        "en": "Leadership responsibility is an essential element of an effective ISMS.",
+        "el": "Η ευθύνη ηγεσίας αποτελεί βασικό στοιχείο ενός αποτελεσματικού ISMS."
+      },
+      "phrase": {
+        "de": "Führungsverantwortung wahrnehmen",
+        "en": "fulfil leadership responsibilities",
+        "el": "ασκώ ευθύνες ηγεσίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die oberste Leitung trägt gemäß ISO/IEC 27001, Abschnitt 5.1, Verantwortung für Führung und Verpflichtung. Die bloße Benennung eines ISMS-Beauftragten ersetzt diese Verantwortung nicht.",
+      "exercise_de": "„Das Management muss das ISMS aktiv unterstützen und die erforderlichen Ressourcen bereitstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-374",
+      "number": 374,
+      "day": 125,
+      "date": "2026-05-05",
+      "topic": "Führung und Verpflichtung",
+      "de": "die Managementunterstützung",
+      "en": "management support",
+      "el": "υποστήριξη της διοίκησης",
+      "meaning_de": "Die aktive Unterstützung des Managements bei der Umsetzung und Weiterentwicklung eines Systems.",
+      "examples": {
+        "de": "Ohne ausreichende Managementunterstützung kann die Umsetzung des ISMS erschwert werden.",
+        "en": "Without sufficient management support, implementing the ISMS can become more difficult.",
+        "el": "Χωρίς επαρκή υποστήριξη της διοίκησης, η εφαρμογή του ISMS μπορεί να γίνει δυσκολότερη."
+      },
+      "phrase": {
+        "de": "Managementunterstützung sicherstellen",
+        "en": "ensure management support",
+        "el": "διασφαλίζω την υποστήριξη της διοίκησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die oberste Leitung trägt gemäß ISO/IEC 27001, Abschnitt 5.1, Verantwortung für Führung und Verpflichtung. Die bloße Benennung eines ISMS-Beauftragten ersetzt diese Verantwortung nicht.",
+      "exercise_de": "„Das Management muss das ISMS aktiv unterstützen und die erforderlichen Ressourcen bereitstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-375",
+      "number": 375,
+      "day": 125,
+      "date": "2026-05-05",
+      "topic": "Führung und Verpflichtung",
+      "de": "die Vorbildfunktion",
+      "en": "role-model function / leading by example",
+      "el": "λειτουργία προτύπου / ηγεσία μέσω παραδείγματος",
+      "meaning_de": "Die positive Wirkung des Verhaltens von Führungskräften auf andere Mitarbeiter.",
+      "examples": {
+        "de": "Führungskräfte stärken durch ihre Vorbildfunktion das Sicherheitsbewusstsein.",
+        "en": "Managers strengthen security awareness by leading by example.",
+        "el": "Τα στελέχη ενισχύουν την επίγνωση ασφάλειας δίνοντας το καλό παράδειγμα."
+      },
+      "phrase": {
+        "de": "mit gutem Beispiel vorangehen",
+        "en": "lead by example",
+        "el": "δίνω το καλό παράδειγμα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die oberste Leitung trägt gemäß ISO/IEC 27001, Abschnitt 5.1, Verantwortung für Führung und Verpflichtung. Die bloße Benennung eines ISMS-Beauftragten ersetzt diese Verantwortung nicht.",
+      "exercise_de": "„Das Management muss das ISMS aktiv unterstützen und die erforderlichen Ressourcen bereitstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-376",
+      "number": 376,
+      "day": 126,
+      "date": "2026-05-06",
+      "topic": "Informationssicherheitsziele",
+      "de": "das Informationssicherheitsziel",
+      "en": "information security objective",
+      "el": "στόχος ασφάλειας πληροφοριών",
+      "meaning_de": "Ein festgelegtes Ziel zur Verbesserung oder Aufrechterhaltung der Informationssicherheit.",
+      "examples": {
+        "de": "Unsere Informationssicherheitsziele müssen mit der Informationssicherheitspolitik vereinbar sein.",
+        "en": "Our information security objectives must be consistent with the information security policy.",
+        "el": "Οι στόχοι ασφάλειας πληροφοριών πρέπει να είναι συμβατοί με την πολιτική ασφάλειας πληροφοριών."
+      },
+      "phrase": {
+        "de": "Informationssicherheitsziele festlegen",
+        "en": "establish information security objectives",
+        "el": "καθορίζω στόχους ασφάλειας πληροφοριών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 6.2, verlangt, dass Informationssicherheitsziele messbar sind, soweit dies praktikabel ist. Nicht jedes Ziel benötigt deshalb zwangsläufig eine numerische Kennzahl.",
+      "exercise_de": "„Wir müssen Informationssicherheitsziele festlegen und ihre Erreichung regelmäßig bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-377",
+      "number": 377,
+      "day": 126,
+      "date": "2026-05-06",
+      "topic": "Informationssicherheitsziele",
+      "de": "die Messbarkeit",
+      "en": "measurability",
+      "el": "μετρησιμότητα",
+      "meaning_de": "Die Eigenschaft eines Ziels oder Ergebnisses, anhand geeigneter Kriterien gemessen werden zu können.",
+      "examples": {
+        "de": "Die Messbarkeit unserer Sicherheitsziele muss angemessen berücksichtigt werden.",
+        "en": "The measurability of our security objectives must be appropriately considered.",
+        "el": "Η μετρησιμότητα των στόχων ασφάλειας πρέπει να λαμβάνεται κατάλληλα υπόψη."
+      },
+      "phrase": {
+        "de": "Ziele messbar machen",
+        "en": "make objectives measurable",
+        "el": "καθιστώ τους στόχους μετρήσιμους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 6.2, verlangt, dass Informationssicherheitsziele messbar sind, soweit dies praktikabel ist. Nicht jedes Ziel benötigt deshalb zwangsläufig eine numerische Kennzahl.",
+      "exercise_de": "„Wir müssen Informationssicherheitsziele festlegen und ihre Erreichung regelmäßig bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-378",
+      "number": 378,
+      "day": 126,
+      "date": "2026-05-06",
+      "topic": "Informationssicherheitsziele",
+      "de": "der Zielwert",
+      "en": "target value",
+      "el": "τιμή-στόχος",
+      "meaning_de": "Ein festgelegter Wert, der erreicht werden soll.",
+      "examples": {
+        "de": "Für diese Sicherheitskennzahl haben wir einen Zielwert festgelegt.",
+        "en": "We have defined a target value for this security metric.",
+        "el": "Έχουμε καθορίσει μια τιμή-στόχο για αυτόν τον δείκτη ασφάλειας."
+      },
+      "phrase": {
+        "de": "Zielwerte definieren",
+        "en": "define target values",
+        "el": "καθορίζω τιμές-στόχους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 6.2, verlangt, dass Informationssicherheitsziele messbar sind, soweit dies praktikabel ist. Nicht jedes Ziel benötigt deshalb zwangsläufig eine numerische Kennzahl.",
+      "exercise_de": "„Wir müssen Informationssicherheitsziele festlegen und ihre Erreichung regelmäßig bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-379",
+      "number": 379,
+      "day": 127,
+      "date": "2026-05-07",
+      "topic": "Planung von Maßnahmen",
+      "de": "die Maßnahmenplanung",
+      "en": "action planning",
+      "el": "σχεδιασμός ενεργειών",
+      "meaning_de": "Die strukturierte Festlegung erforderlicher Tätigkeiten zur Erreichung eines Ziels.",
+      "examples": {
+        "de": "Die Maßnahmenplanung muss Verantwortlichkeiten und benötigte Ressourcen berücksichtigen.",
+        "en": "Action planning must consider responsibilities and required resources.",
+        "el": "Ο σχεδιασμός ενεργειών πρέπει να λαμβάνει υπόψη τις αρμοδιότητες και τους απαιτούμενους πόρους."
+      },
+      "phrase": {
+        "de": "Maßnahmen planen",
+        "en": "plan actions",
+        "el": "σχεδιάζω ενέργειες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Maßnahmenplanung sollte nicht nur festlegen, was getan wird, sondern auch wer verantwortlich ist, welche Ressourcen benötigt werden und wie Ergebnisse bewertet werden.",
+      "exercise_de": "„Für jedes Informationssicherheitsziel müssen wir geeignete Maßnahmen und Verantwortlichkeiten festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-380",
+      "number": 380,
+      "day": 127,
+      "date": "2026-05-07",
+      "topic": "Planung von Maßnahmen",
+      "de": "die Zielumsetzung",
+      "en": "achievement of objectives / implementation of objectives",
+      "el": "υλοποίηση στόχων",
+      "meaning_de": "Die Durchführung von Tätigkeiten, die zur Erreichung festgelegter Ziele beitragen.",
+      "examples": {
+        "de": "Die Zielumsetzung wird regelmäßig anhand des Fortschritts überprüft.",
+        "en": "Progress towards the achievement of objectives is reviewed regularly.",
+        "el": "Η πρόοδος προς την υλοποίηση των στόχων ελέγχεται τακτικά."
+      },
+      "phrase": {
+        "de": "Ziele umsetzen",
+        "en": "work towards objectives",
+        "el": "εργάζομαι για την επίτευξη στόχων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Maßnahmenplanung sollte nicht nur festlegen, was getan wird, sondern auch wer verantwortlich ist, welche Ressourcen benötigt werden und wie Ergebnisse bewertet werden.",
+      "exercise_de": "„Für jedes Informationssicherheitsziel müssen wir geeignete Maßnahmen und Verantwortlichkeiten festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-381",
+      "number": 381,
+      "day": 127,
+      "date": "2026-05-07",
+      "topic": "Planung von Maßnahmen",
+      "de": "der Ressourcenbedarf",
+      "en": "resource requirements",
+      "el": "ανάγκες σε πόρους",
+      "meaning_de": "Die Ressourcen, die für eine Tätigkeit oder ein Ziel benötigt werden.",
+      "examples": {
+        "de": "Der Ressourcenbedarf für die Umsetzung der Sicherheitsmaßnahmen muss bewertet werden.",
+        "en": "The resource requirements for implementing the security controls must be assessed.",
+        "el": "Οι ανάγκες σε πόρους για την εφαρμογή των μέτρων ασφαλείας πρέπει να αξιολογηθούν."
+      },
+      "phrase": {
+        "de": "Ressourcenbedarf ermitteln",
+        "en": "determine resource requirements",
+        "el": "προσδιορίζω τις ανάγκες σε πόρους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Maßnahmenplanung sollte nicht nur festlegen, was getan wird, sondern auch wer verantwortlich ist, welche Ressourcen benötigt werden und wie Ergebnisse bewertet werden.",
+      "exercise_de": "„Für jedes Informationssicherheitsziel müssen wir geeignete Maßnahmen und Verantwortlichkeiten festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-382",
+      "number": 382,
+      "day": 128,
+      "date": "2026-05-08",
+      "topic": "Dokumentierte Information",
+      "de": "die dokumentierte Information",
+      "en": "documented information",
+      "el": "τεκμηριωμένη πληροφορία",
+      "meaning_de": "Information, die von einer Organisation gelenkt und aufrechterhalten werden muss, einschließlich des verwendeten Mediums.",
+      "examples": {
+        "de": "Unser ISMS muss die erforderlichen dokumentierten Informationen enthalten.",
+        "en": "Our ISMS must include the required documented information.",
+        "el": "Το ISMS μας πρέπει να περιλαμβάνει τις απαιτούμενες τεκμηριωμένες πληροφορίες."
+      },
+      "phrase": {
+        "de": "dokumentierte Informationen lenken",
+        "en": "control documented information",
+        "el": "ελέγχω τεκμηριωμένες πληροφορίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 7.5, verlangt bestimmte dokumentierte Informationen. Daraus folgt aber nicht, dass jede Anforderung ein separates Dokument benötigt.",
+      "exercise_de": "„Wir müssen sicherstellen, dass unsere Dokumentation vollständig, aktuell und angemessen ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-383",
+      "number": 383,
+      "day": 128,
+      "date": "2026-05-08",
+      "topic": "Dokumentierte Information",
+      "de": "die Dokumentationsanforderung",
+      "en": "documentation requirement",
+      "el": "απαίτηση τεκμηρίωσης",
+      "meaning_de": "Eine Anforderung an die Erstellung oder Aufbewahrung bestimmter Informationen.",
+      "examples": {
+        "de": "Wir müssen prüfen, welche Dokumentationsanforderungen für unser ISMS gelten.",
+        "en": "We must determine which documentation requirements apply to our ISMS.",
+        "el": "Πρέπει να καθορίσουμε ποιες απαιτήσεις τεκμηρίωσης ισχύουν για το ISMS μας."
+      },
+      "phrase": {
+        "de": "Dokumentationsanforderungen erfüllen",
+        "en": "meet documentation requirements",
+        "el": "πληρώ απαιτήσεις τεκμηρίωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 7.5, verlangt bestimmte dokumentierte Informationen. Daraus folgt aber nicht, dass jede Anforderung ein separates Dokument benötigt.",
+      "exercise_de": "„Wir müssen sicherstellen, dass unsere Dokumentation vollständig, aktuell und angemessen ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-384",
+      "number": 384,
+      "day": 128,
+      "date": "2026-05-08",
+      "topic": "Dokumentierte Information",
+      "de": "der Dokumentationsumfang",
+      "en": "scope of documentation / extent of documentation",
+      "el": "έκταση τεκμηρίωσης",
+      "meaning_de": "Die Menge und Detailtiefe der erforderlichen Dokumentation.",
+      "examples": {
+        "de": "Der Dokumentationsumfang sollte dem Zweck und der Komplexität des Prozesses entsprechen.",
+        "en": "The extent of documentation should be appropriate to the purpose and complexity of the process.",
+        "el": "Η έκταση της τεκμηρίωσης πρέπει να είναι ανάλογη με τον σκοπό και την πολυπλοκότητα της διαδικασίας."
+      },
+      "phrase": {
+        "de": "Dokumentationsumfang festlegen",
+        "en": "determine the extent of documentation",
+        "el": "καθορίζω την έκταση τεκμηρίωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 7.5, verlangt bestimmte dokumentierte Informationen. Daraus folgt aber nicht, dass jede Anforderung ein separates Dokument benötigt.",
+      "exercise_de": "„Wir müssen sicherstellen, dass unsere Dokumentation vollständig, aktuell und angemessen ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-385",
+      "number": 385,
+      "day": 129,
+      "date": "2026-05-09",
+      "topic": "Dokumentenhierarchie",
+      "de": "die Dokumentenhierarchie",
+      "en": "document hierarchy",
+      "el": "ιεραρχία εγγράφων",
+      "meaning_de": "Die strukturierte Einordnung von Dokumenten nach ihrer Funktion und ihrem Detaillierungsgrad.",
+      "examples": {
+        "de": "Unsere Dokumentenhierarchie unterscheidet zwischen Richtlinien, Verfahren und operativen Anweisungen.",
+        "en": "Our document hierarchy distinguishes between policies, procedures and operational instructions.",
+        "el": "Η ιεραρχία εγγράφων μας διακρίνει μεταξύ πολιτικών, διαδικασιών και λειτουργικών οδηγιών."
+      },
+      "phrase": {
+        "de": "Dokumentenhierarchie definieren",
+        "en": "define a document hierarchy",
+        "el": "καθορίζω ιεραρχία εγγράφων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine bestimmte Level-1-bis-Level-4-Dokumentenhierarchie ist keine allgemeine Pflicht aus ISO/IEC 27001. Sie ist eine mögliche interne Organisationsentscheidung.",
+      "exercise_de": "„Wir müssen vermeiden, dass operative Details unnötig in übergeordneten Richtlinien beschrieben werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-386",
+      "number": 386,
+      "day": 129,
+      "date": "2026-05-09",
+      "topic": "Dokumentenhierarchie",
+      "de": "die Dokumentenebene",
+      "en": "document level",
+      "el": "επίπεδο εγγράφου",
+      "meaning_de": "Die Position eines Dokuments innerhalb einer festgelegten Dokumentenhierarchie.",
+      "examples": {
+        "de": "Jede Dokumentenebene sollte einen klaren Zweck erfüllen.",
+        "en": "Each document level should serve a clear purpose.",
+        "el": "Κάθε επίπεδο εγγράφου πρέπει να εξυπηρετεί έναν σαφή σκοπό."
+      },
+      "phrase": {
+        "de": "Dokumentenebenen unterscheiden",
+        "en": "distinguish document levels",
+        "el": "διακρίνω επίπεδα εγγράφων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine bestimmte Level-1-bis-Level-4-Dokumentenhierarchie ist keine allgemeine Pflicht aus ISO/IEC 27001. Sie ist eine mögliche interne Organisationsentscheidung.",
+      "exercise_de": "„Wir müssen vermeiden, dass operative Details unnötig in übergeordneten Richtlinien beschrieben werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-387",
+      "number": 387,
+      "day": 129,
+      "date": "2026-05-09",
+      "topic": "Dokumentenhierarchie",
+      "de": "die Regelungstiefe",
+      "en": "level of detail / degree of prescription",
+      "el": "βαθμός λεπτομέρειας των κανόνων",
+      "meaning_de": "Der Detaillierungsgrad, mit dem ein Dokument Anforderungen oder Abläufe beschreibt.",
+      "examples": {
+        "de": "Die Regelungstiefe muss zur jeweiligen Dokumentenebene passen.",
+        "en": "The level of detail must be appropriate for the respective document level.",
+        "el": "Ο βαθμός λεπτομέρειας των κανόνων πρέπει να είναι κατάλληλος για το αντίστοιχο επίπεδο εγγράφου."
+      },
+      "phrase": {
+        "de": "Regelungstiefe festlegen",
+        "en": "define the level of detail",
+        "el": "καθορίζω τον βαθμό λεπτομέρειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine bestimmte Level-1-bis-Level-4-Dokumentenhierarchie ist keine allgemeine Pflicht aus ISO/IEC 27001. Sie ist eine mögliche interne Organisationsentscheidung.",
+      "exercise_de": "„Wir müssen vermeiden, dass operative Details unnötig in übergeordneten Richtlinien beschrieben werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-388",
+      "number": 388,
+      "day": 130,
+      "date": "2026-05-10",
+      "topic": "Dokumentenerstellung",
+      "de": "die Dokumentenerstellung",
+      "en": "document creation",
+      "el": "δημιουργία εγγράφων",
+      "meaning_de": "Die Erstellung neuer Dokumente nach festgelegten Anforderungen.",
+      "examples": {
+        "de": "Bei der Dokumentenerstellung müssen wir die geltenden Formatvorgaben berücksichtigen.",
+        "en": "During document creation, we must consider the applicable formatting requirements.",
+        "el": "Κατά τη δημιουργία εγγράφων πρέπει να λαμβάνουμε υπόψη τις ισχύουσες απαιτήσεις μορφοποίησης."
+      },
+      "phrase": {
+        "de": "Dokumente erstellen",
+        "en": "create documents",
+        "el": "δημιουργώ έγγραφα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Erstellung, Prüfung und Freigabe können unterschiedliche Tätigkeiten sein. Ob sie von verschiedenen Personen durchgeführt werden müssen, hängt von den anwendbaren Anforderungen und internen Festlegungen ab.",
+      "exercise_de": "„Das Dokument muss vor der Veröffentlichung geprüft und freigegeben werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-389",
+      "number": 389,
+      "day": 130,
+      "date": "2026-05-10",
+      "topic": "Dokumentenerstellung",
+      "de": "die Dokumentenprüfung",
+      "en": "document review",
+      "el": "επανεξέταση εγγράφων",
+      "meaning_de": "Die Prüfung eines Dokuments auf Richtigkeit, Vollständigkeit und Eignung.",
+      "examples": {
+        "de": "Vor der Freigabe ist eine angemessene Dokumentenprüfung erforderlich.",
+        "en": "An appropriate document review is required before approval.",
+        "el": "Απαιτείται κατάλληλη επανεξέταση εγγράφου πριν από την έγκριση."
+      },
+      "phrase": {
+        "de": "Dokument prüfen",
+        "en": "review a document",
+        "el": "επανεξετάζω ένα έγγραφο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Erstellung, Prüfung und Freigabe können unterschiedliche Tätigkeiten sein. Ob sie von verschiedenen Personen durchgeführt werden müssen, hängt von den anwendbaren Anforderungen und internen Festlegungen ab.",
+      "exercise_de": "„Das Dokument muss vor der Veröffentlichung geprüft und freigegeben werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-390",
+      "number": 390,
+      "day": 130,
+      "date": "2026-05-10",
+      "topic": "Dokumentenerstellung",
+      "de": "die Dokumentenfreigabe",
+      "en": "document approval",
+      "el": "έγκριση εγγράφου",
+      "meaning_de": "Die formelle Bestätigung, dass ein Dokument für seinen vorgesehenen Zweck geeignet ist.",
+      "examples": {
+        "de": "Die Dokumentenfreigabe erfolgt durch die dafür zuständige Rolle.",
+        "en": "Document approval is performed by the responsible role.",
+        "el": "Η έγκριση εγγράφου πραγματοποιείται από τον αρμόδιο ρόλο."
+      },
+      "phrase": {
+        "de": "Dokument freigeben",
+        "en": "approve a document",
+        "el": "εγκρίνω ένα έγγραφο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Erstellung, Prüfung und Freigabe können unterschiedliche Tätigkeiten sein. Ob sie von verschiedenen Personen durchgeführt werden müssen, hängt von den anwendbaren Anforderungen und internen Festlegungen ab.",
+      "exercise_de": "„Das Dokument muss vor der Veröffentlichung geprüft und freigegeben werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-391",
+      "number": 391,
+      "day": 131,
+      "date": "2026-05-11",
+      "topic": "Dokumentenstatus",
+      "de": "der Entwurf",
+      "en": "draft",
+      "el": "προσχέδιο",
+      "meaning_de": "Eine noch nicht endgültig freigegebene Version eines Dokuments.",
+      "examples": {
+        "de": "Der Entwurf der neuen Richtlinie wird derzeit mit den Fachbereichen abgestimmt.",
+        "en": "The draft of the new policy is currently being reviewed with the relevant departments.",
+        "el": "Το προσχέδιο της νέας πολιτικής εξετάζεται αυτή τη στιγμή με τα αρμόδια τμήματα."
+      },
+      "phrase": {
+        "de": "Entwurf erstellen",
+        "en": "prepare a draft",
+        "el": "συντάσσω προσχέδιο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein veröffentlichtes Dokument ist nicht automatisch fachlich aktuell. Freigabestatus, Version und Überprüfungsdatum erfüllen unterschiedliche Funktionen.",
+      "exercise_de": "„Wir müssen sicherstellen, dass Entwürfe eindeutig von freigegebenen Dokumenten unterschieden werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-392",
+      "number": 392,
+      "day": 131,
+      "date": "2026-05-11",
+      "topic": "Dokumentenstatus",
+      "de": "der Freigabestatus",
+      "en": "approval status",
+      "el": "κατάσταση έγκρισης",
+      "meaning_de": "Eine Information darüber, ob ein Dokument geprüft und freigegeben wurde.",
+      "examples": {
+        "de": "Der Freigabestatus muss für jeden Dokumentennutzer erkennbar sein.",
+        "en": "The approval status must be visible to every document user.",
+        "el": "Η κατάσταση έγκρισης πρέπει να είναι ορατή σε κάθε χρήστη του εγγράφου."
+      },
+      "phrase": {
+        "de": "Freigabestatus prüfen",
+        "en": "check the approval status",
+        "el": "ελέγχω την κατάσταση έγκρισης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein veröffentlichtes Dokument ist nicht automatisch fachlich aktuell. Freigabestatus, Version und Überprüfungsdatum erfüllen unterschiedliche Funktionen.",
+      "exercise_de": "„Wir müssen sicherstellen, dass Entwürfe eindeutig von freigegebenen Dokumenten unterschieden werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-393",
+      "number": 393,
+      "day": 131,
+      "date": "2026-05-11",
+      "topic": "Dokumentenstatus",
+      "de": "die Veröffentlichung",
+      "en": "publication",
+      "el": "δημοσίευση",
+      "meaning_de": "Die Bereitstellung eines Dokuments für die vorgesehenen Nutzer.",
+      "examples": {
+        "de": "Nach der Freigabe erfolgt die Veröffentlichung im zentralen Dokumentenbereich.",
+        "en": "After approval, publication takes place in the central document repository.",
+        "el": "Μετά την έγκριση πραγματοποιείται η δημοσίευση στο κεντρικό αποθετήριο εγγράφων."
+      },
+      "phrase": {
+        "de": "Dokument veröffentlichen",
+        "en": "publish a document",
+        "el": "δημοσιεύω ένα έγγραφο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein veröffentlichtes Dokument ist nicht automatisch fachlich aktuell. Freigabestatus, Version und Überprüfungsdatum erfüllen unterschiedliche Funktionen.",
+      "exercise_de": "„Wir müssen sicherstellen, dass Entwürfe eindeutig von freigegebenen Dokumenten unterschieden werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-394",
+      "number": 394,
+      "day": 132,
+      "date": "2026-05-12",
+      "topic": "Dokumentenpflege",
+      "de": "die Dokumentenpflege",
+      "en": "document maintenance",
+      "el": "συντήρηση εγγράφων",
+      "meaning_de": "Die regelmäßige Überprüfung und Aktualisierung von Dokumenten.",
+      "examples": {
+        "de": "Eine geregelte Dokumentenpflege unterstützt die Aktualität unserer IMS-Dokumentation.",
+        "en": "Structured document maintenance helps keep our IMS documentation up to date.",
+        "el": "Η οργανωμένη συντήρηση εγγράφων συμβάλλει στη διατήρηση της τεκμηρίωσης του IMS ενημερωμένης."
+      },
+      "phrase": {
+        "de": "Dokumente pflegen",
+        "en": "maintain documents",
+        "el": "συντηρώ έγγραφα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein fester Überprüfungszyklus ersetzt keine anlassbezogene Aktualisierung, wenn sich relevante Anforderungen oder Prozesse ändern.",
+      "exercise_de": "„Wir müssen unsere Dokumente regelmäßig und bei wesentlichen Änderungen überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-395",
+      "number": 395,
+      "day": 132,
+      "date": "2026-05-12",
+      "topic": "Dokumentenpflege",
+      "de": "der Überprüfungszyklus",
+      "en": "review cycle",
+      "el": "κύκλος επανεξέτασης",
+      "meaning_de": "Der festgelegte zeitliche Rhythmus für die Überprüfung eines Dokuments.",
+      "examples": {
+        "de": "Der Überprüfungszyklus richtet sich nach den internen Festlegungen.",
+        "en": "The review cycle is based on internal requirements.",
+        "el": "Ο κύκλος επανεξέτασης βασίζεται στις εσωτερικές απαιτήσεις."
+      },
+      "phrase": {
+        "de": "Überprüfungszyklus festlegen",
+        "en": "establish a review cycle",
+        "el": "καθορίζω κύκλο επανεξέτασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein fester Überprüfungszyklus ersetzt keine anlassbezogene Aktualisierung, wenn sich relevante Anforderungen oder Prozesse ändern.",
+      "exercise_de": "„Wir müssen unsere Dokumente regelmäßig und bei wesentlichen Änderungen überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-396",
+      "number": 396,
+      "day": 132,
+      "date": "2026-05-12",
+      "topic": "Dokumentenpflege",
+      "de": "die Änderungsverfolgung",
+      "en": "change tracking",
+      "el": "παρακολούθηση αλλαγών",
+      "meaning_de": "Die nachvollziehbare Erfassung von Änderungen an Dokumenten.",
+      "examples": {
+        "de": "Die Änderungsverfolgung erleichtert die Prüfung neuer Dokumentenversionen.",
+        "en": "Change tracking makes it easier to review new document versions.",
+        "el": "Η παρακολούθηση αλλαγών διευκολύνει την επανεξέταση νέων εκδόσεων εγγράφων."
+      },
+      "phrase": {
+        "de": "Änderungen verfolgen",
+        "en": "track changes",
+        "el": "παρακολουθώ αλλαγές"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein fester Überprüfungszyklus ersetzt keine anlassbezogene Aktualisierung, wenn sich relevante Anforderungen oder Prozesse ändern.",
+      "exercise_de": "„Wir müssen unsere Dokumente regelmäßig und bei wesentlichen Änderungen überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-397",
+      "number": 397,
+      "day": 133,
+      "date": "2026-05-13",
+      "topic": "Aufbewahrung und Archivierung",
+      "de": "die Archivierung",
+      "en": "archiving",
+      "el": "αρχειοθέτηση",
+      "meaning_de": "Die geordnete Aufbewahrung von Informationen, die nicht mehr aktiv verwendet werden.",
+      "examples": {
+        "de": "Die Archivierung veralteter Dokumentenversionen muss geregelt sein.",
+        "en": "The archiving of outdated document versions must be controlled.",
+        "el": "Η αρχειοθέτηση παρωχημένων εκδόσεων εγγράφων πρέπει να γίνεται με ελεγχόμενο τρόπο."
+      },
+      "phrase": {
+        "de": "Dokumente archivieren",
+        "en": "archive documents",
+        "el": "αρχειοθετώ έγγραφα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Archivierung und Löschung sind unterschiedliche Vorgänge. Nicht jedes veraltete Dokument muss sofort gelöscht werden.",
+      "exercise_de": "„Wir müssen festlegen, welche Dokumente archiviert und welche gelöscht werden dürfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-398",
+      "number": 398,
+      "day": 133,
+      "date": "2026-05-13",
+      "topic": "Aufbewahrung und Archivierung",
+      "de": "die Aufbewahrungsfrist",
+      "en": "retention period",
+      "el": "περίοδος διατήρησης",
+      "meaning_de": "Die Zeitspanne, während der Informationen aufbewahrt werden müssen oder dürfen.",
+      "examples": {
+        "de": "Die Aufbewahrungsfrist muss anhand der geltenden Anforderungen bestimmt werden.",
+        "en": "The retention period must be determined based on applicable requirements.",
+        "el": "Η περίοδος διατήρησης πρέπει να καθορίζεται βάσει των ισχυουσών απαιτήσεων."
+      },
+      "phrase": {
+        "de": "Aufbewahrungsfrist festlegen",
+        "en": "define a retention period",
+        "el": "καθορίζω περίοδο διατήρησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Archivierung und Löschung sind unterschiedliche Vorgänge. Nicht jedes veraltete Dokument muss sofort gelöscht werden.",
+      "exercise_de": "„Wir müssen festlegen, welche Dokumente archiviert und welche gelöscht werden dürfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-399",
+      "number": 399,
+      "day": 133,
+      "date": "2026-05-13",
+      "topic": "Aufbewahrung und Archivierung",
+      "de": "die Aussonderung",
+      "en": "disposition / removal from active records",
+      "el": "απόσυρση από ενεργά αρχεία",
+      "meaning_de": "Die Entfernung nicht mehr benötigter Informationen aus dem aktiven Bestand.",
+      "examples": {
+        "de": "Die Aussonderung veralteter Dokumente muss nachvollziehbar erfolgen.",
+        "en": "The removal of outdated documents from active records must be traceable.",
+        "el": "Η απόσυρση παρωχημένων εγγράφων από τα ενεργά αρχεία πρέπει να είναι ιχνηλάσιμη."
+      },
+      "phrase": {
+        "de": "veraltete Dokumente aussondern",
+        "en": "remove outdated documents",
+        "el": "αποσύρω παρωχημένα έγγραφα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Archivierung und Löschung sind unterschiedliche Vorgänge. Nicht jedes veraltete Dokument muss sofort gelöscht werden.",
+      "exercise_de": "„Wir müssen festlegen, welche Dokumente archiviert und welche gelöscht werden dürfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-400",
+      "number": 400,
+      "day": 134,
+      "date": "2026-05-14",
+      "topic": "Operative Steuerung",
+      "de": "die operative Steuerung",
+      "en": "operational control",
+      "el": "επιχειρησιακός έλεγχος",
+      "meaning_de": "Die gezielte Steuerung betrieblicher Tätigkeiten zur Erfüllung festgelegter Anforderungen.",
+      "examples": {
+        "de": "Die operative Steuerung muss sicherstellen, dass Sicherheitsanforderungen im Tagesgeschäft berücksichtigt werden.",
+        "en": "Operational control must ensure that security requirements are considered in daily operations.",
+        "el": "Ο επιχειρησιακός έλεγχος πρέπει να διασφαλίζει ότι οι απαιτήσεις ασφάλειας λαμβάνονται υπόψη στην καθημερινή λειτουργία."
+      },
+      "phrase": {
+        "de": "operative Tätigkeiten steuern",
+        "en": "control operational activities",
+        "el": "ελέγχω επιχειρησιακές δραστηριότητες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 8.1, behandelt die betriebliche Planung und Steuerung. Die Norm schreibt dafür nicht automatisch ein separates Verfahren für jede Tätigkeit vor.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die operativen Prozesse unsere Sicherheitsanforderungen erfüllen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-401",
+      "number": 401,
+      "day": 134,
+      "date": "2026-05-14",
+      "topic": "Operative Steuerung",
+      "de": "die Prozesssteuerung",
+      "en": "process control / process management",
+      "el": "έλεγχος διαδικασιών",
+      "meaning_de": "Die Planung und Überwachung von Prozessen zur Erreichung festgelegter Ergebnisse.",
+      "examples": {
+        "de": "Eine wirksame Prozesssteuerung unterstützt die zuverlässige Umsetzung unserer Anforderungen.",
+        "en": "Effective process control supports the reliable implementation of our requirements.",
+        "el": "Ο αποτελεσματικός έλεγχος διαδικασιών υποστηρίζει την αξιόπιστη εφαρμογή των απαιτήσεών μας."
+      },
+      "phrase": {
+        "de": "Prozesse steuern",
+        "en": "manage processes",
+        "el": "διαχειρίζομαι διαδικασίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 8.1, behandelt die betriebliche Planung und Steuerung. Die Norm schreibt dafür nicht automatisch ein separates Verfahren für jede Tätigkeit vor.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die operativen Prozesse unsere Sicherheitsanforderungen erfüllen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-402",
+      "number": 402,
+      "day": 134,
+      "date": "2026-05-14",
+      "topic": "Operative Steuerung",
+      "de": "die Prozessschnittstelle",
+      "en": "process interface",
+      "el": "σημείο διασύνδεσης διαδικασιών",
+      "meaning_de": "Eine Verbindung zwischen Prozessen, an der Informationen oder Aufgaben übergeben werden.",
+      "examples": {
+        "de": "Die Prozessschnittstelle zwischen IT und GRC muss klar beschrieben sein.",
+        "en": "The process interface between IT and GRC must be clearly described.",
+        "el": "Το σημείο διασύνδεσης διαδικασιών μεταξύ IT και GRC πρέπει να περιγράφεται με σαφήνεια."
+      },
+      "phrase": {
+        "de": "Prozessschnittstellen definieren",
+        "en": "define process interfaces",
+        "el": "καθορίζω σημεία διασύνδεσης διαδικασιών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 8.1, behandelt die betriebliche Planung und Steuerung. Die Norm schreibt dafür nicht automatisch ein separates Verfahren für jede Tätigkeit vor.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die operativen Prozesse unsere Sicherheitsanforderungen erfüllen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-403",
+      "number": 403,
+      "day": 135,
+      "date": "2026-05-15",
+      "topic": "Risikomanagementmethodik",
+      "de": "die Risikomanagementmethodik",
+      "en": "risk management methodology",
+      "el": "μεθοδολογία διαχείρισης κινδύνων",
+      "meaning_de": "Eine festgelegte Vorgehensweise zur Identifizierung, Bewertung und Behandlung von Risiken.",
+      "examples": {
+        "de": "Unsere Risikomanagementmethodik muss einheitlich angewendet werden.",
+        "en": "Our risk management methodology must be applied consistently.",
+        "el": "Η μεθοδολογία διαχείρισης κινδύνων μας πρέπει να εφαρμόζεται με συνέπεια."
+      },
+      "phrase": {
+        "de": "Methodik festlegen",
+        "en": "establish a methodology",
+        "el": "καθορίζω μεθοδολογία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine einheitliche Bewertungsmethodik verbessert die Vergleichbarkeit, ersetzt aber keine fachliche Beurteilung der jeweiligen Risikosituation.",
+      "exercise_de": "„Unsere Risikomanagementmethodik muss nachvollziehbare und vergleichbare Ergebnisse ermöglichen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-404",
+      "number": 404,
+      "day": 135,
+      "date": "2026-05-15",
+      "topic": "Risikomanagementmethodik",
+      "de": "die Bewertungsgrundlage",
+      "en": "basis for assessment",
+      "el": "βάση αξιολόγησης",
+      "meaning_de": "Die Informationen und Kriterien, auf denen eine Bewertung beruht.",
+      "examples": {
+        "de": "Die Bewertungsgrundlage muss für alle Beteiligten nachvollziehbar sein.",
+        "en": "The basis for assessment must be understandable to everyone involved.",
+        "el": "Η βάση αξιολόγησης πρέπει να είναι κατανοητή σε όλους τους εμπλεκομένους."
+      },
+      "phrase": {
+        "de": "Bewertungsgrundlage dokumentieren",
+        "en": "document the basis for assessment",
+        "el": "τεκμηριώνω τη βάση αξιολόγησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine einheitliche Bewertungsmethodik verbessert die Vergleichbarkeit, ersetzt aber keine fachliche Beurteilung der jeweiligen Risikosituation.",
+      "exercise_de": "„Unsere Risikomanagementmethodik muss nachvollziehbare und vergleichbare Ergebnisse ermöglichen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-405",
+      "number": 405,
+      "day": 135,
+      "date": "2026-05-15",
+      "topic": "Risikomanagementmethodik",
+      "de": "die Bewertungskonsistenz",
+      "en": "assessment consistency",
+      "el": "συνέπεια αξιολόγησης",
+      "meaning_de": "Die einheitliche Anwendung von Bewertungskriterien.",
+      "examples": {
+        "de": "Klare Kriterien verbessern die Bewertungskonsistenz zwischen verschiedenen Fachbereichen.",
+        "en": "Clear criteria improve assessment consistency across departments.",
+        "el": "Τα σαφή κριτήρια βελτιώνουν τη συνέπεια αξιολόγησης μεταξύ διαφορετικών τμημάτων."
+      },
+      "phrase": {
+        "de": "konsistent bewerten",
+        "en": "assess consistently",
+        "el": "αξιολογώ με συνέπεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine einheitliche Bewertungsmethodik verbessert die Vergleichbarkeit, ersetzt aber keine fachliche Beurteilung der jeweiligen Risikosituation.",
+      "exercise_de": "„Unsere Risikomanagementmethodik muss nachvollziehbare und vergleichbare Ergebnisse ermöglichen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-406",
+      "number": 406,
+      "day": 136,
+      "date": "2026-05-16",
+      "topic": "Auswahl von Sicherheitskontrollen",
+      "de": "die Kontrollauswahl",
+      "en": "control selection",
+      "el": "επιλογή μέτρων ελέγχου",
+      "meaning_de": "Die Entscheidung, welche Kontrollen zur Behandlung identifizierter Risiken geeignet sind.",
+      "examples": {
+        "de": "Die Kontrollauswahl muss auf den Ergebnissen der Risikobewertung basieren.",
+        "en": "Control selection must be based on the results of the risk assessment.",
+        "el": "Η επιλογή μέτρων ελέγχου πρέπει να βασίζεται στα αποτελέσματα της αξιολόγησης κινδύνου."
+      },
+      "phrase": {
+        "de": "Kontrollen auswählen",
+        "en": "select controls",
+        "el": "επιλέγω μέτρα ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Kontrollen aus Anhang A der ISO/IEC 27001 dienen auch als Referenz zur Vollständigkeitsprüfung. Daraus folgt nicht, dass jede Kontrolle unabhängig von ihrer Anwendbarkeit umgesetzt werden muss.",
+      "exercise_de": "„Wir müssen begründen, warum bestimmte Sicherheitskontrollen ausgewählt oder ausgeschlossen wurden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-407",
+      "number": 407,
+      "day": 136,
+      "date": "2026-05-16",
+      "topic": "Auswahl von Sicherheitskontrollen",
+      "de": "die Kontrollbegründung",
+      "en": "control justification",
+      "el": "αιτιολόγηση μέτρου ελέγχου",
+      "meaning_de": "Die fachliche Erklärung, warum eine Kontrolle ausgewählt oder ausgeschlossen wurde.",
+      "examples": {
+        "de": "Die Kontrollbegründung muss die Ergebnisse der Risikobewertung berücksichtigen.",
+        "en": "The control justification must consider the results of the risk assessment.",
+        "el": "Η αιτιολόγηση του μέτρου ελέγχου πρέπει να λαμβάνει υπόψη τα αποτελέσματα της αξιολόγησης κινδύνου."
+      },
+      "phrase": {
+        "de": "Kontrollauswahl begründen",
+        "en": "justify control selection",
+        "el": "αιτιολογώ την επιλογή μέτρων ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Kontrollen aus Anhang A der ISO/IEC 27001 dienen auch als Referenz zur Vollständigkeitsprüfung. Daraus folgt nicht, dass jede Kontrolle unabhängig von ihrer Anwendbarkeit umgesetzt werden muss.",
+      "exercise_de": "„Wir müssen begründen, warum bestimmte Sicherheitskontrollen ausgewählt oder ausgeschlossen wurden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-408",
+      "number": 408,
+      "day": 136,
+      "date": "2026-05-16",
+      "topic": "Auswahl von Sicherheitskontrollen",
+      "de": "die Kontrollabdeckung",
+      "en": "control coverage",
+      "el": "κάλυψη μέτρων ελέγχου",
+      "meaning_de": "Das Ausmaß, in dem vorhandene Kontrollen bestimmte Risiken oder Anforderungen adressieren.",
+      "examples": {
+        "de": "Wir müssen prüfen, ob die Kontrollabdeckung für unsere wesentlichen Risiken ausreichend ist.",
+        "en": "We must assess whether control coverage is sufficient for our significant risks.",
+        "el": "Πρέπει να αξιολογήσουμε αν η κάλυψη των μέτρων ελέγχου είναι επαρκής για τους σημαντικούς κινδύνους μας."
+      },
+      "phrase": {
+        "de": "Kontrollabdeckung bewerten",
+        "en": "assess control coverage",
+        "el": "αξιολογώ την κάλυψη μέτρων ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Kontrollen aus Anhang A der ISO/IEC 27001 dienen auch als Referenz zur Vollständigkeitsprüfung. Daraus folgt nicht, dass jede Kontrolle unabhängig von ihrer Anwendbarkeit umgesetzt werden muss.",
+      "exercise_de": "„Wir müssen begründen, warum bestimmte Sicherheitskontrollen ausgewählt oder ausgeschlossen wurden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-409",
+      "number": 409,
+      "day": 137,
+      "date": "2026-05-17",
+      "topic": "Erklärung zur Anwendbarkeit",
+      "de": "die Erklärung zur Anwendbarkeit",
+      "en": "Statement of Applicability (SoA)",
+      "el": "δήλωση εφαρμοσιμότητας",
+      "meaning_de": "Ein ISMS-Dokument, das die erforderlichen Kontrollen und die Begründung ihrer Einbeziehung oder ihres Ausschlusses enthält.",
+      "examples": {
+        "de": "Die Erklärung zur Anwendbarkeit dokumentiert unsere Entscheidungen zur Auswahl der Sicherheitskontrollen.",
+        "en": "The Statement of Applicability documents our decisions regarding the selection of security controls.",
+        "el": "Η δήλωση εφαρμοσιμότητας τεκμηριώνει τις αποφάσεις μας σχετικά με την επιλογή μέτρων ελέγχου."
+      },
+      "phrase": {
+        "de": "SoA aktualisieren",
+        "en": "update the Statement of Applicability",
+        "el": "επικαιροποιώ τη δήλωση εφαρμοσιμότητας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die SoA ist nach ISO/IEC 27001, Abschnitt 6.1.3 d), erforderlich. Sie ist nicht einfach eine Liste aller 93 Anhang-A-Kontrollen mit einem Ja/Nein-Feld. Auch Begründungen und der Umsetzungsstatus gehören zu den relevanten Informationen.",
+      "exercise_de": "„Die Erklärung zur Anwendbarkeit muss regelmäßig überprüft und bei Bedarf aktualisiert werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-410",
+      "number": 410,
+      "day": 137,
+      "date": "2026-05-17",
+      "topic": "Erklärung zur Anwendbarkeit",
+      "de": "die Kontrollanwendbarkeit",
+      "en": "control applicability",
+      "el": "εφαρμοσιμότητα μέτρου ελέγχου",
+      "meaning_de": "Die Frage, ob eine bestimmte Kontrolle im betrachteten ISMS erforderlich ist.",
+      "examples": {
+        "de": "Die Kontrollanwendbarkeit muss anhand unserer Risiken und Anforderungen bewertet werden.",
+        "en": "Control applicability must be assessed based on our risks and requirements.",
+        "el": "Η εφαρμοσιμότητα των μέτρων ελέγχου πρέπει να αξιολογείται βάσει των κινδύνων και των απαιτήσεών μας."
+      },
+      "phrase": {
+        "de": "Anwendbarkeit bewerten",
+        "en": "assess applicability",
+        "el": "αξιολογώ την εφαρμοσιμότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die SoA ist nach ISO/IEC 27001, Abschnitt 6.1.3 d), erforderlich. Sie ist nicht einfach eine Liste aller 93 Anhang-A-Kontrollen mit einem Ja/Nein-Feld. Auch Begründungen und der Umsetzungsstatus gehören zu den relevanten Informationen.",
+      "exercise_de": "„Die Erklärung zur Anwendbarkeit muss regelmäßig überprüft und bei Bedarf aktualisiert werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-411",
+      "number": 411,
+      "day": 137,
+      "date": "2026-05-17",
+      "topic": "Erklärung zur Anwendbarkeit",
+      "de": "der Kontrollausschluss",
+      "en": "control exclusion",
+      "el": "εξαίρεση μέτρου ελέγχου",
+      "meaning_de": "Die begründete Entscheidung, eine bestimmte Referenzkontrolle nicht als erforderlich einzustufen.",
+      "examples": {
+        "de": "Jeder Kontrollausschluss muss nachvollziehbar begründet werden.",
+        "en": "Every control exclusion must be properly justified.",
+        "el": "Κάθε εξαίρεση μέτρου ελέγχου πρέπει να αιτιολογείται επαρκώς."
+      },
+      "phrase": {
+        "de": "Ausschluss begründen",
+        "en": "justify an exclusion",
+        "el": "αιτιολογώ μια εξαίρεση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die SoA ist nach ISO/IEC 27001, Abschnitt 6.1.3 d), erforderlich. Sie ist nicht einfach eine Liste aller 93 Anhang-A-Kontrollen mit einem Ja/Nein-Feld. Auch Begründungen und der Umsetzungsstatus gehören zu den relevanten Informationen.",
+      "exercise_de": "„Die Erklärung zur Anwendbarkeit muss regelmäßig überprüft und bei Bedarf aktualisiert werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-412",
+      "number": 412,
+      "day": 138,
+      "date": "2026-05-18",
+      "topic": "Umsetzung von Kontrollen",
+      "de": "der Kontrollumsetzungsstatus",
+      "en": "control implementation status",
+      "el": "κατάσταση εφαρμογής μέτρου ελέγχου",
+      "meaning_de": "Der aktuelle Stand der Umsetzung einer Sicherheitskontrolle.",
+      "examples": {
+        "de": "Der Kontrollumsetzungsstatus muss in der Erklärung zur Anwendbarkeit nachvollziehbar sein.",
+        "en": "The control implementation status must be traceable in the Statement of Applicability.",
+        "el": "Η κατάσταση εφαρμογής των μέτρων ελέγχου πρέπει να είναι ιχνηλάσιμη στη δήλωση εφαρμοσιμότητας."
+      },
+      "phrase": {
+        "de": "Umsetzungsstatus dokumentieren",
+        "en": "document implementation status",
+        "el": "τεκμηριώνω την κατάσταση εφαρμογής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein dokumentierter Umsetzungsstatus ist nicht automatisch ein ausreichender Nachweis für die tatsächliche Umsetzung oder Wirksamkeit.",
+      "exercise_de": "„Wir müssen nachweisen können, dass die ausgewählten Sicherheitskontrollen tatsächlich umgesetzt wurden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-413",
+      "number": 413,
+      "day": 138,
+      "date": "2026-05-18",
+      "topic": "Umsetzung von Kontrollen",
+      "de": "die Kontrollimplementierung",
+      "en": "control implementation",
+      "el": "εφαρμογή μέτρου ελέγχου",
+      "meaning_de": "Die praktische Einführung einer Sicherheitskontrolle.",
+      "examples": {
+        "de": "Die Kontrollimplementierung muss mit den operativen Fachbereichen abgestimmt werden.",
+        "en": "Control implementation must be coordinated with the operational departments.",
+        "el": "Η εφαρμογή των μέτρων ελέγχου πρέπει να συντονίζεται με τα επιχειρησιακά τμήματα."
+      },
+      "phrase": {
+        "de": "Kontrolle implementieren",
+        "en": "implement a control",
+        "el": "εφαρμόζω ένα μέτρο ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein dokumentierter Umsetzungsstatus ist nicht automatisch ein ausreichender Nachweis für die tatsächliche Umsetzung oder Wirksamkeit.",
+      "exercise_de": "„Wir müssen nachweisen können, dass die ausgewählten Sicherheitskontrollen tatsächlich umgesetzt wurden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-414",
+      "number": 414,
+      "day": 138,
+      "date": "2026-05-18",
+      "topic": "Umsetzung von Kontrollen",
+      "de": "der Implementierungsnachweis",
+      "en": "implementation evidence",
+      "el": "αποδεικτικό εφαρμογής",
+      "meaning_de": "Eine Information, die die tatsächliche Umsetzung einer Maßnahme belegt.",
+      "examples": {
+        "de": "Für das Audit benötigen wir geeignete Implementierungsnachweise.",
+        "en": "We need appropriate implementation evidence for the audit.",
+        "el": "Χρειαζόμαστε κατάλληλα αποδεικτικά εφαρμογής για τον έλεγχο."
+      },
+      "phrase": {
+        "de": "Umsetzung nachweisen",
+        "en": "demonstrate implementation",
+        "el": "αποδεικνύω την εφαρμογή"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein dokumentierter Umsetzungsstatus ist nicht automatisch ein ausreichender Nachweis für die tatsächliche Umsetzung oder Wirksamkeit.",
+      "exercise_de": "„Wir müssen nachweisen können, dass die ausgewählten Sicherheitskontrollen tatsächlich umgesetzt wurden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-415",
+      "number": 415,
+      "day": 139,
+      "date": "2026-05-19",
+      "topic": "Kompetenzmanagement",
+      "de": "die Kompetenzanforderung",
+      "en": "competence requirement",
+      "el": "απαίτηση επάρκειας",
+      "meaning_de": "Eine Anforderung an die Kenntnisse und Fähigkeiten einer Person.",
+      "examples": {
+        "de": "Die Kompetenzanforderungen für sicherheitsrelevante Rollen müssen bestimmt werden.",
+        "en": "The competence requirements for security-related roles must be determined.",
+        "el": "Οι απαιτήσεις επάρκειας για ρόλους σχετικούς με την ασφάλεια πρέπει να καθοριστούν."
+      },
+      "phrase": {
+        "de": "Kompetenzanforderungen festlegen",
+        "en": "define competence requirements",
+        "el": "καθορίζω απαιτήσεις επάρκειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine absolvierte Schulung ist nicht automatisch ein Nachweis ausreichender Kompetenz. Auch praktische Erfahrung und tatsächliche Fähigkeiten können relevant sein.",
+      "exercise_de": "„Wir müssen sicherstellen, dass Mitarbeiter über die erforderlichen Kompetenzen verfügen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-416",
+      "number": 416,
+      "day": 139,
+      "date": "2026-05-19",
+      "topic": "Kompetenzmanagement",
+      "de": "der Kompetenznachweis",
+      "en": "evidence of competence",
+      "el": "αποδεικτικό επάρκειας",
+      "meaning_de": "Eine Information, die geeignete Kenntnisse oder Fähigkeiten belegt.",
+      "examples": {
+        "de": "Für bestimmte Aufgaben müssen geeignete Kompetenznachweise verfügbar sein.",
+        "en": "Appropriate evidence of competence must be available for certain tasks.",
+        "el": "Πρέπει να υπάρχουν κατάλληλα αποδεικτικά επάρκειας για συγκεκριμένες εργασίες."
+      },
+      "phrase": {
+        "de": "Kompetenz nachweisen",
+        "en": "demonstrate competence",
+        "el": "αποδεικνύω επάρκεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine absolvierte Schulung ist nicht automatisch ein Nachweis ausreichender Kompetenz. Auch praktische Erfahrung und tatsächliche Fähigkeiten können relevant sein.",
+      "exercise_de": "„Wir müssen sicherstellen, dass Mitarbeiter über die erforderlichen Kompetenzen verfügen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-417",
+      "number": 417,
+      "day": 139,
+      "date": "2026-05-19",
+      "topic": "Kompetenzmanagement",
+      "de": "die Kompetenzentwicklung",
+      "en": "competence development",
+      "el": "ανάπτυξη ικανοτήτων",
+      "meaning_de": "Die gezielte Weiterentwicklung beruflicher Kenntnisse und Fähigkeiten.",
+      "examples": {
+        "de": "Regelmäßige Schulungen unterstützen die Kompetenzentwicklung unserer Mitarbeiter.",
+        "en": "Regular training supports employees' competence development.",
+        "el": "Η τακτική εκπαίδευση υποστηρίζει την ανάπτυξη ικανοτήτων των εργαζομένων."
+      },
+      "phrase": {
+        "de": "Kompetenzen entwickeln",
+        "en": "develop competencies",
+        "el": "αναπτύσσω ικανότητες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine absolvierte Schulung ist nicht automatisch ein Nachweis ausreichender Kompetenz. Auch praktische Erfahrung und tatsächliche Fähigkeiten können relevant sein.",
+      "exercise_de": "„Wir müssen sicherstellen, dass Mitarbeiter über die erforderlichen Kompetenzen verfügen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-418",
+      "number": 418,
+      "day": 140,
+      "date": "2026-05-20",
+      "topic": "Bewusstsein und Kommunikation",
+      "de": "die Bewusstseinsbildung",
+      "en": "awareness raising",
+      "el": "ευαισθητοποίηση",
+      "meaning_de": "Maßnahmen zur Förderung des Verständnisses für bestimmte Themen und Risiken.",
+      "examples": {
+        "de": "Die Bewusstseinsbildung unterstützt den sicheren Umgang mit Informationen.",
+        "en": "Awareness raising supports the secure handling of information.",
+        "el": "Η ευαισθητοποίηση υποστηρίζει τον ασφαλή χειρισμό πληροφοριών."
+      },
+      "phrase": {
+        "de": "Sicherheitsbewusstsein fördern",
+        "en": "raise security awareness",
+        "el": "ενισχύω την επίγνωση ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Kommunikation und Schulung verfolgen unterschiedliche Ziele. Eine Informations-E-Mail ersetzt nicht automatisch eine erforderliche Qualifizierungsmaßnahme.",
+      "exercise_de": "„Wir müssen festlegen, welche Sicherheitsinformationen an welche Zielgruppen kommuniziert werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-419",
+      "number": 419,
+      "day": 140,
+      "date": "2026-05-20",
+      "topic": "Bewusstsein und Kommunikation",
+      "de": "der Kommunikationsbedarf",
+      "en": "communication needs",
+      "el": "ανάγκες επικοινωνίας",
+      "meaning_de": "Die Informationen, die bestimmten Personen oder Gruppen bereitgestellt werden müssen.",
+      "examples": {
+        "de": "Wir müssen den Kommunikationsbedarf unserer relevanten Stakeholder berücksichtigen.",
+        "en": "We must consider the communication needs of our relevant stakeholders.",
+        "el": "Πρέπει να λαμβάνουμε υπόψη τις ανάγκες επικοινωνίας των σχετικών ενδιαφερομένων μερών."
+      },
+      "phrase": {
+        "de": "Kommunikationsbedarf bestimmen",
+        "en": "determine communication needs",
+        "el": "καθορίζω ανάγκες επικοινωνίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Kommunikation und Schulung verfolgen unterschiedliche Ziele. Eine Informations-E-Mail ersetzt nicht automatisch eine erforderliche Qualifizierungsmaßnahme.",
+      "exercise_de": "„Wir müssen festlegen, welche Sicherheitsinformationen an welche Zielgruppen kommuniziert werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-420",
+      "number": 420,
+      "day": 140,
+      "date": "2026-05-20",
+      "topic": "Bewusstsein und Kommunikation",
+      "de": "der Kommunikationskanal",
+      "en": "communication channel",
+      "el": "κανάλι επικοινωνίας",
+      "meaning_de": "Ein Medium oder Weg zur Weitergabe von Informationen.",
+      "examples": {
+        "de": "Für Sicherheitsvorfälle müssen geeignete Kommunikationskanäle festgelegt werden.",
+        "en": "Appropriate communication channels must be defined for security incidents.",
+        "el": "Πρέπει να καθοριστούν κατάλληλα κανάλια επικοινωνίας για περιστατικά ασφάλειας."
+      },
+      "phrase": {
+        "de": "Kommunikationskanäle festlegen",
+        "en": "define communication channels",
+        "el": "καθορίζω κανάλια επικοινωνίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Kommunikation und Schulung verfolgen unterschiedliche Ziele. Eine Informations-E-Mail ersetzt nicht automatisch eine erforderliche Qualifizierungsmaßnahme.",
+      "exercise_de": "„Wir müssen festlegen, welche Sicherheitsinformationen an welche Zielgruppen kommuniziert werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-421",
+      "number": 421,
+      "day": 141,
+      "date": "2026-05-21",
+      "topic": "Änderungen im ISMS",
+      "de": "die Änderungsplanung",
+      "en": "change planning",
+      "el": "σχεδιασμός αλλαγών",
+      "meaning_de": "Die strukturierte Vorbereitung geplanter Veränderungen.",
+      "examples": {
+        "de": "Wesentliche Änderungen am ISMS müssen im Rahmen einer geeigneten Änderungsplanung berücksichtigt werden.",
+        "en": "Significant changes to the ISMS must be addressed through appropriate change planning.",
+        "el": "Σημαντικές αλλαγές στο ISMS πρέπει να αντιμετωπίζονται μέσω κατάλληλου σχεδιασμού αλλαγών."
+      },
+      "phrase": {
+        "de": "Änderungen planen",
+        "en": "plan changes",
+        "el": "σχεδιάζω αλλαγές"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 6.3, behandelt die geplante Durchführung von Änderungen am ISMS. Daraus folgt nicht, dass jede geringfügige Änderung denselben formellen Genehmigungsprozess benötigt.",
+      "exercise_de": "„Wir müssen wesentliche Änderungen planen und ihre möglichen Auswirkungen bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-422",
+      "number": 422,
+      "day": 141,
+      "date": "2026-05-21",
+      "topic": "Änderungen im ISMS",
+      "de": "die Änderungsfolge",
+      "en": "consequence of a change",
+      "el": "συνέπεια αλλαγής",
+      "meaning_de": "Eine Auswirkung, die durch eine Veränderung entsteht.",
+      "examples": {
+        "de": "Vor der Umsetzung müssen wir mögliche Änderungsfolgen bewerten.",
+        "en": "We must assess potential consequences of the change before implementation.",
+        "el": "Πρέπει να αξιολογήσουμε τις πιθανές συνέπειες της αλλαγής πριν από την εφαρμογή."
+      },
+      "phrase": {
+        "de": "Änderungsfolgen bewerten",
+        "en": "assess the consequences of changes",
+        "el": "αξιολογώ τις συνέπειες αλλαγών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 6.3, behandelt die geplante Durchführung von Änderungen am ISMS. Daraus folgt nicht, dass jede geringfügige Änderung denselben formellen Genehmigungsprozess benötigt.",
+      "exercise_de": "„Wir müssen wesentliche Änderungen planen und ihre möglichen Auswirkungen bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-423",
+      "number": 423,
+      "day": 141,
+      "date": "2026-05-21",
+      "topic": "Änderungen im ISMS",
+      "de": "die Änderungsfreigabe",
+      "en": "change approval",
+      "el": "έγκριση αλλαγής",
+      "meaning_de": "Die formelle Genehmigung einer geplanten Änderung.",
+      "examples": {
+        "de": "Kritische Systemänderungen benötigen eine angemessene Änderungsfreigabe.",
+        "en": "Critical system changes require appropriate change approval.",
+        "el": "Οι κρίσιμες αλλαγές συστημάτων απαιτούν κατάλληλη έγκριση αλλαγής."
+      },
+      "phrase": {
+        "de": "Änderung freigeben",
+        "en": "approve a change",
+        "el": "εγκρίνω μια αλλαγή"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 6.3, behandelt die geplante Durchführung von Änderungen am ISMS. Daraus folgt nicht, dass jede geringfügige Änderung denselben formellen Genehmigungsprozess benötigt.",
+      "exercise_de": "„Wir müssen wesentliche Änderungen planen und ihre möglichen Auswirkungen bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-424",
+      "number": 424,
+      "day": 142,
+      "date": "2026-05-22",
+      "topic": "Überwachung und Messung",
+      "de": "die Leistungsmessung",
+      "en": "performance measurement",
+      "el": "μέτρηση απόδοσης",
+      "meaning_de": "Die systematische Erfassung von Informationen zur Bewertung der Zielerreichung.",
+      "examples": {
+        "de": "Die Leistungsmessung hilft uns, die Wirksamkeit unseres ISMS zu beurteilen.",
+        "en": "Performance measurement helps us assess the effectiveness of our ISMS.",
+        "el": "Η μέτρηση απόδοσης μας βοηθά να αξιολογήσουμε την αποτελεσματικότητα του ISMS μας."
+      },
+      "phrase": {
+        "de": "Leistung messen",
+        "en": "measure performance",
+        "el": "μετρώ την απόδοση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Kennzahl ist nur hilfreich, wenn sie eine relevante Aussage ermöglicht. Die Anzahl erstellter Richtlinien allein ist beispielsweise kein zuverlässiger Indikator für die Wirksamkeit des ISMS.",
+      "exercise_de": "„Wir müssen geeignete Messmethoden festlegen und die Ergebnisse regelmäßig auswerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-425",
+      "number": 425,
+      "day": 142,
+      "date": "2026-05-22",
+      "topic": "Überwachung und Messung",
+      "de": "die Messmethode",
+      "en": "measurement method",
+      "el": "μέθοδος μέτρησης",
+      "meaning_de": "Eine festgelegte Vorgehensweise zur Erfassung und Bewertung messbarer Ergebnisse.",
+      "examples": {
+        "de": "Für jede relevante Kennzahl muss eine geeignete Messmethode festgelegt werden.",
+        "en": "An appropriate measurement method must be defined for each relevant metric.",
+        "el": "Πρέπει να καθορίζεται κατάλληλη μέθοδος μέτρησης για κάθε σχετικό δείκτη."
+      },
+      "phrase": {
+        "de": "Messmethode festlegen",
+        "en": "define a measurement method",
+        "el": "καθορίζω μέθοδο μέτρησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Kennzahl ist nur hilfreich, wenn sie eine relevante Aussage ermöglicht. Die Anzahl erstellter Richtlinien allein ist beispielsweise kein zuverlässiger Indikator für die Wirksamkeit des ISMS.",
+      "exercise_de": "„Wir müssen geeignete Messmethoden festlegen und die Ergebnisse regelmäßig auswerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-426",
+      "number": 426,
+      "day": 142,
+      "date": "2026-05-22",
+      "topic": "Überwachung und Messung",
+      "de": "das Messergebnis",
+      "en": "measurement result",
+      "el": "αποτέλεσμα μέτρησης",
+      "meaning_de": "Das Ergebnis einer durchgeführten Messung.",
+      "examples": {
+        "de": "Die Messergebnisse werden regelmäßig ausgewertet.",
+        "en": "The measurement results are analyzed regularly.",
+        "el": "Τα αποτελέσματα μέτρησης αναλύονται τακτικά."
+      },
+      "phrase": {
+        "de": "Messergebnisse auswerten",
+        "en": "analyze measurement results",
+        "el": "αναλύω αποτελέσματα μέτρησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Kennzahl ist nur hilfreich, wenn sie eine relevante Aussage ermöglicht. Die Anzahl erstellter Richtlinien allein ist beispielsweise kein zuverlässiger Indikator für die Wirksamkeit des ISMS.",
+      "exercise_de": "„Wir müssen geeignete Messmethoden festlegen und die Ergebnisse regelmäßig auswerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-427",
+      "number": 427,
+      "day": 143,
+      "date": "2026-05-23",
+      "topic": "Leistungsbewertung",
+      "de": "die Leistungsbewertung",
+      "en": "performance evaluation",
+      "el": "αξιολόγηση απόδοσης",
+      "meaning_de": "Die Beurteilung, inwieweit ein Managementsystem die vorgesehenen Ergebnisse erreicht.",
+      "examples": {
+        "de": "Die Leistungsbewertung unterstützt die kontinuierliche Verbesserung unseres ISMS.",
+        "en": "Performance evaluation supports the continual improvement of our ISMS.",
+        "el": "Η αξιολόγηση απόδοσης υποστηρίζει τη συνεχή βελτίωση του ISMS μας."
+      },
+      "phrase": {
+        "de": "Leistung bewerten",
+        "en": "evaluate performance",
+        "el": "αξιολογώ την απόδοση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die regelmäßige Erfassung von Daten ist nicht mit ihrer fachlichen Bewertung gleichzusetzen. Messwerte müssen interpretiert und bei Bedarf in Entscheidungen überführt werden.",
+      "exercise_de": "„Die Leistungsbewertung muss zeigen, ob unsere Sicherheitsmaßnahmen die gewünschten Ergebnisse erreichen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-428",
+      "number": 428,
+      "day": 143,
+      "date": "2026-05-23",
+      "topic": "Leistungsbewertung",
+      "de": "die Ergebnisauswertung",
+      "en": "analysis of results",
+      "el": "ανάλυση αποτελεσμάτων",
+      "meaning_de": "Die systematische Untersuchung vorhandener Ergebnisse.",
+      "examples": {
+        "de": "Die Ergebnisauswertung zeigt mögliche Verbesserungspotenziale.",
+        "en": "The analysis of results identifies potential opportunities for improvement.",
+        "el": "Η ανάλυση αποτελεσμάτων εντοπίζει πιθανές δυνατότητες βελτίωσης."
+      },
+      "phrase": {
+        "de": "Ergebnisse auswerten",
+        "en": "analyze results",
+        "el": "αναλύω αποτελέσματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die regelmäßige Erfassung von Daten ist nicht mit ihrer fachlichen Bewertung gleichzusetzen. Messwerte müssen interpretiert und bei Bedarf in Entscheidungen überführt werden.",
+      "exercise_de": "„Die Leistungsbewertung muss zeigen, ob unsere Sicherheitsmaßnahmen die gewünschten Ergebnisse erreichen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-429",
+      "number": 429,
+      "day": 143,
+      "date": "2026-05-23",
+      "topic": "Leistungsbewertung",
+      "de": "die Bewertungsfrequenz",
+      "en": "assessment frequency",
+      "el": "συχνότητα αξιολόγησης",
+      "meaning_de": "Die Häufigkeit, mit der eine bestimmte Bewertung durchgeführt wird.",
+      "examples": {
+        "de": "Die Bewertungsfrequenz sollte sich an der Bedeutung des jeweiligen Themas orientieren.",
+        "en": "The assessment frequency should reflect the importance of the respective topic.",
+        "el": "Η συχνότητα αξιολόγησης πρέπει να ανταποκρίνεται στη σημασία του αντίστοιχου θέματος."
+      },
+      "phrase": {
+        "de": "Bewertungsfrequenz festlegen",
+        "en": "define assessment frequency",
+        "el": "καθορίζω συχνότητα αξιολόγησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die regelmäßige Erfassung von Daten ist nicht mit ihrer fachlichen Bewertung gleichzusetzen. Messwerte müssen interpretiert und bei Bedarf in Entscheidungen überführt werden.",
+      "exercise_de": "„Die Leistungsbewertung muss zeigen, ob unsere Sicherheitsmaßnahmen die gewünschten Ergebnisse erreichen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-430",
+      "number": 430,
+      "day": 144,
+      "date": "2026-05-24",
+      "topic": "Internes Audit im ISMS",
+      "de": "das interne Auditprogramm",
+      "en": "internal audit programme",
+      "el": "πρόγραμμα εσωτερικών ελέγχων",
+      "meaning_de": "Die geplante Gesamtheit interner Audits über einen bestimmten Zeitraum.",
+      "examples": {
+        "de": "Unser internes Auditprogramm berücksichtigt die Bedeutung der relevanten Prozesse.",
+        "en": "Our internal audit programme considers the importance of the relevant processes.",
+        "el": "Το πρόγραμμα εσωτερικών ελέγχων μας λαμβάνει υπόψη τη σημασία των σχετικών διαδικασιών."
+      },
+      "phrase": {
+        "de": "Auditprogramm erstellen",
+        "en": "establish an audit programme",
+        "el": "καταρτίζω πρόγραμμα ελέγχων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 9.2, verlangt die Sicherstellung von Objektivität und Unparteilichkeit des Auditprozesses. Das bedeutet nicht, dass interne Audits zwingend durch externe Auditoren durchgeführt werden müssen.",
+      "exercise_de": "„Unser internes Auditprogramm muss die Bedeutung der Prozesse und die Ergebnisse früherer Audits berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-431",
+      "number": 431,
+      "day": 144,
+      "date": "2026-05-24",
+      "topic": "Internes Audit im ISMS",
+      "de": "die Auditunabhängigkeit",
+      "en": "audit independence",
+      "el": "ανεξαρτησία ελέγχου",
+      "meaning_de": "Die Unabhängigkeit und Objektivität bei der Durchführung eines Audits.",
+      "examples": {
+        "de": "Die Auditunabhängigkeit muss bei der Auswahl der Auditoren berücksichtigt werden.",
+        "en": "Audit independence must be considered when selecting auditors.",
+        "el": "Η ανεξαρτησία ελέγχου πρέπει να λαμβάνεται υπόψη κατά την επιλογή ελεγκτών."
+      },
+      "phrase": {
+        "de": "Auditunabhängigkeit sicherstellen",
+        "en": "ensure audit independence",
+        "el": "διασφαλίζω την ανεξαρτησία ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 9.2, verlangt die Sicherstellung von Objektivität und Unparteilichkeit des Auditprozesses. Das bedeutet nicht, dass interne Audits zwingend durch externe Auditoren durchgeführt werden müssen.",
+      "exercise_de": "„Unser internes Auditprogramm muss die Bedeutung der Prozesse und die Ergebnisse früherer Audits berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-432",
+      "number": 432,
+      "day": 144,
+      "date": "2026-05-24",
+      "topic": "Internes Audit im ISMS",
+      "de": "die Auditobjektivität",
+      "en": "audit objectivity",
+      "el": "αντικειμενικότητα ελέγχου",
+      "meaning_de": "Die sachliche und unparteiische Bewertung von Auditnachweisen.",
+      "examples": {
+        "de": "Die Auditobjektivität ist für verlässliche Auditergebnisse erforderlich.",
+        "en": "Audit objectivity is necessary for reliable audit results.",
+        "el": "Η αντικειμενικότητα ελέγχου είναι απαραίτητη για αξιόπιστα αποτελέσματα ελέγχου."
+      },
+      "phrase": {
+        "de": "objektiv auditieren",
+        "en": "audit objectively",
+        "el": "διενεργώ έλεγχο αντικειμενικά"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 9.2, verlangt die Sicherstellung von Objektivität und Unparteilichkeit des Auditprozesses. Das bedeutet nicht, dass interne Audits zwingend durch externe Auditoren durchgeführt werden müssen.",
+      "exercise_de": "„Unser internes Auditprogramm muss die Bedeutung der Prozesse und die Ergebnisse früherer Audits berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-433",
+      "number": 433,
+      "day": 145,
+      "date": "2026-05-25",
+      "topic": "Managementbewertung",
+      "de": "die Managementbewertung",
+      "en": "management review",
+      "el": "ανασκόπηση από τη διοίκηση",
+      "meaning_de": "Die Bewertung des Managementsystems durch die oberste Leitung hinsichtlich seiner fortdauernden Eignung, Angemessenheit und Wirksamkeit.",
+      "examples": {
+        "de": "Die Managementbewertung unterstützt die strategische Weiterentwicklung unseres ISMS.",
+        "en": "The management review supports the strategic development of our ISMS.",
+        "el": "Η ανασκόπηση από τη διοίκηση υποστηρίζει τη στρατηγική ανάπτυξη του ISMS μας."
+      },
+      "phrase": {
+        "de": "Managementbewertung durchführen",
+        "en": "conduct a management review",
+        "el": "διενεργώ ανασκόπηση από τη διοίκηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Managementbewertung ist mehr als eine Präsentation von Kennzahlen. Sie muss die erforderlichen Eingaben berücksichtigen und zu relevanten Ergebnissen und Entscheidungen führen.",
+      "exercise_de": "„Die Managementbewertung muss die Wirksamkeit unseres ISMS beurteilen und notwendige Verbesserungen identifizieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-434",
+      "number": 434,
+      "day": 145,
+      "date": "2026-05-25",
+      "topic": "Managementbewertung",
+      "de": "die Bewertungseingabe",
+      "en": "review input",
+      "el": "στοιχείο εισόδου ανασκόπησης",
+      "meaning_de": "Eine Information, die bei einer Managementbewertung berücksichtigt wird.",
+      "examples": {
+        "de": "Die Ergebnisse interner Audits sind wichtige Eingaben für die Managementbewertung.",
+        "en": "Internal audit results are important management review inputs.",
+        "el": "Τα αποτελέσματα εσωτερικών ελέγχων αποτελούν σημαντικά στοιχεία εισόδου για την ανασκόπηση από τη διοίκηση."
+      },
+      "phrase": {
+        "de": "Eingaben berücksichtigen",
+        "en": "consider review inputs",
+        "el": "λαμβάνω υπόψη στοιχεία εισόδου ανασκόπησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Managementbewertung ist mehr als eine Präsentation von Kennzahlen. Sie muss die erforderlichen Eingaben berücksichtigen und zu relevanten Ergebnissen und Entscheidungen führen.",
+      "exercise_de": "„Die Managementbewertung muss die Wirksamkeit unseres ISMS beurteilen und notwendige Verbesserungen identifizieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-435",
+      "number": 435,
+      "day": 145,
+      "date": "2026-05-25",
+      "topic": "Managementbewertung",
+      "de": "das Bewertungsergebnis",
+      "en": "review output",
+      "el": "αποτέλεσμα ανασκόπησης",
+      "meaning_de": "Eine Entscheidung oder Festlegung, die aus der Managementbewertung hervorgeht.",
+      "examples": {
+        "de": "Die Ergebnisse der Managementbewertung müssen dokumentiert werden.",
+        "en": "The management review outputs must be documented.",
+        "el": "Τα αποτελέσματα της ανασκόπησης από τη διοίκηση πρέπει να τεκμηριώνονται."
+      },
+      "phrase": {
+        "de": "Bewertungsergebnisse dokumentieren",
+        "en": "document review outputs",
+        "el": "τεκμηριώνω αποτελέσματα ανασκόπησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Managementbewertung ist mehr als eine Präsentation von Kennzahlen. Sie muss die erforderlichen Eingaben berücksichtigen und zu relevanten Ergebnissen und Entscheidungen führen.",
+      "exercise_de": "„Die Managementbewertung muss die Wirksamkeit unseres ISMS beurteilen und notwendige Verbesserungen identifizieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-436",
+      "number": 436,
+      "day": 146,
+      "date": "2026-05-26",
+      "topic": "Managemententscheidungen",
+      "de": "die Verbesserungsentscheidung",
+      "en": "improvement decision",
+      "el": "απόφαση βελτίωσης",
+      "meaning_de": "Eine Entscheidung über Maßnahmen zur Verbesserung des Managementsystems.",
+      "examples": {
+        "de": "Die Verbesserungsentscheidung basiert auf den Ergebnissen der Managementbewertung.",
+        "en": "The improvement decision is based on the management review results.",
+        "el": "Η απόφαση βελτίωσης βασίζεται στα αποτελέσματα της ανασκόπησης από τη διοίκηση."
+      },
+      "phrase": {
+        "de": "Verbesserungen beschließen",
+        "en": "decide on improvements",
+        "el": "αποφασίζω βελτιώσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Managemententscheidung sollte mit Verantwortlichkeiten und einer geeigneten Nachverfolgung verbunden sein. Andernfalls bleibt unklar, ob die Entscheidung umgesetzt wurde.",
+      "exercise_de": "„Das Management muss entscheiden, welche Verbesserungen priorisiert und welche Ressourcen bereitgestellt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-437",
+      "number": 437,
+      "day": 146,
+      "date": "2026-05-26",
+      "topic": "Managemententscheidungen",
+      "de": "die Ressourcenentscheidung",
+      "en": "resource allocation decision",
+      "el": "απόφαση κατανομής πόρων",
+      "meaning_de": "Eine Entscheidung darüber, welche Ressourcen für bestimmte Tätigkeiten bereitgestellt werden.",
+      "examples": {
+        "de": "Die Ressourcenentscheidung muss den priorisierten Sicherheitsanforderungen Rechnung tragen.",
+        "en": "The resource allocation decision must take the prioritized security requirements into account.",
+        "el": "Η απόφαση κατανομής πόρων πρέπει να λαμβάνει υπόψη τις απαιτήσεις ασφάλειας που έχουν προτεραιοποιηθεί."
+      },
+      "phrase": {
+        "de": "Ressourcen zuweisen",
+        "en": "allocate resources",
+        "el": "κατανέμω πόρους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Managemententscheidung sollte mit Verantwortlichkeiten und einer geeigneten Nachverfolgung verbunden sein. Andernfalls bleibt unklar, ob die Entscheidung umgesetzt wurde.",
+      "exercise_de": "„Das Management muss entscheiden, welche Verbesserungen priorisiert und welche Ressourcen bereitgestellt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-438",
+      "number": 438,
+      "day": 146,
+      "date": "2026-05-26",
+      "topic": "Managemententscheidungen",
+      "de": "die Managementmaßnahme",
+      "en": "management action",
+      "el": "ενέργεια διοίκησης",
+      "meaning_de": "Eine vom Management festgelegte oder veranlasste Tätigkeit.",
+      "examples": {
+        "de": "Die vereinbarten Managementmaßnahmen werden regelmäßig nachverfolgt.",
+        "en": "The agreed management actions are tracked regularly.",
+        "el": "Οι συμφωνημένες ενέργειες διοίκησης παρακολουθούνται τακτικά."
+      },
+      "phrase": {
+        "de": "Managementmaßnahmen verfolgen",
+        "en": "track management actions",
+        "el": "παρακολουθώ ενέργειες διοίκησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Managemententscheidung sollte mit Verantwortlichkeiten und einer geeigneten Nachverfolgung verbunden sein. Andernfalls bleibt unklar, ob die Entscheidung umgesetzt wurde.",
+      "exercise_de": "„Das Management muss entscheiden, welche Verbesserungen priorisiert und welche Ressourcen bereitgestellt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-439",
+      "number": 439,
+      "day": 147,
+      "date": "2026-05-27",
+      "topic": "Nichtkonformitäten",
+      "de": "die Nichtkonformitätsbehandlung",
+      "en": "handling of nonconformities",
+      "el": "διαχείριση μη συμμορφώσεων",
+      "meaning_de": "Die strukturierte Bearbeitung festgestellter Nichtkonformitäten.",
+      "examples": {
+        "de": "Die Nichtkonformitätsbehandlung muss sicherstellen, dass festgestellte Probleme angemessen bearbeitet werden.",
+        "en": "The handling of nonconformities must ensure that identified issues are appropriately addressed.",
+        "el": "Η διαχείριση μη συμμορφώσεων πρέπει να διασφαλίζει ότι τα εντοπισμένα προβλήματα αντιμετωπίζονται κατάλληλα."
+      },
+      "phrase": {
+        "de": "Nichtkonformitäten behandeln",
+        "en": "address nonconformities",
+        "el": "αντιμετωπίζω μη συμμορφώσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 10.2, behandelt Nichtkonformitäten und Korrekturmaßnahmen. Eine sofortige Korrektur und eine Maßnahme zur Beseitigung der Ursache erfüllen unterschiedliche Zwecke.",
+      "exercise_de": "„Wir müssen die Ursache der Nichtkonformität analysieren und geeignete Korrekturmaßnahmen festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-440",
+      "number": 440,
+      "day": 147,
+      "date": "2026-05-27",
+      "topic": "Nichtkonformitäten",
+      "de": "die Ursachenanalyse",
+      "en": "root cause analysis",
+      "el": "ανάλυση βασικής αιτίας",
+      "meaning_de": "Die systematische Untersuchung der Ursachen eines Problems.",
+      "examples": {
+        "de": "Die Ursachenanalyse soll verhindern, dass wir nur die Symptome behandeln.",
+        "en": "The root cause analysis is intended to prevent us from addressing only the symptoms.",
+        "el": "Η ανάλυση βασικής αιτίας αποσκοπεί στο να αποτρέψει την αντιμετώπιση μόνο των συμπτωμάτων."
+      },
+      "phrase": {
+        "de": "Ursachenanalyse durchführen",
+        "en": "conduct a root cause analysis",
+        "el": "διενεργώ ανάλυση βασικής αιτίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 10.2, behandelt Nichtkonformitäten und Korrekturmaßnahmen. Eine sofortige Korrektur und eine Maßnahme zur Beseitigung der Ursache erfüllen unterschiedliche Zwecke.",
+      "exercise_de": "„Wir müssen die Ursache der Nichtkonformität analysieren und geeignete Korrekturmaßnahmen festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-441",
+      "number": 441,
+      "day": 147,
+      "date": "2026-05-27",
+      "topic": "Nichtkonformitäten",
+      "de": "die Wiederholungsvermeidung",
+      "en": "prevention of recurrence",
+      "el": "αποτροπή επανεμφάνισης",
+      "meaning_de": "Maßnahmen, die verhindern sollen, dass ein bereits aufgetretenes Problem erneut entsteht.",
+      "examples": {
+        "de": "Die Wiederholungsvermeidung ist ein wesentliches Ziel unserer Korrekturmaßnahmen.",
+        "en": "Prevention of recurrence is a key objective of our corrective actions.",
+        "el": "Η αποτροπή επανεμφάνισης αποτελεί βασικό στόχο των διορθωτικών ενεργειών μας."
+      },
+      "phrase": {
+        "de": "erneutes Auftreten verhindern",
+        "en": "prevent recurrence",
+        "el": "αποτρέπω την επανεμφάνιση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "ISO/IEC 27001, Abschnitt 10.2, behandelt Nichtkonformitäten und Korrekturmaßnahmen. Eine sofortige Korrektur und eine Maßnahme zur Beseitigung der Ursache erfüllen unterschiedliche Zwecke.",
+      "exercise_de": "„Wir müssen die Ursache der Nichtkonformität analysieren und geeignete Korrekturmaßnahmen festlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-442",
+      "number": 442,
+      "day": 148,
+      "date": "2026-05-28",
+      "topic": "Kontinuierliche Verbesserung",
+      "de": "der Verbesserungsprozess",
+      "en": "improvement process",
+      "el": "διαδικασία βελτίωσης",
+      "meaning_de": "Eine strukturierte Vorgehensweise zur Identifizierung und Umsetzung von Verbesserungen.",
+      "examples": {
+        "de": "Unser Verbesserungsprozess berücksichtigt Erkenntnisse aus Audits und Sicherheitsvorfällen.",
+        "en": "Our improvement process considers lessons learned from audits and security incidents.",
+        "el": "Η διαδικασία βελτίωσής μας λαμβάνει υπόψη τα διδάγματα από ελέγχους και περιστατικά ασφάλειας."
+      },
+      "phrase": {
+        "de": "Verbesserungsprozess etablieren",
+        "en": "establish an improvement process",
+        "el": "καθιερώνω διαδικασία βελτίωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Verbesserung ist nicht allein deshalb erfolgreich, weil eine Maßnahme abgeschlossen wurde. Entscheidend ist das tatsächlich erreichte Ergebnis.",
+      "exercise_de": "„Wir müssen überprüfen, ob die umgesetzte Verbesserung den gewünschten Nutzen erzielt hat.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-443",
+      "number": 443,
+      "day": 148,
+      "date": "2026-05-28",
+      "topic": "Kontinuierliche Verbesserung",
+      "de": "die Verbesserungsinitiative",
+      "en": "improvement initiative",
+      "el": "πρωτοβουλία βελτίωσης",
+      "meaning_de": "Eine gezielte Aktivität zur Verbesserung eines bestimmten Bereichs.",
+      "examples": {
+        "de": "Die Neustrukturierung unserer Dokumentenablage ist eine mögliche Verbesserungsinitiative.",
+        "en": "Restructuring our document repository is a potential improvement initiative.",
+        "el": "Η αναδιοργάνωση του αποθετηρίου εγγράφων μας αποτελεί πιθανή πρωτοβουλία βελτίωσης."
+      },
+      "phrase": {
+        "de": "Verbesserungsinitiative starten",
+        "en": "launch an improvement initiative",
+        "el": "ξεκινώ πρωτοβουλία βελτίωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Verbesserung ist nicht allein deshalb erfolgreich, weil eine Maßnahme abgeschlossen wurde. Entscheidend ist das tatsächlich erreichte Ergebnis.",
+      "exercise_de": "„Wir müssen überprüfen, ob die umgesetzte Verbesserung den gewünschten Nutzen erzielt hat.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-444",
+      "number": 444,
+      "day": 148,
+      "date": "2026-05-28",
+      "topic": "Kontinuierliche Verbesserung",
+      "de": "die Verbesserungskontrolle",
+      "en": "verification of improvement / improvement review",
+      "el": "έλεγχος βελτίωσης",
+      "meaning_de": "Die Prüfung, ob eine umgesetzte Verbesserung das gewünschte Ergebnis erzielt hat.",
+      "examples": {
+        "de": "Nach der Umsetzung führen wir eine Verbesserungskontrolle durch.",
+        "en": "After implementation, we verify whether the improvement has achieved the intended result.",
+        "el": "Μετά την εφαρμογή ελέγχουμε αν η βελτίωση πέτυχε το επιθυμητό αποτέλεσμα."
+      },
+      "phrase": {
+        "de": "Verbesserung überprüfen",
+        "en": "verify an improvement",
+        "el": "επαληθεύω μια βελτίωση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Verbesserung ist nicht allein deshalb erfolgreich, weil eine Maßnahme abgeschlossen wurde. Entscheidend ist das tatsächlich erreichte Ergebnis.",
+      "exercise_de": "„Wir müssen überprüfen, ob die umgesetzte Verbesserung den gewünschten Nutzen erzielt hat.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-445",
+      "number": 445,
+      "day": 149,
+      "date": "2026-05-29",
+      "topic": "Zertifizierung",
+      "de": "die Zertifizierung",
+      "en": "certification",
+      "el": "πιστοποίηση",
+      "meaning_de": "Die Bestätigung durch eine Zertifizierungsstelle, dass ein Managementsystem festgelegte Anforderungen erfüllt.",
+      "examples": {
+        "de": "Die Zertifizierung unseres ISMS wird durch eine unabhängige Zertifizierungsstelle durchgeführt.",
+        "en": "The certification of our ISMS is carried out by an independent certification body.",
+        "el": "Η πιστοποίηση του ISMS μας πραγματοποιείται από ανεξάρτητο φορέα πιστοποίησης."
+      },
+      "phrase": {
+        "de": "Zertifizierung erhalten",
+        "en": "obtain certification",
+        "el": "λαμβάνω πιστοποίηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine ISO/IEC-27001-Zertifizierung bestätigt die Konformität des Managementsystems innerhalb seines zertifizierten Geltungsbereichs. Sie bedeutet nicht, dass sämtliche IT-Systeme risikofrei sind.",
+      "exercise_de": "„Die Zertifizierungsstelle überprüft, ob unser ISMS die relevanten Anforderungen erfüllt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-446",
+      "number": 446,
+      "day": 149,
+      "date": "2026-05-29",
+      "topic": "Zertifizierung",
+      "de": "die Zertifizierungsstelle",
+      "en": "certification body",
+      "el": "φορέας πιστοποίησης",
+      "meaning_de": "Eine Organisation, die Zertifizierungsverfahren durchführt.",
+      "examples": {
+        "de": "Die Zertifizierungsstelle bewertet die Konformität unseres ISMS mit den relevanten Normanforderungen.",
+        "en": "The certification body assesses the conformity of our ISMS with the relevant standard requirements.",
+        "el": "Ο φορέας πιστοποίησης αξιολογεί τη συμμόρφωση του ISMS μας με τις σχετικές απαιτήσεις του προτύπου."
+      },
+      "phrase": {
+        "de": "Zertifizierungsstelle auswählen",
+        "en": "select a certification body",
+        "el": "επιλέγω φορέα πιστοποίησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine ISO/IEC-27001-Zertifizierung bestätigt die Konformität des Managementsystems innerhalb seines zertifizierten Geltungsbereichs. Sie bedeutet nicht, dass sämtliche IT-Systeme risikofrei sind.",
+      "exercise_de": "„Die Zertifizierungsstelle überprüft, ob unser ISMS die relevanten Anforderungen erfüllt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-447",
+      "number": 447,
+      "day": 149,
+      "date": "2026-05-29",
+      "topic": "Zertifizierung",
+      "de": "das Zertifizierungsaudit",
+      "en": "certification audit",
+      "el": "έλεγχος πιστοποίησης",
+      "meaning_de": "Ein Audit zur Bewertung der Konformität eines Managementsystems im Rahmen eines Zertifizierungsverfahrens.",
+      "examples": {
+        "de": "Vor dem Zertifizierungsaudit müssen wir die erforderlichen Nachweise vorbereiten.",
+        "en": "We must prepare the required evidence before the certification audit.",
+        "el": "Πρέπει να προετοιμάσουμε τα απαιτούμενα αποδεικτικά στοιχεία πριν από τον έλεγχο πιστοποίησης."
+      },
+      "phrase": {
+        "de": "Zertifizierungsaudit vorbereiten",
+        "en": "prepare for a certification audit",
+        "el": "προετοιμάζομαι για έλεγχο πιστοποίησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine ISO/IEC-27001-Zertifizierung bestätigt die Konformität des Managementsystems innerhalb seines zertifizierten Geltungsbereichs. Sie bedeutet nicht, dass sämtliche IT-Systeme risikofrei sind.",
+      "exercise_de": "„Die Zertifizierungsstelle überprüft, ob unser ISMS die relevanten Anforderungen erfüllt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-448",
+      "number": 448,
+      "day": 150,
+      "date": "2026-05-30",
+      "topic": "Aufrechterhaltung der Zertifizierung",
+      "de": "das Überwachungsaudit",
+      "en": "surveillance audit",
+      "el": "επιθεώρηση επιτήρησης",
+      "meaning_de": "Ein Audit zur Überprüfung der fortdauernden Konformität eines zertifizierten Managementsystems.",
+      "examples": {
+        "de": "Beim Überwachungsaudit wird geprüft, ob unser ISMS weiterhin die relevanten Anforderungen erfüllt.",
+        "en": "The surveillance audit assesses whether our ISMS continues to meet the relevant requirements.",
+        "el": "Κατά την επιθεώρηση επιτήρησης αξιολογείται αν το ISMS μας συνεχίζει να πληροί τις σχετικές απαιτήσεις."
+      },
+      "phrase": {
+        "de": "Überwachungsaudit durchführen",
+        "en": "conduct a surveillance audit",
+        "el": "διενεργώ επιθεώρηση επιτήρησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Überwachungsaudits und Rezertifizierungsaudits erfüllen unterschiedliche Funktionen im Zertifizierungszyklus. Die genauen Abläufe richten sich nach den einschlägigen Zertifizierungsregeln.",
+      "exercise_de": "„Wir müssen sicherstellen, dass unser ISMS auch zwischen den Zertifizierungsaudits wirksam bleibt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-449",
+      "number": 449,
+      "day": 150,
+      "date": "2026-05-30",
+      "topic": "Aufrechterhaltung der Zertifizierung",
+      "de": "das Rezertifizierungsaudit",
+      "en": "recertification audit",
+      "el": "έλεγχος επαναπιστοποίησης",
+      "meaning_de": "Ein Audit zur erneuten Bewertung eines Managementsystems vor der Verlängerung seiner Zertifizierung.",
+      "examples": {
+        "de": "Für das kommende Rezertifizierungsaudit müssen wir unsere IMS-Dokumentation rechtzeitig überprüfen.",
+        "en": "We must review our IMS documentation in good time for the upcoming recertification audit.",
+        "el": "Πρέπει να επανεξετάσουμε εγκαίρως την τεκμηρίωση του IMS μας για τον επερχόμενο έλεγχο επαναπιστοποίησης."
+      },
+      "phrase": {
+        "de": "Rezertifizierung vorbereiten",
+        "en": "prepare for recertification",
+        "el": "προετοιμάζομαι για επαναπιστοποίηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Überwachungsaudits und Rezertifizierungsaudits erfüllen unterschiedliche Funktionen im Zertifizierungszyklus. Die genauen Abläufe richten sich nach den einschlägigen Zertifizierungsregeln.",
+      "exercise_de": "„Wir müssen sicherstellen, dass unser ISMS auch zwischen den Zertifizierungsaudits wirksam bleibt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-450",
+      "number": 450,
+      "day": 150,
+      "date": "2026-05-30",
+      "topic": "Aufrechterhaltung der Zertifizierung",
+      "de": "die Zertifizierungsaufrechterhaltung",
+      "en": "maintenance of certification",
+      "el": "διατήρηση πιστοποίησης",
+      "meaning_de": "Die fortlaufende Erfüllung der Voraussetzungen zur Beibehaltung einer Zertifizierung.",
+      "examples": {
+        "de": "Die Aufrechterhaltung der Zertifizierung erfordert ein weiterhin wirksames Managementsystem.",
+        "en": "Maintaining certification requires a management system that remains effective.",
+        "el": "Η διατήρηση της πιστοποίησης απαιτεί ένα σύστημα διαχείρισης που παραμένει αποτελεσματικό."
+      },
+      "phrase": {
+        "de": "Zertifizierung aufrechterhalten",
+        "en": "maintain certification",
+        "el": "διατηρώ την πιστοποίηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Überwachungsaudits und Rezertifizierungsaudits erfüllen unterschiedliche Funktionen im Zertifizierungszyklus. Die genauen Abläufe richten sich nach den einschlägigen Zertifizierungsregeln.",
+      "exercise_de": "„Wir müssen sicherstellen, dass unser ISMS auch zwischen den Zertifizierungsaudits wirksam bleibt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-451",
+      "number": 451,
+      "day": 151,
+      "date": "2026-05-31",
+      "topic": "ISMS-Reife und langfristige Entwicklung",
+      "de": "der ISMS-Reifegrad",
+      "en": "ISMS maturity level",
+      "el": "επίπεδο ωριμότητας ISMS",
+      "meaning_de": "Der Entwicklungsstand eines ISMS hinsichtlich seiner Prozesse, Wirksamkeit und organisatorischen Integration.",
+      "examples": {
+        "de": "Wir möchten den ISMS-Reifegrad unserer Organisation schrittweise verbessern.",
+        "en": "We want to gradually improve our organization's ISMS maturity level.",
+        "el": "Θέλουμε να βελτιώσουμε σταδιακά το επίπεδο ωριμότητας του ISMS του οργανισμού μας."
+      },
+      "phrase": {
+        "de": "ISMS-Reifegrad bewerten",
+        "en": "assess ISMS maturity",
+        "el": "αξιολογώ την ωριμότητα του ISMS"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein hoher Reifegrad und eine erfolgreiche Zertifizierung sind nicht dasselbe. Eine Zertifizierung bewertet die Konformität mit Anforderungen, während eine Reifegradbewertung den Entwicklungsstand anhand eines gewählten Modells betrachtet.",
+      "exercise_de": "„Unser Ziel ist es, ein wirksames und langfristig tragfähiges ISMS zu betreiben.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-452",
+      "number": 452,
+      "day": 151,
+      "date": "2026-05-31",
+      "topic": "ISMS-Reife und langfristige Entwicklung",
+      "de": "die Managementsystemintegration",
+      "en": "management system integration",
+      "el": "ενοποίηση συστημάτων διαχείρισης",
+      "meaning_de": "Die abgestimmte Verbindung verschiedener Managementsysteme und ihrer gemeinsamen Prozesse.",
+      "examples": {
+        "de": "Eine wirksame Managementsystemintegration kann Doppelarbeit und unnötige Dokumentation reduzieren.",
+        "en": "Effective management system integration can reduce duplicated work and unnecessary documentation.",
+        "el": "Η αποτελεσματική ενοποίηση συστημάτων διαχείρισης μπορεί να μειώσει τη διπλή εργασία και την περιττή τεκμηρίωση."
+      },
+      "phrase": {
+        "de": "Managementsysteme integrieren",
+        "en": "integrate management systems",
+        "el": "ενοποιώ συστήματα διαχείρισης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein hoher Reifegrad und eine erfolgreiche Zertifizierung sind nicht dasselbe. Eine Zertifizierung bewertet die Konformität mit Anforderungen, während eine Reifegradbewertung den Entwicklungsstand anhand eines gewählten Modells betrachtet.",
+      "exercise_de": "„Unser Ziel ist es, ein wirksames und langfristig tragfähiges ISMS zu betreiben.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-453",
+      "number": 453,
+      "day": 151,
+      "date": "2026-05-31",
+      "topic": "ISMS-Reife und langfristige Entwicklung",
+      "de": "die langfristige Wirksamkeit",
+      "en": "long-term effectiveness",
+      "el": "μακροπρόθεσμη αποτελεσματικότητα",
+      "meaning_de": "Die Fähigkeit eines Managementsystems oder einer Maßnahme, über einen längeren Zeitraum die gewünschten Ergebnisse zu erzielen.",
+      "examples": {
+        "de": "Ein wirksames ISMS verbindet klare Verantwortlichkeiten, risikobasierte Sicherheitsmaßnahmen, angemessene Dokumentation und regelmäßige Leistungsbewertungen, um die Informationssicherheit kontinuierlich zu verbessern.",
+        "en": "An effective ISMS combines clear responsibilities, risk-based security controls, appropriate documentation and regular performance evaluations to continually improve information security.",
+        "el": "Ένα αποτελεσματικό ISMS συνδυάζει σαφείς αρμοδιότητες, μέτρα ασφαλείας βάσει κινδύνου, κατάλληλη τεκμηρίωση και τακτικές αξιολογήσεις απόδοσης, με στόχο τη συνεχή βελτίωση της ασφάλειας πληροφοριών."
+      },
+      "phrase": {
+        "de": "langfristige Wirksamkeit sicherstellen",
+        "en": "ensure long-term effectiveness",
+        "el": "διασφαλίζω τη μακροπρόθεσμη αποτελεσματικότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein hoher Reifegrad und eine erfolgreiche Zertifizierung sind nicht dasselbe. Eine Zertifizierung bewertet die Konformität mit Anforderungen, während eine Reifegradbewertung den Entwicklungsstand anhand eines gewählten Modells betrachtet.",
+      "exercise_de": "„Unser Ziel ist es, ein wirksames und langfristig tragfähiges ISMS zu betreiben.“",
+      "exercise_solution_en": null
+    }
+  ]
+}

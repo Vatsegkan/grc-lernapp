@@ -1,0 +1,2625 @@
+{
+  "metadata": {
+    "month": "2026-12",
+    "entries": 93,
+    "days": 31,
+    "sequential_ids": true,
+    "three_per_day": true,
+    "issue_counts": {
+      "exercise_solution_not_in_source": 93
+    },
+    "review_scope": "automated structural validation; manual legal and translation validation outstanding",
+    "items_requiring_attention": [],
+    "editorial_observations": [
+      "Cross-month repeated terms require semantic review.",
+      "Business communication translations require idiomatic review.",
+      "Exercise answer keys are not present in the source and must be authored and reviewed."
+    ]
+  },
+  "entries": [
+    {
+      "id": "VOC-2026-1003",
+      "number": 1003,
+      "day": 335,
+      "date": "2026-12-01",
+      "topic": "Professionell kommunizieren",
+      "de": "die Ausdrucksweise",
+      "en": "wording / manner of expression",
+      "el": "τρόπος έκφρασης",
+      "meaning_de": "Die Art, wie Gedanken und Informationen sprachlich formuliert werden.",
+      "examples": {
+        "de": "Eine klare Ausdrucksweise erleichtert die Kommunikation mit dem Management.",
+        "en": "Clear wording makes communication with management easier.",
+        "el": "Ένας σαφής τρόπος έκφρασης διευκολύνει την επικοινωνία με τη διοίκηση."
+      },
+      "phrase": {
+        "de": "klar formulieren",
+        "en": "use clear wording",
+        "el": "διατυπώνω με σαφήνεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Clarity und precision sind nicht identisch. Eine Aussage kann verständlich sein, aber wichtige fachliche Details ungenau wiedergeben.",
+      "exercise_de": "„Wir müssen unsere Ergebnisse klar, verständlich und präzise kommunizieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1004",
+      "number": 1004,
+      "day": 335,
+      "date": "2026-12-01",
+      "topic": "Professionell kommunizieren",
+      "de": "die Verständlichkeit",
+      "en": "clarity / comprehensibility",
+      "el": "σαφήνεια / κατανοητότητα",
+      "meaning_de": "Die Eigenschaft, dass eine Aussage leicht verstanden werden kann.",
+      "examples": {
+        "de": "Die Verständlichkeit unserer Berichte ist für Managemententscheidungen wichtig.",
+        "en": "The clarity of our reports is important for management decisions.",
+        "el": "Η σαφήνεια των εκθέσεών μας είναι σημαντική για τις αποφάσεις της διοίκησης."
+      },
+      "phrase": {
+        "de": "Verständlichkeit verbessern",
+        "en": "improve clarity",
+        "el": "βελτιώνω τη σαφήνεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Clarity und precision sind nicht identisch. Eine Aussage kann verständlich sein, aber wichtige fachliche Details ungenau wiedergeben.",
+      "exercise_de": "„Wir müssen unsere Ergebnisse klar, verständlich und präzise kommunizieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1005",
+      "number": 1005,
+      "day": 335,
+      "date": "2026-12-01",
+      "topic": "Professionell kommunizieren",
+      "de": "die Präzision",
+      "en": "precision",
+      "el": "ακρίβεια",
+      "meaning_de": "Die genaue und eindeutige Darstellung von Informationen.",
+      "examples": {
+        "de": "Bei der Beschreibung von Auditfeststellungen ist Präzision besonders wichtig.",
+        "en": "Precision is particularly important when describing audit findings.",
+        "el": "Η ακρίβεια είναι ιδιαίτερα σημαντική κατά την περιγραφή ευρημάτων ελέγχου."
+      },
+      "phrase": {
+        "de": "präzise formulieren",
+        "en": "formulate precisely",
+        "el": "διατυπώνω με ακρίβεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Clarity und precision sind nicht identisch. Eine Aussage kann verständlich sein, aber wichtige fachliche Details ungenau wiedergeben.",
+      "exercise_de": "„Wir müssen unsere Ergebnisse klar, verständlich und präzise kommunizieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1006",
+      "number": 1006,
+      "day": 336,
+      "date": "2026-12-02",
+      "topic": "Informationen erläutern",
+      "de": "verdeutlichen",
+      "en": "clarify / illustrate / highlight",
+      "el": "αποσαφηνίζω / αναδεικνύω",
+      "meaning_de": "Einen Sachverhalt so erklären, dass seine Bedeutung deutlich wird.",
+      "examples": {
+        "de": "Wir müssen verdeutlichen, welche Auswirkungen das Risiko auf den Geschäftsbetrieb haben kann.",
+        "en": "We must highlight the potential impact of the risk on business operations.",
+        "el": "Πρέπει να αναδείξουμε τις πιθανές επιπτώσεις του κινδύνου στις επιχειρησιακές λειτουργίες."
+      },
+      "phrase": {
+        "de": "Auswirkungen verdeutlichen",
+        "en": "highlight the impact",
+        "el": "αναδεικνύω τις επιπτώσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Highlight betont einen wichtigen Punkt. Illustrate erklärt ihn anhand eines Beispiels. Clarify beseitigt Unklarheiten.",
+      "exercise_de": "„Ich möchte die wichtigsten Risiken hervorheben und ihre Auswirkungen anhand eines Beispiels verdeutlichen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1007",
+      "number": 1007,
+      "day": 336,
+      "date": "2026-12-02",
+      "topic": "Informationen erläutern",
+      "de": "veranschaulichen",
+      "en": "illustrate",
+      "el": "επεξηγώ με παράδειγμα",
+      "meaning_de": "Einen Sachverhalt mithilfe von Beispielen oder Darstellungen verständlicher machen.",
+      "examples": {
+        "de": "Wir können das Risiko anhand eines konkreten Beispiels veranschaulichen.",
+        "en": "We can illustrate the risk using a specific example.",
+        "el": "Μπορούμε να επεξηγήσουμε τον κίνδυνο με ένα συγκεκριμένο παράδειγμα."
+      },
+      "phrase": {
+        "de": "anhand eines Beispiels veranschaulichen",
+        "en": "illustrate with an example",
+        "el": "επεξηγώ με παράδειγμα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Highlight betont einen wichtigen Punkt. Illustrate erklärt ihn anhand eines Beispiels. Clarify beseitigt Unklarheiten.",
+      "exercise_de": "„Ich möchte die wichtigsten Risiken hervorheben und ihre Auswirkungen anhand eines Beispiels verdeutlichen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1008",
+      "number": 1008,
+      "day": 336,
+      "date": "2026-12-02",
+      "topic": "Informationen erläutern",
+      "de": "hervorheben",
+      "en": "highlight / emphasize",
+      "el": "επισημαίνω / τονίζω",
+      "meaning_de": "Die Aufmerksamkeit gezielt auf einen wichtigen Punkt lenken.",
+      "examples": {
+        "de": "In der Präsentation möchte ich die wichtigsten Risiken hervorheben.",
+        "en": "I would like to highlight the key risks in the presentation.",
+        "el": "Θα ήθελα να επισημάνω τους σημαντικότερους κινδύνους στην παρουσίαση."
+      },
+      "phrase": {
+        "de": "wichtige Punkte hervorheben",
+        "en": "highlight key points",
+        "el": "επισημαίνω βασικά σημεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Highlight betont einen wichtigen Punkt. Illustrate erklärt ihn anhand eines Beispiels. Clarify beseitigt Unklarheiten.",
+      "exercise_de": "„Ich möchte die wichtigsten Risiken hervorheben und ihre Auswirkungen anhand eines Beispiels verdeutlichen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1009",
+      "number": 1009,
+      "day": 337,
+      "date": "2026-12-03",
+      "topic": "Sachlich argumentieren",
+      "de": "das Argument",
+      "en": "argument / supporting point",
+      "el": "επιχείρημα",
+      "meaning_de": "Eine Begründung, die eine Aussage oder Empfehlung unterstützt.",
+      "examples": {
+        "de": "Unser wichtigstes Argument ist die Reduzierung des Auditrisikos.",
+        "en": "Our strongest argument is the reduction of audit risk.",
+        "el": "Το σημαντικότερο επιχείρημά μας είναι η μείωση του κινδύνου ελέγχου."
+      },
+      "phrase": {
+        "de": "Argument vorbringen",
+        "en": "present an argument",
+        "el": "παρουσιάζω ένα επιχείρημα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Im Business-Englisch bedeutet argument nicht zwangsläufig einen Streit. Es kann auch eine sachliche Begründung bezeichnen.",
+      "exercise_de": "„Wir müssen unsere Empfehlung mit nachvollziehbaren Argumenten begründen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1010",
+      "number": 1010,
+      "day": 337,
+      "date": "2026-12-03",
+      "topic": "Sachlich argumentieren",
+      "de": "die Argumentationslinie",
+      "en": "line of reasoning / line of argument",
+      "el": "συλλογιστική πορεία",
+      "meaning_de": "Eine logisch aufgebaute Folge von Argumenten.",
+      "examples": {
+        "de": "Unsere Argumentationslinie muss die Risiken, den Aufwand und den Nutzen berücksichtigen.",
+        "en": "Our line of reasoning must consider risks, effort and benefits.",
+        "el": "Η συλλογιστική πορεία μας πρέπει να λαμβάνει υπόψη κινδύνους, προσπάθεια και οφέλη."
+      },
+      "phrase": {
+        "de": "logisch argumentieren",
+        "en": "present a logical argument",
+        "el": "επιχειρηματολογώ λογικά"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Im Business-Englisch bedeutet argument nicht zwangsläufig einen Streit. Es kann auch eine sachliche Begründung bezeichnen.",
+      "exercise_de": "„Wir müssen unsere Empfehlung mit nachvollziehbaren Argumenten begründen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1011",
+      "number": 1011,
+      "day": 337,
+      "date": "2026-12-03",
+      "topic": "Sachlich argumentieren",
+      "de": "die Gegenargumentation",
+      "en": "counterargument",
+      "el": "αντεπιχείρημα",
+      "meaning_de": "Ein Argument, das einer bestehenden Aussage oder Empfehlung widerspricht.",
+      "examples": {
+        "de": "Wir müssen mögliche Gegenargumente des Managements berücksichtigen.",
+        "en": "We must consider potential counterarguments from management.",
+        "el": "Πρέπει να λάβουμε υπόψη πιθανά αντεπιχειρήματα της διοίκησης."
+      },
+      "phrase": {
+        "de": "Gegenargumente berücksichtigen",
+        "en": "consider counterarguments",
+        "el": "λαμβάνω υπόψη αντεπιχειρήματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Im Business-Englisch bedeutet argument nicht zwangsläufig einen Streit. Es kann auch eine sachliche Begründung bezeichnen.",
+      "exercise_de": "„Wir müssen unsere Empfehlung mit nachvollziehbaren Argumenten begründen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1012",
+      "number": 1012,
+      "day": 338,
+      "date": "2026-12-04",
+      "topic": "Fachlich überzeugen",
+      "de": "die Überzeugungsarbeit",
+      "en": "persuasion / effort to gain support",
+      "el": "προσπάθεια πειθούς",
+      "meaning_de": "Die gezielte Vermittlung von Argumenten, um Unterstützung für eine Idee zu gewinnen.",
+      "examples": {
+        "de": "Die Einführung neuer Sicherheitsmaßnahmen kann Überzeugungsarbeit bei den Fachbereichen erfordern.",
+        "en": "Introducing new security controls may require efforts to gain support from departments.",
+        "el": "Η εισαγωγή νέων μέτρων ασφαλείας μπορεί να απαιτεί προσπάθεια πειθούς προς τα τμήματα."
+      },
+      "phrase": {
+        "de": "Unterstützung gewinnen",
+        "en": "gain support",
+        "el": "κερδίζω υποστήριξη"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Agreement bedeutet häufig inhaltliche Zustimmung. Approval bezeichnet eher eine formelle Genehmigung.",
+      "exercise_de": "„Wir müssen die Fachbereiche frühzeitig einbeziehen, um ihre Unterstützung für das Projekt zu gewinnen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1013",
+      "number": 1013,
+      "day": 338,
+      "date": "2026-12-04",
+      "topic": "Fachlich überzeugen",
+      "de": "die Akzeptanzförderung",
+      "en": "acceptance building / promoting acceptance",
+      "el": "ενίσχυση αποδοχής",
+      "meaning_de": "Maßnahmen zur Verbesserung der Bereitschaft, eine Veränderung oder Entscheidung mitzutragen.",
+      "examples": {
+        "de": "Eine frühzeitige Einbindung der Fachbereiche unterstützt die Akzeptanzförderung.",
+        "en": "Early involvement of departments helps promote acceptance.",
+        "el": "Η έγκαιρη συμμετοχή των τμημάτων συμβάλλει στην ενίσχυση της αποδοχής."
+      },
+      "phrase": {
+        "de": "Akzeptanz fördern",
+        "en": "promote acceptance",
+        "el": "ενισχύω την αποδοχή"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Agreement bedeutet häufig inhaltliche Zustimmung. Approval bezeichnet eher eine formelle Genehmigung.",
+      "exercise_de": "„Wir müssen die Fachbereiche frühzeitig einbeziehen, um ihre Unterstützung für das Projekt zu gewinnen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1014",
+      "number": 1014,
+      "day": 338,
+      "date": "2026-12-04",
+      "topic": "Fachlich überzeugen",
+      "de": "die Zustimmung",
+      "en": "agreement / approval",
+      "el": "συμφωνία / έγκριση",
+      "meaning_de": "Die positive Reaktion auf einen Vorschlag oder eine Entscheidung.",
+      "examples": {
+        "de": "Für den Projektstart benötigen wir die Zustimmung unseres Teamleiters.",
+        "en": "We need our team leader's approval to start the project.",
+        "el": "Χρειαζόμαστε την έγκριση του επικεφαλής της ομάδας μας για να ξεκινήσουμε το έργο."
+      },
+      "phrase": {
+        "de": "Zustimmung einholen",
+        "en": "obtain approval",
+        "el": "λαμβάνω έγκριση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Agreement bedeutet häufig inhaltliche Zustimmung. Approval bezeichnet eher eine formelle Genehmigung.",
+      "exercise_de": "„Wir müssen die Fachbereiche frühzeitig einbeziehen, um ihre Unterstützung für das Projekt zu gewinnen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1015",
+      "number": 1015,
+      "day": 339,
+      "date": "2026-12-05",
+      "topic": "Kritische Fragen stellen",
+      "de": "hinterfragen",
+      "en": "question / critically examine",
+      "el": "αμφισβητώ / εξετάζω κριτικά",
+      "meaning_de": "Eine Aussage oder Annahme kritisch prüfen.",
+      "examples": {
+        "de": "Wir sollten hinterfragen, ob die zusätzliche Kontrolle tatsächlich erforderlich ist.",
+        "en": "We should critically examine whether the additional control is actually necessary.",
+        "el": "Πρέπει να εξετάσουμε κριτικά αν το πρόσθετο μέτρο ελέγχου είναι πραγματικά απαραίτητο."
+      },
+      "phrase": {
+        "de": "Annahmen hinterfragen",
+        "en": "challenge assumptions",
+        "el": "αμφισβητώ παραδοχές"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Kritisches Hinterfragen bedeutet nicht, automatisch zu widersprechen. Ziel ist, die Qualität einer Entscheidung durch bessere Informationen zu erhöhen.",
+      "exercise_de": "„Wir müssen die Annahmen hinterfragen und prüfen, ob unsere Bewertung plausibel ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1016",
+      "number": 1016,
+      "day": 339,
+      "date": "2026-12-05",
+      "topic": "Kritische Fragen stellen",
+      "de": "die kritische Frage",
+      "en": "critical question / challenging question",
+      "el": "κρίσιμο ερώτημα",
+      "meaning_de": "Eine Frage, die wesentliche Schwächen, Risiken oder Unklarheiten aufdecken soll.",
+      "examples": {
+        "de": "Eine kritische Frage ist, ob wir die Maßnahme mit den verfügbaren Ressourcen umsetzen können.",
+        "en": "A critical question is whether we can implement the control with the available resources.",
+        "el": "Ένα κρίσιμο ερώτημα είναι αν μπορούμε να εφαρμόσουμε το μέτρο με τους διαθέσιμους πόρους."
+      },
+      "phrase": {
+        "de": "kritische Fragen stellen",
+        "en": "ask challenging questions",
+        "el": "θέτω κρίσιμα ερωτήματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Kritisches Hinterfragen bedeutet nicht, automatisch zu widersprechen. Ziel ist, die Qualität einer Entscheidung durch bessere Informationen zu erhöhen.",
+      "exercise_de": "„Wir müssen die Annahmen hinterfragen und prüfen, ob unsere Bewertung plausibel ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1017",
+      "number": 1017,
+      "day": 339,
+      "date": "2026-12-05",
+      "topic": "Kritische Fragen stellen",
+      "de": "die Plausibilität",
+      "en": "plausibility",
+      "el": "ευλογοφάνεια / λογική συνέπεια",
+      "meaning_de": "Die Nachvollziehbarkeit und logische Glaubwürdigkeit einer Aussage.",
+      "examples": {
+        "de": "Wir müssen die Plausibilität der Risikobewertung überprüfen.",
+        "en": "We must assess the plausibility of the risk assessment.",
+        "el": "Πρέπει να αξιολογήσουμε τη λογική συνέπεια της αξιολόγησης κινδύνου."
+      },
+      "phrase": {
+        "de": "Plausibilität prüfen",
+        "en": "assess plausibility",
+        "el": "αξιολογώ την ευλογοφάνεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Kritisches Hinterfragen bedeutet nicht, automatisch zu widersprechen. Ziel ist, die Qualität einer Entscheidung durch bessere Informationen zu erhöhen.",
+      "exercise_de": "„Wir müssen die Annahmen hinterfragen und prüfen, ob unsere Bewertung plausibel ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1018",
+      "number": 1018,
+      "day": 340,
+      "date": "2026-12-06",
+      "topic": "Professionelle Diskussionen",
+      "de": "die Diskussion",
+      "en": "discussion",
+      "el": "συζήτηση",
+      "meaning_de": "Ein Austausch unterschiedlicher Informationen und Standpunkte.",
+      "examples": {
+        "de": "Die Diskussion mit den Fachbereichen hat mehrere offene Fragen geklärt.",
+        "en": "The discussion with the departments clarified several outstanding questions.",
+        "el": "Η συζήτηση με τα τμήματα διευκρίνισε αρκετά εκκρεμή ερωτήματα."
+      },
+      "phrase": {
+        "de": "Diskussion führen",
+        "en": "have a discussion",
+        "el": "κάνω μια συζήτηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Im Englischen ist I disagree nicht grundsätzlich unhöflich. Im beruflichen Kontext wirkt eine begründete Formulierung häufig konstruktiver: I see your point, but I have a different view.",
+      "exercise_de": "„Ich verstehe Ihren Standpunkt, sehe jedoch ein zusätzliches Risiko.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1019",
+      "number": 1019,
+      "day": 340,
+      "date": "2026-12-06",
+      "topic": "Professionelle Diskussionen",
+      "de": "der Standpunkt",
+      "en": "point of view / position",
+      "el": "άποψη / θέση",
+      "meaning_de": "Eine persönliche oder fachliche Sichtweise auf einen Sachverhalt.",
+      "examples": {
+        "de": "Ich möchte den Standpunkt des Fachbereichs besser verstehen.",
+        "en": "I would like to better understand the department's point of view.",
+        "el": "Θα ήθελα να κατανοήσω καλύτερα την άποψη του τμήματος."
+      },
+      "phrase": {
+        "de": "Standpunkt erläutern",
+        "en": "explain a point of view",
+        "el": "εξηγώ μια άποψη"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Im Englischen ist I disagree nicht grundsätzlich unhöflich. Im beruflichen Kontext wirkt eine begründete Formulierung häufig konstruktiver: I see your point, but I have a different view.",
+      "exercise_de": "„Ich verstehe Ihren Standpunkt, sehe jedoch ein zusätzliches Risiko.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1020",
+      "number": 1020,
+      "day": 340,
+      "date": "2026-12-06",
+      "topic": "Professionelle Diskussionen",
+      "de": "die Meinungsverschiedenheit",
+      "en": "disagreement",
+      "el": "διαφωνία",
+      "meaning_de": "Eine Situation, in der Personen unterschiedliche Auffassungen vertreten.",
+      "examples": {
+        "de": "Eine Meinungsverschiedenheit sollte sachlich und respektvoll geklärt werden.",
+        "en": "A disagreement should be resolved objectively and respectfully.",
+        "el": "Μια διαφωνία πρέπει να επιλύεται αντικειμενικά και με σεβασμό."
+      },
+      "phrase": {
+        "de": "Meinungsverschiedenheit klären",
+        "en": "resolve a disagreement",
+        "el": "επιλύω μια διαφωνία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Im Englischen ist I disagree nicht grundsätzlich unhöflich. Im beruflichen Kontext wirkt eine begründete Formulierung häufig konstruktiver: I see your point, but I have a different view.",
+      "exercise_de": "„Ich verstehe Ihren Standpunkt, sehe jedoch ein zusätzliches Risiko.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1021",
+      "number": 1021,
+      "day": 341,
+      "date": "2026-12-07",
+      "topic": "Konstruktives Feedback",
+      "de": "die Rückmeldungskultur",
+      "en": "feedback culture",
+      "el": "κουλτούρα ανατροφοδότησης",
+      "meaning_de": "Der etablierte Umgang mit Rückmeldungen innerhalb einer Organisation.",
+      "examples": {
+        "de": "Eine offene Rückmeldungskultur unterstützt die kontinuierliche Verbesserung.",
+        "en": "An open feedback culture supports continual improvement.",
+        "el": "Μια ανοιχτή κουλτούρα ανατροφοδότησης υποστηρίζει τη συνεχή βελτίωση."
+      },
+      "phrase": {
+        "de": "Feedbackkultur fördern",
+        "en": "promote a feedback culture",
+        "el": "προωθώ κουλτούρα ανατροφοδότησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Gute Kritik sollte konkrete Beobachtungen und mögliche Verbesserungen enthalten. Pauschale Bewertungen von Personen sind meist weniger hilfreich.",
+      "exercise_de": "„Ich möchte einen Verbesserungsvorschlag einbringen, ohne die bisherige Arbeit zu kritisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1022",
+      "number": 1022,
+      "day": 341,
+      "date": "2026-12-07",
+      "topic": "Konstruktives Feedback",
+      "de": "die konstruktive Kritik",
+      "en": "constructive criticism",
+      "el": "εποικοδομητική κριτική",
+      "meaning_de": "Eine sachliche Rückmeldung, die auf Verbesserungen abzielt.",
+      "examples": {
+        "de": "Konstruktive Kritik hilft uns, Schwächen im Prozess zu erkennen.",
+        "en": "Constructive criticism helps us identify weaknesses in the process.",
+        "el": "Η εποικοδομητική κριτική μας βοηθά να εντοπίζουμε αδυναμίες στη διαδικασία."
+      },
+      "phrase": {
+        "de": "konstruktive Kritik äußern",
+        "en": "provide constructive criticism",
+        "el": "ασκώ εποικοδομητική κριτική"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Gute Kritik sollte konkrete Beobachtungen und mögliche Verbesserungen enthalten. Pauschale Bewertungen von Personen sind meist weniger hilfreich.",
+      "exercise_de": "„Ich möchte einen Verbesserungsvorschlag einbringen, ohne die bisherige Arbeit zu kritisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1023",
+      "number": 1023,
+      "day": 341,
+      "date": "2026-12-07",
+      "topic": "Konstruktives Feedback",
+      "de": "der Verbesserungsvorschlag",
+      "en": "suggestion for improvement",
+      "el": "πρόταση βελτίωσης",
+      "meaning_de": "Eine konkrete Idee zur Verbesserung eines bestehenden Zustands.",
+      "examples": {
+        "de": "Mein Verbesserungsvorschlag ist, die Dokumentenfreigabe zu vereinfachen.",
+        "en": "My suggestion for improvement is to simplify document approval.",
+        "el": "Η πρότασή μου για βελτίωση είναι να απλοποιήσουμε την έγκριση εγγράφων."
+      },
+      "phrase": {
+        "de": "Verbesserungsvorschlag einbringen",
+        "en": "make a suggestion for improvement",
+        "el": "υποβάλλω πρόταση βελτίωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Gute Kritik sollte konkrete Beobachtungen und mögliche Verbesserungen enthalten. Pauschale Bewertungen von Personen sind meist weniger hilfreich.",
+      "exercise_de": "„Ich möchte einen Verbesserungsvorschlag einbringen, ohne die bisherige Arbeit zu kritisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1024",
+      "number": 1024,
+      "day": 342,
+      "date": "2026-12-08",
+      "topic": "Meetings vorbereiten",
+      "de": "die Besprechungsvorbereitung",
+      "en": "meeting preparation",
+      "el": "προετοιμασία συνάντησης",
+      "meaning_de": "Die Vorbereitung von Informationen, Themen und Zielen für eine Besprechung.",
+      "examples": {
+        "de": "Eine gute Besprechungsvorbereitung hilft uns, die verfügbaren Zeitressourcen effizient zu nutzen.",
+        "en": "Good meeting preparation helps us use the available time efficiently.",
+        "el": "Η καλή προετοιμασία συνάντησης μας βοηθά να χρησιμοποιούμε αποτελεσματικά τον διαθέσιμο χρόνο."
+      },
+      "phrase": {
+        "de": "Meeting vorbereiten",
+        "en": "prepare for a meeting",
+        "el": "προετοιμάζομαι για συνάντηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes Meeting benötigt eine umfangreiche Präsentation. Entscheidend ist, dass Ziel, erforderliche Informationen und erwartete Entscheidungen klar sind.",
+      "exercise_de": "„Das Ziel unseres Meetings ist es, die offenen Themen zu priorisieren und die nächsten Schritte festzulegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1025",
+      "number": 1025,
+      "day": 342,
+      "date": "2026-12-08",
+      "topic": "Meetings vorbereiten",
+      "de": "das Besprechungsziel",
+      "en": "meeting objective",
+      "el": "στόχος συνάντησης",
+      "meaning_de": "Das Ergebnis, das durch eine Besprechung erreicht werden soll.",
+      "examples": {
+        "de": "Das Besprechungsziel ist eine Entscheidung über die Projektprioritäten.",
+        "en": "The meeting objective is to reach a decision on project priorities.",
+        "el": "Ο στόχος της συνάντησης είναι να ληφθεί απόφαση σχετικά με τις προτεραιότητες των έργων."
+      },
+      "phrase": {
+        "de": "Besprechungsziel festlegen",
+        "en": "define a meeting objective",
+        "el": "καθορίζω στόχο συνάντησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes Meeting benötigt eine umfangreiche Präsentation. Entscheidend ist, dass Ziel, erforderliche Informationen und erwartete Entscheidungen klar sind.",
+      "exercise_de": "„Das Ziel unseres Meetings ist es, die offenen Themen zu priorisieren und die nächsten Schritte festzulegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1026",
+      "number": 1026,
+      "day": 342,
+      "date": "2026-12-08",
+      "topic": "Meetings vorbereiten",
+      "de": "die Besprechungsunterlage",
+      "en": "meeting document / meeting material",
+      "el": "υλικό συνάντησης",
+      "meaning_de": "Eine Information oder ein Dokument zur Vorbereitung oder Durchführung einer Besprechung.",
+      "examples": {
+        "de": "Die Besprechungsunterlagen wurden vor dem Termin verteilt.",
+        "en": "The meeting materials were shared before the meeting.",
+        "el": "Το υλικό της συνάντησης κοινοποιήθηκε πριν από τη συνάντηση."
+      },
+      "phrase": {
+        "de": "Unterlagen vorbereiten",
+        "en": "prepare meeting materials",
+        "el": "προετοιμάζω υλικό συνάντησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes Meeting benötigt eine umfangreiche Präsentation. Entscheidend ist, dass Ziel, erforderliche Informationen und erwartete Entscheidungen klar sind.",
+      "exercise_de": "„Das Ziel unseres Meetings ist es, die offenen Themen zu priorisieren und die nächsten Schritte festzulegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1027",
+      "number": 1027,
+      "day": 343,
+      "date": "2026-12-09",
+      "topic": "Meetings moderieren",
+      "de": "die Moderation",
+      "en": "facilitation / moderation",
+      "el": "συντονισμός συζήτησης",
+      "meaning_de": "Die strukturierte Leitung einer Besprechung oder Diskussion.",
+      "examples": {
+        "de": "Eine gute Moderation stellt sicher, dass alle relevanten Themen behandelt werden.",
+        "en": "Effective facilitation ensures that all relevant topics are addressed.",
+        "el": "Ο αποτελεσματικός συντονισμός της συζήτησης διασφαλίζει ότι εξετάζονται όλα τα σχετικά θέματα."
+      },
+      "phrase": {
+        "de": "Meeting moderieren",
+        "en": "facilitate a meeting",
+        "el": "συντονίζω μια συνάντηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Im englischen Business-Kontext ist facilitate a meeting häufig natürlicher als moderate a meeting, wenn es um die Leitung einer Arbeitsbesprechung geht.",
+      "exercise_de": "„Ich möchte das Meeting strukturieren und sicherstellen, dass wir am Ende eine klare Entscheidung haben.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1028",
+      "number": 1028,
+      "day": 343,
+      "date": "2026-12-09",
+      "topic": "Meetings moderieren",
+      "de": "die Gesprächsführung",
+      "en": "conversation management / discussion facilitation",
+      "el": "διαχείριση συζήτησης",
+      "meaning_de": "Die gezielte Steuerung eines Gesprächs.",
+      "examples": {
+        "de": "Eine strukturierte Gesprächsführung hilft uns, offene Fragen effizient zu klären.",
+        "en": "Structured discussion facilitation helps us resolve outstanding questions efficiently.",
+        "el": "Η οργανωμένη διαχείριση συζήτησης μας βοηθά να επιλύουμε αποτελεσματικά εκκρεμή ερωτήματα."
+      },
+      "phrase": {
+        "de": "Gespräch führen",
+        "en": "lead a discussion",
+        "el": "καθοδηγώ μια συζήτηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Im englischen Business-Kontext ist facilitate a meeting häufig natürlicher als moderate a meeting, wenn es um die Leitung einer Arbeitsbesprechung geht.",
+      "exercise_de": "„Ich möchte das Meeting strukturieren und sicherstellen, dass wir am Ende eine klare Entscheidung haben.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1029",
+      "number": 1029,
+      "day": 343,
+      "date": "2026-12-09",
+      "topic": "Meetings moderieren",
+      "de": "die Gesprächsstruktur",
+      "en": "discussion structure",
+      "el": "δομή συζήτησης",
+      "meaning_de": "Die logische Reihenfolge der Themen innerhalb eines Gesprächs.",
+      "examples": {
+        "de": "Eine klare Gesprächsstruktur verhindert, dass wichtige Entscheidungen übersehen werden.",
+        "en": "A clear discussion structure prevents important decisions from being overlooked.",
+        "el": "Μια σαφής δομή συζήτησης αποτρέπει την παράβλεψη σημαντικών αποφάσεων."
+      },
+      "phrase": {
+        "de": "Gespräch strukturieren",
+        "en": "structure a discussion",
+        "el": "δομώ μια συζήτηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Im englischen Business-Kontext ist facilitate a meeting häufig natürlicher als moderate a meeting, wenn es um die Leitung einer Arbeitsbesprechung geht.",
+      "exercise_de": "„Ich möchte das Meeting strukturieren und sicherstellen, dass wir am Ende eine klare Entscheidung haben.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1030",
+      "number": 1030,
+      "day": 344,
+      "date": "2026-12-10",
+      "topic": "Ergebnisse festhalten",
+      "de": "der Beschluss",
+      "en": "resolution / formal decision",
+      "el": "απόφαση",
+      "meaning_de": "Eine formell getroffene Entscheidung.",
+      "examples": {
+        "de": "Der Beschluss zur Umsetzung des Projekts wurde im Protokoll dokumentiert.",
+        "en": "The formal decision to implement the project was documented in the minutes.",
+        "el": "Η επίσημη απόφαση για την υλοποίηση του έργου καταγράφηκε στα πρακτικά."
+      },
+      "phrase": {
+        "de": "Beschluss fassen",
+        "en": "adopt a resolution / make a formal decision",
+        "el": "λαμβάνω επίσημη απόφαση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine diskutierte Idee ist noch kein Beschluss. Im Protokoll sollte klar zwischen Vorschlägen, Entscheidungen und offenen Aufgaben unterschieden werden.",
+      "exercise_de": "„Wir müssen die getroffenen Entscheidungen und die vereinbarten Aktionspunkte dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1031",
+      "number": 1031,
+      "day": 344,
+      "date": "2026-12-10",
+      "topic": "Ergebnisse festhalten",
+      "de": "die Vereinbarung",
+      "en": "agreement",
+      "el": "συμφωνία",
+      "meaning_de": "Eine gemeinsam getroffene Festlegung.",
+      "examples": {
+        "de": "Die Vereinbarung über die nächsten Schritte wurde schriftlich festgehalten.",
+        "en": "The agreement on the next steps was documented in writing.",
+        "el": "Η συμφωνία σχετικά με τα επόμενα βήματα καταγράφηκε γραπτώς."
+      },
+      "phrase": {
+        "de": "Vereinbarung treffen",
+        "en": "reach an agreement",
+        "el": "καταλήγω σε συμφωνία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine diskutierte Idee ist noch kein Beschluss. Im Protokoll sollte klar zwischen Vorschlägen, Entscheidungen und offenen Aufgaben unterschieden werden.",
+      "exercise_de": "„Wir müssen die getroffenen Entscheidungen und die vereinbarten Aktionspunkte dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1032",
+      "number": 1032,
+      "day": 344,
+      "date": "2026-12-10",
+      "topic": "Ergebnisse festhalten",
+      "de": "der Aktionspunkt",
+      "en": "action item",
+      "el": "σημείο δράσης / εκκρεμής ενέργεια",
+      "meaning_de": "Eine konkrete Aufgabe, die aus einer Besprechung hervorgeht.",
+      "examples": {
+        "de": "Jeder Aktionspunkt muss einer verantwortlichen Person zugeordnet werden.",
+        "en": "Each action item must be assigned to a responsible person.",
+        "el": "Κάθε εκκρεμής ενέργεια πρέπει να ανατίθεται σε υπεύθυνο πρόσωπο."
+      },
+      "phrase": {
+        "de": "Aktionspunkte festhalten",
+        "en": "record action items",
+        "el": "καταγράφω εκκρεμείς ενέργειες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine diskutierte Idee ist noch kein Beschluss. Im Protokoll sollte klar zwischen Vorschlägen, Entscheidungen und offenen Aufgaben unterschieden werden.",
+      "exercise_de": "„Wir müssen die getroffenen Entscheidungen und die vereinbarten Aktionspunkte dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1033",
+      "number": 1033,
+      "day": 345,
+      "date": "2026-12-11",
+      "topic": "Aufgaben nachverfolgen",
+      "de": "die Nachverfolgung",
+      "en": "follow-up / tracking",
+      "el": "παρακολούθηση",
+      "meaning_de": "Die regelmäßige Überprüfung des Fortschritts einer Aufgabe.",
+      "examples": {
+        "de": "Die Nachverfolgung der offenen Maßnahmen erfolgt im nächsten Meeting.",
+        "en": "The follow-up on outstanding actions will take place in the next meeting.",
+        "el": "Η παρακολούθηση των εκκρεμών ενεργειών θα πραγματοποιηθεί στην επόμενη συνάντηση."
+      },
+      "phrase": {
+        "de": "Aufgaben nachverfolgen",
+        "en": "follow up on tasks",
+        "el": "παρακολουθώ εργασίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Follow up on bedeutet, eine Angelegenheit nachzuverfolgen. Follow up with someone bedeutet, sich erneut bei einer Person zu melden.",
+      "exercise_de": "„Ich möchte kurz nachfragen, ob es bereits einen neuen Status zu den offenen Maßnahmen gibt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1034",
+      "number": 1034,
+      "day": 345,
+      "date": "2026-12-11",
+      "topic": "Aufgaben nachverfolgen",
+      "de": "die Wiedervorlage",
+      "en": "follow-up reminder / scheduled review",
+      "el": "υπενθύμιση επανεξέτασης",
+      "meaning_de": "Die geplante erneute Bearbeitung oder Prüfung eines Themas.",
+      "examples": {
+        "de": "Für die offene Entscheidung wurde eine Wiedervorlage eingerichtet.",
+        "en": "A follow-up reminder was set for the outstanding decision.",
+        "el": "Ορίστηκε υπενθύμιση επανεξέτασης για την εκκρεμή απόφαση."
+      },
+      "phrase": {
+        "de": "Wiedervorlage einrichten",
+        "en": "set a follow-up reminder",
+        "el": "ορίζω υπενθύμιση επανεξέτασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Follow up on bedeutet, eine Angelegenheit nachzuverfolgen. Follow up with someone bedeutet, sich erneut bei einer Person zu melden.",
+      "exercise_de": "„Ich möchte kurz nachfragen, ob es bereits einen neuen Status zu den offenen Maßnahmen gibt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1035",
+      "number": 1035,
+      "day": 345,
+      "date": "2026-12-11",
+      "topic": "Aufgaben nachverfolgen",
+      "de": "die Statusaktualisierung",
+      "en": "status update",
+      "el": "ενημέρωση κατάστασης",
+      "meaning_de": "Eine aktuelle Information über den Fortschritt einer Aufgabe.",
+      "examples": {
+        "de": "Bitte senden Sie uns eine kurze Statusaktualisierung zu den offenen Maßnahmen.",
+        "en": "Please send us a brief status update on the outstanding actions.",
+        "el": "Παρακαλούμε στείλτε μας μια σύντομη ενημέρωση κατάστασης σχετικά με τις εκκρεμείς ενέργειες."
+      },
+      "phrase": {
+        "de": "Status aktualisieren",
+        "en": "provide a status update",
+        "el": "παρέχω ενημέρωση κατάστασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Follow up on bedeutet, eine Angelegenheit nachzuverfolgen. Follow up with someone bedeutet, sich erneut bei einer Person zu melden.",
+      "exercise_de": "„Ich möchte kurz nachfragen, ob es bereits einen neuen Status zu den offenen Maßnahmen gibt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1036",
+      "number": 1036,
+      "day": 346,
+      "date": "2026-12-12",
+      "topic": "Professionelle E-Mails",
+      "de": "die Anfrage",
+      "en": "request / inquiry",
+      "el": "αίτημα / ερώτημα",
+      "meaning_de": "Eine Bitte um Informationen, Unterstützung oder eine bestimmte Handlung.",
+      "examples": {
+        "de": "Ich habe eine Anfrage bezüglich der aktuellen Dokumentenversion erhalten.",
+        "en": "I received an inquiry regarding the current document version.",
+        "el": "Έλαβα ένα ερώτημα σχετικά με την τρέχουσα έκδοση του εγγράφου."
+      },
+      "phrase": {
+        "de": "Anfrage stellen",
+        "en": "submit a request / make an inquiry",
+        "el": "υποβάλλω αίτημα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Inquiry bezeichnet häufig eine Informationsanfrage. Request wird verwendet, wenn eine konkrete Handlung oder Information erbeten wird.",
+      "exercise_de": "„Ich möchte freundlich an unsere Anfrage erinnern und nach dem aktuellen Stand fragen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1037",
+      "number": 1037,
+      "day": 346,
+      "date": "2026-12-12",
+      "topic": "Professionelle E-Mails",
+      "de": "die Bitte",
+      "en": "request",
+      "el": "παράκληση / αίτημα",
+      "meaning_de": "Eine höfliche Aufforderung, etwas zu tun.",
+      "examples": {
+        "de": "Ich habe eine Bitte bezüglich der Bereitstellung der Auditnachweise.",
+        "en": "I have a request regarding the provision of audit evidence.",
+        "el": "Έχω ένα αίτημα σχετικά με την παροχή αποδεικτικών στοιχείων ελέγχου."
+      },
+      "phrase": {
+        "de": "um Unterstützung bitten",
+        "en": "ask for support",
+        "el": "ζητώ υποστήριξη"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Inquiry bezeichnet häufig eine Informationsanfrage. Request wird verwendet, wenn eine konkrete Handlung oder Information erbeten wird.",
+      "exercise_de": "„Ich möchte freundlich an unsere Anfrage erinnern und nach dem aktuellen Stand fragen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1038",
+      "number": 1038,
+      "day": 346,
+      "date": "2026-12-12",
+      "topic": "Professionelle E-Mails",
+      "de": "die Erinnerung",
+      "en": "reminder",
+      "el": "υπενθύμιση",
+      "meaning_de": "Eine Nachricht, die auf eine noch offene Aufgabe oder Frist hinweist.",
+      "examples": {
+        "de": "Ich möchte eine freundliche Erinnerung an die offene Rückmeldung senden.",
+        "en": "I would like to send a friendly reminder about the outstanding response.",
+        "el": "Θα ήθελα να στείλω μια φιλική υπενθύμιση σχετικά με την εκκρεμή απάντηση."
+      },
+      "phrase": {
+        "de": "freundliche Erinnerung senden",
+        "en": "send a friendly reminder",
+        "el": "στέλνω φιλική υπενθύμιση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Inquiry bezeichnet häufig eine Informationsanfrage. Request wird verwendet, wenn eine konkrete Handlung oder Information erbeten wird.",
+      "exercise_de": "„Ich möchte freundlich an unsere Anfrage erinnern und nach dem aktuellen Stand fragen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1039",
+      "number": 1039,
+      "day": 347,
+      "date": "2026-12-13",
+      "topic": "Höfliche Formulierungen",
+      "de": "höflich",
+      "en": "polite / politely",
+      "el": "ευγενικός / ευγενικά",
+      "meaning_de": "Eine respektvolle und angemessene Art der Kommunikation.",
+      "examples": {
+        "de": "Wir sollten auch bei kritischen Themen höflich kommunizieren.",
+        "en": "We should communicate politely, even when discussing critical issues.",
+        "el": "Πρέπει να επικοινωνούμε ευγενικά, ακόμη και όταν συζητάμε κρίσιμα θέματα."
+      },
+      "phrase": {
+        "de": "höflich nachfragen",
+        "en": "ask politely",
+        "el": "ρωτώ ευγενικά"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Höflichkeit bedeutet nicht, kritische Informationen abzuschwächen. Eine Nachricht kann gleichzeitig freundlich, sachlich und eindeutig sein.",
+      "exercise_de": "„Wir müssen die festgestellten Probleme sachlich und respektvoll ansprechen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1040",
+      "number": 1040,
+      "day": 347,
+      "date": "2026-12-13",
+      "topic": "Höfliche Formulierungen",
+      "de": "sachlich",
+      "en": "factual / objective",
+      "el": "αντικειμενικός / τεκμηριωμένος",
+      "meaning_de": "Eine Darstellung, die sich auf Fakten statt persönliche Bewertungen konzentriert.",
+      "examples": {
+        "de": "Die Auditfeststellung muss sachlich formuliert werden.",
+        "en": "The audit finding must be written in a factual manner.",
+        "el": "Το εύρημα ελέγχου πρέπει να διατυπώνεται με αντικειμενικό τρόπο."
+      },
+      "phrase": {
+        "de": "sachlich formulieren",
+        "en": "use factual wording",
+        "el": "διατυπώνω αντικειμενικά"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Höflichkeit bedeutet nicht, kritische Informationen abzuschwächen. Eine Nachricht kann gleichzeitig freundlich, sachlich und eindeutig sein.",
+      "exercise_de": "„Wir müssen die festgestellten Probleme sachlich und respektvoll ansprechen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1041",
+      "number": 1041,
+      "day": 347,
+      "date": "2026-12-13",
+      "topic": "Höfliche Formulierungen",
+      "de": "respektvoll",
+      "en": "respectful / respectfully",
+      "el": "με σεβασμό",
+      "meaning_de": "Eine Kommunikation, die die Würde und Perspektive anderer Personen berücksichtigt.",
+      "examples": {
+        "de": "Auch bei Meinungsverschiedenheiten sollten wir respektvoll bleiben.",
+        "en": "We should remain respectful, even when we disagree.",
+        "el": "Πρέπει να παραμένουμε σεβαστικοί, ακόμη και όταν διαφωνούμε."
+      },
+      "phrase": {
+        "de": "respektvoll kommunizieren",
+        "en": "communicate respectfully",
+        "el": "επικοινωνώ με σεβασμό"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Höflichkeit bedeutet nicht, kritische Informationen abzuschwächen. Eine Nachricht kann gleichzeitig freundlich, sachlich und eindeutig sein.",
+      "exercise_de": "„Wir müssen die festgestellten Probleme sachlich und respektvoll ansprechen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1042",
+      "number": 1042,
+      "day": 348,
+      "date": "2026-12-14",
+      "topic": "E-Mails strukturieren",
+      "de": "der Betreff",
+      "en": "subject line",
+      "el": "θέμα email",
+      "meaning_de": "Die kurze Beschreibung des Inhalts einer E-Mail.",
+      "examples": {
+        "de": "Der Betreff sollte das Anliegen der E-Mail eindeutig beschreiben.",
+        "en": "The subject line should clearly describe the purpose of the email.",
+        "el": "Το θέμα του email πρέπει να περιγράφει με σαφήνεια τον σκοπό του μηνύματος."
+      },
+      "phrase": {
+        "de": "Betreff formulieren",
+        "en": "write a subject line",
+        "el": "γράφω θέμα email"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine gute berufliche E-Mail sollte dem Empfänger schnell zeigen, worum es geht, warum es wichtig ist und welche Rückmeldung benötigt wird.",
+      "exercise_de": "„Bitte geben Sie uns bis Freitag eine Rückmeldung zum aktuellen Stand der Maßnahme.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1043",
+      "number": 1043,
+      "day": 348,
+      "date": "2026-12-14",
+      "topic": "E-Mails strukturieren",
+      "de": "das Anliegen",
+      "en": "request / concern / matter",
+      "el": "αίτημα / ζήτημα",
+      "meaning_de": "Der Grund oder das Ziel einer Nachricht.",
+      "examples": {
+        "de": "Ich möchte mein Anliegen kurz und verständlich darstellen.",
+        "en": "I would like to explain my request briefly and clearly.",
+        "el": "Θα ήθελα να παρουσιάσω το αίτημά μου σύντομα και με σαφήνεια."
+      },
+      "phrase": {
+        "de": "Anliegen erläutern",
+        "en": "explain a request",
+        "el": "εξηγώ ένα αίτημα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine gute berufliche E-Mail sollte dem Empfänger schnell zeigen, worum es geht, warum es wichtig ist und welche Rückmeldung benötigt wird.",
+      "exercise_de": "„Bitte geben Sie uns bis Freitag eine Rückmeldung zum aktuellen Stand der Maßnahme.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1044",
+      "number": 1044,
+      "day": 348,
+      "date": "2026-12-14",
+      "topic": "E-Mails strukturieren",
+      "de": "die Handlungsaufforderung",
+      "en": "call to action / action request",
+      "el": "πρόσκληση για ενέργεια",
+      "meaning_de": "Eine klare Aussage darüber, welche Handlung vom Empfänger erwartet wird.",
+      "examples": {
+        "de": "Die E-Mail sollte eine eindeutige Handlungsaufforderung enthalten.",
+        "en": "The email should include a clear call to action.",
+        "el": "Το email πρέπει να περιλαμβάνει σαφή πρόσκληση για ενέργεια."
+      },
+      "phrase": {
+        "de": "um Rückmeldung bitten",
+        "en": "request feedback",
+        "el": "ζητώ ανατροφοδότηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine gute berufliche E-Mail sollte dem Empfänger schnell zeigen, worum es geht, warum es wichtig ist und welche Rückmeldung benötigt wird.",
+      "exercise_de": "„Bitte geben Sie uns bis Freitag eine Rückmeldung zum aktuellen Stand der Maßnahme.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1045",
+      "number": 1045,
+      "day": 349,
+      "date": "2026-12-15",
+      "topic": "Präsentationen",
+      "de": "die Präsentation",
+      "en": "presentation",
+      "el": "παρουσίαση",
+      "meaning_de": "Die strukturierte Darstellung von Informationen vor einem Publikum.",
+      "examples": {
+        "de": "Die Präsentation soll dem Management die aktuelle Risikosituation erläutern.",
+        "en": "The presentation is intended to explain the current risk situation to management.",
+        "el": "Η παρουσίαση αποσκοπεί στην εξήγηση της τρέχουσας κατάστασης κινδύνων στη διοίκηση."
+      },
+      "phrase": {
+        "de": "Präsentation halten",
+        "en": "give a presentation",
+        "el": "κάνω μια παρουσίαση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Managementpräsentation sollte nicht nur Informationen vermitteln, sondern bei Bedarf eine konkrete Entscheidung ermöglichen.",
+      "exercise_de": "„Die Präsentation muss die wichtigsten Risiken und den erforderlichen Handlungsbedarf verständlich darstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1046",
+      "number": 1046,
+      "day": 349,
+      "date": "2026-12-15",
+      "topic": "Präsentationen",
+      "de": "die Präsentationsstruktur",
+      "en": "presentation structure",
+      "el": "δομή παρουσίασης",
+      "meaning_de": "Die logische Reihenfolge der Inhalte einer Präsentation.",
+      "examples": {
+        "de": "Eine klare Präsentationsstruktur hilft dem Management, die wichtigsten Informationen schnell zu verstehen.",
+        "en": "A clear presentation structure helps management understand the key information quickly.",
+        "el": "Μια σαφής δομή παρουσίασης βοηθά τη διοίκηση να κατανοήσει γρήγορα τις βασικές πληροφορίες."
+      },
+      "phrase": {
+        "de": "Präsentation strukturieren",
+        "en": "structure a presentation",
+        "el": "δομώ μια παρουσίαση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Managementpräsentation sollte nicht nur Informationen vermitteln, sondern bei Bedarf eine konkrete Entscheidung ermöglichen.",
+      "exercise_de": "„Die Präsentation muss die wichtigsten Risiken und den erforderlichen Handlungsbedarf verständlich darstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1047",
+      "number": 1047,
+      "day": 349,
+      "date": "2026-12-15",
+      "topic": "Präsentationen",
+      "de": "die Präsentationsbotschaft",
+      "en": "presentation message / key takeaway",
+      "el": "βασικό μήνυμα παρουσίασης",
+      "meaning_de": "Die wichtigste Aussage, die das Publikum aus einer Präsentation mitnehmen soll.",
+      "examples": {
+        "de": "Die zentrale Präsentationsbotschaft ist, dass wir zusätzliche Ressourcen benötigen.",
+        "en": "The key takeaway is that we need additional resources.",
+        "el": "Το βασικό μήνυμα της παρουσίασης είναι ότι χρειαζόμαστε πρόσθετους πόρους."
+      },
+      "phrase": {
+        "de": "Kernbotschaft vermitteln",
+        "en": "communicate the key message",
+        "el": "μεταφέρω το βασικό μήνυμα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Managementpräsentation sollte nicht nur Informationen vermitteln, sondern bei Bedarf eine konkrete Entscheidung ermöglichen.",
+      "exercise_de": "„Die Präsentation muss die wichtigsten Risiken und den erforderlichen Handlungsbedarf verständlich darstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1048",
+      "number": 1048,
+      "day": 350,
+      "date": "2026-12-16",
+      "topic": "Managementberichte",
+      "de": "der Managementbericht",
+      "en": "management report",
+      "el": "έκθεση προς τη διοίκηση",
+      "meaning_de": "Ein Bericht mit relevanten Informationen für die Unternehmensführung.",
+      "examples": {
+        "de": "Der Managementbericht enthält die wichtigsten Risiken und offenen Entscheidungen.",
+        "en": "The management report contains the key risks and outstanding decisions.",
+        "el": "Η έκθεση προς τη διοίκηση περιλαμβάνει τους σημαντικότερους κινδύνους και τις εκκρεμείς αποφάσεις."
+      },
+      "phrase": {
+        "de": "Managementbericht erstellen",
+        "en": "prepare a management report",
+        "el": "συντάσσω έκθεση προς τη διοίκηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein guter Managementbericht sollte nicht nur den aktuellen Status beschreiben, sondern auch Veränderungen, Risiken und erforderliche Entscheidungen hervorheben.",
+      "exercise_de": "„Der Managementbericht muss die wichtigsten Risiken und die offenen Entscheidungen zusammenfassen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1049",
+      "number": 1049,
+      "day": 350,
+      "date": "2026-12-16",
+      "topic": "Managementberichte",
+      "de": "die Entscheidungsübersicht",
+      "en": "decision overview / decision summary",
+      "el": "επισκόπηση αποφάσεων",
+      "meaning_de": "Eine strukturierte Übersicht über relevante Entscheidungen.",
+      "examples": {
+        "de": "Die Entscheidungsübersicht zeigt, welche Managemententscheidungen noch offen sind.",
+        "en": "The decision overview shows which management decisions are still outstanding.",
+        "el": "Η επισκόπηση αποφάσεων δείχνει ποιες αποφάσεις της διοίκησης παραμένουν εκκρεμείς."
+      },
+      "phrase": {
+        "de": "Entscheidungen zusammenfassen",
+        "en": "summarize decisions",
+        "el": "συνοψίζω αποφάσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein guter Managementbericht sollte nicht nur den aktuellen Status beschreiben, sondern auch Veränderungen, Risiken und erforderliche Entscheidungen hervorheben.",
+      "exercise_de": "„Der Managementbericht muss die wichtigsten Risiken und die offenen Entscheidungen zusammenfassen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1050",
+      "number": 1050,
+      "day": 350,
+      "date": "2026-12-16",
+      "topic": "Managementberichte",
+      "de": "die Risikozusammenfassung",
+      "en": "risk summary",
+      "el": "σύνοψη κινδύνων",
+      "meaning_de": "Eine kompakte Darstellung der wichtigsten Risiken.",
+      "examples": {
+        "de": "Die Risikozusammenfassung unterstützt die Priorisierung notwendiger Maßnahmen.",
+        "en": "The risk summary supports the prioritization of necessary actions.",
+        "el": "Η σύνοψη κινδύνων υποστηρίζει την ιεράρχηση των απαραίτητων ενεργειών."
+      },
+      "phrase": {
+        "de": "Risiken zusammenfassen",
+        "en": "summarize risks",
+        "el": "συνοψίζω κινδύνους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein guter Managementbericht sollte nicht nur den aktuellen Status beschreiben, sondern auch Veränderungen, Risiken und erforderliche Entscheidungen hervorheben.",
+      "exercise_de": "„Der Managementbericht muss die wichtigsten Risiken und die offenen Entscheidungen zusammenfassen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1051",
+      "number": 1051,
+      "day": 351,
+      "date": "2026-12-17",
+      "topic": "Entscheidungen begründen",
+      "de": "die Entscheidungsbegründung",
+      "en": "decision rationale / justification for a decision",
+      "el": "αιτιολόγηση απόφασης",
+      "meaning_de": "Die nachvollziehbare Erklärung der Gründe für eine Entscheidung.",
+      "examples": {
+        "de": "Die Entscheidungsbegründung muss die relevanten Risiken und Alternativen berücksichtigen.",
+        "en": "The decision rationale must consider the relevant risks and alternatives.",
+        "el": "Η αιτιολόγηση της απόφασης πρέπει να λαμβάνει υπόψη τους σχετικούς κινδύνους και τις εναλλακτικές λύσεις."
+      },
+      "phrase": {
+        "de": "Entscheidung begründen",
+        "en": "justify a decision",
+        "el": "αιτιολογώ μια απόφαση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Vollständige Sicherheit ist bei Managemententscheidungen selten möglich. Wesentliche Unsicherheiten sollten deshalb transparent dargestellt werden.",
+      "exercise_de": "„Unsere Empfehlung basiert auf den verfügbaren Informationen und berücksichtigt die wesentlichen Risiken.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1052",
+      "number": 1052,
+      "day": 351,
+      "date": "2026-12-17",
+      "topic": "Entscheidungen begründen",
+      "de": "die Entscheidungsgrundlage",
+      "en": "basis for decision-making",
+      "el": "βάση λήψης αποφάσεων",
+      "meaning_de": "Die Informationen und Bewertungen, die eine fundierte Entscheidung ermöglichen.",
+      "examples": {
+        "de": "Wir müssen eine belastbare Entscheidungsgrundlage für unseren Teamleiter schaffen.",
+        "en": "We must provide our team leader with a sound basis for decision-making.",
+        "el": "Πρέπει να παρέχουμε στον επικεφαλής της ομάδας μας μια αξιόπιστη βάση λήψης αποφάσεων."
+      },
+      "phrase": {
+        "de": "Entscheidungsgrundlage schaffen",
+        "en": "provide a basis for decision-making",
+        "el": "δημιουργώ βάση λήψης αποφάσεων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Vollständige Sicherheit ist bei Managemententscheidungen selten möglich. Wesentliche Unsicherheiten sollten deshalb transparent dargestellt werden.",
+      "exercise_de": "„Unsere Empfehlung basiert auf den verfügbaren Informationen und berücksichtigt die wesentlichen Risiken.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1053",
+      "number": 1053,
+      "day": 351,
+      "date": "2026-12-17",
+      "topic": "Entscheidungen begründen",
+      "de": "die Entscheidungssicherheit",
+      "en": "confidence in decision-making",
+      "el": "βεβαιότητα στη λήψη αποφάσεων",
+      "meaning_de": "Das Vertrauen, dass eine Entscheidung auf ausreichend zuverlässigen Informationen beruht.",
+      "examples": {
+        "de": "Eine transparente Risikobewertung erhöht die Entscheidungssicherheit.",
+        "en": "A transparent risk assessment increases confidence in decision-making.",
+        "el": "Μια διαφανής αξιολόγηση κινδύνου αυξάνει τη βεβαιότητα στη λήψη αποφάσεων."
+      },
+      "phrase": {
+        "de": "Entscheidungssicherheit erhöhen",
+        "en": "increase decision-making confidence",
+        "el": "αυξάνω τη βεβαιότητα στη λήψη αποφάσεων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Vollständige Sicherheit ist bei Managemententscheidungen selten möglich. Wesentliche Unsicherheiten sollten deshalb transparent dargestellt werden.",
+      "exercise_de": "„Unsere Empfehlung basiert auf den verfügbaren Informationen und berücksichtigt die wesentlichen Risiken.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1054",
+      "number": 1054,
+      "day": 352,
+      "date": "2026-12-18",
+      "topic": "Handlungsoptionen",
+      "de": "die Lösungsoption",
+      "en": "solution option",
+      "el": "επιλογή λύσης",
+      "meaning_de": "Eine mögliche Vorgehensweise zur Lösung eines Problems.",
+      "examples": {
+        "de": "Wir haben drei Lösungsoptionen für die Neustrukturierung unserer Dokumentenablage entwickelt.",
+        "en": "We have developed three solution options for restructuring our document repository.",
+        "el": "Έχουμε αναπτύξει τρεις επιλογές λύσης για την αναδιοργάνωση του αποθετηρίου εγγράφων μας."
+      },
+      "phrase": {
+        "de": "Lösungsoptionen entwickeln",
+        "en": "develop solution options",
+        "el": "αναπτύσσω επιλογές λύσεων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Empfehlung sollte nicht nur die bevorzugte Lösung darstellen. Relevante Alternativen und ihre Nachteile sollten nachvollziehbar berücksichtigt werden.",
+      "exercise_de": "„Wir haben mehrere Optionen bewertet und empfehlen die Lösung mit dem besten Verhältnis zwischen Nutzen und Aufwand.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1055",
+      "number": 1055,
+      "day": 352,
+      "date": "2026-12-18",
+      "topic": "Handlungsoptionen",
+      "de": "die Vor- und Nachteile",
+      "en": "advantages and disadvantages / pros and cons",
+      "el": "πλεονεκτήματα και μειονεκτήματα",
+      "meaning_de": "Die positiven und negativen Aspekte einer Handlungsoption.",
+      "examples": {
+        "de": "Wir müssen die Vor- und Nachteile jeder Option vergleichen.",
+        "en": "We must compare the advantages and disadvantages of each option.",
+        "el": "Πρέπει να συγκρίνουμε τα πλεονεκτήματα και μειονεκτήματα κάθε επιλογής."
+      },
+      "phrase": {
+        "de": "Vor- und Nachteile abwägen",
+        "en": "weigh up the pros and cons",
+        "el": "σταθμίζω τα πλεονεκτήματα και τα μειονεκτήματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Empfehlung sollte nicht nur die bevorzugte Lösung darstellen. Relevante Alternativen und ihre Nachteile sollten nachvollziehbar berücksichtigt werden.",
+      "exercise_de": "„Wir haben mehrere Optionen bewertet und empfehlen die Lösung mit dem besten Verhältnis zwischen Nutzen und Aufwand.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1056",
+      "number": 1056,
+      "day": 352,
+      "date": "2026-12-18",
+      "topic": "Handlungsoptionen",
+      "de": "die bevorzugte Lösung",
+      "en": "preferred solution / preferred option",
+      "el": "προτιμώμενη λύση",
+      "meaning_de": "Die Option, die nach einer Bewertung als besonders geeignet angesehen wird.",
+      "examples": {
+        "de": "Unsere bevorzugte Lösung reduziert den administrativen Aufwand und verbessert die Nachvollziehbarkeit.",
+        "en": "Our preferred solution reduces administrative effort and improves traceability.",
+        "el": "Η προτιμώμενη λύση μας μειώνει τον διοικητικό φόρτο και βελτιώνει την ιχνηλασιμότητα."
+      },
+      "phrase": {
+        "de": "bevorzugte Lösung empfehlen",
+        "en": "recommend the preferred option",
+        "el": "προτείνω την προτιμώμενη λύση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Empfehlung sollte nicht nur die bevorzugte Lösung darstellen. Relevante Alternativen und ihre Nachteile sollten nachvollziehbar berücksichtigt werden.",
+      "exercise_de": "„Wir haben mehrere Optionen bewertet und empfehlen die Lösung mit dem besten Verhältnis zwischen Nutzen und Aufwand.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1057",
+      "number": 1057,
+      "day": 353,
+      "date": "2026-12-19",
+      "topic": "Business Case",
+      "de": "der Business Case",
+      "en": "business case",
+      "el": "επιχειρηματική τεκμηρίωση",
+      "meaning_de": "Eine strukturierte Begründung für ein Vorhaben unter Berücksichtigung von Nutzen, Kosten, Risiken und Alternativen.",
+      "examples": {
+        "de": "Der Business Case soll zeigen, warum die neue Dokumentenstruktur sinnvoll ist.",
+        "en": "The business case should demonstrate why the new document structure is worthwhile.",
+        "el": "Η επιχειρηματική τεκμηρίωση πρέπει να δείχνει γιατί η νέα δομή εγγράφων αξίζει να υλοποιηθεί."
+      },
+      "phrase": {
+        "de": "Business Case erstellen",
+        "en": "develop a business case",
+        "el": "καταρτίζω επιχειρηματική τεκμηρίωση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Business Case muss nicht immer einen direkten finanziellen Gewinn nachweisen. Risikoreduktion, regulatorische Sicherheit und operative Zuverlässigkeit können ebenfalls wesentliche Nutzenfaktoren sein.",
+      "exercise_de": "„Wir müssen einen Business Case erstellen, der Nutzen, Aufwand und Risiken des Projekts nachvollziehbar darstellt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1058",
+      "number": 1058,
+      "day": 353,
+      "date": "2026-12-19",
+      "topic": "Business Case",
+      "de": "die Nutzenbewertung",
+      "en": "benefit assessment",
+      "el": "αξιολόγηση οφέλους",
+      "meaning_de": "Die systematische Bewertung des erwarteten Nutzens einer Maßnahme oder eines Projekts.",
+      "examples": {
+        "de": "Die Nutzenbewertung berücksichtigt die Zeitersparnis und die Verbesserung der Auditvorbereitung.",
+        "en": "The benefit assessment considers time savings and improvements in audit preparation.",
+        "el": "Η αξιολόγηση οφέλους λαμβάνει υπόψη την εξοικονόμηση χρόνου και τις βελτιώσεις στην προετοιμασία ελέγχων."
+      },
+      "phrase": {
+        "de": "Nutzen bewerten",
+        "en": "assess benefits",
+        "el": "αξιολογώ οφέλη"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Business Case muss nicht immer einen direkten finanziellen Gewinn nachweisen. Risikoreduktion, regulatorische Sicherheit und operative Zuverlässigkeit können ebenfalls wesentliche Nutzenfaktoren sein.",
+      "exercise_de": "„Wir müssen einen Business Case erstellen, der Nutzen, Aufwand und Risiken des Projekts nachvollziehbar darstellt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1059",
+      "number": 1059,
+      "day": 353,
+      "date": "2026-12-19",
+      "topic": "Business Case",
+      "de": "die Investitionsentscheidung",
+      "en": "investment decision",
+      "el": "επενδυτική απόφαση",
+      "meaning_de": "Eine Entscheidung über den Einsatz finanzieller oder anderer Ressourcen für ein Vorhaben.",
+      "examples": {
+        "de": "Die Investitionsentscheidung muss die erwarteten Vorteile und Risiken berücksichtigen.",
+        "en": "The investment decision must consider the expected benefits and risks.",
+        "el": "Η επενδυτική απόφαση πρέπει να λαμβάνει υπόψη τα αναμενόμενα οφέλη και τους κινδύνους."
+      },
+      "phrase": {
+        "de": "Investitionsentscheidung vorbereiten",
+        "en": "prepare an investment decision",
+        "el": "προετοιμάζω επενδυτική απόφαση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Business Case muss nicht immer einen direkten finanziellen Gewinn nachweisen. Risikoreduktion, regulatorische Sicherheit und operative Zuverlässigkeit können ebenfalls wesentliche Nutzenfaktoren sein.",
+      "exercise_de": "„Wir müssen einen Business Case erstellen, der Nutzen, Aufwand und Risiken des Projekts nachvollziehbar darstellt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1060",
+      "number": 1060,
+      "day": 354,
+      "date": "2026-12-20",
+      "topic": "Verhandlungen",
+      "de": "die Verhandlung",
+      "en": "negotiation",
+      "el": "διαπραγμάτευση",
+      "meaning_de": "Ein Gespräch mit dem Ziel, eine gemeinsame Vereinbarung zu erreichen.",
+      "examples": {
+        "de": "In der Verhandlung mit dem Dienstleister besprechen wir die Sicherheitsanforderungen.",
+        "en": "During the negotiation with the service provider, we discuss the security requirements.",
+        "el": "Κατά τη διαπραγμάτευση με τον πάροχο υπηρεσιών συζητάμε τις απαιτήσεις ασφάλειας."
+      },
+      "phrase": {
+        "de": "Verhandlungen führen",
+        "en": "conduct negotiations",
+        "el": "διεξάγω διαπραγματεύσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht alle Anforderungen sind verhandelbar. Gesetzliche Mindestanforderungen können nicht allein durch eine vertragliche Vereinbarung aufgehoben werden.",
+      "exercise_de": "„Wir müssen prüfen, bei welchen Vertragsbedingungen Verhandlungsspielraum besteht.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1061",
+      "number": 1061,
+      "day": 354,
+      "date": "2026-12-20",
+      "topic": "Verhandlungen",
+      "de": "der Verhandlungsspielraum",
+      "en": "room for negotiation / negotiating flexibility",
+      "el": "περιθώριο διαπραγμάτευσης",
+      "meaning_de": "Der Bereich, in dem unterschiedliche Lösungen oder Zugeständnisse möglich sind.",
+      "examples": {
+        "de": "Bei bestimmten Vertragsbedingungen besteht Verhandlungsspielraum.",
+        "en": "There is room for negotiation regarding certain contractual terms.",
+        "el": "Υπάρχει περιθώριο διαπραγμάτευσης σχετικά με ορισμένους συμβατικούς όρους."
+      },
+      "phrase": {
+        "de": "Verhandlungsspielraum prüfen",
+        "en": "assess room for negotiation",
+        "el": "αξιολογώ το περιθώριο διαπραγμάτευσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht alle Anforderungen sind verhandelbar. Gesetzliche Mindestanforderungen können nicht allein durch eine vertragliche Vereinbarung aufgehoben werden.",
+      "exercise_de": "„Wir müssen prüfen, bei welchen Vertragsbedingungen Verhandlungsspielraum besteht.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1062",
+      "number": 1062,
+      "day": 354,
+      "date": "2026-12-20",
+      "topic": "Verhandlungen",
+      "de": "die Verhandlungsposition",
+      "en": "negotiating position",
+      "el": "διαπραγματευτική θέση",
+      "meaning_de": "Die Ausgangsposition einer Partei in einer Verhandlung.",
+      "examples": {
+        "de": "Unsere Verhandlungsposition basiert auf den erforderlichen Sicherheitsanforderungen.",
+        "en": "Our negotiating position is based on the required security standards.",
+        "el": "Η διαπραγματευτική θέση μας βασίζεται στις απαιτούμενες προδιαγραφές ασφάλειας."
+      },
+      "phrase": {
+        "de": "Verhandlungsposition erläutern",
+        "en": "explain the negotiating position",
+        "el": "εξηγώ τη διαπραγματευτική θέση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht alle Anforderungen sind verhandelbar. Gesetzliche Mindestanforderungen können nicht allein durch eine vertragliche Vereinbarung aufgehoben werden.",
+      "exercise_de": "„Wir müssen prüfen, bei welchen Vertragsbedingungen Verhandlungsspielraum besteht.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1063",
+      "number": 1063,
+      "day": 355,
+      "date": "2026-12-21",
+      "topic": "Einwände behandeln",
+      "de": "der Einwand",
+      "en": "objection / concern",
+      "el": "ένσταση / αντίρρηση",
+      "meaning_de": "Eine kritische Rückmeldung zu einem Vorschlag.",
+      "examples": {
+        "de": "Der Fachbereich hat einen Einwand gegen den zusätzlichen Dokumentationsaufwand geäußert.",
+        "en": "The department raised a concern about the additional documentation effort.",
+        "el": "Το τμήμα εξέφρασε μια αντίρρηση σχετικά με τον πρόσθετο φόρτο τεκμηρίωσης."
+      },
+      "phrase": {
+        "de": "Einwand äußern",
+        "en": "raise an objection",
+        "el": "εκφράζω ένσταση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Einwände der Fachbereiche sind nicht automatisch Widerstand gegen Compliance. Häufig weisen sie auf reale operative Schwierigkeiten hin.",
+      "exercise_de": "„Ich verstehe Ihre Bedenken und möchte gemeinsam eine praktikable Lösung finden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1064",
+      "number": 1064,
+      "day": 355,
+      "date": "2026-12-21",
+      "topic": "Einwände behandeln",
+      "de": "die Bedenken",
+      "en": "concerns / reservations",
+      "el": "ανησυχίες / επιφυλάξεις",
+      "meaning_de": "Zweifel oder Unsicherheiten gegenüber einer Entscheidung oder Maßnahme.",
+      "examples": {
+        "de": "Wir müssen die Bedenken der Fachbereiche ernst nehmen.",
+        "en": "We must take the departments' concerns seriously.",
+        "el": "Πρέπει να λαμβάνουμε σοβαρά υπόψη τις ανησυχίες των τμημάτων."
+      },
+      "phrase": {
+        "de": "Bedenken ansprechen",
+        "en": "address concerns",
+        "el": "αντιμετωπίζω ανησυχίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Einwände der Fachbereiche sind nicht automatisch Widerstand gegen Compliance. Häufig weisen sie auf reale operative Schwierigkeiten hin.",
+      "exercise_de": "„Ich verstehe Ihre Bedenken und möchte gemeinsam eine praktikable Lösung finden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1065",
+      "number": 1065,
+      "day": 355,
+      "date": "2026-12-21",
+      "topic": "Einwände behandeln",
+      "de": "die Einwandbehandlung",
+      "en": "objection handling / addressing objections",
+      "el": "διαχείριση αντιρρήσεων",
+      "meaning_de": "Die sachliche Prüfung und Beantwortung von Einwänden.",
+      "examples": {
+        "de": "Eine konstruktive Einwandbehandlung hilft uns, praktikable Lösungen zu entwickeln.",
+        "en": "Constructively addressing objections helps us develop practical solutions.",
+        "el": "Η εποικοδομητική διαχείριση αντιρρήσεων μας βοηθά να αναπτύσσουμε πρακτικές λύσεις."
+      },
+      "phrase": {
+        "de": "Einwände behandeln",
+        "en": "address objections",
+        "el": "αντιμετωπίζω αντιρρήσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Einwände der Fachbereiche sind nicht automatisch Widerstand gegen Compliance. Häufig weisen sie auf reale operative Schwierigkeiten hin.",
+      "exercise_de": "„Ich verstehe Ihre Bedenken und möchte gemeinsam eine praktikable Lösung finden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1066",
+      "number": 1066,
+      "day": 356,
+      "date": "2026-12-22",
+      "topic": "Fachbereiche unterstützen",
+      "de": "die Fachbereichsberatung",
+      "en": "departmental advisory support",
+      "el": "συμβουλευτική υποστήριξη τμημάτων",
+      "meaning_de": "Die fachliche Unterstützung von Abteilungen bei bestimmten Fragen.",
+      "examples": {
+        "de": "Die Fachbereichsberatung hilft, Sicherheitsanforderungen praktisch umzusetzen.",
+        "en": "Departmental advisory support helps implement security requirements in practice.",
+        "el": "Η συμβουλευτική υποστήριξη τμημάτων βοηθά στην πρακτική εφαρμογή των απαιτήσεων ασφάλειας."
+      },
+      "phrase": {
+        "de": "Fachbereiche beraten",
+        "en": "advise departments",
+        "el": "συμβουλεύω τα τμήματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "GRC sollte nicht jede operative Lösung selbst entwickeln. Die Fachbereiche besitzen häufig das notwendige Prozesswissen, während GRC Anforderungen und Risiken einbringt.",
+      "exercise_de": "„Wir möchten die Fachbereiche unterstützen und gemeinsam geeignete Lösungen entwickeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1067",
+      "number": 1067,
+      "day": 356,
+      "date": "2026-12-22",
+      "topic": "Fachbereiche unterstützen",
+      "de": "die fachliche Unterstützung",
+      "en": "professional support / subject matter support",
+      "el": "εξειδικευμένη υποστήριξη",
+      "meaning_de": "Die Unterstützung durch Fachwissen und Erfahrung.",
+      "examples": {
+        "de": "Unser GRC-Team bietet fachliche Unterstützung bei der Bewertung regulatorischer Anforderungen.",
+        "en": "Our GRC team provides subject matter support in assessing regulatory requirements.",
+        "el": "Η ομάδα GRC παρέχει εξειδικευμένη υποστήριξη στην αξιολόγηση κανονιστικών απαιτήσεων."
+      },
+      "phrase": {
+        "de": "fachlich unterstützen",
+        "en": "provide expert support",
+        "el": "παρέχω εξειδικευμένη υποστήριξη"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "GRC sollte nicht jede operative Lösung selbst entwickeln. Die Fachbereiche besitzen häufig das notwendige Prozesswissen, während GRC Anforderungen und Risiken einbringt.",
+      "exercise_de": "„Wir möchten die Fachbereiche unterstützen und gemeinsam geeignete Lösungen entwickeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1068",
+      "number": 1068,
+      "day": 356,
+      "date": "2026-12-22",
+      "topic": "Fachbereiche unterstützen",
+      "de": "die gemeinsame Lösungsentwicklung",
+      "en": "collaborative solution development",
+      "el": "συνεργατική ανάπτυξη λύσεων",
+      "meaning_de": "Die gemeinsame Erarbeitung einer Lösung durch mehrere Beteiligte.",
+      "examples": {
+        "de": "Die gemeinsame Lösungsentwicklung verbessert die Akzeptanz neuer Sicherheitsmaßnahmen.",
+        "en": "Collaborative solution development improves acceptance of new security controls.",
+        "el": "Η συνεργατική ανάπτυξη λύσεων βελτιώνει την αποδοχή νέων μέτρων ασφαλείας."
+      },
+      "phrase": {
+        "de": "gemeinsam Lösungen entwickeln",
+        "en": "develop solutions collaboratively",
+        "el": "αναπτύσσω λύσεις συνεργατικά"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "GRC sollte nicht jede operative Lösung selbst entwickeln. Die Fachbereiche besitzen häufig das notwendige Prozesswissen, während GRC Anforderungen und Risiken einbringt.",
+      "exercise_de": "„Wir möchten die Fachbereiche unterstützen und gemeinsam geeignete Lösungen entwickeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1069",
+      "number": 1069,
+      "day": 357,
+      "date": "2026-12-23",
+      "topic": "Stakeholder überzeugen",
+      "de": "die Stakeholderkommunikation",
+      "en": "stakeholder communication",
+      "el": "επικοινωνία με ενδιαφερόμενα μέρη",
+      "meaning_de": "Die gezielte Kommunikation mit Personen oder Gruppen, die von einem Vorhaben betroffen sind.",
+      "examples": {
+        "de": "Eine klare Stakeholderkommunikation unterstützt die erfolgreiche Umsetzung von Projekten.",
+        "en": "Clear stakeholder communication supports successful project implementation.",
+        "el": "Η σαφής επικοινωνία με ενδιαφερόμενα μέρη υποστηρίζει την επιτυχή υλοποίηση έργων."
+      },
+      "phrase": {
+        "de": "mit Stakeholdern kommunizieren",
+        "en": "communicate with stakeholders",
+        "el": "επικοινωνώ με ενδιαφερόμενα μέρη"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Unterschiedliche Stakeholder benötigen unterschiedliche Informationen. Management interessiert sich häufig stärker für Risiken, Kosten und Entscheidungen, während Fachbereiche konkrete operative Auswirkungen verstehen müssen.",
+      "exercise_de": "„Wir müssen die Erwartungen der Stakeholder verstehen und ihre Unterstützung für das Projekt gewinnen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1070",
+      "number": 1070,
+      "day": 357,
+      "date": "2026-12-23",
+      "topic": "Stakeholder überzeugen",
+      "de": "die Stakeholdererwartung",
+      "en": "stakeholder expectation",
+      "el": "προσδοκία ενδιαφερόμενου μέρους",
+      "meaning_de": "Eine Erwartung, die ein Stakeholder an ein Projekt oder Ergebnis hat.",
+      "examples": {
+        "de": "Die Stakeholdererwartungen müssen bei der Projektplanung berücksichtigt werden.",
+        "en": "Stakeholder expectations must be considered during project planning.",
+        "el": "Οι προσδοκίες των ενδιαφερόμενων μερών πρέπει να λαμβάνονται υπόψη κατά τον σχεδιασμό του έργου."
+      },
+      "phrase": {
+        "de": "Erwartungen verstehen",
+        "en": "understand expectations",
+        "el": "κατανοώ προσδοκίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Unterschiedliche Stakeholder benötigen unterschiedliche Informationen. Management interessiert sich häufig stärker für Risiken, Kosten und Entscheidungen, während Fachbereiche konkrete operative Auswirkungen verstehen müssen.",
+      "exercise_de": "„Wir müssen die Erwartungen der Stakeholder verstehen und ihre Unterstützung für das Projekt gewinnen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1071",
+      "number": 1071,
+      "day": 357,
+      "date": "2026-12-23",
+      "topic": "Stakeholder überzeugen",
+      "de": "die Stakeholderunterstützung",
+      "en": "stakeholder support",
+      "el": "υποστήριξη ενδιαφερόμενων μερών",
+      "meaning_de": "Die aktive Unterstützung eines Vorhabens durch relevante Beteiligte.",
+      "examples": {
+        "de": "Die Stakeholderunterstützung ist für die erfolgreiche Umsetzung des Projekts wichtig.",
+        "en": "Stakeholder support is important for successful project implementation.",
+        "el": "Η υποστήριξη ενδιαφερόμενων μερών είναι σημαντική για την επιτυχή υλοποίηση του έργου."
+      },
+      "phrase": {
+        "de": "Unterstützung gewinnen",
+        "en": "gain stakeholder support",
+        "el": "κερδίζω υποστήριξη ενδιαφερόμενων μερών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Unterschiedliche Stakeholder benötigen unterschiedliche Informationen. Management interessiert sich häufig stärker für Risiken, Kosten und Entscheidungen, während Fachbereiche konkrete operative Auswirkungen verstehen müssen.",
+      "exercise_de": "„Wir müssen die Erwartungen der Stakeholder verstehen und ihre Unterstützung für das Projekt gewinnen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1072",
+      "number": 1072,
+      "day": 358,
+      "date": "2026-12-24",
+      "topic": "Konflikte lösen",
+      "de": "die Konfliktlösung",
+      "en": "conflict resolution",
+      "el": "επίλυση συγκρούσεων",
+      "meaning_de": "Die konstruktive Bearbeitung unterschiedlicher Interessen oder Meinungen.",
+      "examples": {
+        "de": "Eine sachliche Konfliktlösung unterstützt die Zusammenarbeit zwischen den Fachbereichen.",
+        "en": "Constructive conflict resolution supports collaboration between departments.",
+        "el": "Η εποικοδομητική επίλυση συγκρούσεων υποστηρίζει τη συνεργασία μεταξύ των τμημάτων."
+      },
+      "phrase": {
+        "de": "Konflikte lösen",
+        "en": "resolve conflicts",
+        "el": "επιλύω συγκρούσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Kompromiss ist nur sinnvoll, wenn er die geltenden Anforderungen erfüllt. Gesetzliche Mindestanforderungen dürfen nicht durch Verhandlungen unterschritten werden.",
+      "exercise_de": "„Wir müssen eine Lösung finden, die die Interessen der Fachbereiche berücksichtigt und gleichzeitig die Anforderungen erfüllt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1073",
+      "number": 1073,
+      "day": 358,
+      "date": "2026-12-24",
+      "topic": "Konflikte lösen",
+      "de": "die Kompromissbereitschaft",
+      "en": "willingness to compromise",
+      "el": "διάθεση συμβιβασμού",
+      "meaning_de": "Die Bereitschaft, bei unterschiedlichen Interessen gegenseitige Zugeständnisse zu machen.",
+      "examples": {
+        "de": "Kompromissbereitschaft kann helfen, praktikable Lösungen zu finden.",
+        "en": "A willingness to compromise can help identify practical solutions.",
+        "el": "Η διάθεση συμβιβασμού μπορεί να βοηθήσει στην εξεύρεση πρακτικών λύσεων."
+      },
+      "phrase": {
+        "de": "Kompromiss eingehen",
+        "en": "make a compromise",
+        "el": "κάνω συμβιβασμό"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Kompromiss ist nur sinnvoll, wenn er die geltenden Anforderungen erfüllt. Gesetzliche Mindestanforderungen dürfen nicht durch Verhandlungen unterschritten werden.",
+      "exercise_de": "„Wir müssen eine Lösung finden, die die Interessen der Fachbereiche berücksichtigt und gleichzeitig die Anforderungen erfüllt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1074",
+      "number": 1074,
+      "day": 358,
+      "date": "2026-12-24",
+      "topic": "Konflikte lösen",
+      "de": "die Vermittlung",
+      "en": "mediation / facilitation",
+      "el": "διαμεσολάβηση",
+      "meaning_de": "Die Unterstützung mehrerer Parteien bei der Klärung eines Konflikts.",
+      "examples": {
+        "de": "GRC kann bei unterschiedlichen Auffassungen zwischen Fachbereichen eine vermittelnde Rolle übernehmen.",
+        "en": "GRC can play a facilitating role when departments have different views.",
+        "el": "Το GRC μπορεί να αναλάβει διαμεσολαβητικό ρόλο όταν τα τμήματα έχουν διαφορετικές απόψεις."
+      },
+      "phrase": {
+        "de": "zwischen Parteien vermitteln",
+        "en": "mediate between parties",
+        "el": "διαμεσολαβώ μεταξύ μερών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Kompromiss ist nur sinnvoll, wenn er die geltenden Anforderungen erfüllt. Gesetzliche Mindestanforderungen dürfen nicht durch Verhandlungen unterschritten werden.",
+      "exercise_de": "„Wir müssen eine Lösung finden, die die Interessen der Fachbereiche berücksichtigt und gleichzeitig die Anforderungen erfüllt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1075",
+      "number": 1075,
+      "day": 359,
+      "date": "2026-12-25",
+      "topic": "Professionelle Entwicklung",
+      "de": "die berufliche Weiterentwicklung",
+      "en": "professional development",
+      "el": "επαγγελματική ανάπτυξη",
+      "meaning_de": "Die gezielte Verbesserung beruflicher Kenntnisse, Fähigkeiten und Kompetenzen.",
+      "examples": {
+        "de": "Meine berufliche Weiterentwicklung konzentriert sich auf Governance, Risikomanagement und Compliance.",
+        "en": "My professional development focuses on governance, risk management and compliance.",
+        "el": "Η επαγγελματική ανάπτυξή μου επικεντρώνεται στη διακυβέρνηση, τη διαχείριση κινδύνων και τη συμμόρφωση."
+      },
+      "phrase": {
+        "de": "sich beruflich weiterentwickeln",
+        "en": "develop professionally",
+        "el": "εξελίσσομαι επαγγελματικά"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Berufliche Entwicklung bedeutet nicht nur, Schulungen und Zertifikate zu sammeln. Entscheidend ist, ob du dein Wissen praktisch anwenden kannst.",
+      "exercise_de": "„Mein Ziel ist es, meine fachlichen und kommunikativen Fähigkeiten kontinuierlich zu verbessern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1076",
+      "number": 1076,
+      "day": 359,
+      "date": "2026-12-25",
+      "topic": "Professionelle Entwicklung",
+      "de": "das Entwicklungsziel",
+      "en": "development objective",
+      "el": "στόχος ανάπτυξης",
+      "meaning_de": "Ein konkretes Ziel zur Verbesserung persönlicher oder beruflicher Fähigkeiten.",
+      "examples": {
+        "de": "Mein Entwicklungsziel ist es, ein starker GRC Business Partner zu werden.",
+        "en": "My development objective is to become a strong GRC business partner.",
+        "el": "Ο στόχος ανάπτυξής μου είναι να γίνω ένας ικανός GRC Business Partner."
+      },
+      "phrase": {
+        "de": "Entwicklungsziele festlegen",
+        "en": "define development objectives",
+        "el": "καθορίζω στόχους ανάπτυξης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Berufliche Entwicklung bedeutet nicht nur, Schulungen und Zertifikate zu sammeln. Entscheidend ist, ob du dein Wissen praktisch anwenden kannst.",
+      "exercise_de": "„Mein Ziel ist es, meine fachlichen und kommunikativen Fähigkeiten kontinuierlich zu verbessern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1077",
+      "number": 1077,
+      "day": 359,
+      "date": "2026-12-25",
+      "topic": "Professionelle Entwicklung",
+      "de": "die Lernbereitschaft",
+      "en": "willingness to learn",
+      "el": "διάθεση για μάθηση",
+      "meaning_de": "Die Bereitschaft, neue Kenntnisse und Fähigkeiten zu erwerben.",
+      "examples": {
+        "de": "Eine hohe Lernbereitschaft unterstützt meine langfristige berufliche Entwicklung.",
+        "en": "A strong willingness to learn supports my long-term professional development.",
+        "el": "Η μεγάλη διάθεση για μάθηση υποστηρίζει τη μακροπρόθεσμη επαγγελματική μου ανάπτυξη."
+      },
+      "phrase": {
+        "de": "Lernbereitschaft zeigen",
+        "en": "demonstrate willingness to learn",
+        "el": "δείχνω διάθεση για μάθηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Berufliche Entwicklung bedeutet nicht nur, Schulungen und Zertifikate zu sammeln. Entscheidend ist, ob du dein Wissen praktisch anwenden kannst.",
+      "exercise_de": "„Mein Ziel ist es, meine fachlichen und kommunikativen Fähigkeiten kontinuierlich zu verbessern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1078",
+      "number": 1078,
+      "day": 360,
+      "date": "2026-12-26",
+      "topic": "Selbstreflexion",
+      "de": "die Selbstreflexion",
+      "en": "self-reflection",
+      "el": "αυτοστοχασμός",
+      "meaning_de": "Die bewusste Auseinandersetzung mit dem eigenen Verhalten und den eigenen Fähigkeiten.",
+      "examples": {
+        "de": "Regelmäßige Selbstreflexion hilft mir, meine Arbeitsweise zu verbessern.",
+        "en": "Regular self-reflection helps me improve the way I work.",
+        "el": "Ο τακτικός αυτοστοχασμός με βοηθά να βελτιώνω τον τρόπο εργασίας μου."
+      },
+      "phrase": {
+        "de": "sich selbst reflektieren",
+        "en": "reflect on one's performance",
+        "el": "αναστοχάζομαι την απόδοσή μου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine gute Selbsteinschätzung sollte nicht nur Schwächen betrachten. Auch Stärken und bereits erreichte Fortschritte sind wichtig.",
+      "exercise_de": "„Ich möchte meine Stärken besser nutzen und gezielt an meinen Entwicklungsbereichen arbeiten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1079",
+      "number": 1079,
+      "day": 360,
+      "date": "2026-12-26",
+      "topic": "Selbstreflexion",
+      "de": "die Selbsteinschätzung",
+      "en": "self-assessment",
+      "el": "αυτοαξιολόγηση",
+      "meaning_de": "Die eigene Bewertung von Fähigkeiten, Leistungen oder Entwicklungsbereichen.",
+      "examples": {
+        "de": "Meine Selbsteinschätzung hilft mir, konkrete Entwicklungsziele festzulegen.",
+        "en": "My self-assessment helps me define specific development objectives.",
+        "el": "Η αυτοαξιολόγησή μου με βοηθά να καθορίζω συγκεκριμένους στόχους ανάπτυξης."
+      },
+      "phrase": {
+        "de": "Selbsteinschätzung durchführen",
+        "en": "conduct a self-assessment",
+        "el": "πραγματοποιώ αυτοαξιολόγηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine gute Selbsteinschätzung sollte nicht nur Schwächen betrachten. Auch Stärken und bereits erreichte Fortschritte sind wichtig.",
+      "exercise_de": "„Ich möchte meine Stärken besser nutzen und gezielt an meinen Entwicklungsbereichen arbeiten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1080",
+      "number": 1080,
+      "day": 360,
+      "date": "2026-12-26",
+      "topic": "Selbstreflexion",
+      "de": "das Verbesserungspotenzial",
+      "en": "area for improvement / opportunity for improvement",
+      "el": "περιθώριο βελτίωσης",
+      "meaning_de": "Ein Bereich, in dem Fähigkeiten oder Ergebnisse verbessert werden können.",
+      "examples": {
+        "de": "Ich sehe Verbesserungspotenzial in meiner englischen Kommunikation.",
+        "en": "I see an area for improvement in my English communication skills.",
+        "el": "Βλέπω περιθώριο βελτίωσης στις δεξιότητές μου στην αγγλική επικοινωνία."
+      },
+      "phrase": {
+        "de": "Verbesserungspotenzial erkennen",
+        "en": "identify areas for improvement",
+        "el": "εντοπίζω περιθώρια βελτίωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine gute Selbsteinschätzung sollte nicht nur Schwächen betrachten. Auch Stärken und bereits erreichte Fortschritte sind wichtig.",
+      "exercise_de": "„Ich möchte meine Stärken besser nutzen und gezielt an meinen Entwicklungsbereichen arbeiten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1081",
+      "number": 1081,
+      "day": 361,
+      "date": "2026-12-27",
+      "topic": "Feedback vom Vorgesetzten",
+      "de": "das Mitarbeitergespräch",
+      "en": "employee review meeting / performance discussion",
+      "el": "συνάντηση αξιολόγησης εργαζομένου",
+      "meaning_de": "Ein Gespräch zwischen Mitarbeiter und Führungskraft über Leistungen, Ziele oder Entwicklung.",
+      "examples": {
+        "de": "Im nächsten Mitarbeitergespräch möchte ich meine beruflichen Entwicklungsziele besprechen.",
+        "en": "In my next performance discussion, I would like to discuss my professional development objectives.",
+        "el": "Στην επόμενη συνάντηση αξιολόγησης θα ήθελα να συζητήσω τους επαγγελματικούς μου στόχους ανάπτυξης."
+      },
+      "phrase": {
+        "de": "Mitarbeitergespräch führen",
+        "en": "have a performance discussion",
+        "el": "πραγματοποιώ συνάντηση αξιολόγησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Entwicklungsgespräch sollte nicht nur allgemeine Ziele enthalten. Konkrete Fähigkeiten, Maßnahmen und überprüfbare Fortschritte machen es hilfreicher.",
+      "exercise_de": "„Ich möchte von meinem Teamleiter erfahren, in welchen Bereichen ich mich weiter verbessern kann.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1082",
+      "number": 1082,
+      "day": 361,
+      "date": "2026-12-27",
+      "topic": "Feedback vom Vorgesetzten",
+      "de": "das Entwicklungsgespräch",
+      "en": "development discussion",
+      "el": "συζήτηση επαγγελματικής ανάπτυξης",
+      "meaning_de": "Ein Gespräch über persönliche und berufliche Entwicklungsmöglichkeiten.",
+      "examples": {
+        "de": "Im Entwicklungsgespräch möchte ich meine nächsten Lernschritte festlegen.",
+        "en": "During the development discussion, I would like to define my next learning steps.",
+        "el": "Κατά τη συζήτηση επαγγελματικής ανάπτυξης θα ήθελα να καθορίσω τα επόμενα βήματα μάθησής μου."
+      },
+      "phrase": {
+        "de": "Entwicklung besprechen",
+        "en": "discuss development",
+        "el": "συζητώ την ανάπτυξη"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Entwicklungsgespräch sollte nicht nur allgemeine Ziele enthalten. Konkrete Fähigkeiten, Maßnahmen und überprüfbare Fortschritte machen es hilfreicher.",
+      "exercise_de": "„Ich möchte von meinem Teamleiter erfahren, in welchen Bereichen ich mich weiter verbessern kann.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1083",
+      "number": 1083,
+      "day": 361,
+      "date": "2026-12-27",
+      "topic": "Feedback vom Vorgesetzten",
+      "de": "die Leistungsrückmeldung",
+      "en": "performance feedback",
+      "el": "ανατροφοδότηση απόδοσης",
+      "meaning_de": "Eine Rückmeldung zur beruflichen Leistung.",
+      "examples": {
+        "de": "Eine konkrete Leistungsrückmeldung hilft mir, meine Arbeitsweise weiterzuentwickeln.",
+        "en": "Specific performance feedback helps me further improve the way I work.",
+        "el": "Η συγκεκριμένη ανατροφοδότηση απόδοσης με βοηθά να βελτιώνω περαιτέρω τον τρόπο εργασίας μου."
+      },
+      "phrase": {
+        "de": "Leistungsfeedback einholen",
+        "en": "seek performance feedback",
+        "el": "ζητώ ανατροφοδότηση απόδοσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Entwicklungsgespräch sollte nicht nur allgemeine Ziele enthalten. Konkrete Fähigkeiten, Maßnahmen und überprüfbare Fortschritte machen es hilfreicher.",
+      "exercise_de": "„Ich möchte von meinem Teamleiter erfahren, in welchen Bereichen ich mich weiter verbessern kann.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1084",
+      "number": 1084,
+      "day": 362,
+      "date": "2026-12-28",
+      "topic": "Eigenverantwortung",
+      "de": "die Eigenverantwortung",
+      "en": "personal responsibility / ownership",
+      "el": "προσωπική ευθύνη",
+      "meaning_de": "Die Bereitschaft, Verantwortung für eigene Aufgaben und Entscheidungen zu übernehmen.",
+      "examples": {
+        "de": "Eine hohe Eigenverantwortung hilft mir, meine Aufgaben selbstständig zu bearbeiten.",
+        "en": "Strong personal responsibility helps me handle my tasks independently.",
+        "el": "Η υψηλή προσωπική ευθύνη με βοηθά να διαχειρίζομαι τις εργασίες μου ανεξάρτητα."
+      },
+      "phrase": {
+        "de": "Eigenverantwortung übernehmen",
+        "en": "take ownership",
+        "el": "αναλαμβάνω προσωπική ευθύνη"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eigenverantwortung bedeutet nicht, Entscheidungen außerhalb der eigenen Befugnisse zu treffen. Gute Selbstständigkeit umfasst auch das rechtzeitige Einholen notwendiger Entscheidungen.",
+      "exercise_de": "„Ich möchte mehr Verantwortung übernehmen und meine Aufgaben selbstständiger bearbeiten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1085",
+      "number": 1085,
+      "day": 362,
+      "date": "2026-12-28",
+      "topic": "Eigenverantwortung",
+      "de": "die Selbstständigkeit",
+      "en": "independence / ability to work independently",
+      "el": "αυτονομία",
+      "meaning_de": "Die Fähigkeit, Aufgaben ohne ständige Anleitung zu bearbeiten.",
+      "examples": {
+        "de": "Ich möchte meine Selbstständigkeit bei der Bearbeitung komplexer GRC-Themen verbessern.",
+        "en": "I want to improve my ability to work independently on complex GRC topics.",
+        "el": "Θέλω να βελτιώσω την αυτονομία μου στην αντιμετώπιση σύνθετων θεμάτων GRC."
+      },
+      "phrase": {
+        "de": "selbstständig arbeiten",
+        "en": "work independently",
+        "el": "εργάζομαι αυτόνομα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eigenverantwortung bedeutet nicht, Entscheidungen außerhalb der eigenen Befugnisse zu treffen. Gute Selbstständigkeit umfasst auch das rechtzeitige Einholen notwendiger Entscheidungen.",
+      "exercise_de": "„Ich möchte mehr Verantwortung übernehmen und meine Aufgaben selbstständiger bearbeiten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1086",
+      "number": 1086,
+      "day": 362,
+      "date": "2026-12-28",
+      "topic": "Eigenverantwortung",
+      "de": "die Initiative",
+      "en": "initiative",
+      "el": "πρωτοβουλία",
+      "meaning_de": "Die Bereitschaft, selbstständig aktiv zu werden und Verbesserungen anzustoßen.",
+      "examples": {
+        "de": "Ich möchte mehr Initiative bei der Entwicklung unserer GRC-Prozesse zeigen.",
+        "en": "I want to show more initiative in developing our GRC processes.",
+        "el": "Θέλω να δείχνω περισσότερη πρωτοβουλία στην ανάπτυξη των διαδικασιών GRC."
+      },
+      "phrase": {
+        "de": "Initiative zeigen",
+        "en": "show initiative",
+        "el": "δείχνω πρωτοβουλία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eigenverantwortung bedeutet nicht, Entscheidungen außerhalb der eigenen Befugnisse zu treffen. Gute Selbstständigkeit umfasst auch das rechtzeitige Einholen notwendiger Entscheidungen.",
+      "exercise_de": "„Ich möchte mehr Verantwortung übernehmen und meine Aufgaben selbstständiger bearbeiten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1087",
+      "number": 1087,
+      "day": 363,
+      "date": "2026-12-29",
+      "topic": "Jahresrückblick",
+      "de": "der Jahresrückblick",
+      "en": "year-end review / annual review",
+      "el": "ετήσια ανασκόπηση",
+      "meaning_de": "Die strukturierte Betrachtung der Ereignisse und Ergebnisse eines Jahres.",
+      "examples": {
+        "de": "Im Jahresrückblick bewerten wir unsere wichtigsten GRC-Ergebnisse.",
+        "en": "During the year-end review, we assess our key GRC results.",
+        "el": "Κατά την ετήσια ανασκόπηση, αξιολογούμε τα σημαντικότερα αποτελέσματα GRC."
+      },
+      "phrase": {
+        "de": "Jahresrückblick durchführen",
+        "en": "conduct a year-end review",
+        "el": "πραγματοποιώ ετήσια ανασκόπηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Der Lernerfolg sollte nicht nur anhand der Anzahl gelernter Wörter gemessen werden. Entscheidend ist, ob du sie in Gesprächen und schriftlicher Kommunikation aktiv verwenden kannst.",
+      "exercise_de": "„Im Jahresrückblick möchte ich bewerten, welche Ziele ich erreicht habe und wo ich mich weiter verbessern muss.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1088",
+      "number": 1088,
+      "day": 363,
+      "date": "2026-12-29",
+      "topic": "Jahresrückblick",
+      "de": "die Zielerreichung",
+      "en": "achievement of objectives",
+      "el": "επίτευξη στόχων",
+      "meaning_de": "Das Ausmaß, in dem festgelegte Ziele erreicht wurden.",
+      "examples": {
+        "de": "Die Zielerreichung wird anhand der vereinbarten Kriterien bewertet.",
+        "en": "The achievement of objectives is assessed using the agreed criteria.",
+        "el": "Η επίτευξη στόχων αξιολογείται βάσει των συμφωνημένων κριτηρίων."
+      },
+      "phrase": {
+        "de": "Zielerreichung bewerten",
+        "en": "assess achievement of objectives",
+        "el": "αξιολογώ την επίτευξη στόχων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Der Lernerfolg sollte nicht nur anhand der Anzahl gelernter Wörter gemessen werden. Entscheidend ist, ob du sie in Gesprächen und schriftlicher Kommunikation aktiv verwenden kannst.",
+      "exercise_de": "„Im Jahresrückblick möchte ich bewerten, welche Ziele ich erreicht habe und wo ich mich weiter verbessern muss.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1089",
+      "number": 1089,
+      "day": 363,
+      "date": "2026-12-29",
+      "topic": "Jahresrückblick",
+      "de": "der Lernerfolg",
+      "en": "learning outcome / learning achievement",
+      "el": "μαθησιακό αποτέλεσμα",
+      "meaning_de": "Das Wissen oder die Fähigkeit, die durch Lernen erworben wurde.",
+      "examples": {
+        "de": "Mein größter Lernerfolg ist die Verbesserung meiner deutschen und englischen Fachsprache.",
+        "en": "My greatest learning achievement is the improvement of my German and English professional language skills.",
+        "el": "Το μεγαλύτερο μαθησιακό μου επίτευγμα είναι η βελτίωση της γερμανικής και αγγλικής επαγγελματικής ορολογίας μου."
+      },
+      "phrase": {
+        "de": "Lernerfolg bewerten",
+        "en": "assess learning outcomes",
+        "el": "αξιολογώ μαθησιακά αποτελέσματα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Der Lernerfolg sollte nicht nur anhand der Anzahl gelernter Wörter gemessen werden. Entscheidend ist, ob du sie in Gesprächen und schriftlicher Kommunikation aktiv verwenden kannst.",
+      "exercise_de": "„Im Jahresrückblick möchte ich bewerten, welche Ziele ich erreicht habe und wo ich mich weiter verbessern muss.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1090",
+      "number": 1090,
+      "day": 364,
+      "date": "2026-12-30",
+      "topic": "Ziele für das nächste Jahr",
+      "de": "die Jahresplanung",
+      "en": "annual planning",
+      "el": "ετήσιος προγραμματισμός",
+      "meaning_de": "Die strukturierte Planung von Zielen und Aktivitäten für ein Jahr.",
+      "examples": {
+        "de": "Die Jahresplanung für 2027 berücksichtigt die bevorstehenden Rezertifizierungsaudits.",
+        "en": "The annual planning for 2027 considers the upcoming recertification audits.",
+        "el": "Ο ετήσιος προγραμματισμός για το 2027 λαμβάνει υπόψη τους επερχόμενους ελέγχους επαναπιστοποίησης."
+      },
+      "phrase": {
+        "de": "Jahresplanung erstellen",
+        "en": "prepare an annual plan",
+        "el": "καταρτίζω ετήσιο πρόγραμμα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Entwicklungsziele sollten realistisch und überprüfbar sein. Zu viele parallele Ziele können die tatsächliche Umsetzung erschweren.",
+      "exercise_de": "„Für 2027 möchte ich klare Entwicklungsziele festlegen und meine Fortschritte regelmäßig überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1091",
+      "number": 1091,
+      "day": 364,
+      "date": "2026-12-30",
+      "topic": "Ziele für das nächste Jahr",
+      "de": "die Zielsetzung",
+      "en": "goal setting / objective setting",
+      "el": "καθορισμός στόχων",
+      "meaning_de": "Die Festlegung konkreter Ziele.",
+      "examples": {
+        "de": "Eine klare Zielsetzung hilft mir, meine berufliche Entwicklung systematisch zu planen.",
+        "en": "Clear goal setting helps me plan my professional development systematically.",
+        "el": "Ο σαφής καθορισμός στόχων με βοηθά να σχεδιάζω συστηματικά την επαγγελματική μου ανάπτυξη."
+      },
+      "phrase": {
+        "de": "Ziele setzen",
+        "en": "set goals",
+        "el": "θέτω στόχους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Entwicklungsziele sollten realistisch und überprüfbar sein. Zu viele parallele Ziele können die tatsächliche Umsetzung erschweren.",
+      "exercise_de": "„Für 2027 möchte ich klare Entwicklungsziele festlegen und meine Fortschritte regelmäßig überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1092",
+      "number": 1092,
+      "day": 364,
+      "date": "2026-12-30",
+      "topic": "Ziele für das nächste Jahr",
+      "de": "die Entwicklungsplanung",
+      "en": "development planning",
+      "el": "σχεδιασμός ανάπτυξης",
+      "meaning_de": "Die Planung konkreter Maßnahmen zur Weiterentwicklung von Fähigkeiten.",
+      "examples": {
+        "de": "Meine Entwicklungsplanung für 2027 umfasst Fachwissen, Kommunikation und praktische GRC-Erfahrung.",
+        "en": "My development planning for 2027 includes technical knowledge, communication skills and practical GRC experience.",
+        "el": "Ο σχεδιασμός ανάπτυξής μου για το 2027 περιλαμβάνει εξειδικευμένες γνώσεις, δεξιότητες επικοινωνίας και πρακτική εμπειρία GRC."
+      },
+      "phrase": {
+        "de": "Entwicklungsplan erstellen",
+        "en": "develop a development plan",
+        "el": "καταρτίζω σχέδιο ανάπτυξης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Entwicklungsziele sollten realistisch und überprüfbar sein. Zu viele parallele Ziele können die tatsächliche Umsetzung erschweren.",
+      "exercise_de": "„Für 2027 möchte ich klare Entwicklungsziele festlegen und meine Fortschritte regelmäßig überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1093",
+      "number": 1093,
+      "day": 365,
+      "date": "2026-12-31",
+      "topic": "GRC Business Partner werden",
+      "de": "die fachliche Kompetenz",
+      "en": "professional competence / subject matter expertise",
+      "el": "επαγγελματική επάρκεια / εξειδικευμένη γνώση",
+      "meaning_de": "Die Fähigkeit, Fachwissen richtig und praktisch anzuwenden.",
+      "examples": {
+        "de": "Ich möchte meine fachliche Kompetenz in Governance, Risk und Compliance kontinuierlich verbessern.",
+        "en": "I want to continually improve my professional competence in governance, risk and compliance.",
+        "el": "Θέλω να βελτιώνω συνεχώς την επαγγελματική μου επάρκεια στη διακυβέρνηση, τη διαχείριση κινδύνων και τη συμμόρφωση."
+      },
+      "phrase": {
+        "de": "fachliche Kompetenz entwickeln",
+        "en": "develop professional competence",
+        "el": "αναπτύσσω επαγγελματική επάρκεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein starker GRC Business Partner muss nicht auf jede Frage sofort eine Antwort haben. Entscheidend ist, die richtigen Fragen zu stellen, Risiken fundiert zu bewerten und praktikable Empfehlungen zu entwickeln.",
+      "exercise_de": "✍️ Abschlussübung:\n„Mein Ziel ist es, ein kompetenter GRC Business Partner zu werden, der Risiken versteht, Anforderungen richtig interpretiert und das Management bei fundierten Entscheidungen unterstützt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1094",
+      "number": 1094,
+      "day": 365,
+      "date": "2026-12-31",
+      "topic": "GRC Business Partner werden",
+      "de": "die Beratungskompetenz",
+      "en": "advisory skills / consulting skills",
+      "el": "συμβουλευτικές δεξιότητες",
+      "meaning_de": "Die Fähigkeit, andere Personen fachlich fundiert und lösungsorientiert zu beraten.",
+      "examples": {
+        "de": "Eine starke Beratungskompetenz hilft mir, die Fachbereiche bei schwierigen Entscheidungen zu unterstützen.",
+        "en": "Strong advisory skills help me support departments in making difficult decisions.",
+        "el": "Οι ισχυρές συμβουλευτικές δεξιότητες με βοηθούν να υποστηρίζω τα τμήματα στη λήψη δύσκολων αποφάσεων."
+      },
+      "phrase": {
+        "de": "Beratungskompetenz verbessern",
+        "en": "improve advisory skills",
+        "el": "βελτιώνω συμβουλευτικές δεξιότητες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein starker GRC Business Partner muss nicht auf jede Frage sofort eine Antwort haben. Entscheidend ist, die richtigen Fragen zu stellen, Risiken fundiert zu bewerten und praktikable Empfehlungen zu entwickeln.",
+      "exercise_de": "✍️ Abschlussübung:\n„Mein Ziel ist es, ein kompetenter GRC Business Partner zu werden, der Risiken versteht, Anforderungen richtig interpretiert und das Management bei fundierten Entscheidungen unterstützt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-1095",
+      "number": 1095,
+      "day": 365,
+      "date": "2026-12-31",
+      "topic": "GRC Business Partner werden",
+      "de": "die strategische Denkweise",
+      "en": "strategic mindset / strategic thinking",
+      "el": "στρατηγική σκέψη",
+      "meaning_de": "Die Fähigkeit, Entscheidungen und Maßnahmen im Zusammenhang mit langfristigen Zielen und geschäftlichen Auswirkungen zu betrachten.",
+      "examples": {
+        "de": "Als GRC Business Partner möchte ich Risiken frühzeitig erkennen, Anforderungen fachlich korrekt interpretieren, praktikable Lösungen entwickeln und das Management durch klare Kommunikation und fundierte Empfehlungen unterstützen.",
+        "en": "As a GRC business partner, I want to identify risks at an early stage, interpret requirements accurately, develop practical solutions and support management through clear communication and well-founded recommendations.",
+        "el": "Ως GRC Business Partner, θέλω να εντοπίζω έγκαιρα τους κινδύνους, να ερμηνεύω σωστά τις απαιτήσεις, να αναπτύσσω πρακτικές λύσεις και να υποστηρίζω τη διοίκηση μέσω σαφούς επικοινωνίας και τεκμηριωμένων προτάσεων."
+      },
+      "phrase": {
+        "de": "strategisch denken",
+        "en": "think strategically",
+        "el": "σκέφτομαι στρατηγικά"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein starker GRC Business Partner muss nicht auf jede Frage sofort eine Antwort haben. Entscheidend ist, die richtigen Fragen zu stellen, Risiken fundiert zu bewerten und praktikable Empfehlungen zu entwickeln.",
+      "exercise_de": "✍️ Abschlussübung:\n„Mein Ziel ist es, ein kompetenter GRC Business Partner zu werden, der Risiken versteht, Anforderungen richtig interpretiert und das Management bei fundierten Entscheidungen unterstützt.“",
+      "exercise_solution_en": null
+    }
+  ]
+}

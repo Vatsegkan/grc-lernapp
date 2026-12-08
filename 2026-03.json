@@ -1,0 +1,2625 @@
+{
+  "metadata": {
+    "month": "2026-03",
+    "entries": 93,
+    "days": 31,
+    "sequential_ids": true,
+    "three_per_day": true,
+    "issue_counts": {
+      "exercise_solution_not_in_source": 93
+    },
+    "review_scope": "automated structural validation; manual legal and translation validation outstanding",
+    "items_requiring_attention": [],
+    "editorial_observations": [
+      "Review recurring governance and management terminology across months.",
+      "Decision paper and decision-making authority are context-dependent translations.",
+      "Exercise answer keys are not present in the source and must be authored and reviewed."
+    ]
+  },
+  "entries": [
+    {
+      "id": "VOC-2026-178",
+      "number": 178,
+      "day": 60,
+      "date": "2026-03-01",
+      "topic": "Grundlagen der Risikoidentifikation",
+      "de": "die Risikoidentifikation",
+      "en": "risk identification",
+      "el": "αναγνώριση κινδύνων",
+      "meaning_de": "Der Prozess, bei dem mögliche Risiken systematisch erkannt und beschrieben werden.",
+      "examples": {
+        "de": "Die Risikoidentifikation ist ein wichtiger Bestandteil unseres Risikomanagementprozesses.",
+        "en": "Risk identification is an important part of our risk management process.",
+        "el": "Η αναγνώριση κινδύνων αποτελεί σημαντικό μέρος της διαδικασίας διαχείρισης κινδύνων."
+      },
+      "phrase": {
+        "de": "Risiken identifizieren",
+        "en": "identify risks",
+        "el": "εντοπίζω κινδύνους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Risikoquelle ist nicht dasselbe wie ein Risiko. Erst durch die Betrachtung möglicher Ereignisse und Auswirkungen entsteht eine aussagekräftige Risikobeschreibung.",
+      "exercise_de": "„Wir müssen mögliche Risikoquellen identifizieren und geeignete Risikoszenarien entwickeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-179",
+      "number": 179,
+      "day": 60,
+      "date": "2026-03-01",
+      "topic": "Grundlagen der Risikoidentifikation",
+      "de": "die Risikoquelle",
+      "en": "risk source",
+      "el": "πηγή κινδύνου",
+      "meaning_de": "Ein Element, das allein oder zusammen mit anderen Elementen ein Risiko verursachen kann.",
+      "examples": {
+        "de": "Eine unzureichende Wartung kann eine Risikoquelle für den Rechenzentrumsbetrieb darstellen.",
+        "en": "Inadequate maintenance can be a risk source for data center operations.",
+        "el": "Η ανεπαρκής συντήρηση μπορεί να αποτελέσει πηγή κινδύνου για τη λειτουργία του κέντρου δεδομένων."
+      },
+      "phrase": {
+        "de": "Risikoquellen erkennen",
+        "en": "identify risk sources",
+        "el": "εντοπίζω πηγές κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Risikoquelle ist nicht dasselbe wie ein Risiko. Erst durch die Betrachtung möglicher Ereignisse und Auswirkungen entsteht eine aussagekräftige Risikobeschreibung.",
+      "exercise_de": "„Wir müssen mögliche Risikoquellen identifizieren und geeignete Risikoszenarien entwickeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-180",
+      "number": 180,
+      "day": 60,
+      "date": "2026-03-01",
+      "topic": "Grundlagen der Risikoidentifikation",
+      "de": "das Risikoszenario",
+      "en": "risk scenario",
+      "el": "σενάριο κινδύνου",
+      "meaning_de": "Eine Beschreibung, wie ein Risiko entstehen und welche Folgen es haben könnte.",
+      "examples": {
+        "de": "Das Risikoszenario beschreibt einen möglichen Ausfall der Stromversorgung.",
+        "en": "The risk scenario describes a potential power outage.",
+        "el": "Το σενάριο κινδύνου περιγράφει μια πιθανή διακοπή ηλεκτροδότησης."
+      },
+      "phrase": {
+        "de": "Risikoszenario entwickeln",
+        "en": "develop a risk scenario",
+        "el": "αναπτύσσω ένα σενάριο κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Risikoquelle ist nicht dasselbe wie ein Risiko. Erst durch die Betrachtung möglicher Ereignisse und Auswirkungen entsteht eine aussagekräftige Risikobeschreibung.",
+      "exercise_de": "„Wir müssen mögliche Risikoquellen identifizieren und geeignete Risikoszenarien entwickeln.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-181",
+      "number": 181,
+      "day": 61,
+      "date": "2026-03-02",
+      "topic": "Risikobeschreibung",
+      "de": "die Risikobeschreibung",
+      "en": "risk description",
+      "el": "περιγραφή κινδύνου",
+      "meaning_de": "Eine verständliche Darstellung eines Risikos, einschließlich möglicher Ursachen, Ereignisse und Folgen.",
+      "examples": {
+        "de": "Eine präzise Risikobeschreibung erleichtert die anschließende Bewertung.",
+        "en": "A precise risk description makes the subsequent assessment easier.",
+        "el": "Μια ακριβής περιγραφή κινδύνου διευκολύνει την επακόλουθη αξιολόγηση."
+      },
+      "phrase": {
+        "de": "Risiko beschreiben",
+        "en": "describe a risk",
+        "el": "περιγράφω έναν κίνδυνο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "„Stromausfall“ allein ist noch keine vollständige Risikobeschreibung. Für eine belastbare Bewertung sollten auch mögliche Ursachen und Konsequenzen betrachtet werden.",
+      "exercise_de": "„Das Risikoereignis kann erhebliche Konsequenzen für den Geschäftsbetrieb haben.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-182",
+      "number": 182,
+      "day": 61,
+      "date": "2026-03-02",
+      "topic": "Risikobeschreibung",
+      "de": "das Risikoereignis",
+      "en": "risk event",
+      "el": "γεγονός κινδύνου",
+      "meaning_de": "Ein mögliches Ereignis, dessen Eintritt Auswirkungen auf die Ziele der Organisation haben kann.",
+      "examples": {
+        "de": "Ein längerer Stromausfall ist ein mögliches Risikoereignis.",
+        "en": "A prolonged power outage is a potential risk event.",
+        "el": "Μια παρατεταμένη διακοπή ρεύματος αποτελεί πιθανό γεγονός κινδύνου."
+      },
+      "phrase": {
+        "de": "Risikoereignisse analysieren",
+        "en": "analyze risk events",
+        "el": "αναλύω γεγονότα κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "„Stromausfall“ allein ist noch keine vollständige Risikobeschreibung. Für eine belastbare Bewertung sollten auch mögliche Ursachen und Konsequenzen betrachtet werden.",
+      "exercise_de": "„Das Risikoereignis kann erhebliche Konsequenzen für den Geschäftsbetrieb haben.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-183",
+      "number": 183,
+      "day": 61,
+      "date": "2026-03-02",
+      "topic": "Risikobeschreibung",
+      "de": "die Konsequenz",
+      "en": "consequence",
+      "el": "συνέπεια",
+      "meaning_de": "Die Folge eines Ereignisses, die sich auf die Ziele der Organisation auswirken kann.",
+      "examples": {
+        "de": "Eine mögliche Konsequenz des Stromausfalls ist die Unterbrechung kritischer Services.",
+        "en": "A possible consequence of the power outage is the interruption of critical services.",
+        "el": "Μια πιθανή συνέπεια της διακοπής ρεύματος είναι η διακοπή κρίσιμων υπηρεσιών."
+      },
+      "phrase": {
+        "de": "Konsequenzen bewerten",
+        "en": "assess consequences",
+        "el": "αξιολογώ συνέπειες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "„Stromausfall“ allein ist noch keine vollständige Risikobeschreibung. Für eine belastbare Bewertung sollten auch mögliche Ursachen und Konsequenzen betrachtet werden.",
+      "exercise_de": "„Das Risikoereignis kann erhebliche Konsequenzen für den Geschäftsbetrieb haben.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-184",
+      "number": 184,
+      "day": 62,
+      "date": "2026-03-03",
+      "topic": "Ursachen verstehen",
+      "de": "die Grundursache",
+      "en": "root cause",
+      "el": "βασική αιτία",
+      "meaning_de": "Die zugrunde liegende Ursache eines Problems oder Ereignisses.",
+      "examples": {
+        "de": "Wir müssen die Grundursache des wiederholten Systemausfalls ermitteln.",
+        "en": "We must identify the root cause of the recurring system outage.",
+        "el": "Πρέπει να εντοπίσουμε τη βασική αιτία της επαναλαμβανόμενης διακοπής λειτουργίας του συστήματος."
+      },
+      "phrase": {
+        "de": "Grundursache ermitteln",
+        "en": "identify the root cause",
+        "el": "εντοπίζω τη βασική αιτία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Root cause, trigger und contributing factor sind nicht identisch. Eine unmittelbare Auslösung erklärt nicht zwangsläufig die zugrunde liegende Ursache.",
+      "exercise_de": "„Wir müssen zwischen dem Auslöser und der eigentlichen Grundursache unterscheiden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-185",
+      "number": 185,
+      "day": 62,
+      "date": "2026-03-03",
+      "topic": "Ursachen verstehen",
+      "de": "der Auslöser",
+      "en": "trigger",
+      "el": "παράγοντας ενεργοποίησης / έναυσμα",
+      "meaning_de": "Ein Ereignis oder Umstand, der eine bestimmte Entwicklung unmittelbar auslöst.",
+      "examples": {
+        "de": "Eine fehlerhafte Konfiguration kann der Auslöser eines Sicherheitsvorfalls sein.",
+        "en": "An incorrect configuration can be the trigger for a security incident.",
+        "el": "Μια λανθασμένη ρύθμιση μπορεί να αποτελέσει το έναυσμα ενός περιστατικού ασφάλειας."
+      },
+      "phrase": {
+        "de": "Ereignis auslösen",
+        "en": "trigger an event",
+        "el": "προκαλώ ένα γεγονός"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Root cause, trigger und contributing factor sind nicht identisch. Eine unmittelbare Auslösung erklärt nicht zwangsläufig die zugrunde liegende Ursache.",
+      "exercise_de": "„Wir müssen zwischen dem Auslöser und der eigentlichen Grundursache unterscheiden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-186",
+      "number": 186,
+      "day": 62,
+      "date": "2026-03-03",
+      "topic": "Ursachen verstehen",
+      "de": "der Einflussfaktor",
+      "en": "influencing factor / contributing factor",
+      "el": "παράγοντας επιρροής / συμβάλλων παράγοντας",
+      "meaning_de": "Ein Umstand, der die Entstehung oder Auswirkung eines Risikos beeinflusst.",
+      "examples": {
+        "de": "Unzureichende Schulungen können ein Einflussfaktor für menschliche Fehler sein.",
+        "en": "Inadequate training can be a contributing factor to human error.",
+        "el": "Η ανεπαρκής εκπαίδευση μπορεί να αποτελεί παράγοντα που συμβάλλει σε ανθρώπινα λάθη."
+      },
+      "phrase": {
+        "de": "Einflussfaktoren analysieren",
+        "en": "analyze contributing factors",
+        "el": "αναλύω συμβάλλοντες παράγοντες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Root cause, trigger und contributing factor sind nicht identisch. Eine unmittelbare Auslösung erklärt nicht zwangsläufig die zugrunde liegende Ursache.",
+      "exercise_de": "„Wir müssen zwischen dem Auslöser und der eigentlichen Grundursache unterscheiden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-187",
+      "number": 187,
+      "day": 63,
+      "date": "2026-03-04",
+      "topic": "Risikoanalyse",
+      "de": "die Risikoanalyse",
+      "en": "risk analysis",
+      "el": "ανάλυση κινδύνου",
+      "meaning_de": "Die Untersuchung eines Risikos, um seine Eigenschaften und sein Risikoniveau besser zu verstehen.",
+      "examples": {
+        "de": "Die Risikoanalyse berücksichtigt mögliche Ursachen und Auswirkungen eines Sicherheitsvorfalls.",
+        "en": "The risk analysis considers potential causes and consequences of a security incident.",
+        "el": "Η ανάλυση κινδύνου λαμβάνει υπόψη πιθανές αιτίες και συνέπειες ενός περιστατικού ασφάλειας."
+      },
+      "phrase": {
+        "de": "Risikoanalyse durchführen",
+        "en": "conduct a risk analysis",
+        "el": "διενεργώ ανάλυση κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Risk analysis ist nicht gleichbedeutend mit dem gesamten risk assessment. Eine Risikobewertung umfasst üblicherweise Identifikation, Analyse und Evaluation.",
+      "exercise_de": "„Die Risikoanalyse hilft uns, das Risikoniveau nachvollziehbar zu bestimmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-188",
+      "number": 188,
+      "day": 63,
+      "date": "2026-03-04",
+      "topic": "Risikoanalyse",
+      "de": "die Risikoeinschätzung",
+      "en": "risk estimation",
+      "el": "εκτίμηση κινδύνου",
+      "meaning_de": "Die Einschätzung des Ausmaßes eines Risikos anhand geeigneter Kriterien.",
+      "examples": {
+        "de": "Die Risikoeinschätzung basiert auf den verfügbaren Informationen.",
+        "en": "The risk estimation is based on the available information.",
+        "el": "Η εκτίμηση κινδύνου βασίζεται στις διαθέσιμες πληροφορίες."
+      },
+      "phrase": {
+        "de": "Risiko einschätzen",
+        "en": "estimate risk",
+        "el": "εκτιμώ τον κίνδυνο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Risk analysis ist nicht gleichbedeutend mit dem gesamten risk assessment. Eine Risikobewertung umfasst üblicherweise Identifikation, Analyse und Evaluation.",
+      "exercise_de": "„Die Risikoanalyse hilft uns, das Risikoniveau nachvollziehbar zu bestimmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-189",
+      "number": 189,
+      "day": 63,
+      "date": "2026-03-04",
+      "topic": "Risikoanalyse",
+      "de": "das Risikoniveau",
+      "en": "risk level",
+      "el": "επίπεδο κινδύνου",
+      "meaning_de": "Die Einstufung eines Risikos, beispielsweise als niedrig, mittel oder hoch.",
+      "examples": {
+        "de": "Das Risikoniveau wird anhand unserer festgelegten Bewertungsmethode bestimmt.",
+        "en": "The risk level is determined using our defined assessment method.",
+        "el": "Το επίπεδο κινδύνου καθορίζεται με βάση την καθορισμένη μέθοδο αξιολόγησής μας."
+      },
+      "phrase": {
+        "de": "Risikoniveau bestimmen",
+        "en": "determine the risk level",
+        "el": "καθορίζω το επίπεδο κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Risk analysis ist nicht gleichbedeutend mit dem gesamten risk assessment. Eine Risikobewertung umfasst üblicherweise Identifikation, Analyse und Evaluation.",
+      "exercise_de": "„Die Risikoanalyse hilft uns, das Risikoniveau nachvollziehbar zu bestimmen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-190",
+      "number": 190,
+      "day": 64,
+      "date": "2026-03-05",
+      "topic": "Bewertungskriterien",
+      "de": "das Risikokriterium",
+      "en": "risk criterion",
+      "el": "κριτήριο κινδύνου",
+      "meaning_de": "Ein Maßstab, anhand dessen Risiken beurteilt werden.",
+      "examples": {
+        "de": "Die Risikokriterien müssen vor der Bewertung festgelegt werden.",
+        "en": "The risk criteria must be defined before the assessment.",
+        "el": "Τα κριτήρια κινδύνου πρέπει να καθοριστούν πριν από την αξιολόγηση."
+      },
+      "phrase": {
+        "de": "Risikokriterien festlegen",
+        "en": "establish risk criteria",
+        "el": "καθορίζω κριτήρια κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Bewertungsskalen und Schwellenwerte sind organisationsspezifisch. Eine Einstufung als „hoch“ hat ohne Kenntnis der Bewertungsmethode nur begrenzte Aussagekraft.",
+      "exercise_de": "„Wir müssen einheitliche Risikokriterien und klare Schwellenwerte definieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-191",
+      "number": 191,
+      "day": 64,
+      "date": "2026-03-05",
+      "topic": "Bewertungskriterien",
+      "de": "die Bewertungsskala",
+      "en": "rating scale / assessment scale",
+      "el": "κλίμακα αξιολόγησης",
+      "meaning_de": "Eine Skala zur einheitlichen Einstufung von Risiken.",
+      "examples": {
+        "de": "Unsere Bewertungsskala unterscheidet zwischen niedrigen, mittleren und hohen Risiken.",
+        "en": "Our rating scale distinguishes between low, medium and high risks.",
+        "el": "Η κλίμακα αξιολόγησής μας διακρίνει μεταξύ χαμηλών, μεσαίων και υψηλών κινδύνων."
+      },
+      "phrase": {
+        "de": "Bewertungsskala anwenden",
+        "en": "apply a rating scale",
+        "el": "εφαρμόζω κλίμακα αξιολόγησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Bewertungsskalen und Schwellenwerte sind organisationsspezifisch. Eine Einstufung als „hoch“ hat ohne Kenntnis der Bewertungsmethode nur begrenzte Aussagekraft.",
+      "exercise_de": "„Wir müssen einheitliche Risikokriterien und klare Schwellenwerte definieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-192",
+      "number": 192,
+      "day": 64,
+      "date": "2026-03-05",
+      "topic": "Bewertungskriterien",
+      "de": "der Schwellenwert",
+      "en": "threshold",
+      "el": "οριακή τιμή",
+      "meaning_de": "Ein festgelegter Grenzwert, ab dem bestimmte Entscheidungen oder Maßnahmen erforderlich werden.",
+      "examples": {
+        "de": "Risiken oberhalb des festgelegten Schwellenwerts müssen eskaliert werden.",
+        "en": "Risks above the defined threshold must be escalated.",
+        "el": "Οι κίνδυνοι που υπερβαίνουν την καθορισμένη οριακή τιμή πρέπει να κλιμακώνονται."
+      },
+      "phrase": {
+        "de": "Schwellenwert festlegen",
+        "en": "define a threshold",
+        "el": "καθορίζω μια οριακή τιμή"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Bewertungsskalen und Schwellenwerte sind organisationsspezifisch. Eine Einstufung als „hoch“ hat ohne Kenntnis der Bewertungsmethode nur begrenzte Aussagekraft.",
+      "exercise_de": "„Wir müssen einheitliche Risikokriterien und klare Schwellenwerte definieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-193",
+      "number": 193,
+      "day": 65,
+      "date": "2026-03-06",
+      "topic": "Quantitative und qualitative Bewertung",
+      "de": "die qualitative Bewertung",
+      "en": "qualitative assessment",
+      "el": "ποιοτική αξιολόγηση",
+      "meaning_de": "Eine Bewertung anhand beschreibender Kategorien.",
+      "examples": {
+        "de": "Für diese Risiken verwenden wir eine qualitative Bewertung mit drei Risikostufen.",
+        "en": "We use a qualitative assessment with three risk levels for these risks.",
+        "el": "Χρησιμοποιούμε ποιοτική αξιολόγηση με τρία επίπεδα κινδύνου για αυτούς τους κινδύνους."
+      },
+      "phrase": {
+        "de": "qualitativ bewerten",
+        "en": "assess qualitatively",
+        "el": "αξιολογώ ποιοτικά"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Zahlen machen eine Bewertung nicht automatisch objektiv. Auch quantitative Methoden können auf unsicheren Annahmen beruhen.",
+      "exercise_de": "„Wir müssen eine Bewertungsmethode wählen, die zu unseren Risiken passt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-194",
+      "number": 194,
+      "day": 65,
+      "date": "2026-03-06",
+      "topic": "Quantitative und qualitative Bewertung",
+      "de": "die quantitative Bewertung",
+      "en": "quantitative assessment",
+      "el": "ποσοτική αξιολόγηση",
+      "meaning_de": "Eine Bewertung auf Grundlage numerischer Werte.",
+      "examples": {
+        "de": "Eine quantitative Bewertung kann finanzielle Auswirkungen eines Risikos berücksichtigen.",
+        "en": "A quantitative assessment can consider the financial consequences of a risk.",
+        "el": "Μια ποσοτική αξιολόγηση μπορεί να λάβει υπόψη τις οικονομικές συνέπειες ενός κινδύνου."
+      },
+      "phrase": {
+        "de": "quantitativ bewerten",
+        "en": "assess quantitatively",
+        "el": "αξιολογώ ποσοτικά"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Zahlen machen eine Bewertung nicht automatisch objektiv. Auch quantitative Methoden können auf unsicheren Annahmen beruhen.",
+      "exercise_de": "„Wir müssen eine Bewertungsmethode wählen, die zu unseren Risiken passt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-195",
+      "number": 195,
+      "day": 65,
+      "date": "2026-03-06",
+      "topic": "Quantitative und qualitative Bewertung",
+      "de": "die Bewertungsmethode",
+      "en": "assessment method",
+      "el": "μέθοδος αξιολόγησης",
+      "meaning_de": "Eine festgelegte Vorgehensweise zur Beurteilung von Risiken.",
+      "examples": {
+        "de": "Die Bewertungsmethode muss für die beteiligten Fachbereiche verständlich sein.",
+        "en": "The assessment method must be understandable to the departments involved.",
+        "el": "Η μέθοδος αξιολόγησης πρέπει να είναι κατανοητή στα εμπλεκόμενα τμήματα."
+      },
+      "phrase": {
+        "de": "Bewertungsmethode anwenden",
+        "en": "apply an assessment method",
+        "el": "εφαρμόζω μέθοδο αξιολόγησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Zahlen machen eine Bewertung nicht automatisch objektiv. Auch quantitative Methoden können auf unsicheren Annahmen beruhen.",
+      "exercise_de": "„Wir müssen eine Bewertungsmethode wählen, die zu unseren Risiken passt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-196",
+      "number": 196,
+      "day": 66,
+      "date": "2026-03-07",
+      "topic": "Unsicherheit",
+      "de": "die Unsicherheit",
+      "en": "uncertainty",
+      "el": "αβεβαιότητα",
+      "meaning_de": "Ein Zustand, in dem Informationen oder Kenntnisse unvollständig sind.",
+      "examples": {
+        "de": "Bei der Risikobewertung müssen wir bestehende Unsicherheiten berücksichtigen.",
+        "en": "We must consider existing uncertainties during the risk assessment.",
+        "el": "Πρέπει να λαμβάνουμε υπόψη τις υπάρχουσες αβεβαιότητες κατά την αξιολόγηση κινδύνου."
+      },
+      "phrase": {
+        "de": "Unsicherheiten berücksichtigen",
+        "en": "consider uncertainties",
+        "el": "λαμβάνω υπόψη αβεβαιότητες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Fehlende Informationen sollten nicht durch scheinbar präzise Zahlen ersetzt werden. Annahmen und Unsicherheiten müssen erkennbar bleiben.",
+      "exercise_de": "„Unsere Bewertung basiert auf mehreren Annahmen, die noch überprüft werden müssen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-197",
+      "number": 197,
+      "day": 66,
+      "date": "2026-03-07",
+      "topic": "Unsicherheit",
+      "de": "die Annahme",
+      "en": "assumption",
+      "el": "παραδοχή",
+      "meaning_de": "Eine Aussage, die für eine Analyse als Grundlage verwendet wird, obwohl sie nicht vollständig bestätigt ist.",
+      "examples": {
+        "de": "Unsere Annahmen müssen bei der Risikobewertung transparent dokumentiert werden.",
+        "en": "Our assumptions must be documented transparently during the risk assessment.",
+        "el": "Οι παραδοχές μας πρέπει να τεκμηριώνονται με διαφάνεια κατά την αξιολόγηση κινδύνου."
+      },
+      "phrase": {
+        "de": "Annahmen dokumentieren",
+        "en": "document assumptions",
+        "el": "τεκμηριώνω παραδοχές"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Fehlende Informationen sollten nicht durch scheinbar präzise Zahlen ersetzt werden. Annahmen und Unsicherheiten müssen erkennbar bleiben.",
+      "exercise_de": "„Unsere Bewertung basiert auf mehreren Annahmen, die noch überprüft werden müssen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-198",
+      "number": 198,
+      "day": 66,
+      "date": "2026-03-07",
+      "topic": "Unsicherheit",
+      "de": "die Datenqualität",
+      "en": "data quality",
+      "el": "ποιότητα δεδομένων",
+      "meaning_de": "Die Eignung von Daten für einen bestimmten Verwendungszweck.",
+      "examples": {
+        "de": "Eine schlechte Datenqualität kann zu unzuverlässigen Risikobewertungen führen.",
+        "en": "Poor data quality can lead to unreliable risk assessments.",
+        "el": "Η χαμηλή ποιότητα δεδομένων μπορεί να οδηγήσει σε αναξιόπιστες αξιολογήσεις κινδύνου."
+      },
+      "phrase": {
+        "de": "Datenqualität verbessern",
+        "en": "improve data quality",
+        "el": "βελτιώνω την ποιότητα δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Fehlende Informationen sollten nicht durch scheinbar präzise Zahlen ersetzt werden. Annahmen und Unsicherheiten müssen erkennbar bleiben.",
+      "exercise_de": "„Unsere Bewertung basiert auf mehreren Annahmen, die noch überprüft werden müssen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-199",
+      "number": 199,
+      "day": 67,
+      "date": "2026-03-08",
+      "topic": "Risikoevaluation",
+      "de": "die Risikoevaluation",
+      "en": "risk evaluation",
+      "el": "αξιολόγηση αποδοχής κινδύνου",
+      "meaning_de": "Der Vergleich der Ergebnisse einer Risikoanalyse mit festgelegten Risikokriterien.",
+      "examples": {
+        "de": "Die Risikoevaluation zeigt, ob weitere Maßnahmen erforderlich sind.",
+        "en": "The risk evaluation indicates whether further controls are required.",
+        "el": "Η αξιολόγηση αποδοχής κινδύνου δείχνει εάν απαιτούνται πρόσθετα μέτρα."
+      },
+      "phrase": {
+        "de": "Risiken evaluieren",
+        "en": "evaluate risks",
+        "el": "αξιολογώ κινδύνους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Risikoakzeptanz bedeutet nicht, dass das Risiko verschwindet. Die Entscheidung muss bewusst und innerhalb der festgelegten Befugnisse erfolgen.",
+      "exercise_de": "„Das Risiko liegt oberhalb unserer Akzeptanzgrenze und benötigt eine Entscheidung des Managements.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-200",
+      "number": 200,
+      "day": 67,
+      "date": "2026-03-08",
+      "topic": "Risikoevaluation",
+      "de": "die Risikoakzeptanz",
+      "en": "risk acceptance",
+      "el": "αποδοχή κινδύνου",
+      "meaning_de": "Die bewusste Entscheidung, ein bestimmtes Risiko zu akzeptieren.",
+      "examples": {
+        "de": "Die Risikoakzeptanz muss durch eine befugte Person erfolgen.",
+        "en": "Risk acceptance must be authorized by a person with the appropriate authority.",
+        "el": "Η αποδοχή κινδύνου πρέπει να εγκρίνεται από άτομο με την κατάλληλη αρμοδιότητα."
+      },
+      "phrase": {
+        "de": "Risiko akzeptieren",
+        "en": "accept a risk",
+        "el": "αποδέχομαι έναν κίνδυνο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Risikoakzeptanz bedeutet nicht, dass das Risiko verschwindet. Die Entscheidung muss bewusst und innerhalb der festgelegten Befugnisse erfolgen.",
+      "exercise_de": "„Das Risiko liegt oberhalb unserer Akzeptanzgrenze und benötigt eine Entscheidung des Managements.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-201",
+      "number": 201,
+      "day": 67,
+      "date": "2026-03-08",
+      "topic": "Risikoevaluation",
+      "de": "die Akzeptanzgrenze",
+      "en": "risk acceptance threshold",
+      "el": "όριο αποδοχής κινδύνου",
+      "meaning_de": "Eine festgelegte Grenze, anhand der beurteilt wird, ob ein Risiko akzeptiert werden kann.",
+      "examples": {
+        "de": "Das bewertete Risiko überschreitet unsere festgelegte Akzeptanzgrenze.",
+        "en": "The assessed risk exceeds our defined risk acceptance threshold.",
+        "el": "Ο αξιολογημένος κίνδυνος υπερβαίνει το καθορισμένο όριο αποδοχής κινδύνου."
+      },
+      "phrase": {
+        "de": "Akzeptanzgrenze überschreiten",
+        "en": "exceed the acceptance threshold",
+        "el": "υπερβαίνω το όριο αποδοχής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Risikoakzeptanz bedeutet nicht, dass das Risiko verschwindet. Die Entscheidung muss bewusst und innerhalb der festgelegten Befugnisse erfolgen.",
+      "exercise_de": "„Das Risiko liegt oberhalb unserer Akzeptanzgrenze und benötigt eine Entscheidung des Managements.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-202",
+      "number": 202,
+      "day": 68,
+      "date": "2026-03-09",
+      "topic": "Risikoappetit und Risikotoleranz",
+      "de": "die Risikobereitschaft",
+      "en": "risk appetite",
+      "el": "διάθεση ανάληψης κινδύνου",
+      "meaning_de": "Art und Umfang der Risiken, die eine Organisation zur Erreichung ihrer Ziele einzugehen bereit ist.",
+      "examples": {
+        "de": "Die Risikobereitschaft des Unternehmens beeinflusst unsere Entscheidungen zur Risikobehandlung.",
+        "en": "The organization's risk appetite influences our risk treatment decisions.",
+        "el": "Η διάθεση ανάληψης κινδύνου του οργανισμού επηρεάζει τις αποφάσεις μας για την αντιμετώπιση κινδύνων."
+      },
+      "phrase": {
+        "de": "Risikobereitschaft festlegen",
+        "en": "define risk appetite",
+        "el": "καθορίζω τη διάθεση ανάληψης κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Risk appetite, risk tolerance und risk capacity beschreiben unterschiedliche Konzepte. Ihre genaue Abgrenzung sollte im Risikomanagementrahmen der Organisation festgelegt werden.",
+      "exercise_de": "„Unsere Risikobereitschaft muss mit unserer tatsächlichen Risikotragfähigkeit vereinbar sein.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-203",
+      "number": 203,
+      "day": 68,
+      "date": "2026-03-09",
+      "topic": "Risikoappetit und Risikotoleranz",
+      "de": "die Risikotoleranz",
+      "en": "risk tolerance",
+      "el": "ανοχή στον κίνδυνο",
+      "meaning_de": "Der Umfang einer Abweichung oder eines Risikos, den eine Organisation innerhalb festgelegter Grenzen toleriert.",
+      "examples": {
+        "de": "Unsere Risikotoleranz für längere Ausfälle kritischer Services ist gering.",
+        "en": "Our risk tolerance for prolonged outages of critical services is low.",
+        "el": "Η ανοχή μας στον κίνδυνο παρατεταμένων διακοπών κρίσιμων υπηρεσιών είναι χαμηλή."
+      },
+      "phrase": {
+        "de": "Risikotoleranz definieren",
+        "en": "define risk tolerance",
+        "el": "καθορίζω την ανοχή στον κίνδυνο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Risk appetite, risk tolerance und risk capacity beschreiben unterschiedliche Konzepte. Ihre genaue Abgrenzung sollte im Risikomanagementrahmen der Organisation festgelegt werden.",
+      "exercise_de": "„Unsere Risikobereitschaft muss mit unserer tatsächlichen Risikotragfähigkeit vereinbar sein.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-204",
+      "number": 204,
+      "day": 68,
+      "date": "2026-03-09",
+      "topic": "Risikoappetit und Risikotoleranz",
+      "de": "die Risikotragfähigkeit",
+      "en": "risk-bearing capacity / risk capacity",
+      "el": "ικανότητα ανάληψης κινδύνου",
+      "meaning_de": "Das Ausmaß an Risiken, das eine Organisation unter Berücksichtigung ihrer Ressourcen und Verpflichtungen tragen kann.",
+      "examples": {
+        "de": "Die Risikotragfähigkeit muss bei wesentlichen Geschäftsentscheidungen berücksichtigt werden.",
+        "en": "Risk capacity must be considered when making significant business decisions.",
+        "el": "Η ικανότητα ανάληψης κινδύνου πρέπει να λαμβάνεται υπόψη κατά τη λήψη σημαντικών επιχειρηματικών αποφάσεων."
+      },
+      "phrase": {
+        "de": "Risikotragfähigkeit bewerten",
+        "en": "assess risk capacity",
+        "el": "αξιολογώ την ικανότητα ανάληψης κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Risk appetite, risk tolerance und risk capacity beschreiben unterschiedliche Konzepte. Ihre genaue Abgrenzung sollte im Risikomanagementrahmen der Organisation festgelegt werden.",
+      "exercise_de": "„Unsere Risikobereitschaft muss mit unserer tatsächlichen Risikotragfähigkeit vereinbar sein.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-205",
+      "number": 205,
+      "day": 69,
+      "date": "2026-03-10",
+      "topic": "Risikoverantwortung",
+      "de": "der Risikoverantwortliche",
+      "en": "risk owner",
+      "el": "υπεύθυνος κινδύνου",
+      "meaning_de": "Eine Person oder Rolle mit der Verantwortung und Befugnis, ein Risiko zu steuern.",
+      "examples": {
+        "de": "Der Risikoverantwortliche muss über die vorgeschlagene Risikobehandlung informiert werden.",
+        "en": "The risk owner must be informed about the proposed risk treatment.",
+        "el": "Ο υπεύθυνος κινδύνου πρέπει να ενημερωθεί για την προτεινόμενη αντιμετώπιση του κινδύνου."
+      },
+      "phrase": {
+        "de": "Risikoverantwortlichen benennen",
+        "en": "assign a risk owner",
+        "el": "ορίζω υπεύθυνο κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "GRC unterstützt häufig die Risikobewertung, übernimmt aber nicht automatisch die Verantwortung für jedes Geschäftsrisiko. Diese liegt bei den dafür benannten Risikoverantwortlichen.",
+      "exercise_de": "„Der Risikoverantwortliche muss entscheiden, ob das verbleibende Risiko akzeptiert werden kann.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-206",
+      "number": 206,
+      "day": 69,
+      "date": "2026-03-10",
+      "topic": "Risikoverantwortung",
+      "de": "die Risikoübernahme",
+      "en": "risk ownership / assumption of risk",
+      "el": "ανάληψη ευθύνης κινδύνου",
+      "meaning_de": "Die Übernahme der Verantwortung für die Steuerung eines Risikos.",
+      "examples": {
+        "de": "Die Risikoübernahme muss eindeutig dokumentiert werden.",
+        "en": "Risk ownership must be clearly documented.",
+        "el": "Η ανάληψη ευθύνης κινδύνου πρέπει να τεκμηριώνεται με σαφήνεια."
+      },
+      "phrase": {
+        "de": "Verantwortung für ein Risiko übernehmen",
+        "en": "take ownership of a risk",
+        "el": "αναλαμβάνω την ευθύνη ενός κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "GRC unterstützt häufig die Risikobewertung, übernimmt aber nicht automatisch die Verantwortung für jedes Geschäftsrisiko. Diese liegt bei den dafür benannten Risikoverantwortlichen.",
+      "exercise_de": "„Der Risikoverantwortliche muss entscheiden, ob das verbleibende Risiko akzeptiert werden kann.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-207",
+      "number": 207,
+      "day": 69,
+      "date": "2026-03-10",
+      "topic": "Risikoverantwortung",
+      "de": "die Entscheidungsverantwortung",
+      "en": "decision-making responsibility",
+      "el": "ευθύνη λήψης αποφάσεων",
+      "meaning_de": "Die Verantwortung für das Treffen einer bestimmten Entscheidung.",
+      "examples": {
+        "de": "Die Entscheidungsverantwortung für die Risikoakzeptanz muss klar geregelt sein.",
+        "en": "Decision-making responsibility for risk acceptance must be clearly defined.",
+        "el": "Η ευθύνη λήψης αποφάσεων για την αποδοχή κινδύνου πρέπει να καθορίζεται με σαφήνεια."
+      },
+      "phrase": {
+        "de": "Entscheidungsverantwortung zuweisen",
+        "en": "assign decision-making responsibility",
+        "el": "αναθέτω ευθύνη λήψης αποφάσεων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "GRC unterstützt häufig die Risikobewertung, übernimmt aber nicht automatisch die Verantwortung für jedes Geschäftsrisiko. Diese liegt bei den dafür benannten Risikoverantwortlichen.",
+      "exercise_de": "„Der Risikoverantwortliche muss entscheiden, ob das verbleibende Risiko akzeptiert werden kann.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-208",
+      "number": 208,
+      "day": 70,
+      "date": "2026-03-11",
+      "topic": "Risikobehandlungsoptionen",
+      "de": "die Risikovermeidung",
+      "en": "risk avoidance",
+      "el": "αποφυγή κινδύνου",
+      "meaning_de": "Die Entscheidung, eine Tätigkeit nicht durchzuführen oder zu beenden, um ein Risiko zu vermeiden.",
+      "examples": {
+        "de": "Die Risikovermeidung kann bedeuten, auf den Einsatz einer unsicheren Anwendung zu verzichten.",
+        "en": "Risk avoidance may mean deciding not to use an insecure application.",
+        "el": "Η αποφυγή κινδύνου μπορεί να σημαίνει την απόφαση να μη χρησιμοποιηθεί μια μη ασφαλής εφαρμογή."
+      },
+      "phrase": {
+        "de": "Risiko vermeiden",
+        "en": "avoid a risk",
+        "el": "αποφεύγω έναν κίνδυνο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Versicherung überträgt nicht automatisch das gesamte Risiko. Beispielsweise können Reputationsschäden oder operative Auswirkungen weiterhin beim Unternehmen verbleiben.",
+      "exercise_de": "„Wir müssen prüfen, ob das Risiko reduziert, vermieden oder geteilt werden kann.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-209",
+      "number": 209,
+      "day": 70,
+      "date": "2026-03-11",
+      "topic": "Risikobehandlungsoptionen",
+      "de": "die Risikoteilung",
+      "en": "risk sharing",
+      "el": "επιμερισμός κινδύνου",
+      "meaning_de": "Die Verteilung bestimmter Risikoauswirkungen oder Verantwortlichkeiten zwischen mehreren Parteien.",
+      "examples": {
+        "de": "Eine Versicherung kann eine Form der Risikoteilung darstellen.",
+        "en": "Insurance can be a form of risk sharing.",
+        "el": "Η ασφάλιση μπορεί να αποτελεί μορφή επιμερισμού κινδύνου."
+      },
+      "phrase": {
+        "de": "Risiko teilen",
+        "en": "share a risk",
+        "el": "επιμερίζω έναν κίνδυνο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Versicherung überträgt nicht automatisch das gesamte Risiko. Beispielsweise können Reputationsschäden oder operative Auswirkungen weiterhin beim Unternehmen verbleiben.",
+      "exercise_de": "„Wir müssen prüfen, ob das Risiko reduziert, vermieden oder geteilt werden kann.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-210",
+      "number": 210,
+      "day": 70,
+      "date": "2026-03-11",
+      "topic": "Risikobehandlungsoptionen",
+      "de": "die Risikoreduktion",
+      "en": "risk reduction",
+      "el": "μείωση κινδύνου",
+      "meaning_de": "Die Verringerung eines Risikos durch geeignete Maßnahmen.",
+      "examples": {
+        "de": "Die Einführung zusätzlicher Zutrittskontrollen unterstützt die Risikoreduktion.",
+        "en": "Introducing additional access controls supports risk reduction.",
+        "el": "Η εισαγωγή πρόσθετων μέτρων ελέγχου πρόσβασης συμβάλλει στη μείωση κινδύνου."
+      },
+      "phrase": {
+        "de": "Risiko reduzieren",
+        "en": "reduce a risk",
+        "el": "μειώνω έναν κίνδυνο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Versicherung überträgt nicht automatisch das gesamte Risiko. Beispielsweise können Reputationsschäden oder operative Auswirkungen weiterhin beim Unternehmen verbleiben.",
+      "exercise_de": "„Wir müssen prüfen, ob das Risiko reduziert, vermieden oder geteilt werden kann.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-211",
+      "number": 211,
+      "day": 71,
+      "date": "2026-03-12",
+      "topic": "Risikobehandlungsplan",
+      "de": "der Risikobehandlungsplan",
+      "en": "risk treatment plan",
+      "el": "σχέδιο αντιμετώπισης κινδύνων",
+      "meaning_de": "Ein Plan, der beschreibt, welche Maßnahmen zur Behandlung von Risiken umgesetzt werden sollen.",
+      "examples": {
+        "de": "Der Risikobehandlungsplan enthält die vorgesehenen Maßnahmen und Verantwortlichkeiten.",
+        "en": "The risk treatment plan includes the planned controls and responsibilities.",
+        "el": "Το σχέδιο αντιμετώπισης κινδύνων περιλαμβάνει τα προβλεπόμενα μέτρα και τις αρμοδιότητες."
+      },
+      "phrase": {
+        "de": "Risikobehandlungsplan erstellen",
+        "en": "develop a risk treatment plan",
+        "el": "καταρτίζω σχέδιο αντιμετώπισης κινδύνων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Der Risikoverantwortliche und der Maßnahmenverantwortliche können unterschiedliche Personen sein. Die Gesamtverantwortung für das Risiko bleibt dennoch eindeutig zuzuordnen.",
+      "exercise_de": "„Der Risikobehandlungsplan muss Maßnahmen, Verantwortlichkeiten und Fristen enthalten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-212",
+      "number": 212,
+      "day": 71,
+      "date": "2026-03-12",
+      "topic": "Risikobehandlungsplan",
+      "de": "die Umsetzungsfrist",
+      "en": "implementation deadline",
+      "el": "προθεσμία υλοποίησης",
+      "meaning_de": "Der Termin, bis zu dem eine Maßnahme umgesetzt sein soll.",
+      "examples": {
+        "de": "Die Umsetzungsfrist für die Sicherheitsmaßnahme endet im April.",
+        "en": "The implementation deadline for the security control is in April.",
+        "el": "Η προθεσμία υλοποίησης του μέτρου ασφαλείας λήγει τον Απρίλιο."
+      },
+      "phrase": {
+        "de": "Umsetzungsfrist festlegen",
+        "en": "set an implementation deadline",
+        "el": "ορίζω προθεσμία υλοποίησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Der Risikoverantwortliche und der Maßnahmenverantwortliche können unterschiedliche Personen sein. Die Gesamtverantwortung für das Risiko bleibt dennoch eindeutig zuzuordnen.",
+      "exercise_de": "„Der Risikobehandlungsplan muss Maßnahmen, Verantwortlichkeiten und Fristen enthalten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-213",
+      "number": 213,
+      "day": 71,
+      "date": "2026-03-12",
+      "topic": "Risikobehandlungsplan",
+      "de": "der Maßnahmenverantwortliche",
+      "en": "action owner",
+      "el": "υπεύθυνος υλοποίησης μέτρου",
+      "meaning_de": "Die Person, die für die Umsetzung einer bestimmten Maßnahme verantwortlich ist.",
+      "examples": {
+        "de": "Für jede Maßnahme muss ein Maßnahmenverantwortlicher benannt werden.",
+        "en": "An action owner must be assigned to each action.",
+        "el": "Για κάθε μέτρο πρέπει να ορίζεται ένας υπεύθυνος υλοποίησης."
+      },
+      "phrase": {
+        "de": "Maßnahmenverantwortlichen festlegen",
+        "en": "assign an action owner",
+        "el": "ορίζω υπεύθυνο υλοποίησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Der Risikoverantwortliche und der Maßnahmenverantwortliche können unterschiedliche Personen sein. Die Gesamtverantwortung für das Risiko bleibt dennoch eindeutig zuzuordnen.",
+      "exercise_de": "„Der Risikobehandlungsplan muss Maßnahmen, Verantwortlichkeiten und Fristen enthalten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-214",
+      "number": 214,
+      "day": 72,
+      "date": "2026-03-13",
+      "topic": "Restrisikobewertung",
+      "de": "die Neubewertung",
+      "en": "reassessment",
+      "el": "επαναξιολόγηση",
+      "meaning_de": "Die erneute Bewertung eines Risikos nach einer Veränderung oder Maßnahme.",
+      "examples": {
+        "de": "Nach der Umsetzung der Sicherheitsmaßnahmen ist eine Neubewertung erforderlich.",
+        "en": "A reassessment is required after implementing the security controls.",
+        "el": "Απαιτείται επαναξιολόγηση μετά την εφαρμογή των μέτρων ασφαλείας."
+      },
+      "phrase": {
+        "de": "Risiko neu bewerten",
+        "en": "reassess a risk",
+        "el": "επαναξιολογώ έναν κίνδυνο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Umsetzung einer Maßnahme bedeutet nicht automatisch, dass das Restrisiko ausreichend reduziert wurde. Entscheidend ist die tatsächliche Wirkung.",
+      "exercise_de": "„Nach der Umsetzung müssen wir das Risiko erneut bewerten und die verbleibende Gefährdung dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-215",
+      "number": 215,
+      "day": 72,
+      "date": "2026-03-13",
+      "topic": "Restrisikobewertung",
+      "de": "die Risikoveränderung",
+      "en": "change in risk / risk change",
+      "el": "μεταβολή κινδύνου",
+      "meaning_de": "Eine Veränderung des Risikos durch neue Umstände oder Maßnahmen.",
+      "examples": {
+        "de": "Die neue Sicherheitsmaßnahme kann zu einer Risikoveränderung führen.",
+        "en": "The new security control may lead to a change in risk.",
+        "el": "Το νέο μέτρο ασφαλείας μπορεί να οδηγήσει σε μεταβολή κινδύνου."
+      },
+      "phrase": {
+        "de": "Risikoveränderungen überwachen",
+        "en": "monitor changes in risk",
+        "el": "παρακολουθώ μεταβολές κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Umsetzung einer Maßnahme bedeutet nicht automatisch, dass das Restrisiko ausreichend reduziert wurde. Entscheidend ist die tatsächliche Wirkung.",
+      "exercise_de": "„Nach der Umsetzung müssen wir das Risiko erneut bewerten und die verbleibende Gefährdung dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-216",
+      "number": 216,
+      "day": 72,
+      "date": "2026-03-13",
+      "topic": "Restrisikobewertung",
+      "de": "die verbleibende Gefährdung",
+      "en": "remaining exposure / residual exposure",
+      "el": "εναπομένουσα έκθεση σε κίνδυνο",
+      "meaning_de": "Die weiterhin bestehende Exposition gegenüber möglichen negativen Ereignissen.",
+      "examples": {
+        "de": "Trotz zusätzlicher Kontrollen besteht eine verbleibende Gefährdung durch menschliche Fehler.",
+        "en": "Despite additional controls, there is still residual exposure to human error.",
+        "el": "Παρά τα πρόσθετα μέτρα ελέγχου, εξακολουθεί να υπάρχει εναπομένουσα έκθεση σε κίνδυνο λόγω ανθρώπινων λαθών."
+      },
+      "phrase": {
+        "de": "verbleibende Gefährdung bewerten",
+        "en": "assess residual exposure",
+        "el": "αξιολογώ την εναπομένουσα έκθεση σε κίνδυνο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Umsetzung einer Maßnahme bedeutet nicht automatisch, dass das Restrisiko ausreichend reduziert wurde. Entscheidend ist die tatsächliche Wirkung.",
+      "exercise_de": "„Nach der Umsetzung müssen wir das Risiko erneut bewerten und die verbleibende Gefährdung dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-217",
+      "number": 217,
+      "day": 73,
+      "date": "2026-03-14",
+      "topic": "Risikoüberwachung",
+      "de": "die Risikoüberwachung",
+      "en": "risk monitoring",
+      "el": "παρακολούθηση κινδύνων",
+      "meaning_de": "Die fortlaufende Beobachtung von Risiken und ihrer Veränderungen.",
+      "examples": {
+        "de": "Die regelmäßige Risikoüberwachung hilft uns, Veränderungen frühzeitig zu erkennen.",
+        "en": "Regular risk monitoring helps us identify changes at an early stage.",
+        "el": "Η τακτική παρακολούθηση κινδύνων μας βοηθά να εντοπίζουμε έγκαιρα τις μεταβολές."
+      },
+      "phrase": {
+        "de": "Risiken überwachen",
+        "en": "monitor risks",
+        "el": "παρακολουθώ κινδύνους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Risikoindikator ist kein direkter Beweis dafür, dass ein Risiko eingetreten ist. Er unterstützt die Überwachung und Interpretation von Entwicklungen.",
+      "exercise_de": "„Wir müssen geeignete Risikoindikatoren festlegen, um kritische Entwicklungen frühzeitig zu erkennen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-218",
+      "number": 218,
+      "day": 73,
+      "date": "2026-03-14",
+      "topic": "Risikoüberwachung",
+      "de": "der Risikoindikator",
+      "en": "risk indicator",
+      "el": "δείκτης κινδύνου",
+      "meaning_de": "Eine Kennzahl oder Information, die auf die Entwicklung eines Risikos hinweist.",
+      "examples": {
+        "de": "Die Anzahl kritischer Schwachstellen kann als Risikoindikator verwendet werden.",
+        "en": "The number of critical vulnerabilities can be used as a risk indicator.",
+        "el": "Ο αριθμός κρίσιμων ευπαθειών μπορεί να χρησιμοποιηθεί ως δείκτης κινδύνου."
+      },
+      "phrase": {
+        "de": "Risikoindikatoren definieren",
+        "en": "define risk indicators",
+        "el": "καθορίζω δείκτες κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Risikoindikator ist kein direkter Beweis dafür, dass ein Risiko eingetreten ist. Er unterstützt die Überwachung und Interpretation von Entwicklungen.",
+      "exercise_de": "„Wir müssen geeignete Risikoindikatoren festlegen, um kritische Entwicklungen frühzeitig zu erkennen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-219",
+      "number": 219,
+      "day": 73,
+      "date": "2026-03-14",
+      "topic": "Risikoüberwachung",
+      "de": "das Frühwarnsignal",
+      "en": "early warning signal",
+      "el": "έγκαιρη προειδοποιητική ένδειξη",
+      "meaning_de": "Ein Hinweis auf eine mögliche negative Entwicklung.",
+      "examples": {
+        "de": "Wiederholte Systemstörungen können ein Frühwarnsignal für steigende Betriebsrisiken sein.",
+        "en": "Repeated system disruptions can be an early warning signal of increasing operational risks.",
+        "el": "Οι επαναλαμβανόμενες διαταραχές συστημάτων μπορεί να αποτελούν έγκαιρη προειδοποιητική ένδειξη αυξανόμενων λειτουργικών κινδύνων."
+      },
+      "phrase": {
+        "de": "Frühwarnsignale erkennen",
+        "en": "identify early warning signals",
+        "el": "εντοπίζω έγκαιρες προειδοποιητικές ενδείξεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Risikoindikator ist kein direkter Beweis dafür, dass ein Risiko eingetreten ist. Er unterstützt die Überwachung und Interpretation von Entwicklungen.",
+      "exercise_de": "„Wir müssen geeignete Risikoindikatoren festlegen, um kritische Entwicklungen frühzeitig zu erkennen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-220",
+      "number": 220,
+      "day": 74,
+      "date": "2026-03-15",
+      "topic": "Operative Risiken",
+      "de": "das Betriebsrisiko",
+      "en": "operational risk",
+      "el": "λειτουργικός κίνδυνος",
+      "meaning_de": "Ein Risiko, das aus betrieblichen Abläufen, Menschen, Systemen oder externen Ereignissen entstehen kann.",
+      "examples": {
+        "de": "Ein Ausfall kritischer Infrastruktur stellt ein wesentliches Betriebsrisiko dar.",
+        "en": "A failure of critical infrastructure represents a significant operational risk.",
+        "el": "Μια βλάβη κρίσιμης υποδομής αποτελεί σημαντικό λειτουργικό κίνδυνο."
+      },
+      "phrase": {
+        "de": "Betriebsrisiken bewerten",
+        "en": "assess operational risks",
+        "el": "αξιολογώ λειτουργικούς κινδύνους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Betriebsstörung führt nicht zwangsläufig zu einer vollständigen Betriebsunterbrechung. Die Begriffe sollten entsprechend den tatsächlichen Auswirkungen verwendet werden.",
+      "exercise_de": "„Eine Betriebsstörung kann zu einer Betriebsunterbrechung führen, wenn kritische Systeme betroffen sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-221",
+      "number": 221,
+      "day": 74,
+      "date": "2026-03-15",
+      "topic": "Operative Risiken",
+      "de": "die Betriebsunterbrechung",
+      "en": "business interruption / operational disruption",
+      "el": "διακοπή επιχειρησιακής λειτουργίας",
+      "meaning_de": "Eine vorübergehende Unterbrechung betrieblicher Tätigkeiten oder Services.",
+      "examples": {
+        "de": "Eine längere Betriebsunterbrechung kann erhebliche finanzielle Auswirkungen haben.",
+        "en": "A prolonged business interruption can have significant financial consequences.",
+        "el": "Μια παρατεταμένη διακοπή επιχειρησιακής λειτουργίας μπορεί να έχει σημαντικές οικονομικές συνέπειες."
+      },
+      "phrase": {
+        "de": "Betriebsunterbrechungen vermeiden",
+        "en": "prevent business interruptions",
+        "el": "αποτρέπω διακοπές επιχειρησιακής λειτουργίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Betriebsstörung führt nicht zwangsläufig zu einer vollständigen Betriebsunterbrechung. Die Begriffe sollten entsprechend den tatsächlichen Auswirkungen verwendet werden.",
+      "exercise_de": "„Eine Betriebsstörung kann zu einer Betriebsunterbrechung führen, wenn kritische Systeme betroffen sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-222",
+      "number": 222,
+      "day": 74,
+      "date": "2026-03-15",
+      "topic": "Operative Risiken",
+      "de": "die Betriebsstörung",
+      "en": "operational disruption / malfunction",
+      "el": "λειτουργική διαταραχή / δυσλειτουργία",
+      "meaning_de": "Eine Beeinträchtigung des normalen Betriebs.",
+      "examples": {
+        "de": "Die Betriebsstörung wurde erkannt, bevor kritische Services betroffen waren.",
+        "en": "The operational disruption was detected before critical services were affected.",
+        "el": "Η λειτουργική διαταραχή εντοπίστηκε πριν επηρεαστούν κρίσιμες υπηρεσίες."
+      },
+      "phrase": {
+        "de": "Betriebsstörung beheben",
+        "en": "resolve an operational disruption",
+        "el": "αποκαθιστώ μια λειτουργική διαταραχή"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Betriebsstörung führt nicht zwangsläufig zu einer vollständigen Betriebsunterbrechung. Die Begriffe sollten entsprechend den tatsächlichen Auswirkungen verwendet werden.",
+      "exercise_de": "„Eine Betriebsstörung kann zu einer Betriebsunterbrechung führen, wenn kritische Systeme betroffen sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-223",
+      "number": 223,
+      "day": 75,
+      "date": "2026-03-16",
+      "topic": "Kritische Infrastruktur",
+      "de": "die Kritikalität",
+      "en": "criticality",
+      "el": "κρισιμότητα",
+      "meaning_de": "Die Bedeutung eines Systems, Assets oder Prozesses für die Organisation.",
+      "examples": {
+        "de": "Die Kritikalität eines Systems beeinflusst die Priorisierung von Sicherheitsmaßnahmen.",
+        "en": "The criticality of a system influences the prioritization of security controls.",
+        "el": "Η κρισιμότητα ενός συστήματος επηρεάζει την ιεράρχηση των μέτρων ασφαλείας."
+      },
+      "phrase": {
+        "de": "Kritikalität bewerten",
+        "en": "assess criticality",
+        "el": "αξιολογώ την κρισιμότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Kritikalität ist nicht ausschließlich eine technische Eigenschaft. Auch geschäftliche, vertragliche und regulatorische Auswirkungen können relevant sein.",
+      "exercise_de": "„Wir müssen die Kritikalität unserer Services bewerten und mögliche Ausfallzeiten berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-224",
+      "number": 224,
+      "day": 75,
+      "date": "2026-03-16",
+      "topic": "Kritische Infrastruktur",
+      "de": "der kritische Service",
+      "en": "critical service",
+      "el": "κρίσιμη υπηρεσία",
+      "meaning_de": "Eine Dienstleistung, deren Ausfall erhebliche Auswirkungen haben kann.",
+      "examples": {
+        "de": "Für jeden kritischen Service müssen geeignete Wiederherstellungsmaßnahmen berücksichtigt werden.",
+        "en": "Appropriate recovery measures must be considered for each critical service.",
+        "el": "Για κάθε κρίσιμη υπηρεσία πρέπει να λαμβάνονται υπόψη κατάλληλα μέτρα αποκατάστασης."
+      },
+      "phrase": {
+        "de": "kritische Services identifizieren",
+        "en": "identify critical services",
+        "el": "εντοπίζω κρίσιμες υπηρεσίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Kritikalität ist nicht ausschließlich eine technische Eigenschaft. Auch geschäftliche, vertragliche und regulatorische Auswirkungen können relevant sein.",
+      "exercise_de": "„Wir müssen die Kritikalität unserer Services bewerten und mögliche Ausfallzeiten berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-225",
+      "number": 225,
+      "day": 75,
+      "date": "2026-03-16",
+      "topic": "Kritische Infrastruktur",
+      "de": "die Ausfallzeit",
+      "en": "downtime",
+      "el": "χρόνος διακοπής λειτουργίας",
+      "meaning_de": "Die Zeitspanne, in der ein System oder Service nicht verfügbar ist.",
+      "examples": {
+        "de": "Eine längere Ausfallzeit kann die vereinbarte Servicequalität beeinträchtigen.",
+        "en": "Extended downtime can affect the agreed service quality.",
+        "el": "Ο παρατεταμένος χρόνος διακοπής λειτουργίας μπορεί να επηρεάσει τη συμφωνημένη ποιότητα υπηρεσιών."
+      },
+      "phrase": {
+        "de": "Ausfallzeit reduzieren",
+        "en": "reduce downtime",
+        "el": "μειώνω τον χρόνο διακοπής λειτουργίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Kritikalität ist nicht ausschließlich eine technische Eigenschaft. Auch geschäftliche, vertragliche und regulatorische Auswirkungen können relevant sein.",
+      "exercise_de": "„Wir müssen die Kritikalität unserer Services bewerten und mögliche Ausfallzeiten berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-226",
+      "number": 226,
+      "day": 76,
+      "date": "2026-03-17",
+      "topic": "Infrastrukturabhängigkeiten",
+      "de": "die Einzelabhängigkeit",
+      "en": "single dependency",
+      "el": "μοναδική εξάρτηση",
+      "meaning_de": "Eine Abhängigkeit von einer einzelnen Ressource oder Komponente.",
+      "examples": {
+        "de": "Eine Einzelabhängigkeit von einem Lieferanten kann das Betriebsrisiko erhöhen.",
+        "en": "A single dependency on one supplier can increase operational risk.",
+        "el": "Μια μοναδική εξάρτηση από έναν προμηθευτή μπορεί να αυξήσει τον λειτουργικό κίνδυνο."
+      },
+      "phrase": {
+        "de": "Einzelabhängigkeiten identifizieren",
+        "en": "identify single dependencies",
+        "el": "εντοπίζω μοναδικές εξαρτήσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Redundanz beseitigt nicht automatisch alle Ausfallrisiken. Gemeinsame Fehlerursachen können mehrere redundante Komponenten gleichzeitig betreffen.",
+      "exercise_de": "„Wir müssen mögliche Single Points of Failure identifizieren und geeignete Redundanzen bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-227",
+      "number": 227,
+      "day": 76,
+      "date": "2026-03-17",
+      "topic": "Infrastrukturabhängigkeiten",
+      "de": "der Single Point of Failure",
+      "en": "single point of failure",
+      "el": "μοναδικό σημείο αστοχίας",
+      "meaning_de": "Eine einzelne Komponente, deren Ausfall ein gesamtes System oder einen Service beeinträchtigen kann.",
+      "examples": {
+        "de": "Wir müssen mögliche Single Points of Failure in unserer Infrastruktur identifizieren.",
+        "en": "We must identify potential single points of failure in our infrastructure.",
+        "el": "Πρέπει να εντοπίσουμε πιθανά μοναδικά σημεία αστοχίας στην υποδομή μας."
+      },
+      "phrase": {
+        "de": "Single Points of Failure beseitigen",
+        "en": "eliminate single points of failure",
+        "el": "εξαλείφω μοναδικά σημεία αστοχίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Redundanz beseitigt nicht automatisch alle Ausfallrisiken. Gemeinsame Fehlerursachen können mehrere redundante Komponenten gleichzeitig betreffen.",
+      "exercise_de": "„Wir müssen mögliche Single Points of Failure identifizieren und geeignete Redundanzen bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-228",
+      "number": 228,
+      "day": 76,
+      "date": "2026-03-17",
+      "topic": "Infrastrukturabhängigkeiten",
+      "de": "die Redundanz",
+      "en": "redundancy",
+      "el": "πλεονασμός / εφεδρεία",
+      "meaning_de": "Das Vorhandensein zusätzlicher Komponenten, die bei einem Ausfall Funktionen übernehmen können.",
+      "examples": {
+        "de": "Eine geeignete Redundanz kann das Risiko eines Serviceausfalls reduzieren.",
+        "en": "Appropriate redundancy can reduce the risk of a service outage.",
+        "el": "Ο κατάλληλος πλεονασμός μπορεί να μειώσει τον κίνδυνο διακοπής υπηρεσίας."
+      },
+      "phrase": {
+        "de": "Redundanz sicherstellen",
+        "en": "ensure redundancy",
+        "el": "διασφαλίζω εφεδρεία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Redundanz beseitigt nicht automatisch alle Ausfallrisiken. Gemeinsame Fehlerursachen können mehrere redundante Komponenten gleichzeitig betreffen.",
+      "exercise_de": "„Wir müssen mögliche Single Points of Failure identifizieren und geeignete Redundanzen bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-229",
+      "number": 229,
+      "day": 77,
+      "date": "2026-03-18",
+      "topic": "Externe Risiken",
+      "de": "das Lieferantenrisiko",
+      "en": "supplier risk",
+      "el": "κίνδυνος προμηθευτή",
+      "meaning_de": "Ein Risiko, das durch die Abhängigkeit von einem Lieferanten entsteht.",
+      "examples": {
+        "de": "Das Lieferantenrisiko muss vor der Beauftragung eines kritischen Dienstleisters bewertet werden.",
+        "en": "Supplier risk must be assessed before engaging a critical service provider.",
+        "el": "Ο κίνδυνος προμηθευτή πρέπει να αξιολογείται πριν από τη συνεργασία με έναν κρίσιμο πάροχο υπηρεσιών."
+      },
+      "phrase": {
+        "de": "Lieferantenrisiken bewerten",
+        "en": "assess supplier risks",
+        "el": "αξιολογώ κινδύνους προμηθευτών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Auslagerung einer Tätigkeit bedeutet nicht automatisch, dass auch die Verantwortung für die damit verbundenen Risiken vollständig übertragen wird.",
+      "exercise_de": "„Wir müssen unsere Abhängigkeiten von kritischen Lieferanten regelmäßig bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-230",
+      "number": 230,
+      "day": 77,
+      "date": "2026-03-18",
+      "topic": "Externe Risiken",
+      "de": "die Lieferunterbrechung",
+      "en": "supply disruption",
+      "el": "διακοπή εφοδιασμού",
+      "meaning_de": "Eine Störung bei der Bereitstellung benötigter Produkte oder Dienstleistungen.",
+      "examples": {
+        "de": "Eine Lieferunterbrechung kann die Wartung kritischer Infrastruktur verzögern.",
+        "en": "A supply disruption can delay maintenance of critical infrastructure.",
+        "el": "Μια διακοπή εφοδιασμού μπορεί να καθυστερήσει τη συντήρηση κρίσιμων υποδομών."
+      },
+      "phrase": {
+        "de": "Lieferunterbrechungen vermeiden",
+        "en": "prevent supply disruptions",
+        "el": "αποτρέπω διακοπές εφοδιασμού"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Auslagerung einer Tätigkeit bedeutet nicht automatisch, dass auch die Verantwortung für die damit verbundenen Risiken vollständig übertragen wird.",
+      "exercise_de": "„Wir müssen unsere Abhängigkeiten von kritischen Lieferanten regelmäßig bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-231",
+      "number": 231,
+      "day": 77,
+      "date": "2026-03-18",
+      "topic": "Externe Risiken",
+      "de": "die Drittparteienabhängigkeit",
+      "en": "third-party dependency",
+      "el": "εξάρτηση από τρίτο μέρος",
+      "meaning_de": "Die Abhängigkeit einer Organisation von Leistungen oder Ressourcen externer Parteien.",
+      "examples": {
+        "de": "Eine hohe Drittparteienabhängigkeit kann zusätzliche Risiken verursachen.",
+        "en": "A high level of third-party dependency can create additional risks.",
+        "el": "Ένας υψηλός βαθμός εξάρτησης από τρίτα μέρη μπορεί να δημιουργήσει πρόσθετους κινδύνους."
+      },
+      "phrase": {
+        "de": "Drittparteienabhängigkeiten analysieren",
+        "en": "analyze third-party dependencies",
+        "el": "αναλύω εξαρτήσεις από τρίτα μέρη"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Auslagerung einer Tätigkeit bedeutet nicht automatisch, dass auch die Verantwortung für die damit verbundenen Risiken vollständig übertragen wird.",
+      "exercise_de": "„Wir müssen unsere Abhängigkeiten von kritischen Lieferanten regelmäßig bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-232",
+      "number": 232,
+      "day": 78,
+      "date": "2026-03-19",
+      "topic": "Informationssicherheitsrisiken",
+      "de": "das Informationssicherheitsrisiko",
+      "en": "information security risk",
+      "el": "κίνδυνος ασφάλειας πληροφοριών",
+      "meaning_de": "Ein Risiko, das die Informationssicherheitsziele einer Organisation beeinflussen kann.",
+      "examples": {
+        "de": "Unzureichende Zugriffskontrollen können ein Informationssicherheitsrisiko darstellen.",
+        "en": "Inadequate access controls can represent an information security risk.",
+        "el": "Οι ανεπαρκείς έλεγχοι πρόσβασης μπορεί να αποτελούν κίνδυνο ασφάλειας πληροφοριών."
+      },
+      "phrase": {
+        "de": "Informationssicherheitsrisiken behandeln",
+        "en": "treat information security risks",
+        "el": "αντιμετωπίζω κινδύνους ασφάλειας πληροφοριών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Data manipulation kann im Englischen auch eine legitime Datenverarbeitung bedeuten. Für unerlaubte Veränderungen ist unauthorized data modification präziser.",
+      "exercise_de": "„Wir müssen das Risiko eines Datenverlusts und einer unbefugten Datenveränderung bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-233",
+      "number": 233,
+      "day": 78,
+      "date": "2026-03-19",
+      "topic": "Informationssicherheitsrisiken",
+      "de": "der Datenverlust",
+      "en": "data loss",
+      "el": "απώλεια δεδομένων",
+      "meaning_de": "Der Verlust der Verfügbarkeit oder des Zugangs zu Daten, beispielsweise durch Löschung oder Beschädigung.",
+      "examples": {
+        "de": "Fehlende Datensicherungen können das Risiko eines Datenverlusts erhöhen.",
+        "en": "Missing backups can increase the risk of data loss.",
+        "el": "Η έλλειψη αντιγράφων ασφαλείας μπορεί να αυξήσει τον κίνδυνο απώλειας δεδομένων."
+      },
+      "phrase": {
+        "de": "Datenverlust verhindern",
+        "en": "prevent data loss",
+        "el": "αποτρέπω την απώλεια δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Data manipulation kann im Englischen auch eine legitime Datenverarbeitung bedeuten. Für unerlaubte Veränderungen ist unauthorized data modification präziser.",
+      "exercise_de": "„Wir müssen das Risiko eines Datenverlusts und einer unbefugten Datenveränderung bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-234",
+      "number": 234,
+      "day": 78,
+      "date": "2026-03-19",
+      "topic": "Informationssicherheitsrisiken",
+      "de": "die Datenmanipulation",
+      "en": "data manipulation / unauthorized data modification",
+      "el": "αλλοίωση δεδομένων",
+      "meaning_de": "Die Veränderung von Daten, insbesondere wenn diese unbefugt oder unerwünscht erfolgt.",
+      "examples": {
+        "de": "Unzureichende Berechtigungen können das Risiko einer unbefugten Datenmanipulation erhöhen.",
+        "en": "Inadequate access controls can increase the risk of unauthorized data modification.",
+        "el": "Οι ανεπαρκείς έλεγχοι πρόσβασης μπορεί να αυξήσουν τον κίνδυνο μη εξουσιοδοτημένης αλλοίωσης δεδομένων."
+      },
+      "phrase": {
+        "de": "Datenmanipulation verhindern",
+        "en": "prevent unauthorized data modification",
+        "el": "αποτρέπω μη εξουσιοδοτημένη αλλοίωση δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Data manipulation kann im Englischen auch eine legitime Datenverarbeitung bedeuten. Für unerlaubte Veränderungen ist unauthorized data modification präziser.",
+      "exercise_de": "„Wir müssen das Risiko eines Datenverlusts und einer unbefugten Datenveränderung bewerten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-235",
+      "number": 235,
+      "day": 79,
+      "date": "2026-03-20",
+      "topic": "Datenschutzrisiken",
+      "de": "das Datenschutzrisiko",
+      "en": "data protection risk / privacy risk",
+      "el": "κίνδυνος προστασίας δεδομένων",
+      "meaning_de": "Ein Risiko, das sich auf die Rechte und Freiheiten natürlicher Personen auswirken kann.",
+      "examples": {
+        "de": "Bei der Einführung eines neuen Systems müssen mögliche Datenschutzrisiken berücksichtigt werden.",
+        "en": "Potential data protection risks must be considered when introducing a new system.",
+        "el": "Κατά την εισαγωγή ενός νέου συστήματος πρέπει να λαμβάνονται υπόψη πιθανοί κίνδυνοι προστασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Datenschutzrisiken bewerten",
+        "en": "assess data protection risks",
+        "el": "αξιολογώ κινδύνους προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Bei einer Datenschutz-Folgenabschätzung steht das Risiko für die Rechte und Freiheiten natürlicher Personen im Mittelpunkt, nicht ausschließlich das Geschäftsrisiko des Unternehmens. Die maßgebliche rechtliche Grundlage ist Art. 35 DSGVO.",
+      "exercise_de": "„Wir müssen prüfen, ob die geplante Verarbeitung eine Datenschutz-Folgenabschätzung erfordert.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-236",
+      "number": 236,
+      "day": 79,
+      "date": "2026-03-20",
+      "topic": "Datenschutzrisiken",
+      "de": "die Datenschutz-Folgenabschätzung",
+      "en": "data protection impact assessment (DPIA)",
+      "el": "εκτίμηση αντικτύπου σχετικά με την προστασία δεδομένων",
+      "meaning_de": "Eine strukturierte Bewertung der Auswirkungen bestimmter Datenverarbeitungen auf den Schutz personenbezogener Daten.",
+      "examples": {
+        "de": "Vor Beginn einer risikoreichen Verarbeitung kann eine Datenschutz-Folgenabschätzung erforderlich sein.",
+        "en": "A data protection impact assessment may be required before starting high-risk processing.",
+        "el": "Πριν από την έναρξη επεξεργασίας υψηλού κινδύνου μπορεί να απαιτείται εκτίμηση αντικτύπου σχετικά με την προστασία δεδομένων."
+      },
+      "phrase": {
+        "de": "Datenschutz-Folgenabschätzung durchführen",
+        "en": "conduct a DPIA",
+        "el": "διενεργώ εκτίμηση αντικτύπου για την προστασία δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Bei einer Datenschutz-Folgenabschätzung steht das Risiko für die Rechte und Freiheiten natürlicher Personen im Mittelpunkt, nicht ausschließlich das Geschäftsrisiko des Unternehmens. Die maßgebliche rechtliche Grundlage ist Art. 35 DSGVO.",
+      "exercise_de": "„Wir müssen prüfen, ob die geplante Verarbeitung eine Datenschutz-Folgenabschätzung erfordert.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-237",
+      "number": 237,
+      "day": 79,
+      "date": "2026-03-20",
+      "topic": "Datenschutzrisiken",
+      "de": "die Rechte und Freiheiten",
+      "en": "rights and freedoms",
+      "el": "δικαιώματα και ελευθερίες",
+      "meaning_de": "Die geschützten Interessen natürlicher Personen, die durch eine Datenverarbeitung beeinträchtigt werden können.",
+      "examples": {
+        "de": "Wir müssen mögliche Auswirkungen auf die Rechte und Freiheiten betroffener Personen bewerten.",
+        "en": "We must assess potential impacts on the rights and freedoms of data subjects.",
+        "el": "Πρέπει να αξιολογήσουμε πιθανές επιπτώσεις στα δικαιώματα και τις ελευθερίες των υποκειμένων των δεδομένων."
+      },
+      "phrase": {
+        "de": "Rechte und Freiheiten schützen",
+        "en": "protect rights and freedoms",
+        "el": "προστατεύω δικαιώματα και ελευθερίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Bei einer Datenschutz-Folgenabschätzung steht das Risiko für die Rechte und Freiheiten natürlicher Personen im Mittelpunkt, nicht ausschließlich das Geschäftsrisiko des Unternehmens. Die maßgebliche rechtliche Grundlage ist Art. 35 DSGVO.",
+      "exercise_de": "„Wir müssen prüfen, ob die geplante Verarbeitung eine Datenschutz-Folgenabschätzung erfordert.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-238",
+      "number": 238,
+      "day": 80,
+      "date": "2026-03-21",
+      "topic": "Projektrisiken",
+      "de": "das Projektrisiko",
+      "en": "project risk",
+      "el": "κίνδυνος έργου",
+      "meaning_de": "Ein Risiko, das die Ziele, Termine, Kosten oder Ergebnisse eines Projekts beeinflussen kann.",
+      "examples": {
+        "de": "Fehlende personelle Ressourcen stellen ein wesentliches Projektrisiko dar.",
+        "en": "Insufficient staffing represents a significant project risk.",
+        "el": "Η ανεπαρκής στελέχωση αποτελεί σημαντικό κίνδυνο έργου."
+      },
+      "phrase": {
+        "de": "Projektrisiken identifizieren",
+        "en": "identify project risks",
+        "el": "εντοπίζω κινδύνους έργου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Projektrisiko sollte nicht nur als „Zeitmangel“ beschrieben werden. Entscheidend sind die konkreten Auswirkungen auf Projektziele und Geschäftsbetrieb.",
+      "exercise_de": "„Aufgrund der begrenzten Ressourcen besteht das Risiko, dass wir den geplanten Termin nicht einhalten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-239",
+      "number": 239,
+      "day": 80,
+      "date": "2026-03-21",
+      "topic": "Projektrisiken",
+      "de": "die Terminüberschreitung",
+      "en": "schedule overrun / missed deadline",
+      "el": "υπέρβαση χρονοδιαγράμματος",
+      "meaning_de": "Die Überschreitung eines geplanten Termins oder Zeitrahmens.",
+      "examples": {
+        "de": "Eine Terminüberschreitung könnte die Vorbereitung auf das Rezertifizierungsaudit beeinträchtigen.",
+        "en": "A schedule overrun could affect preparation for the recertification audit.",
+        "el": "Μια υπέρβαση χρονοδιαγράμματος θα μπορούσε να επηρεάσει την προετοιμασία για τον έλεγχο επαναπιστοποίησης."
+      },
+      "phrase": {
+        "de": "Terminüberschreitungen vermeiden",
+        "en": "avoid schedule overruns",
+        "el": "αποφεύγω υπερβάσεις χρονοδιαγράμματος"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Projektrisiko sollte nicht nur als „Zeitmangel“ beschrieben werden. Entscheidend sind die konkreten Auswirkungen auf Projektziele und Geschäftsbetrieb.",
+      "exercise_de": "„Aufgrund der begrenzten Ressourcen besteht das Risiko, dass wir den geplanten Termin nicht einhalten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-240",
+      "number": 240,
+      "day": 80,
+      "date": "2026-03-21",
+      "topic": "Projektrisiken",
+      "de": "die Ressourcenknappheit",
+      "en": "resource shortage / resource constraints",
+      "el": "έλλειψη πόρων",
+      "meaning_de": "Eine Situation, in der nicht genügend Ressourcen für geplante Tätigkeiten verfügbar sind.",
+      "examples": {
+        "de": "Die Ressourcenknappheit kann die rechtzeitige Umsetzung der Maßnahmen gefährden.",
+        "en": "Resource constraints can jeopardize the timely implementation of the actions.",
+        "el": "Η έλλειψη πόρων μπορεί να θέσει σε κίνδυνο την έγκαιρη υλοποίηση των ενεργειών."
+      },
+      "phrase": {
+        "de": "Ressourcenknappheit berücksichtigen",
+        "en": "consider resource constraints",
+        "el": "λαμβάνω υπόψη την έλλειψη πόρων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Projektrisiko sollte nicht nur als „Zeitmangel“ beschrieben werden. Entscheidend sind die konkreten Auswirkungen auf Projektziele und Geschäftsbetrieb.",
+      "exercise_de": "„Aufgrund der begrenzten Ressourcen besteht das Risiko, dass wir den geplanten Termin nicht einhalten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-241",
+      "number": 241,
+      "day": 81,
+      "date": "2026-03-22",
+      "topic": "Risikoberichte",
+      "de": "der Risikobericht",
+      "en": "risk report",
+      "el": "έκθεση κινδύνων",
+      "meaning_de": "Ein Bericht über identifizierte Risiken, Bewertungen und Maßnahmen.",
+      "examples": {
+        "de": "Der Risikobericht informiert das Management über wesentliche Risiken.",
+        "en": "The risk report informs management about significant risks.",
+        "el": "Η έκθεση κινδύνων ενημερώνει τη διοίκηση για σημαντικούς κινδύνους."
+      },
+      "phrase": {
+        "de": "Risikobericht erstellen",
+        "en": "prepare a risk report",
+        "el": "συντάσσω έκθεση κινδύνων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Kennzahl ist automatisch ein KRI. Ein geeigneter Risikoindikator sollte eine nachvollziehbare Verbindung zum überwachten Risiko besitzen.",
+      "exercise_de": "„Der Risikobericht muss die aktuelle Risikolage und die wichtigsten Risikoindikatoren darstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-242",
+      "number": 242,
+      "day": 81,
+      "date": "2026-03-22",
+      "topic": "Risikoberichte",
+      "de": "die Risikolage",
+      "en": "risk situation / risk exposure",
+      "el": "κατάσταση κινδύνων",
+      "meaning_de": "Die Gesamtsituation der wesentlichen Risiken einer Organisation.",
+      "examples": {
+        "de": "Die aktuelle Risikolage wird regelmäßig mit dem Management besprochen.",
+        "en": "The current risk situation is regularly discussed with management.",
+        "el": "Η τρέχουσα κατάσταση κινδύνων συζητείται τακτικά με τη διοίκηση."
+      },
+      "phrase": {
+        "de": "Risikolage darstellen",
+        "en": "present the risk situation",
+        "el": "παρουσιάζω την κατάσταση κινδύνων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Kennzahl ist automatisch ein KRI. Ein geeigneter Risikoindikator sollte eine nachvollziehbare Verbindung zum überwachten Risiko besitzen.",
+      "exercise_de": "„Der Risikobericht muss die aktuelle Risikolage und die wichtigsten Risikoindikatoren darstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-243",
+      "number": 243,
+      "day": 81,
+      "date": "2026-03-22",
+      "topic": "Risikoberichte",
+      "de": "die Risikokennzahl",
+      "en": "key risk indicator (KRI)",
+      "el": "βασικός δείκτης κινδύνου",
+      "meaning_de": "Eine Kennzahl zur Überwachung bestimmter Risiken oder Risikoentwicklungen.",
+      "examples": {
+        "de": "Die Anzahl überfälliger kritischer Maßnahmen kann als Risikokennzahl verwendet werden.",
+        "en": "The number of overdue critical actions can be used as a key risk indicator.",
+        "el": "Ο αριθμός εκπρόθεσμων κρίσιμων ενεργειών μπορεί να χρησιμοποιηθεί ως βασικός δείκτης κινδύνου."
+      },
+      "phrase": {
+        "de": "Risikokennzahlen überwachen",
+        "en": "monitor key risk indicators",
+        "el": "παρακολουθώ βασικούς δείκτες κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jede Kennzahl ist automatisch ein KRI. Ein geeigneter Risikoindikator sollte eine nachvollziehbare Verbindung zum überwachten Risiko besitzen.",
+      "exercise_de": "„Der Risikobericht muss die aktuelle Risikolage und die wichtigsten Risikoindikatoren darstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-244",
+      "number": 244,
+      "day": 82,
+      "date": "2026-03-23",
+      "topic": "Risikopriorisierung",
+      "de": "die Risikopriorisierung",
+      "en": "risk prioritization",
+      "el": "ιεράρχηση κινδύνων",
+      "meaning_de": "Die Festlegung, welche Risiken zuerst behandelt werden sollen.",
+      "examples": {
+        "de": "Die Risikopriorisierung berücksichtigt die Kritikalität und mögliche Auswirkungen.",
+        "en": "Risk prioritization considers criticality and potential consequences.",
+        "el": "Η ιεράρχηση κινδύνων λαμβάνει υπόψη την κρισιμότητα και τις πιθανές συνέπειες."
+      },
+      "phrase": {
+        "de": "Risiken priorisieren",
+        "en": "prioritize risks",
+        "el": "ιεραρχώ κινδύνους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein hohes Risiko und eine hohe Dringlichkeit sind nicht automatisch identisch. Beispielsweise können kurzfristige Fristen die Priorität beeinflussen.",
+      "exercise_de": "„Wir müssen die Risiken nach ihrer Bedeutung und Dringlichkeit priorisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-245",
+      "number": 245,
+      "day": 82,
+      "date": "2026-03-23",
+      "topic": "Risikopriorisierung",
+      "de": "die Dringlichkeit",
+      "en": "urgency",
+      "el": "επείγον",
+      "meaning_de": "Das Ausmaß, in dem eine Handlung zeitnah erforderlich ist.",
+      "examples": {
+        "de": "Die Dringlichkeit der Maßnahme hängt von der aktuellen Risikosituation ab.",
+        "en": "The urgency of the action depends on the current risk situation.",
+        "el": "Το επείγον της ενέργειας εξαρτάται από την τρέχουσα κατάσταση κινδύνου."
+      },
+      "phrase": {
+        "de": "Dringlichkeit bewerten",
+        "en": "assess urgency",
+        "el": "αξιολογώ το επείγον"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein hohes Risiko und eine hohe Dringlichkeit sind nicht automatisch identisch. Beispielsweise können kurzfristige Fristen die Priorität beeinflussen.",
+      "exercise_de": "„Wir müssen die Risiken nach ihrer Bedeutung und Dringlichkeit priorisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-246",
+      "number": 246,
+      "day": 82,
+      "date": "2026-03-23",
+      "topic": "Risikopriorisierung",
+      "de": "die Handlungspriorität",
+      "en": "action priority",
+      "el": "προτεραιότητα δράσης",
+      "meaning_de": "Die Reihenfolge, in der Maßnahmen umgesetzt werden sollen.",
+      "examples": {
+        "de": "Kritische Schwachstellen erhalten eine hohe Handlungspriorität.",
+        "en": "Critical vulnerabilities are assigned a high action priority.",
+        "el": "Στις κρίσιμες ευπάθειες αποδίδεται υψηλή προτεραιότητα δράσης."
+      },
+      "phrase": {
+        "de": "Handlungsprioritäten festlegen",
+        "en": "set action priorities",
+        "el": "καθορίζω προτεραιότητες δράσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein hohes Risiko und eine hohe Dringlichkeit sind nicht automatisch identisch. Beispielsweise können kurzfristige Fristen die Priorität beeinflussen.",
+      "exercise_de": "„Wir müssen die Risiken nach ihrer Bedeutung und Dringlichkeit priorisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-247",
+      "number": 247,
+      "day": 83,
+      "date": "2026-03-24",
+      "topic": "Risiken eskalieren",
+      "de": "der Eskalationsweg",
+      "en": "escalation path",
+      "el": "διαδρομή κλιμάκωσης",
+      "meaning_de": "Der festgelegte Weg, über den Probleme oder Risiken an zuständige Entscheidungsträger weitergeleitet werden.",
+      "examples": {
+        "de": "Der Eskalationsweg für kritische Risiken muss eindeutig definiert sein.",
+        "en": "The escalation path for critical risks must be clearly defined.",
+        "el": "Η διαδρομή κλιμάκωσης για κρίσιμους κινδύνους πρέπει να είναι σαφώς καθορισμένη."
+      },
+      "phrase": {
+        "de": "Eskalationsweg festlegen",
+        "en": "define an escalation path",
+        "el": "καθορίζω διαδρομή κλιμάκωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eskalationskriterien sollten vorab festgelegt werden. Andernfalls besteht die Gefahr, dass Risiken zu spät oder unnötig eskaliert werden.",
+      "exercise_de": "„Das Risiko überschreitet unsere Eskalationsschwelle und muss dem Management vorgelegt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-248",
+      "number": 248,
+      "day": 83,
+      "date": "2026-03-24",
+      "topic": "Risiken eskalieren",
+      "de": "die Eskalationsschwelle",
+      "en": "escalation threshold",
+      "el": "όριο κλιμάκωσης",
+      "meaning_de": "Ein festgelegter Wert oder Zustand, bei dessen Erreichen eine Eskalation erforderlich wird.",
+      "examples": {
+        "de": "Das Risiko hat die festgelegte Eskalationsschwelle überschritten.",
+        "en": "The risk has exceeded the defined escalation threshold.",
+        "el": "Ο κίνδυνος έχει υπερβεί το καθορισμένο όριο κλιμάκωσης."
+      },
+      "phrase": {
+        "de": "Eskalationsschwelle überschreiten",
+        "en": "exceed the escalation threshold",
+        "el": "υπερβαίνω το όριο κλιμάκωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eskalationskriterien sollten vorab festgelegt werden. Andernfalls besteht die Gefahr, dass Risiken zu spät oder unnötig eskaliert werden.",
+      "exercise_de": "„Das Risiko überschreitet unsere Eskalationsschwelle und muss dem Management vorgelegt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-249",
+      "number": 249,
+      "day": 83,
+      "date": "2026-03-24",
+      "topic": "Risiken eskalieren",
+      "de": "die Managementeskalation",
+      "en": "escalation to management",
+      "el": "κλιμάκωση προς τη διοίκηση",
+      "meaning_de": "Die Weiterleitung eines Sachverhalts an das Management zur Entscheidung oder Unterstützung.",
+      "examples": {
+        "de": "Aufgrund des hohen Risikos ist eine Managementeskalation erforderlich.",
+        "en": "Due to the high risk, escalation to management is required.",
+        "el": "Λόγω του υψηλού κινδύνου απαιτείται κλιμάκωση προς τη διοίκηση."
+      },
+      "phrase": {
+        "de": "an das Management eskalieren",
+        "en": "escalate to management",
+        "el": "κλιμακώνω προς τη διοίκηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eskalationskriterien sollten vorab festgelegt werden. Andernfalls besteht die Gefahr, dass Risiken zu spät oder unnötig eskaliert werden.",
+      "exercise_de": "„Das Risiko überschreitet unsere Eskalationsschwelle und muss dem Management vorgelegt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-250",
+      "number": 250,
+      "day": 84,
+      "date": "2026-03-25",
+      "topic": "Risikokommunikation",
+      "de": "die Risikodarstellung",
+      "en": "risk presentation / risk communication",
+      "el": "παρουσίαση κινδύνων",
+      "meaning_de": "Die verständliche Darstellung eines Risikos gegenüber relevanten Stakeholdern.",
+      "examples": {
+        "de": "Eine klare Risikodarstellung erleichtert fundierte Entscheidungen.",
+        "en": "Clear risk communication supports informed decisions.",
+        "el": "Η σαφής παρουσίαση κινδύνων υποστηρίζει τεκμηριωμένες αποφάσεις."
+      },
+      "phrase": {
+        "de": "Risiken verständlich darstellen",
+        "en": "communicate risks clearly",
+        "el": "παρουσιάζω κινδύνους με σαφήνεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Management und Fachbereiche benötigen häufig unterschiedliche Detailtiefen. Die fachliche Bewertung muss dabei konsistent bleiben.",
+      "exercise_de": "„Wir müssen das Risiko so darstellen, dass das Management die geschäftlichen Auswirkungen versteht.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-251",
+      "number": 251,
+      "day": 84,
+      "date": "2026-03-25",
+      "topic": "Risikokommunikation",
+      "de": "die Risikowahrnehmung",
+      "en": "risk perception",
+      "el": "αντίληψη κινδύνου",
+      "meaning_de": "Die subjektive Einschätzung eines Risikos durch Personen oder Gruppen.",
+      "examples": {
+        "de": "Die Risikowahrnehmung kann zwischen GRC und den Fachbereichen unterschiedlich sein.",
+        "en": "Risk perception may differ between GRC and other departments.",
+        "el": "Η αντίληψη κινδύνου μπορεί να διαφέρει μεταξύ της ομάδας GRC και των άλλων τμημάτων."
+      },
+      "phrase": {
+        "de": "Risikowahrnehmung verstehen",
+        "en": "understand risk perception",
+        "el": "κατανοώ την αντίληψη κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Management und Fachbereiche benötigen häufig unterschiedliche Detailtiefen. Die fachliche Bewertung muss dabei konsistent bleiben.",
+      "exercise_de": "„Wir müssen das Risiko so darstellen, dass das Management die geschäftlichen Auswirkungen versteht.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-252",
+      "number": 252,
+      "day": 84,
+      "date": "2026-03-25",
+      "topic": "Risikokommunikation",
+      "de": "die Risikobotschaft",
+      "en": "risk message / key risk message",
+      "el": "βασικό μήνυμα σχετικά με τον κίνδυνο",
+      "meaning_de": "Die zentrale Aussage über ein Risiko und seinen möglichen Einfluss.",
+      "examples": {
+        "de": "Unsere Risikobotschaft muss die möglichen geschäftlichen Auswirkungen verdeutlichen.",
+        "en": "Our key risk message must highlight the potential business consequences.",
+        "el": "Το βασικό μήνυμα σχετικά με τον κίνδυνο πρέπει να αναδεικνύει τις πιθανές επιχειρηματικές συνέπειες."
+      },
+      "phrase": {
+        "de": "Risikobotschaft formulieren",
+        "en": "formulate a key risk message",
+        "el": "διατυπώνω βασικό μήνυμα κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Management und Fachbereiche benötigen häufig unterschiedliche Detailtiefen. Die fachliche Bewertung muss dabei konsistent bleiben.",
+      "exercise_de": "„Wir müssen das Risiko so darstellen, dass das Management die geschäftlichen Auswirkungen versteht.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-253",
+      "number": 253,
+      "day": 85,
+      "date": "2026-03-26",
+      "topic": "Kosten und Nutzen",
+      "de": "die Kosten-Nutzen-Abwägung",
+      "en": "cost-benefit assessment",
+      "el": "στάθμιση κόστους και οφέλους",
+      "meaning_de": "Die Gegenüberstellung von Aufwand und erwartetem Nutzen einer Maßnahme.",
+      "examples": {
+        "de": "Vor der Umsetzung zusätzlicher Kontrollen ist eine Kosten-Nutzen-Abwägung sinnvoll.",
+        "en": "A cost-benefit assessment is useful before implementing additional controls.",
+        "el": "Μια στάθμιση κόστους και οφέλους είναι χρήσιμη πριν από την εφαρμογή πρόσθετων μέτρων ελέγχου."
+      },
+      "phrase": {
+        "de": "Kosten und Nutzen abwägen",
+        "en": "weigh costs and benefits",
+        "el": "σταθμίζω κόστος και οφέλη"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Kosten-Nutzen-Abwägung rechtfertigt nicht automatisch den Verzicht auf gesetzlich erforderliche Maßnahmen.",
+      "exercise_de": "„Wir müssen die Kosten der Sicherheitsmaßnahme mit dem erwarteten Nutzen vergleichen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-254",
+      "number": 254,
+      "day": 85,
+      "date": "2026-03-26",
+      "topic": "Kosten und Nutzen",
+      "de": "die Maßnahmenkosten",
+      "en": "cost of controls / implementation costs",
+      "el": "κόστος μέτρων ελέγχου",
+      "meaning_de": "Die finanziellen Aufwendungen für die Einführung und den Betrieb einer Maßnahme.",
+      "examples": {
+        "de": "Die Maßnahmenkosten müssen bei der Risikobehandlung berücksichtigt werden.",
+        "en": "The cost of controls must be considered during risk treatment.",
+        "el": "Το κόστος των μέτρων ελέγχου πρέπει να λαμβάνεται υπόψη κατά την αντιμετώπιση κινδύνων."
+      },
+      "phrase": {
+        "de": "Maßnahmenkosten schätzen",
+        "en": "estimate control costs",
+        "el": "εκτιμώ το κόστος μέτρων ελέγχου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Kosten-Nutzen-Abwägung rechtfertigt nicht automatisch den Verzicht auf gesetzlich erforderliche Maßnahmen.",
+      "exercise_de": "„Wir müssen die Kosten der Sicherheitsmaßnahme mit dem erwarteten Nutzen vergleichen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-255",
+      "number": 255,
+      "day": 85,
+      "date": "2026-03-26",
+      "topic": "Kosten und Nutzen",
+      "de": "der Risikonutzen",
+      "en": "risk reduction benefit",
+      "el": "όφελος από τη μείωση κινδύνου",
+      "meaning_de": "Der Nutzen, der durch die Verringerung eines Risikos entsteht.",
+      "examples": {
+        "de": "Der Nutzen der Risikoreduktion muss in einem angemessenen Verhältnis zu den Maßnahmenkosten stehen.",
+        "en": "The risk reduction benefit should be proportionate to the cost of the controls.",
+        "el": "Το όφελος από τη μείωση κινδύνου πρέπει να είναι ανάλογο με το κόστος των μέτρων ελέγχου."
+      },
+      "phrase": {
+        "de": "Nutzen der Risikoreduktion bewerten",
+        "en": "assess risk reduction benefits",
+        "el": "αξιολογώ τα οφέλη της μείωσης κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Kosten-Nutzen-Abwägung rechtfertigt nicht automatisch den Verzicht auf gesetzlich erforderliche Maßnahmen.",
+      "exercise_de": "„Wir müssen die Kosten der Sicherheitsmaßnahme mit dem erwarteten Nutzen vergleichen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-256",
+      "number": 256,
+      "day": 86,
+      "date": "2026-03-27",
+      "topic": "Risikodokumentation",
+      "de": "das Risikoregister",
+      "en": "risk register",
+      "el": "μητρώο κινδύνων",
+      "meaning_de": "Eine strukturierte Übersicht über identifizierte Risiken und zugehörige Informationen.",
+      "examples": {
+        "de": "Alle wesentlichen Risiken werden im Risikoregister dokumentiert.",
+        "en": "All significant risks are documented in the risk register.",
+        "el": "Όλοι οι σημαντικοί κίνδυνοι καταγράφονται στο μητρώο κινδύνων."
+      },
+      "phrase": {
+        "de": "Risikoregister aktualisieren",
+        "en": "update the risk register",
+        "el": "ενημερώνω το μητρώο κινδύνων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Risikoregister sollte Entscheidungen unterstützen und nicht nur Daten sammeln. Unnötige Felder erhöhen den Pflegeaufwand, ohne automatisch einen Mehrwert zu schaffen.",
+      "exercise_de": "„Wir müssen das Risikoregister aktualisieren und die Änderungen nachvollziehbar dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-257",
+      "number": 257,
+      "day": 86,
+      "date": "2026-03-27",
+      "topic": "Risikodokumentation",
+      "de": "die Risikohistorie",
+      "en": "risk history / risk record history",
+      "el": "ιστορικό κινδύνου",
+      "meaning_de": "Die dokumentierte Entwicklung eines Risikos über einen bestimmten Zeitraum.",
+      "examples": {
+        "de": "Die Risikohistorie zeigt, wie sich die Bewertung im Laufe der Zeit verändert hat.",
+        "en": "The risk history shows how the assessment has changed over time.",
+        "el": "Το ιστορικό κινδύνου δείχνει πώς έχει μεταβληθεί η αξιολόγηση με την πάροδο του χρόνου."
+      },
+      "phrase": {
+        "de": "Risikohistorie nachvollziehen",
+        "en": "trace risk history",
+        "el": "παρακολουθώ το ιστορικό κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Risikoregister sollte Entscheidungen unterstützen und nicht nur Daten sammeln. Unnötige Felder erhöhen den Pflegeaufwand, ohne automatisch einen Mehrwert zu schaffen.",
+      "exercise_de": "„Wir müssen das Risikoregister aktualisieren und die Änderungen nachvollziehbar dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-258",
+      "number": 258,
+      "day": 86,
+      "date": "2026-03-27",
+      "topic": "Risikodokumentation",
+      "de": "die Risikodokumentation",
+      "en": "risk documentation",
+      "el": "τεκμηρίωση κινδύνων",
+      "meaning_de": "Die systematische Erfassung von Risikoanalysen, Bewertungen und Entscheidungen.",
+      "examples": {
+        "de": "Eine nachvollziehbare Risikodokumentation unterstützt interne und externe Audits.",
+        "en": "Traceable risk documentation supports internal and external audits.",
+        "el": "Η ιχνηλάσιμη τεκμηρίωση κινδύνων υποστηρίζει εσωτερικούς και εξωτερικούς ελέγχους."
+      },
+      "phrase": {
+        "de": "Risiken dokumentieren",
+        "en": "document risks",
+        "el": "τεκμηριώνω κινδύνους"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Risikoregister sollte Entscheidungen unterstützen und nicht nur Daten sammeln. Unnötige Felder erhöhen den Pflegeaufwand, ohne automatisch einen Mehrwert zu schaffen.",
+      "exercise_de": "„Wir müssen das Risikoregister aktualisieren und die Änderungen nachvollziehbar dokumentieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-259",
+      "number": 259,
+      "day": 87,
+      "date": "2026-03-28",
+      "topic": "Regelmäßige Risikoprüfung",
+      "de": "die Risikoüberprüfung",
+      "en": "risk review",
+      "el": "επανεξέταση κινδύνου",
+      "meaning_de": "Die regelmäßige Prüfung, ob ein Risiko und seine Bewertung weiterhin aktuell sind.",
+      "examples": {
+        "de": "Die Risikoüberprüfung erfolgt regelmäßig und bei wesentlichen Veränderungen.",
+        "en": "The risk review is conducted regularly and when significant changes occur.",
+        "el": "Η επανεξέταση κινδύνου πραγματοποιείται τακτικά και όταν προκύπτουν σημαντικές αλλαγές."
+      },
+      "phrase": {
+        "de": "Risikoüberprüfung durchführen",
+        "en": "conduct a risk review",
+        "el": "διενεργώ επανεξέταση κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine jährliche Risikoüberprüfung allein reicht nicht zwangsläufig aus. Wesentliche Veränderungen können eine frühere Neubewertung erforderlich machen.",
+      "exercise_de": "„Nach einer wesentlichen Änderung müssen wir prüfen, ob eine neue Risikobewertung erforderlich ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-260",
+      "number": 260,
+      "day": 87,
+      "date": "2026-03-28",
+      "topic": "Regelmäßige Risikoprüfung",
+      "de": "der Überprüfungsanlass",
+      "en": "review trigger",
+      "el": "αφορμή επανεξέτασης",
+      "meaning_de": "Ein Ereignis oder Umstand, der eine erneute Prüfung erforderlich macht.",
+      "examples": {
+        "de": "Ein schwerwiegender Sicherheitsvorfall kann ein Überprüfungsanlass sein.",
+        "en": "A serious security incident can be a review trigger.",
+        "el": "Ένα σοβαρό περιστατικό ασφάλειας μπορεί να αποτελέσει αφορμή επανεξέτασης."
+      },
+      "phrase": {
+        "de": "Überprüfungsanlässe definieren",
+        "en": "define review triggers",
+        "el": "καθορίζω αφορμές επανεξέτασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine jährliche Risikoüberprüfung allein reicht nicht zwangsläufig aus. Wesentliche Veränderungen können eine frühere Neubewertung erforderlich machen.",
+      "exercise_de": "„Nach einer wesentlichen Änderung müssen wir prüfen, ob eine neue Risikobewertung erforderlich ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-261",
+      "number": 261,
+      "day": 87,
+      "date": "2026-03-28",
+      "topic": "Regelmäßige Risikoprüfung",
+      "de": "die Änderungsbewertung",
+      "en": "change assessment",
+      "el": "αξιολόγηση αλλαγών",
+      "meaning_de": "Die Bewertung möglicher Auswirkungen einer Veränderung.",
+      "examples": {
+        "de": "Vor wesentlichen Systemänderungen führen wir eine Änderungsbewertung durch.",
+        "en": "We conduct a change assessment before significant system changes.",
+        "el": "Πραγματοποιούμε αξιολόγηση αλλαγών πριν από σημαντικές αλλαγές συστημάτων."
+      },
+      "phrase": {
+        "de": "Änderungen bewerten",
+        "en": "assess changes",
+        "el": "αξιολογώ αλλαγές"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine jährliche Risikoüberprüfung allein reicht nicht zwangsläufig aus. Wesentliche Veränderungen können eine frühere Neubewertung erforderlich machen.",
+      "exercise_de": "„Nach einer wesentlichen Änderung müssen wir prüfen, ob eine neue Risikobewertung erforderlich ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-262",
+      "number": 262,
+      "day": 88,
+      "date": "2026-03-29",
+      "topic": "Risiken verständlich erklären",
+      "de": "die Risikoargumentation",
+      "en": "risk-based reasoning / risk argumentation",
+      "el": "τεκμηρίωση επιχειρημάτων βάσει κινδύνου",
+      "meaning_de": "Die nachvollziehbare Begründung einer Empfehlung anhand identifizierter Risiken.",
+      "examples": {
+        "de": "Eine klare Risikoargumentation hilft uns, geeignete Maßnahmen gegenüber dem Management zu begründen.",
+        "en": "Clear risk-based reasoning helps us justify appropriate controls to management.",
+        "el": "Η σαφής τεκμηρίωση επιχειρημάτων βάσει κινδύνου μας βοηθά να αιτιολογούμε κατάλληλα μέτρα προς τη διοίκηση."
+      },
+      "phrase": {
+        "de": "risikobasiert argumentieren",
+        "en": "use risk-based reasoning",
+        "el": "επιχειρηματολογώ βάσει κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine fachlich überzeugende Empfehlung sollte nicht nur das Risiko nennen, sondern auch die möglichen Folgen und den Nutzen der vorgeschlagenen Maßnahme erklären.",
+      "exercise_de": "„Aus Risikoperspektive empfehle ich, die kritischen Systeme zuerst zu überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-263",
+      "number": 263,
+      "day": 88,
+      "date": "2026-03-29",
+      "topic": "Risiken verständlich erklären",
+      "de": "die Risikoperspektive",
+      "en": "risk perspective",
+      "el": "οπτική του κινδύνου",
+      "meaning_de": "Die Betrachtung eines Sachverhalts unter Berücksichtigung seiner Risiken.",
+      "examples": {
+        "de": "Aus der Risikoperspektive sollten wir die kritischen Systeme zuerst überprüfen.",
+        "en": "From a risk perspective, we should review the critical systems first.",
+        "el": "Από την οπτική του κινδύνου, πρέπει να ελέγξουμε πρώτα τα κρίσιμα συστήματα."
+      },
+      "phrase": {
+        "de": "aus Risikoperspektive betrachten",
+        "en": "consider from a risk perspective",
+        "el": "εξετάζω από την οπτική του κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine fachlich überzeugende Empfehlung sollte nicht nur das Risiko nennen, sondern auch die möglichen Folgen und den Nutzen der vorgeschlagenen Maßnahme erklären.",
+      "exercise_de": "„Aus Risikoperspektive empfehle ich, die kritischen Systeme zuerst zu überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-264",
+      "number": 264,
+      "day": 88,
+      "date": "2026-03-29",
+      "topic": "Risiken verständlich erklären",
+      "de": "die fachliche Begründung",
+      "en": "professional justification / technical rationale",
+      "el": "τεχνική αιτιολόγηση / τεκμηριωμένη αιτιολόγηση",
+      "meaning_de": "Eine nachvollziehbare Erklärung auf Grundlage fachlicher Kenntnisse und Informationen.",
+      "examples": {
+        "de": "Unsere Empfehlung benötigt eine belastbare fachliche Begründung.",
+        "en": "Our recommendation requires a sound technical rationale.",
+        "el": "Η πρότασή μας χρειάζεται ισχυρή τεκμηριωμένη αιτιολόγηση."
+      },
+      "phrase": {
+        "de": "fachlich begründen",
+        "en": "provide a sound rationale",
+        "el": "παρέχω τεκμηριωμένη αιτιολόγηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine fachlich überzeugende Empfehlung sollte nicht nur das Risiko nennen, sondern auch die möglichen Folgen und den Nutzen der vorgeschlagenen Maßnahme erklären.",
+      "exercise_de": "„Aus Risikoperspektive empfehle ich, die kritischen Systeme zuerst zu überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-265",
+      "number": 265,
+      "day": 89,
+      "date": "2026-03-30",
+      "topic": "Managemententscheidungen unterstützen",
+      "de": "die Risikobeurteilung",
+      "en": "risk assessment / risk appraisal",
+      "el": "εκτίμηση και αξιολόγηση κινδύνου",
+      "meaning_de": "Die fachliche Beurteilung eines Risikos als Grundlage für Entscheidungen.",
+      "examples": {
+        "de": "Die Risikobeurteilung unterstützt das Management bei der Auswahl geeigneter Maßnahmen.",
+        "en": "The risk assessment supports management in selecting appropriate controls.",
+        "el": "Η εκτίμηση και αξιολόγηση κινδύνου υποστηρίζει τη διοίκηση στην επιλογή κατάλληλων μέτρων."
+      },
+      "phrase": {
+        "de": "Risikobeurteilung dokumentieren",
+        "en": "document the risk assessment",
+        "el": "τεκμηριώνω την αξιολόγηση κινδύνου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "GRC sollte Managemententscheidungen fachlich vorbereiten, aber nicht ohne entsprechende Befugnis selbst treffen.",
+      "exercise_de": "„Wir müssen dem Management eine begründete Empfehlung und mögliche Alternativen vorlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-266",
+      "number": 266,
+      "day": 89,
+      "date": "2026-03-30",
+      "topic": "Managemententscheidungen unterstützen",
+      "de": "die Entscheidungsempfehlung",
+      "en": "decision recommendation / recommended course of action",
+      "el": "σύσταση λήψης απόφασης",
+      "meaning_de": "Eine fachlich begründete Empfehlung für eine bestimmte Entscheidung.",
+      "examples": {
+        "de": "Unsere Entscheidungsempfehlung berücksichtigt Risiken, Aufwand und Geschäftsnutzen.",
+        "en": "Our recommended course of action considers risks, effort and business value.",
+        "el": "Η σύσταση λήψης απόφασης λαμβάνει υπόψη κινδύνους, απαιτούμενη προσπάθεια και επιχειρηματικό όφελος."
+      },
+      "phrase": {
+        "de": "Entscheidungsempfehlung formulieren",
+        "en": "formulate a recommendation",
+        "el": "διατυπώνω σύσταση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "GRC sollte Managemententscheidungen fachlich vorbereiten, aber nicht ohne entsprechende Befugnis selbst treffen.",
+      "exercise_de": "„Wir müssen dem Management eine begründete Empfehlung und mögliche Alternativen vorlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-267",
+      "number": 267,
+      "day": 89,
+      "date": "2026-03-30",
+      "topic": "Managemententscheidungen unterstützen",
+      "de": "die Entscheidungsalternative",
+      "en": "decision alternative / alternative option",
+      "el": "εναλλακτική επιλογή απόφασης",
+      "meaning_de": "Eine weitere mögliche Option, zwischen der Entscheidungsträger wählen können.",
+      "examples": {
+        "de": "Wir sollten dem Management mindestens eine Entscheidungsalternative vorstellen.",
+        "en": "We should present management with at least one alternative option.",
+        "el": "Πρέπει να παρουσιάσουμε στη διοίκηση τουλάχιστον μία εναλλακτική επιλογή."
+      },
+      "phrase": {
+        "de": "Entscheidungsalternativen vergleichen",
+        "en": "compare alternative options",
+        "el": "συγκρίνω εναλλακτικές επιλογές"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "GRC sollte Managemententscheidungen fachlich vorbereiten, aber nicht ohne entsprechende Befugnis selbst treffen.",
+      "exercise_de": "„Wir müssen dem Management eine begründete Empfehlung und mögliche Alternativen vorlegen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-268",
+      "number": 268,
+      "day": 90,
+      "date": "2026-03-31",
+      "topic": "Risikomanagement weiterentwickeln",
+      "de": "die Risikokultur",
+      "en": "risk culture",
+      "el": "κουλτούρα διαχείρισης κινδύνων",
+      "meaning_de": "Die gemeinsamen Einstellungen und Verhaltensweisen im Umgang mit Risiken.",
+      "examples": {
+        "de": "Eine offene Risikokultur fördert die frühzeitige Meldung möglicher Probleme.",
+        "en": "An open risk culture encourages the early reporting of potential problems.",
+        "el": "Μια ανοιχτή κουλτούρα διαχείρισης κινδύνων ενθαρρύνει την έγκαιρη αναφορά πιθανών προβλημάτων."
+      },
+      "phrase": {
+        "de": "Risikokultur stärken",
+        "en": "strengthen risk culture",
+        "el": "ενισχύω την κουλτούρα διαχείρισης κινδύνων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein hoher Dokumentationsumfang bedeutet nicht automatisch einen hohen Reifegrad. Entscheidend ist, ob das Risikomanagement wirksam in Entscheidungen und operative Abläufe integriert ist.",
+      "exercise_de": "„Unser Ziel ist es, das Risikobewusstsein zu stärken und das Risikomanagement kontinuierlich zu verbessern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-269",
+      "number": 269,
+      "day": 90,
+      "date": "2026-03-31",
+      "topic": "Risikomanagement weiterentwickeln",
+      "de": "das Risikobewusstsein",
+      "en": "risk awareness",
+      "el": "επίγνωση κινδύνων",
+      "meaning_de": "Das Verständnis dafür, welche Risiken bestehen und wie sie sich auswirken können.",
+      "examples": {
+        "de": "Regelmäßige Schulungen können das Risikobewusstsein der Mitarbeiter verbessern.",
+        "en": "Regular training can improve employees' risk awareness.",
+        "el": "Η τακτική εκπαίδευση μπορεί να βελτιώσει την επίγνωση κινδύνων των εργαζομένων."
+      },
+      "phrase": {
+        "de": "Risikobewusstsein fördern",
+        "en": "promote risk awareness",
+        "el": "προωθώ την επίγνωση κινδύνων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein hoher Dokumentationsumfang bedeutet nicht automatisch einen hohen Reifegrad. Entscheidend ist, ob das Risikomanagement wirksam in Entscheidungen und operative Abläufe integriert ist.",
+      "exercise_de": "„Unser Ziel ist es, das Risikobewusstsein zu stärken und das Risikomanagement kontinuierlich zu verbessern.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-270",
+      "number": 270,
+      "day": 90,
+      "date": "2026-03-31",
+      "topic": "Risikomanagement weiterentwickeln",
+      "de": "die Risikomanagementreife",
+      "en": "risk management maturity",
+      "el": "ωριμότητα διαχείρισης κινδύνων",
+      "meaning_de": "Der Entwicklungsstand der Risikomanagementprozesse und -fähigkeiten einer Organisation.",
+      "examples": {
+        "de": "Wir identifizieren und bewerten Risiken, legen geeignete Maßnahmen fest und überwachen deren Wirksamkeit, um fundierte Managemententscheidungen zu unterstützen.",
+        "en": "We identify and assess risks, define appropriate controls and monitor their effectiveness to support informed management decisions.",
+        "el": "Εντοπίζουμε και αξιολογούμε κινδύνους, καθορίζουμε κατάλληλα μέτρα και παρακολουθούμε την αποτελεσματικότητά τους, ώστε να υποστηρίζουμε τεκμηριωμένες αποφάσεις της διοίκησης."
+      },
+      "phrase": {
+        "de": "Reifegrad bewerten",
+        "en": "assess maturity",
+        "el": "αξιολογώ το επίπεδο ωριμότητας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein hoher Dokumentationsumfang bedeutet nicht automatisch einen hohen Reifegrad. Entscheidend ist, ob das Risikomanagement wirksam in Entscheidungen und operative Abläufe integriert ist.",
+      "exercise_de": "„Unser Ziel ist es, das Risikobewusstsein zu stärken und das Risikomanagement kontinuierlich zu verbessern.“",
+      "exercise_solution_en": null
+    }
+  ]
+}

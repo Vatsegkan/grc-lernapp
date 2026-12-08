@@ -1,0 +1,2625 @@
+{
+  "metadata": {
+    "month": "2026-07",
+    "entries": 93,
+    "days": 31,
+    "sequential_ids": true,
+    "three_per_day": true,
+    "issue_counts": {
+      "exercise_solution_not_in_source": 93
+    },
+    "review_scope": "automated structural validation; manual legal and translation validation outstanding",
+    "items_requiring_attention": [],
+    "editorial_observations": [
+      "Review recurring governance and management terminology across months.",
+      "Decision paper and decision-making authority are context-dependent translations.",
+      "Exercise answer keys are not present in the source and must be authored and reviewed."
+    ]
+  },
+  "entries": [
+    {
+      "id": "VOC-2026-544",
+      "number": 544,
+      "day": 182,
+      "date": "2026-07-01",
+      "topic": "Datenschutzrecht",
+      "de": "die Datenschutz-Grundverordnung",
+      "en": "General Data Protection Regulation (GDPR)",
+      "el": "Γενικός Κανονισμός για την Προστασία Δεδομένων (ΓΚΠΔ)",
+      "meaning_de": "Eine EU-Verordnung zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten.",
+      "examples": {
+        "de": "Die Datenschutz-Grundverordnung legt Anforderungen an die Verarbeitung personenbezogener Daten fest.",
+        "en": "The General Data Protection Regulation establishes requirements for the processing of personal data.",
+        "el": "Ο Γενικός Κανονισμός για την Προστασία Δεδομένων καθορίζει απαιτήσεις για την επεξεργασία δεδομένων προσωπικού χαρακτήρα."
+      },
+      "phrase": {
+        "de": "DSGVO einhalten",
+        "en": "comply with the GDPR",
+        "el": "συμμορφώνομαι με τον ΓΚΠΔ"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die DSGVO gilt nicht ausschließlich für Unternehmen mit Sitz in der EU. Unter bestimmten Voraussetzungen kann sie auch auf Organisationen außerhalb der EU Anwendung finden.",
+      "exercise_de": "„Wir müssen prüfen, ob die geplante Datenverarbeitung den Anforderungen der DSGVO unterliegt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-545",
+      "number": 545,
+      "day": 182,
+      "date": "2026-07-01",
+      "topic": "Datenschutzrecht",
+      "de": "der Datenschutzgrundsatz",
+      "en": "data protection principle",
+      "el": "αρχή προστασίας δεδομένων",
+      "meaning_de": "Eine grundlegende Regel für die rechtmäßige Verarbeitung personenbezogener Daten.",
+      "examples": {
+        "de": "Jeder relevante Datenschutzgrundsatz muss bei der Verarbeitung personenbezogener Daten berücksichtigt werden.",
+        "en": "Every relevant data protection principle must be considered when processing personal data.",
+        "el": "Κάθε σχετική αρχή προστασίας δεδομένων πρέπει να λαμβάνεται υπόψη κατά την επεξεργασία δεδομένων προσωπικού χαρακτήρα."
+      },
+      "phrase": {
+        "de": "Datenschutzgrundsätze beachten",
+        "en": "observe data protection principles",
+        "el": "τηρώ τις αρχές προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die DSGVO gilt nicht ausschließlich für Unternehmen mit Sitz in der EU. Unter bestimmten Voraussetzungen kann sie auch auf Organisationen außerhalb der EU Anwendung finden.",
+      "exercise_de": "„Wir müssen prüfen, ob die geplante Datenverarbeitung den Anforderungen der DSGVO unterliegt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-546",
+      "number": 546,
+      "day": 182,
+      "date": "2026-07-01",
+      "topic": "Datenschutzrecht",
+      "de": "der Anwendungsbereich",
+      "en": "scope of application",
+      "el": "πεδίο εφαρμογής",
+      "meaning_de": "Der Bereich, für den eine gesetzliche Regelung gilt.",
+      "examples": {
+        "de": "Wir müssen prüfen, ob die geplante Verarbeitung in den Anwendungsbereich der DSGVO fällt.",
+        "en": "We must determine whether the planned processing falls within the scope of application of the GDPR.",
+        "el": "Πρέπει να εξετάσουμε αν η προγραμματισμένη επεξεργασία εμπίπτει στο πεδίο εφαρμογής του ΓΚΠΔ."
+      },
+      "phrase": {
+        "de": "Anwendungsbereich prüfen",
+        "en": "assess the scope of application",
+        "el": "εξετάζω το πεδίο εφαρμογής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die DSGVO gilt nicht ausschließlich für Unternehmen mit Sitz in der EU. Unter bestimmten Voraussetzungen kann sie auch auf Organisationen außerhalb der EU Anwendung finden.",
+      "exercise_de": "„Wir müssen prüfen, ob die geplante Datenverarbeitung den Anforderungen der DSGVO unterliegt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-547",
+      "number": 547,
+      "day": 183,
+      "date": "2026-07-02",
+      "topic": "Personenbezogene Informationen",
+      "de": "die Identifizierbarkeit",
+      "en": "identifiability",
+      "el": "δυνατότητα ταυτοποίησης",
+      "meaning_de": "Die Möglichkeit, eine natürliche Person direkt oder indirekt zu identifizieren.",
+      "examples": {
+        "de": "Die Identifizierbarkeit einer Person ist entscheidend für die Einordnung als personenbezogene Daten.",
+        "en": "The identifiability of a person is essential when determining whether information constitutes personal data.",
+        "el": "Η δυνατότητα ταυτοποίησης ενός προσώπου είναι καθοριστική για τον χαρακτηρισμό πληροφοριών ως δεδομένων προσωπικού χαρακτήρα."
+      },
+      "phrase": {
+        "de": "Person identifizieren",
+        "en": "identify a person",
+        "el": "ταυτοποιώ ένα πρόσωπο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Personenbezogene Daten sind nicht auf Namen oder Kontaktdaten beschränkt. Auch Online-Kennungen oder Standortdaten können personenbezogen sein.",
+      "exercise_de": "„Wir müssen prüfen, ob eine Person anhand der vorhandenen Informationen identifiziert werden kann.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-548",
+      "number": 548,
+      "day": 183,
+      "date": "2026-07-02",
+      "topic": "Personenbezogene Informationen",
+      "de": "die direkte Identifizierung",
+      "en": "direct identification",
+      "el": "άμεση ταυτοποίηση",
+      "meaning_de": "Die Identifizierung einer Person anhand unmittelbar zuordenbarer Merkmale.",
+      "examples": {
+        "de": "Ein vollständiger Name kann unter bestimmten Umständen eine direkte Identifizierung ermöglichen.",
+        "en": "A full name may enable direct identification under certain circumstances.",
+        "el": "Ένα πλήρες ονοματεπώνυμο μπορεί υπό ορισμένες συνθήκες να επιτρέψει άμεση ταυτοποίηση."
+      },
+      "phrase": {
+        "de": "direkt identifizieren",
+        "en": "identify directly",
+        "el": "ταυτοποιώ άμεσα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Personenbezogene Daten sind nicht auf Namen oder Kontaktdaten beschränkt. Auch Online-Kennungen oder Standortdaten können personenbezogen sein.",
+      "exercise_de": "„Wir müssen prüfen, ob eine Person anhand der vorhandenen Informationen identifiziert werden kann.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-549",
+      "number": 549,
+      "day": 183,
+      "date": "2026-07-02",
+      "topic": "Personenbezogene Informationen",
+      "de": "die indirekte Identifizierung",
+      "en": "indirect identification",
+      "el": "έμμεση ταυτοποίηση",
+      "meaning_de": "Die Identifizierung einer Person durch die Kombination verschiedener Informationen.",
+      "examples": {
+        "de": "Auch technische Informationen können eine indirekte Identifizierung ermöglichen.",
+        "en": "Technical information may also enable indirect identification.",
+        "el": "Οι τεχνικές πληροφορίες μπορεί επίσης να επιτρέψουν έμμεση ταυτοποίηση."
+      },
+      "phrase": {
+        "de": "indirekt identifizieren",
+        "en": "identify indirectly",
+        "el": "ταυτοποιώ έμμεσα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Personenbezogene Daten sind nicht auf Namen oder Kontaktdaten beschränkt. Auch Online-Kennungen oder Standortdaten können personenbezogen sein.",
+      "exercise_de": "„Wir müssen prüfen, ob eine Person anhand der vorhandenen Informationen identifiziert werden kann.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-550",
+      "number": 550,
+      "day": 184,
+      "date": "2026-07-03",
+      "topic": "Besondere Datenkategorien",
+      "de": "die besonderen Kategorien personenbezogener Daten",
+      "en": "special categories of personal data",
+      "el": "ειδικές κατηγορίες δεδομένων προσωπικού χαρακτήρα",
+      "meaning_de": "Bestimmte personenbezogene Daten, die nach Art. 9 DSGVO besonderen Schutz genießen.",
+      "examples": {
+        "de": "Die Verarbeitung besonderer Kategorien personenbezogener Daten unterliegt zusätzlichen rechtlichen Voraussetzungen.",
+        "en": "The processing of special categories of personal data is subject to additional legal conditions.",
+        "el": "Η επεξεργασία ειδικών κατηγοριών δεδομένων προσωπικού χαρακτήρα υπόκειται σε πρόσθετες νομικές προϋποθέσεις."
+      },
+      "phrase": {
+        "de": "besondere Datenkategorien verarbeiten",
+        "en": "process special categories of personal data",
+        "el": "επεξεργάζομαι ειδικές κατηγορίες δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes biometrische Merkmal fällt automatisch unter das Verarbeitungsverbot des Art. 9 DSGVO. Entscheidend ist unter anderem die Verarbeitung zur eindeutigen Identifizierung.",
+      "exercise_de": "„Die Verarbeitung besonderer Kategorien personenbezogener Daten erfordert zusätzliche rechtliche Voraussetzungen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-551",
+      "number": 551,
+      "day": 184,
+      "date": "2026-07-03",
+      "topic": "Besondere Datenkategorien",
+      "de": "die Gesundheitsdaten",
+      "en": "data concerning health / health data",
+      "el": "δεδομένα που αφορούν την υγεία",
+      "meaning_de": "Personenbezogene Daten über die körperliche oder geistige Gesundheit einer Person.",
+      "examples": {
+        "de": "Gesundheitsdaten dürfen nur unter den entsprechenden rechtlichen Voraussetzungen verarbeitet werden.",
+        "en": "Health data may only be processed under the applicable legal conditions.",
+        "el": "Τα δεδομένα που αφορούν την υγεία επιτρέπεται να υποβάλλονται σε επεξεργασία μόνο υπό τις ισχύουσες νομικές προϋποθέσεις."
+      },
+      "phrase": {
+        "de": "Gesundheitsdaten schützen",
+        "en": "protect health data",
+        "el": "προστατεύω δεδομένα υγείας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes biometrische Merkmal fällt automatisch unter das Verarbeitungsverbot des Art. 9 DSGVO. Entscheidend ist unter anderem die Verarbeitung zur eindeutigen Identifizierung.",
+      "exercise_de": "„Die Verarbeitung besonderer Kategorien personenbezogener Daten erfordert zusätzliche rechtliche Voraussetzungen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-552",
+      "number": 552,
+      "day": 184,
+      "date": "2026-07-03",
+      "topic": "Besondere Datenkategorien",
+      "de": "die biometrischen Daten",
+      "en": "biometric data",
+      "el": "βιομετρικά δεδομένα",
+      "meaning_de": "Personenbezogene Daten, die durch spezielle technische Verarbeitung körperlicher oder verhaltensbezogener Merkmale entstehen.",
+      "examples": {
+        "de": "Bei der Verwendung biometrischer Daten für die eindeutige Identifizierung müssen besondere Datenschutzanforderungen berücksichtigt werden.",
+        "en": "Special data protection requirements must be considered when using biometric data for unique identification.",
+        "el": "Πρέπει να λαμβάνονται υπόψη ειδικές απαιτήσεις προστασίας δεδομένων όταν χρησιμοποιούνται βιομετρικά δεδομένα για μοναδική ταυτοποίηση."
+      },
+      "phrase": {
+        "de": "biometrische Daten verarbeiten",
+        "en": "process biometric data",
+        "el": "επεξεργάζομαι βιομετρικά δεδομένα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jedes biometrische Merkmal fällt automatisch unter das Verarbeitungsverbot des Art. 9 DSGVO. Entscheidend ist unter anderem die Verarbeitung zur eindeutigen Identifizierung.",
+      "exercise_de": "„Die Verarbeitung besonderer Kategorien personenbezogener Daten erfordert zusätzliche rechtliche Voraussetzungen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-553",
+      "number": 553,
+      "day": 185,
+      "date": "2026-07-04",
+      "topic": "Grundsätze der Datenverarbeitung",
+      "de": "die Rechtmäßigkeit der Verarbeitung",
+      "en": "lawfulness of processing",
+      "el": "νομιμότητα της επεξεργασίας",
+      "meaning_de": "Personenbezogene Daten dürfen nur auf einer geeigneten rechtlichen Grundlage verarbeitet werden.",
+      "examples": {
+        "de": "Die Rechtmäßigkeit der Verarbeitung muss vor Beginn der Datenverarbeitung geprüft werden.",
+        "en": "The lawfulness of processing must be assessed before data processing begins.",
+        "el": "Η νομιμότητα της επεξεργασίας πρέπει να αξιολογείται πριν από την έναρξη της επεξεργασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Rechtmäßigkeit prüfen",
+        "en": "assess lawfulness",
+        "el": "αξιολογώ τη νομιμότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Rechtmäßigkeit, Fairness und Transparenz sind eigenständige, miteinander verbundene Grundsätze nach Art. 5 Abs. 1 Buchst. a DSGVO.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Verarbeitung rechtmäßig, fair und transparent erfolgt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-554",
+      "number": 554,
+      "day": 185,
+      "date": "2026-07-04",
+      "topic": "Grundsätze der Datenverarbeitung",
+      "de": "die Verarbeitung nach Treu und Glauben",
+      "en": "fair processing / fairness",
+      "el": "θεμιτή επεξεργασία",
+      "meaning_de": "Die Verarbeitung personenbezogener Daten muss gegenüber betroffenen Personen fair erfolgen.",
+      "examples": {
+        "de": "Die Verarbeitung nach Treu und Glauben ist ein Grundsatz der DSGVO.",
+        "en": "Fair processing is a principle of the GDPR.",
+        "el": "Η θεμιτή επεξεργασία αποτελεί αρχή του ΓΚΠΔ."
+      },
+      "phrase": {
+        "de": "Daten fair verarbeiten",
+        "en": "process data fairly",
+        "el": "επεξεργάζομαι δεδομένα με θεμιτό τρόπο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Rechtmäßigkeit, Fairness und Transparenz sind eigenständige, miteinander verbundene Grundsätze nach Art. 5 Abs. 1 Buchst. a DSGVO.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Verarbeitung rechtmäßig, fair und transparent erfolgt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-555",
+      "number": 555,
+      "day": 185,
+      "date": "2026-07-04",
+      "topic": "Grundsätze der Datenverarbeitung",
+      "de": "die Transparenzpflicht",
+      "en": "transparency obligation",
+      "el": "υποχρέωση διαφάνειας",
+      "meaning_de": "Die Verpflichtung, betroffene Personen verständlich über die Verarbeitung ihrer Daten zu informieren.",
+      "examples": {
+        "de": "Die Transparenzpflicht verlangt eine klare Information über die Datenverarbeitung.",
+        "en": "The transparency obligation requires clear information about data processing.",
+        "el": "Η υποχρέωση διαφάνειας απαιτεί σαφή ενημέρωση σχετικά με την επεξεργασία δεδομένων."
+      },
+      "phrase": {
+        "de": "Transparenz gewährleisten",
+        "en": "ensure transparency",
+        "el": "διασφαλίζω τη διαφάνεια"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Rechtmäßigkeit, Fairness und Transparenz sind eigenständige, miteinander verbundene Grundsätze nach Art. 5 Abs. 1 Buchst. a DSGVO.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die Verarbeitung rechtmäßig, fair und transparent erfolgt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-556",
+      "number": 556,
+      "day": 186,
+      "date": "2026-07-05",
+      "topic": "Zweckbindung",
+      "de": "der Verarbeitungszweck",
+      "en": "purpose of processing",
+      "el": "σκοπός επεξεργασίας",
+      "meaning_de": "Das konkrete Ziel, für das personenbezogene Daten verarbeitet werden.",
+      "examples": {
+        "de": "Der Verarbeitungszweck muss vor der Datenerhebung festgelegt werden.",
+        "en": "The purpose of processing must be defined before personal data is collected.",
+        "el": "Ο σκοπός επεξεργασίας πρέπει να καθορίζεται πριν από τη συλλογή δεδομένων προσωπικού χαρακτήρα."
+      },
+      "phrase": {
+        "de": "Verarbeitungszweck festlegen",
+        "en": "define the purpose of processing",
+        "el": "καθορίζω τον σκοπό επεξεργασίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Zweckänderung ist nicht automatisch unzulässig. Art. 6 Abs. 4 DSGVO enthält Kriterien für die Bewertung der Vereinbarkeit bestimmter weiterer Verarbeitungen.",
+      "exercise_de": "„Wir müssen prüfen, ob die weitere Verarbeitung mit dem ursprünglichen Zweck vereinbar ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-557",
+      "number": 557,
+      "day": 186,
+      "date": "2026-07-05",
+      "topic": "Zweckbindung",
+      "de": "die Zweckänderung",
+      "en": "change of purpose",
+      "el": "αλλαγή σκοπού",
+      "meaning_de": "Die Verwendung personenbezogener Daten für einen anderen Zweck als ursprünglich vorgesehen.",
+      "examples": {
+        "de": "Vor einer Zweckänderung müssen wir die datenschutzrechtlichen Voraussetzungen prüfen.",
+        "en": "Before a change of purpose, we must assess the applicable data protection requirements.",
+        "el": "Πριν από μια αλλαγή σκοπού πρέπει να αξιολογήσουμε τις ισχύουσες απαιτήσεις προστασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Zweckänderung prüfen",
+        "en": "assess a change of purpose",
+        "el": "αξιολογώ αλλαγή σκοπού"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Zweckänderung ist nicht automatisch unzulässig. Art. 6 Abs. 4 DSGVO enthält Kriterien für die Bewertung der Vereinbarkeit bestimmter weiterer Verarbeitungen.",
+      "exercise_de": "„Wir müssen prüfen, ob die weitere Verarbeitung mit dem ursprünglichen Zweck vereinbar ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-558",
+      "number": 558,
+      "day": 186,
+      "date": "2026-07-05",
+      "topic": "Zweckbindung",
+      "de": "die Zweckvereinbarkeit",
+      "en": "purpose compatibility",
+      "el": "συμβατότητα σκοπών",
+      "meaning_de": "Die Frage, ob eine weitere Verarbeitung mit dem ursprünglichen Erhebungszweck vereinbar ist.",
+      "examples": {
+        "de": "Bei einer neuen Nutzung vorhandener Daten kann eine Prüfung der Zweckvereinbarkeit erforderlich sein.",
+        "en": "A purpose compatibility assessment may be required when existing data is used for a new purpose.",
+        "el": "Μπορεί να απαιτείται αξιολόγηση της συμβατότητας σκοπών όταν υπάρχοντα δεδομένα χρησιμοποιούνται για νέο σκοπό."
+      },
+      "phrase": {
+        "de": "Zweckvereinbarkeit bewerten",
+        "en": "assess purpose compatibility",
+        "el": "αξιολογώ τη συμβατότητα σκοπών"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Zweckänderung ist nicht automatisch unzulässig. Art. 6 Abs. 4 DSGVO enthält Kriterien für die Bewertung der Vereinbarkeit bestimmter weiterer Verarbeitungen.",
+      "exercise_de": "„Wir müssen prüfen, ob die weitere Verarbeitung mit dem ursprünglichen Zweck vereinbar ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-559",
+      "number": 559,
+      "day": 187,
+      "date": "2026-07-06",
+      "topic": "Datenminimierung",
+      "de": "die Datensparsamkeit",
+      "en": "data minimisation",
+      "el": "ελαχιστοποίηση δεδομένων",
+      "meaning_de": "Die Beschränkung personenbezogener Daten auf das für den jeweiligen Zweck notwendige Maß.",
+      "examples": {
+        "de": "Datensparsamkeit hilft uns, unnötige personenbezogene Daten zu vermeiden.",
+        "en": "Data minimisation helps us avoid collecting unnecessary personal data.",
+        "el": "Η ελαχιστοποίηση δεδομένων μας βοηθά να αποφεύγουμε τη συλλογή περιττών δεδομένων προσωπικού χαρακτήρα."
+      },
+      "phrase": {
+        "de": "Datenerhebung minimieren",
+        "en": "minimise data collection",
+        "el": "ελαχιστοποιώ τη συλλογή δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Datenminimierung bedeutet nicht, möglichst wenige Daten unabhängig vom Zweck zu verarbeiten. Die Daten müssen für den festgelegten Zweck angemessen, erheblich und notwendig sein.",
+      "exercise_de": "„Wir dürfen nur die personenbezogenen Daten erheben, die für den festgelegten Zweck erforderlich sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-560",
+      "number": 560,
+      "day": 187,
+      "date": "2026-07-06",
+      "topic": "Datenminimierung",
+      "de": "die Erforderlichkeit",
+      "en": "necessity",
+      "el": "αναγκαιότητα",
+      "meaning_de": "Die Frage, ob eine Verarbeitung oder Maßnahme für einen bestimmten Zweck notwendig ist.",
+      "examples": {
+        "de": "Die Erforderlichkeit jeder erhobenen Datenkategorie muss geprüft werden.",
+        "en": "The necessity of each category of collected data must be assessed.",
+        "el": "Η αναγκαιότητα κάθε κατηγορίας συλλεγόμενων δεδομένων πρέπει να αξιολογείται."
+      },
+      "phrase": {
+        "de": "Erforderlichkeit prüfen",
+        "en": "assess necessity",
+        "el": "αξιολογώ την αναγκαιότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Datenminimierung bedeutet nicht, möglichst wenige Daten unabhängig vom Zweck zu verarbeiten. Die Daten müssen für den festgelegten Zweck angemessen, erheblich und notwendig sein.",
+      "exercise_de": "„Wir dürfen nur die personenbezogenen Daten erheben, die für den festgelegten Zweck erforderlich sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-561",
+      "number": 561,
+      "day": 187,
+      "date": "2026-07-06",
+      "topic": "Datenminimierung",
+      "de": "die Datenbeschränkung",
+      "en": "limitation of data collection",
+      "el": "περιορισμός συλλογής δεδομένων",
+      "meaning_de": "Die gezielte Begrenzung der Menge oder Art erhobener Daten.",
+      "examples": {
+        "de": "Eine angemessene Datenbeschränkung reduziert unnötige Datenschutzrisiken.",
+        "en": "Appropriate limitations on data collection reduce unnecessary data protection risks.",
+        "el": "Ο κατάλληλος περιορισμός συλλογής δεδομένων μειώνει περιττούς κινδύνους προστασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Datenerhebung begrenzen",
+        "en": "limit data collection",
+        "el": "περιορίζω τη συλλογή δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Datenminimierung bedeutet nicht, möglichst wenige Daten unabhängig vom Zweck zu verarbeiten. Die Daten müssen für den festgelegten Zweck angemessen, erheblich und notwendig sein.",
+      "exercise_de": "„Wir dürfen nur die personenbezogenen Daten erheben, die für den festgelegten Zweck erforderlich sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-562",
+      "number": 562,
+      "day": 188,
+      "date": "2026-07-07",
+      "topic": "Datenrichtigkeit",
+      "de": "die Datenrichtigkeit",
+      "en": "accuracy of personal data",
+      "el": "ακρίβεια δεδομένων",
+      "meaning_de": "Personenbezogene Daten müssen sachlich richtig und erforderlichenfalls aktuell sein.",
+      "examples": {
+        "de": "Die Datenrichtigkeit muss bei der Verarbeitung personenbezogener Daten berücksichtigt werden.",
+        "en": "The accuracy of personal data must be considered during processing.",
+        "el": "Η ακρίβεια των δεδομένων πρέπει να λαμβάνεται υπόψη κατά την επεξεργασία."
+      },
+      "phrase": {
+        "de": "Datenrichtigkeit sicherstellen",
+        "en": "ensure data accuracy",
+        "el": "διασφαλίζω την ακρίβεια δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Richtigkeit personenbezogener Daten ist ein Grundsatz nach Art. 5 Abs. 1 Buchst. d DSGVO. Welche Aktualisierungen erforderlich sind, hängt vom Verarbeitungszweck ab.",
+      "exercise_de": "„Wir müssen unrichtige personenbezogene Daten berichtigen und bei Bedarf aktualisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-563",
+      "number": 563,
+      "day": 188,
+      "date": "2026-07-07",
+      "topic": "Datenrichtigkeit",
+      "de": "die Datenberichtigung",
+      "en": "data rectification",
+      "el": "διόρθωση δεδομένων",
+      "meaning_de": "Die Korrektur unrichtiger personenbezogener Daten.",
+      "examples": {
+        "de": "Unrichtige personenbezogene Daten müssen unter den geltenden Voraussetzungen berichtigt werden.",
+        "en": "Inaccurate personal data must be rectified under the applicable conditions.",
+        "el": "Τα ανακριβή δεδομένα προσωπικού χαρακτήρα πρέπει να διορθώνονται σύμφωνα με τις ισχύουσες προϋποθέσεις."
+      },
+      "phrase": {
+        "de": "Daten berichtigen",
+        "en": "rectify data",
+        "el": "διορθώνω δεδομένα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Richtigkeit personenbezogener Daten ist ein Grundsatz nach Art. 5 Abs. 1 Buchst. d DSGVO. Welche Aktualisierungen erforderlich sind, hängt vom Verarbeitungszweck ab.",
+      "exercise_de": "„Wir müssen unrichtige personenbezogene Daten berichtigen und bei Bedarf aktualisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-564",
+      "number": 564,
+      "day": 188,
+      "date": "2026-07-07",
+      "topic": "Datenrichtigkeit",
+      "de": "die Datenaktualisierung",
+      "en": "data update",
+      "el": "επικαιροποίηση δεδομένων",
+      "meaning_de": "Die Anpassung vorhandener Daten an einen aktuellen Stand.",
+      "examples": {
+        "de": "Die Datenaktualisierung kann erforderlich sein, wenn sich Kontaktdaten ändern.",
+        "en": "A data update may be necessary when contact details change.",
+        "el": "Η επικαιροποίηση δεδομένων μπορεί να είναι απαραίτητη όταν αλλάζουν τα στοιχεία επικοινωνίας."
+      },
+      "phrase": {
+        "de": "Daten aktualisieren",
+        "en": "update data",
+        "el": "επικαιροποιώ δεδομένα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Richtigkeit personenbezogener Daten ist ein Grundsatz nach Art. 5 Abs. 1 Buchst. d DSGVO. Welche Aktualisierungen erforderlich sind, hängt vom Verarbeitungszweck ab.",
+      "exercise_de": "„Wir müssen unrichtige personenbezogene Daten berichtigen und bei Bedarf aktualisieren.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-565",
+      "number": 565,
+      "day": 189,
+      "date": "2026-07-08",
+      "topic": "Rechtsgrundlagen nach Art. 6 DSGVO",
+      "de": "die vertragliche Erforderlichkeit",
+      "en": "contractual necessity",
+      "el": "αναγκαιότητα για την εκτέλεση σύμβασης",
+      "meaning_de": "Eine Verarbeitung kann rechtmäßig sein, wenn sie zur Erfüllung eines Vertrags mit der betroffenen Person erforderlich ist.",
+      "examples": {
+        "de": "Wir müssen prüfen, ob die Verarbeitung auf vertraglicher Erforderlichkeit beruht.",
+        "en": "We must assess whether the processing is based on contractual necessity.",
+        "el": "Πρέπει να εξετάσουμε αν η επεξεργασία βασίζεται στην αναγκαιότητα για την εκτέλεση σύμβασης."
+      },
+      "phrase": {
+        "de": "Vertrag erfüllen",
+        "en": "perform a contract",
+        "el": "εκτελώ σύμβαση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein berechtigtes Interesse allein reicht nicht aus. Erforderlichkeit und die Interessen beziehungsweise Grundrechte und Grundfreiheiten betroffener Personen müssen ebenfalls berücksichtigt werden.",
+      "exercise_de": "„Wir müssen prüfen, welche Rechtsgrundlage für die geplante Verarbeitung geeignet ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-566",
+      "number": 566,
+      "day": 189,
+      "date": "2026-07-08",
+      "topic": "Rechtsgrundlagen nach Art. 6 DSGVO",
+      "de": "die rechtliche Verpflichtung",
+      "en": "legal obligation",
+      "el": "νομική υποχρέωση",
+      "meaning_de": "Eine gesetzliche Verpflichtung, die eine bestimmte Verarbeitung erforderlich machen kann.",
+      "examples": {
+        "de": "Die Verarbeitung bestimmter Mitarbeiterdaten kann zur Erfüllung einer rechtlichen Verpflichtung erforderlich sein.",
+        "en": "Processing certain employee data may be necessary to comply with a legal obligation.",
+        "el": "Η επεξεργασία ορισμένων δεδομένων εργαζομένων μπορεί να είναι απαραίτητη για τη συμμόρφωση με νομική υποχρέωση."
+      },
+      "phrase": {
+        "de": "rechtliche Verpflichtung erfüllen",
+        "en": "comply with a legal obligation",
+        "el": "συμμορφώνομαι με νομική υποχρέωση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein berechtigtes Interesse allein reicht nicht aus. Erforderlichkeit und die Interessen beziehungsweise Grundrechte und Grundfreiheiten betroffener Personen müssen ebenfalls berücksichtigt werden.",
+      "exercise_de": "„Wir müssen prüfen, welche Rechtsgrundlage für die geplante Verarbeitung geeignet ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-567",
+      "number": 567,
+      "day": 189,
+      "date": "2026-07-08",
+      "topic": "Rechtsgrundlagen nach Art. 6 DSGVO",
+      "de": "das berechtigte Interesse",
+      "en": "legitimate interest",
+      "el": "έννομο συμφέρον",
+      "meaning_de": "Eine mögliche Rechtsgrundlage für die Verarbeitung personenbezogener Daten nach Art. 6 Abs. 1 Buchst. f DSGVO.",
+      "examples": {
+        "de": "Bei einer Verarbeitung auf Grundlage eines berechtigten Interesses müssen die entsprechenden Voraussetzungen geprüft werden.",
+        "en": "When processing data based on a legitimate interest, the relevant conditions must be assessed.",
+        "el": "Όταν η επεξεργασία βασίζεται σε έννομο συμφέρον, πρέπει να αξιολογούνται οι σχετικές προϋποθέσεις."
+      },
+      "phrase": {
+        "de": "berechtigtes Interesse prüfen",
+        "en": "assess legitimate interest",
+        "el": "αξιολογώ το έννομο συμφέρον"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein berechtigtes Interesse allein reicht nicht aus. Erforderlichkeit und die Interessen beziehungsweise Grundrechte und Grundfreiheiten betroffener Personen müssen ebenfalls berücksichtigt werden.",
+      "exercise_de": "„Wir müssen prüfen, welche Rechtsgrundlage für die geplante Verarbeitung geeignet ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-568",
+      "number": 568,
+      "day": 190,
+      "date": "2026-07-09",
+      "topic": "Interessenabwägung",
+      "de": "die Interessenabwägungsprüfung",
+      "en": "legitimate interests assessment (LIA)",
+      "el": "αξιολόγηση έννομου συμφέροντος",
+      "meaning_de": "Eine strukturierte Bewertung, ob die Voraussetzungen einer Verarbeitung auf Grundlage berechtigter Interessen erfüllt sind.",
+      "examples": {
+        "de": "Vor der Verarbeitung führen wir eine Interessenabwägungsprüfung durch.",
+        "en": "We conduct a legitimate interests assessment before processing the data.",
+        "el": "Πραγματοποιούμε αξιολόγηση έννομου συμφέροντος πριν από την επεξεργασία των δεδομένων."
+      },
+      "phrase": {
+        "de": "Interessenabwägung durchführen",
+        "en": "conduct a legitimate interests assessment",
+        "el": "διενεργώ αξιολόγηση έννομου συμφέροντος"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Interessenabwägung ist keine reine Formalität. Sie muss die konkrete Verarbeitung und mögliche Auswirkungen auf betroffene Personen berücksichtigen.",
+      "exercise_de": "„Bei der Interessenabwägung müssen wir die Rechte und Interessen der betroffenen Personen berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-569",
+      "number": 569,
+      "day": 190,
+      "date": "2026-07-09",
+      "topic": "Interessenabwägung",
+      "de": "das überwiegende Interesse",
+      "en": "overriding interest",
+      "el": "υπερισχύον συμφέρον",
+      "meaning_de": "Ein Interesse, das bei einer Abwägung gegenüber einem anderen Interesse stärker ins Gewicht fällt.",
+      "examples": {
+        "de": "Wir müssen prüfen, ob die Interessen der betroffenen Person überwiegen.",
+        "en": "We must assess whether the interests of the data subject override those of the controller.",
+        "el": "Πρέπει να αξιολογήσουμε αν τα συμφέροντα του υποκειμένου των δεδομένων υπερισχύουν εκείνων του υπευθύνου επεξεργασίας."
+      },
+      "phrase": {
+        "de": "Interessen abwägen",
+        "en": "balance interests",
+        "el": "σταθμίζω συμφέροντα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Interessenabwägung ist keine reine Formalität. Sie muss die konkrete Verarbeitung und mögliche Auswirkungen auf betroffene Personen berücksichtigen.",
+      "exercise_de": "„Bei der Interessenabwägung müssen wir die Rechte und Interessen der betroffenen Personen berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-570",
+      "number": 570,
+      "day": 190,
+      "date": "2026-07-09",
+      "topic": "Interessenabwägung",
+      "de": "die vernünftige Erwartung",
+      "en": "reasonable expectation",
+      "el": "εύλογη προσδοκία",
+      "meaning_de": "Eine Erwartung, die eine betroffene Person hinsichtlich der Verwendung ihrer Daten nachvollziehbar haben kann.",
+      "examples": {
+        "de": "Die vernünftigen Erwartungen der betroffenen Personen können bei der Interessenabwägung relevant sein.",
+        "en": "The reasonable expectations of data subjects may be relevant to the legitimate interests assessment.",
+        "el": "Οι εύλογες προσδοκίες των υποκειμένων των δεδομένων μπορεί να είναι σημαντικές για την αξιολόγηση έννομου συμφέροντος."
+      },
+      "phrase": {
+        "de": "Erwartungen berücksichtigen",
+        "en": "consider reasonable expectations",
+        "el": "λαμβάνω υπόψη εύλογες προσδοκίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Interessenabwägung ist keine reine Formalität. Sie muss die konkrete Verarbeitung und mögliche Auswirkungen auf betroffene Personen berücksichtigen.",
+      "exercise_de": "„Bei der Interessenabwägung müssen wir die Rechte und Interessen der betroffenen Personen berücksichtigen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-571",
+      "number": 571,
+      "day": 191,
+      "date": "2026-07-10",
+      "topic": "Einwilligung",
+      "de": "die freiwillige Einwilligung",
+      "en": "freely given consent",
+      "el": "ελεύθερη συγκατάθεση",
+      "meaning_de": "Eine Einwilligung, die ohne unangemessenen Druck oder Zwang erfolgt.",
+      "examples": {
+        "de": "Eine freiwillige Einwilligung setzt voraus, dass die betroffene Person eine echte Wahlmöglichkeit hat.",
+        "en": "Freely given consent requires the data subject to have a genuine choice.",
+        "el": "Η ελεύθερη συγκατάθεση προϋποθέτει ότι το υποκείμενο των δεδομένων έχει πραγματική δυνατότητα επιλογής."
+      },
+      "phrase": {
+        "de": "freiwillig einwilligen",
+        "en": "give consent freely",
+        "el": "παρέχω συγκατάθεση ελεύθερα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Einwilligung muss nicht bei jeder Verarbeitung eingeholt werden. Außerdem ist im Beschäftigungsverhältnis besonders sorgfältig zu prüfen, ob sie tatsächlich freiwillig ist.",
+      "exercise_de": "„Die betroffene Person muss ihre Einwilligung jederzeit widerrufen können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-572",
+      "number": 572,
+      "day": 191,
+      "date": "2026-07-10",
+      "topic": "Einwilligung",
+      "de": "die ausdrückliche Einwilligung",
+      "en": "explicit consent",
+      "el": "ρητή συγκατάθεση",
+      "meaning_de": "Eine besonders eindeutige Form der Einwilligung, die in bestimmten Fällen erforderlich ist.",
+      "examples": {
+        "de": "Für bestimmte Verarbeitungen besonderer Datenkategorien kann eine ausdrückliche Einwilligung erforderlich sein.",
+        "en": "Explicit consent may be required for certain processing activities involving special categories of personal data.",
+        "el": "Για ορισμένες δραστηριότητες επεξεργασίας ειδικών κατηγοριών δεδομένων μπορεί να απαιτείται ρητή συγκατάθεση."
+      },
+      "phrase": {
+        "de": "ausdrückliche Einwilligung einholen",
+        "en": "obtain explicit consent",
+        "el": "λαμβάνω ρητή συγκατάθεση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Einwilligung muss nicht bei jeder Verarbeitung eingeholt werden. Außerdem ist im Beschäftigungsverhältnis besonders sorgfältig zu prüfen, ob sie tatsächlich freiwillig ist.",
+      "exercise_de": "„Die betroffene Person muss ihre Einwilligung jederzeit widerrufen können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-573",
+      "number": 573,
+      "day": 191,
+      "date": "2026-07-10",
+      "topic": "Einwilligung",
+      "de": "der Widerruf der Einwilligung",
+      "en": "withdrawal of consent",
+      "el": "ανάκληση συγκατάθεσης",
+      "meaning_de": "Die Entscheidung einer betroffenen Person, eine zuvor erteilte Einwilligung zurückzunehmen.",
+      "examples": {
+        "de": "Der Widerruf der Einwilligung muss grundsätzlich so einfach möglich sein wie ihre Erteilung.",
+        "en": "Withdrawal of consent must generally be as easy as giving consent.",
+        "el": "Η ανάκληση συγκατάθεσης πρέπει κατά κανόνα να είναι εξίσου εύκολη με την παροχή της."
+      },
+      "phrase": {
+        "de": "Einwilligung widerrufen",
+        "en": "withdraw consent",
+        "el": "ανακαλώ συγκατάθεση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Einwilligung muss nicht bei jeder Verarbeitung eingeholt werden. Außerdem ist im Beschäftigungsverhältnis besonders sorgfältig zu prüfen, ob sie tatsächlich freiwillig ist.",
+      "exercise_de": "„Die betroffene Person muss ihre Einwilligung jederzeit widerrufen können.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-574",
+      "number": 574,
+      "day": 192,
+      "date": "2026-07-11",
+      "topic": "Nachweis der Einwilligung",
+      "de": "der Einwilligungsnachweis",
+      "en": "proof of consent / evidence of consent",
+      "el": "αποδεικτικό συγκατάθεσης",
+      "meaning_de": "Eine Information, mit der nachgewiesen werden kann, dass eine wirksame Einwilligung erteilt wurde.",
+      "examples": {
+        "de": "Der Verantwortliche muss einen geeigneten Einwilligungsnachweis bereitstellen können.",
+        "en": "The controller must be able to provide appropriate evidence of consent.",
+        "el": "Ο υπεύθυνος επεξεργασίας πρέπει να μπορεί να παρέχει κατάλληλο αποδεικτικό συγκατάθεσης."
+      },
+      "phrase": {
+        "de": "Einwilligung nachweisen",
+        "en": "demonstrate consent",
+        "el": "αποδεικνύω τη συγκατάθεση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein unterschriebenes Formular ist nicht automatisch ein Nachweis für eine rechtlich wirksame Einwilligung. Auch die inhaltlichen Voraussetzungen müssen erfüllt sein.",
+      "exercise_de": "„Wir müssen nachweisen können, wann und wofür die Einwilligung erteilt wurde.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-575",
+      "number": 575,
+      "day": 192,
+      "date": "2026-07-11",
+      "topic": "Nachweis der Einwilligung",
+      "de": "die Einwilligungserklärung",
+      "en": "consent statement / consent declaration",
+      "el": "δήλωση συγκατάθεσης",
+      "meaning_de": "Eine Erklärung, mit der eine betroffene Person ihre Einwilligung ausdrückt.",
+      "examples": {
+        "de": "Die Einwilligungserklärung muss verständlich formuliert sein.",
+        "en": "The consent statement must be written in clear and understandable language.",
+        "el": "Η δήλωση συγκατάθεσης πρέπει να είναι διατυπωμένη με σαφή και κατανοητό τρόπο."
+      },
+      "phrase": {
+        "de": "Einwilligungserklärung formulieren",
+        "en": "draft a consent statement",
+        "el": "συντάσσω δήλωση συγκατάθεσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein unterschriebenes Formular ist nicht automatisch ein Nachweis für eine rechtlich wirksame Einwilligung. Auch die inhaltlichen Voraussetzungen müssen erfüllt sein.",
+      "exercise_de": "„Wir müssen nachweisen können, wann und wofür die Einwilligung erteilt wurde.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-576",
+      "number": 576,
+      "day": 192,
+      "date": "2026-07-11",
+      "topic": "Nachweis der Einwilligung",
+      "de": "die Einwilligungsverwaltung",
+      "en": "consent management",
+      "el": "διαχείριση συγκαταθέσεων",
+      "meaning_de": "Die Verwaltung erteilter und widerrufener Einwilligungen.",
+      "examples": {
+        "de": "Eine geeignete Einwilligungsverwaltung unterstützt die Nachvollziehbarkeit von Einwilligungen und Widerrufen.",
+        "en": "Appropriate consent management supports the traceability of consent and withdrawals.",
+        "el": "Η κατάλληλη διαχείριση συγκαταθέσεων υποστηρίζει την ιχνηλασιμότητα συγκαταθέσεων και ανακλήσεων."
+      },
+      "phrase": {
+        "de": "Einwilligungen verwalten",
+        "en": "manage consent",
+        "el": "διαχειρίζομαι συγκαταθέσεις"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein unterschriebenes Formular ist nicht automatisch ein Nachweis für eine rechtlich wirksame Einwilligung. Auch die inhaltlichen Voraussetzungen müssen erfüllt sein.",
+      "exercise_de": "„Wir müssen nachweisen können, wann und wofür die Einwilligung erteilt wurde.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-577",
+      "number": 577,
+      "day": 193,
+      "date": "2026-07-12",
+      "topic": "Datenschutzrollen",
+      "de": "der Datenschutzbeauftragte",
+      "en": "data protection officer (DPO)",
+      "el": "υπεύθυνος προστασίας δεδομένων (ΥΠΔ)",
+      "meaning_de": "Eine Person, die die Organisation bei Datenschutzfragen berät und die Einhaltung datenschutzrechtlicher Anforderungen überwacht.",
+      "examples": {
+        "de": "Der Datenschutzbeauftragte berät die Fachbereiche bei datenschutzrechtlichen Fragestellungen.",
+        "en": "The data protection officer advises departments on data protection matters.",
+        "el": "Ο υπεύθυνος προστασίας δεδομένων συμβουλεύει τα τμήματα σε ζητήματα προστασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Datenschutzbeauftragten einbeziehen",
+        "en": "involve the data protection officer",
+        "el": "εμπλέκω τον υπεύθυνο προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Der Datenschutzbeauftragte berät und überwacht. Die Verantwortung für die Einhaltung der DSGVO liegt grundsätzlich beim Verantwortlichen beziehungsweise beim Auftragsverarbeiter hinsichtlich seiner eigenen Pflichten.",
+      "exercise_de": "„Der Datenschutzbeauftragte unterstützt die Fachbereiche bei der Bewertung datenschutzrechtlicher Risiken.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-578",
+      "number": 578,
+      "day": 193,
+      "date": "2026-07-12",
+      "topic": "Datenschutzrollen",
+      "de": "die Datenschutzkoordination",
+      "en": "data protection coordination",
+      "el": "συντονισμός προστασίας δεδομένων",
+      "meaning_de": "Die organisatorische Abstimmung datenschutzrelevanter Aufgaben.",
+      "examples": {
+        "de": "Eine klare Datenschutzkoordination erleichtert die Zusammenarbeit zwischen GRC und den Fachbereichen.",
+        "en": "Clear data protection coordination facilitates collaboration between GRC and other departments.",
+        "el": "Ο σαφής συντονισμός προστασίας δεδομένων διευκολύνει τη συνεργασία μεταξύ GRC και άλλων τμημάτων."
+      },
+      "phrase": {
+        "de": "Datenschutzthemen koordinieren",
+        "en": "coordinate data protection matters",
+        "el": "συντονίζω θέματα προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Der Datenschutzbeauftragte berät und überwacht. Die Verantwortung für die Einhaltung der DSGVO liegt grundsätzlich beim Verantwortlichen beziehungsweise beim Auftragsverarbeiter hinsichtlich seiner eigenen Pflichten.",
+      "exercise_de": "„Der Datenschutzbeauftragte unterstützt die Fachbereiche bei der Bewertung datenschutzrechtlicher Risiken.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-579",
+      "number": 579,
+      "day": 193,
+      "date": "2026-07-12",
+      "topic": "Datenschutzrollen",
+      "de": "die Datenschutzberatung",
+      "en": "data protection advice",
+      "el": "συμβουλευτική υποστήριξη για την προστασία δεδομένων",
+      "meaning_de": "Die fachliche Unterstützung bei datenschutzrechtlichen Fragestellungen.",
+      "examples": {
+        "de": "Die Datenschutzberatung unterstützt die Fachbereiche bei der rechtmäßigen Gestaltung neuer Prozesse.",
+        "en": "Data protection advice helps departments design new processes in compliance with applicable requirements.",
+        "el": "Η συμβουλευτική υποστήριξη για την προστασία δεδομένων βοηθά τα τμήματα να σχεδιάζουν νέες διαδικασίες σύμφωνα με τις ισχύουσες απαιτήσεις."
+      },
+      "phrase": {
+        "de": "Datenschutzberatung anbieten",
+        "en": "provide data protection advice",
+        "el": "παρέχω συμβουλές προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Der Datenschutzbeauftragte berät und überwacht. Die Verantwortung für die Einhaltung der DSGVO liegt grundsätzlich beim Verantwortlichen beziehungsweise beim Auftragsverarbeiter hinsichtlich seiner eigenen Pflichten.",
+      "exercise_de": "„Der Datenschutzbeauftragte unterstützt die Fachbereiche bei der Bewertung datenschutzrechtlicher Risiken.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-580",
+      "number": 580,
+      "day": 194,
+      "date": "2026-07-13",
+      "topic": "Verantwortlicher und Auftragsverarbeiter",
+      "de": "die gemeinsame Verantwortlichkeit",
+      "en": "joint controllership",
+      "el": "από κοινού ευθύνη επεξεργασίας",
+      "meaning_de": "Eine Situation, in der mehrere Verantwortliche gemeinsam Zwecke und Mittel einer Verarbeitung festlegen.",
+      "examples": {
+        "de": "Bei einer gemeinsamen Verantwortlichkeit müssen die beteiligten Parteien ihre jeweiligen Pflichten transparent festlegen.",
+        "en": "In cases of joint controllership, the parties involved must transparently determine their respective responsibilities.",
+        "el": "Σε περίπτωση από κοινού ευθύνης επεξεργασίας, τα εμπλεκόμενα μέρη πρέπει να καθορίζουν με διαφάνεια τις αντίστοιχες υποχρεώσεις τους."
+      },
+      "phrase": {
+        "de": "gemeinsame Verantwortlichkeit prüfen",
+        "en": "assess joint controllership",
+        "el": "αξιολογώ την από κοινού ευθύνη επεξεργασίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die vertragliche Bezeichnung einer Partei entscheidet nicht allein darüber, ob sie Verantwortlicher oder Auftragsverarbeiter ist. Maßgeblich sind die tatsächlichen Aufgaben und Entscheidungsbefugnisse.",
+      "exercise_de": "„Wir müssen prüfen, ob der Dienstleister als Auftragsverarbeiter oder eigenständiger Verantwortlicher handelt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-581",
+      "number": 581,
+      "day": 194,
+      "date": "2026-07-13",
+      "topic": "Verantwortlicher und Auftragsverarbeiter",
+      "de": "das Auftragsverarbeitungsverhältnis",
+      "en": "controller-processor relationship",
+      "el": "σχέση υπευθύνου και εκτελούντος την επεξεργασία",
+      "meaning_de": "Eine Beziehung, in der ein Auftragsverarbeiter personenbezogene Daten im Auftrag eines Verantwortlichen verarbeitet.",
+      "examples": {
+        "de": "Vor der Beauftragung müssen wir prüfen, ob ein Auftragsverarbeitungsverhältnis vorliegt.",
+        "en": "Before engaging the service provider, we must determine whether a controller-processor relationship exists.",
+        "el": "Πριν από τη συνεργασία με τον πάροχο πρέπει να εξετάσουμε αν υπάρχει σχέση υπευθύνου και εκτελούντος την επεξεργασία."
+      },
+      "phrase": {
+        "de": "Auftragsverhältnis prüfen",
+        "en": "assess the controller-processor relationship",
+        "el": "αξιολογώ τη σχέση υπευθύνου και εκτελούντος"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die vertragliche Bezeichnung einer Partei entscheidet nicht allein darüber, ob sie Verantwortlicher oder Auftragsverarbeiter ist. Maßgeblich sind die tatsächlichen Aufgaben und Entscheidungsbefugnisse.",
+      "exercise_de": "„Wir müssen prüfen, ob der Dienstleister als Auftragsverarbeiter oder eigenständiger Verantwortlicher handelt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-582",
+      "number": 582,
+      "day": 194,
+      "date": "2026-07-13",
+      "topic": "Verantwortlicher und Auftragsverarbeiter",
+      "de": "die Rollenbestimmung",
+      "en": "determination of roles",
+      "el": "καθορισμός ρόλων",
+      "meaning_de": "Die fachliche und rechtliche Einordnung der beteiligten Parteien.",
+      "examples": {
+        "de": "Die Rollenbestimmung muss auf den tatsächlichen Verarbeitungsaktivitäten basieren.",
+        "en": "The determination of roles must be based on the actual processing activities.",
+        "el": "Ο καθορισμός ρόλων πρέπει να βασίζεται στις πραγματικές δραστηριότητες επεξεργασίας."
+      },
+      "phrase": {
+        "de": "Datenschutzrollen bestimmen",
+        "en": "determine data protection roles",
+        "el": "καθορίζω ρόλους προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die vertragliche Bezeichnung einer Partei entscheidet nicht allein darüber, ob sie Verantwortlicher oder Auftragsverarbeiter ist. Maßgeblich sind die tatsächlichen Aufgaben und Entscheidungsbefugnisse.",
+      "exercise_de": "„Wir müssen prüfen, ob der Dienstleister als Auftragsverarbeiter oder eigenständiger Verantwortlicher handelt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-583",
+      "number": 583,
+      "day": 195,
+      "date": "2026-07-14",
+      "topic": "Auftragsverarbeitungsvertrag",
+      "de": "der Auftragsverarbeitungsvertrag",
+      "en": "data processing agreement (DPA)",
+      "el": "σύμβαση επεξεργασίας δεδομένων",
+      "meaning_de": "Eine Vereinbarung, die die Anforderungen an die Verarbeitung personenbezogener Daten im Auftrag eines Verantwortlichen regelt.",
+      "examples": {
+        "de": "Vor Beginn der Auftragsverarbeitung muss ein geeigneter Auftragsverarbeitungsvertrag geschlossen werden.",
+        "en": "An appropriate data processing agreement must be concluded before processing begins.",
+        "el": "Πρέπει να συναφθεί κατάλληλη σύμβαση επεξεργασίας δεδομένων πριν από την έναρξη της επεξεργασίας."
+      },
+      "phrase": {
+        "de": "AV-Vertrag abschließen",
+        "en": "conclude a data processing agreement",
+        "el": "συνάπτω σύμβαση επεξεργασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Auftragsverarbeitungsvertrag ist nur erforderlich, wenn tatsächlich eine Auftragsverarbeitung vorliegt. Nicht jeder externe Dienstleister ist automatisch Auftragsverarbeiter.",
+      "exercise_de": "„Wir müssen prüfen, ob der Dienstleister weitere Unterauftragsverarbeiter einsetzt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-584",
+      "number": 584,
+      "day": 195,
+      "date": "2026-07-14",
+      "topic": "Auftragsverarbeitungsvertrag",
+      "de": "die Weisungsgebundenheit",
+      "en": "processing on documented instructions",
+      "el": "επεξεργασία βάσει τεκμηριωμένων εντολών",
+      "meaning_de": "Die Verarbeitung personenbezogener Daten durch den Auftragsverarbeiter nach dokumentierten Weisungen des Verantwortlichen, vorbehaltlich einschlägiger gesetzlicher Pflichten.",
+      "examples": {
+        "de": "Die Weisungsgebundenheit des Auftragsverarbeiters muss vertraglich berücksichtigt werden.",
+        "en": "The processor's obligation to act on documented instructions must be addressed in the agreement.",
+        "el": "Η υποχρέωση του εκτελούντος να ενεργεί βάσει τεκμηριωμένων εντολών πρέπει να προβλέπεται στη σύμβαση."
+      },
+      "phrase": {
+        "de": "dokumentierte Weisungen erteilen",
+        "en": "issue documented instructions",
+        "el": "παρέχω τεκμηριωμένες εντολές"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Auftragsverarbeitungsvertrag ist nur erforderlich, wenn tatsächlich eine Auftragsverarbeitung vorliegt. Nicht jeder externe Dienstleister ist automatisch Auftragsverarbeiter.",
+      "exercise_de": "„Wir müssen prüfen, ob der Dienstleister weitere Unterauftragsverarbeiter einsetzt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-585",
+      "number": 585,
+      "day": 195,
+      "date": "2026-07-14",
+      "topic": "Auftragsverarbeitungsvertrag",
+      "de": "der Unterauftragsverarbeiter",
+      "en": "sub-processor",
+      "el": "υπεργολάβος επεξεργασίας",
+      "meaning_de": "Ein weiterer Auftragsverarbeiter, der vom ursprünglichen Auftragsverarbeiter eingebunden wird.",
+      "examples": {
+        "de": "Der Einsatz eines Unterauftragsverarbeiters muss die Anforderungen des Art. 28 DSGVO erfüllen.",
+        "en": "The engagement of a sub-processor must comply with the requirements of Article 28 GDPR.",
+        "el": "Η χρήση υπεργολάβου επεξεργασίας πρέπει να συμμορφώνεται με τις απαιτήσεις του άρθρου 28 ΓΚΠΔ."
+      },
+      "phrase": {
+        "de": "Unterauftragsverarbeiter einsetzen",
+        "en": "engage a sub-processor",
+        "el": "χρησιμοποιώ υπεργολάβο επεξεργασίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein Auftragsverarbeitungsvertrag ist nur erforderlich, wenn tatsächlich eine Auftragsverarbeitung vorliegt. Nicht jeder externe Dienstleister ist automatisch Auftragsverarbeiter.",
+      "exercise_de": "„Wir müssen prüfen, ob der Dienstleister weitere Unterauftragsverarbeiter einsetzt.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-586",
+      "number": 586,
+      "day": 196,
+      "date": "2026-07-15",
+      "topic": "Betroffenenrechte",
+      "de": "das Betroffenenrecht",
+      "en": "data subject right",
+      "el": "δικαίωμα υποκειμένου των δεδομένων",
+      "meaning_de": "Ein Recht, das einer betroffenen Person nach der DSGVO zusteht.",
+      "examples": {
+        "de": "Wir müssen sicherstellen, dass Betroffenenrechte angemessen bearbeitet werden.",
+        "en": "We must ensure that data subject rights are handled appropriately.",
+        "el": "Πρέπει να διασφαλίσουμε ότι τα δικαιώματα των υποκειμένων των δεδομένων διαχειρίζονται κατάλληλα."
+      },
+      "phrase": {
+        "de": "Betroffenenrechte gewährleisten",
+        "en": "ensure data subject rights",
+        "el": "διασφαλίζω τα δικαιώματα των υποκειμένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Identitätsprüfung muss angemessen sein. Es dürfen nicht pauschal mehr personenbezogene Daten verlangt werden, als zur Identitätsbestätigung erforderlich sind.",
+      "exercise_de": "„Wir müssen sicherstellen, dass Betroffenenanträge rechtzeitig und sicher bearbeitet werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-587",
+      "number": 587,
+      "day": 196,
+      "date": "2026-07-15",
+      "topic": "Betroffenenrechte",
+      "de": "der Betroffenenantrag",
+      "en": "data subject request",
+      "el": "αίτημα υποκειμένου των δεδομένων",
+      "meaning_de": "Eine Anfrage einer betroffenen Person zur Ausübung ihrer Datenschutzrechte.",
+      "examples": {
+        "de": "Jeder Betroffenenantrag muss entsprechend den geltenden Anforderungen bearbeitet werden.",
+        "en": "Every data subject request must be handled in accordance with applicable requirements.",
+        "el": "Κάθε αίτημα υποκειμένου των δεδομένων πρέπει να διαχειρίζεται σύμφωνα με τις ισχύουσες απαιτήσεις."
+      },
+      "phrase": {
+        "de": "Betroffenenantrag bearbeiten",
+        "en": "handle a data subject request",
+        "el": "διαχειρίζομαι αίτημα υποκειμένου δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Identitätsprüfung muss angemessen sein. Es dürfen nicht pauschal mehr personenbezogene Daten verlangt werden, als zur Identitätsbestätigung erforderlich sind.",
+      "exercise_de": "„Wir müssen sicherstellen, dass Betroffenenanträge rechtzeitig und sicher bearbeitet werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-588",
+      "number": 588,
+      "day": 196,
+      "date": "2026-07-15",
+      "topic": "Betroffenenrechte",
+      "de": "die Identitätsverifizierung",
+      "en": "identity verification",
+      "el": "επαλήθευση ταυτότητας",
+      "meaning_de": "Die Überprüfung der Identität einer Person, die ein Datenschutzrecht ausübt.",
+      "examples": {
+        "de": "Bei begründeten Zweifeln kann eine zusätzliche Identitätsverifizierung erforderlich sein.",
+        "en": "Additional identity verification may be required where there are reasonable doubts.",
+        "el": "Μπορεί να απαιτείται πρόσθετη επαλήθευση ταυτότητας όταν υπάρχουν εύλογες αμφιβολίες."
+      },
+      "phrase": {
+        "de": "Identität verifizieren",
+        "en": "verify identity",
+        "el": "επαληθεύω την ταυτότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Identitätsprüfung muss angemessen sein. Es dürfen nicht pauschal mehr personenbezogene Daten verlangt werden, als zur Identitätsbestätigung erforderlich sind.",
+      "exercise_de": "„Wir müssen sicherstellen, dass Betroffenenanträge rechtzeitig und sicher bearbeitet werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-589",
+      "number": 589,
+      "day": 197,
+      "date": "2026-07-16",
+      "topic": "Auskunftsrecht",
+      "de": "das Auskunftsrecht",
+      "en": "right of access",
+      "el": "δικαίωμα πρόσβασης",
+      "meaning_de": "Das Recht einer betroffenen Person, Auskunft über die Verarbeitung ihrer personenbezogenen Daten zu erhalten.",
+      "examples": {
+        "de": "Das Auskunftsrecht ermöglicht betroffenen Personen, Informationen über ihre gespeicherten Daten zu erhalten.",
+        "en": "The right of access allows data subjects to obtain information about the processing of their personal data.",
+        "el": "Το δικαίωμα πρόσβασης επιτρέπει στα υποκείμενα των δεδομένων να λαμβάνουν πληροφορίες σχετικά με την επεξεργασία των δεδομένων τους."
+      },
+      "phrase": {
+        "de": "Auskunftsrecht ausüben",
+        "en": "exercise the right of access",
+        "el": "ασκώ το δικαίωμα πρόσβασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Auskunftsrecht bedeutet nicht automatisch, dass jede interne Datei oder jedes vollständige Dokument herausgegeben werden muss. Maßgeblich sind die gesetzlichen Anforderungen und die Rechte anderer Personen.",
+      "exercise_de": "„Die betroffene Person hat ein Auskunftsersuchen gestellt und möchte eine Kopie ihrer personenbezogenen Daten erhalten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-590",
+      "number": 590,
+      "day": 197,
+      "date": "2026-07-16",
+      "topic": "Auskunftsrecht",
+      "de": "das Auskunftsersuchen",
+      "en": "access request",
+      "el": "αίτημα πρόσβασης",
+      "meaning_de": "Eine Anfrage zur Ausübung des Auskunftsrechts.",
+      "examples": {
+        "de": "Das Auskunftsersuchen wurde an die zuständige Stelle weitergeleitet.",
+        "en": "The access request has been forwarded to the responsible department.",
+        "el": "Το αίτημα πρόσβασης έχει προωθηθεί στο αρμόδιο τμήμα."
+      },
+      "phrase": {
+        "de": "Auskunftsersuchen bearbeiten",
+        "en": "handle an access request",
+        "el": "διαχειρίζομαι αίτημα πρόσβασης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Auskunftsrecht bedeutet nicht automatisch, dass jede interne Datei oder jedes vollständige Dokument herausgegeben werden muss. Maßgeblich sind die gesetzlichen Anforderungen und die Rechte anderer Personen.",
+      "exercise_de": "„Die betroffene Person hat ein Auskunftsersuchen gestellt und möchte eine Kopie ihrer personenbezogenen Daten erhalten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-591",
+      "number": 591,
+      "day": 197,
+      "date": "2026-07-16",
+      "topic": "Auskunftsrecht",
+      "de": "die Datenkopie",
+      "en": "copy of personal data",
+      "el": "αντίγραφο δεδομένων προσωπικού χαρακτήρα",
+      "meaning_de": "Eine Kopie der personenbezogenen Daten, die Gegenstand der Verarbeitung sind.",
+      "examples": {
+        "de": "Unter den Voraussetzungen des Art. 15 DSGVO muss eine Datenkopie bereitgestellt werden.",
+        "en": "A copy of personal data must be provided under the conditions of Article 15 GDPR.",
+        "el": "Πρέπει να παρέχεται αντίγραφο δεδομένων προσωπικού χαρακτήρα σύμφωνα με τις προϋποθέσεις του άρθρου 15 ΓΚΠΔ."
+      },
+      "phrase": {
+        "de": "Datenkopie bereitstellen",
+        "en": "provide a copy of personal data",
+        "el": "παρέχω αντίγραφο δεδομένων προσωπικού χαρακτήρα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Auskunftsrecht bedeutet nicht automatisch, dass jede interne Datei oder jedes vollständige Dokument herausgegeben werden muss. Maßgeblich sind die gesetzlichen Anforderungen und die Rechte anderer Personen.",
+      "exercise_de": "„Die betroffene Person hat ein Auskunftsersuchen gestellt und möchte eine Kopie ihrer personenbezogenen Daten erhalten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-592",
+      "number": 592,
+      "day": 198,
+      "date": "2026-07-17",
+      "topic": "Berichtigungsrecht",
+      "de": "das Recht auf Berichtigung",
+      "en": "right to rectification",
+      "el": "δικαίωμα διόρθωσης",
+      "meaning_de": "Das Recht, unrichtige personenbezogene Daten berichtigen zu lassen.",
+      "examples": {
+        "de": "Die betroffene Person kann ihr Recht auf Berichtigung ausüben.",
+        "en": "The data subject may exercise their right to rectification.",
+        "el": "Το υποκείμενο των δεδομένων μπορεί να ασκήσει το δικαίωμα διόρθωσης."
+      },
+      "phrase": {
+        "de": "Berichtigung verlangen",
+        "en": "request rectification",
+        "el": "ζητώ διόρθωση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Recht auf Berichtigung bezieht sich auf unrichtige personenbezogene Daten. Es begründet nicht automatisch einen Anspruch darauf, jede subjektive Bewertung nach Wunsch der betroffenen Person zu ändern.",
+      "exercise_de": "„Die betroffene Person verlangt die Berichtigung ihrer unrichtigen Kontaktdaten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-593",
+      "number": 593,
+      "day": 198,
+      "date": "2026-07-17",
+      "topic": "Berichtigungsrecht",
+      "de": "die Datenvervollständigung",
+      "en": "completion of personal data",
+      "el": "συμπλήρωση δεδομένων προσωπικού χαρακτήρα",
+      "meaning_de": "Die Ergänzung unvollständiger personenbezogener Daten.",
+      "examples": {
+        "de": "Unter bestimmten Voraussetzungen kann eine Datenvervollständigung erforderlich sein.",
+        "en": "Completion of personal data may be required under certain conditions.",
+        "el": "Η συμπλήρωση δεδομένων προσωπικού χαρακτήρα μπορεί να απαιτείται υπό ορισμένες προϋποθέσεις."
+      },
+      "phrase": {
+        "de": "Daten vervollständigen",
+        "en": "complete personal data",
+        "el": "συμπληρώνω δεδομένα προσωπικού χαρακτήρα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Recht auf Berichtigung bezieht sich auf unrichtige personenbezogene Daten. Es begründet nicht automatisch einen Anspruch darauf, jede subjektive Bewertung nach Wunsch der betroffenen Person zu ändern.",
+      "exercise_de": "„Die betroffene Person verlangt die Berichtigung ihrer unrichtigen Kontaktdaten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-594",
+      "number": 594,
+      "day": 198,
+      "date": "2026-07-17",
+      "topic": "Berichtigungsrecht",
+      "de": "die Berichtigungsanfrage",
+      "en": "rectification request",
+      "el": "αίτημα διόρθωσης",
+      "meaning_de": "Eine Anfrage zur Korrektur unrichtiger oder unvollständiger Daten.",
+      "examples": {
+        "de": "Die Berichtigungsanfrage muss an den zuständigen Fachbereich weitergeleitet werden.",
+        "en": "The rectification request must be forwarded to the responsible department.",
+        "el": "Το αίτημα διόρθωσης πρέπει να προωθηθεί στο αρμόδιο τμήμα."
+      },
+      "phrase": {
+        "de": "Berichtigungsanfrage bearbeiten",
+        "en": "handle a rectification request",
+        "el": "διαχειρίζομαι αίτημα διόρθωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Recht auf Berichtigung bezieht sich auf unrichtige personenbezogene Daten. Es begründet nicht automatisch einen Anspruch darauf, jede subjektive Bewertung nach Wunsch der betroffenen Person zu ändern.",
+      "exercise_de": "„Die betroffene Person verlangt die Berichtigung ihrer unrichtigen Kontaktdaten.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-595",
+      "number": 595,
+      "day": 199,
+      "date": "2026-07-18",
+      "topic": "Recht auf Löschung",
+      "de": "das Recht auf Löschung",
+      "en": "right to erasure",
+      "el": "δικαίωμα διαγραφής",
+      "meaning_de": "Das Recht einer betroffenen Person, unter bestimmten Voraussetzungen die Löschung ihrer personenbezogenen Daten zu verlangen.",
+      "examples": {
+        "de": "Das Recht auf Löschung gilt unter den Voraussetzungen des Art. 17 DSGVO.",
+        "en": "The right to erasure applies under the conditions of Article 17 GDPR.",
+        "el": "Το δικαίωμα διαγραφής εφαρμόζεται υπό τις προϋποθέσεις του άρθρου 17 ΓΚΠΔ."
+      },
+      "phrase": {
+        "de": "Löschung verlangen",
+        "en": "request erasure",
+        "el": "ζητώ διαγραφή"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Recht auf Löschung ist nicht absolut. Art. 17 Abs. 3 DSGVO enthält Ausnahmen, beispielsweise bei bestimmten rechtlichen Verpflichtungen.",
+      "exercise_de": "„Wir müssen prüfen, ob die personenbezogenen Daten gelöscht werden müssen oder weiterhin aufbewahrt werden dürfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-596",
+      "number": 596,
+      "day": 199,
+      "date": "2026-07-18",
+      "topic": "Recht auf Löschung",
+      "de": "das Löschersuchen",
+      "en": "erasure request / deletion request",
+      "el": "αίτημα διαγραφής",
+      "meaning_de": "Eine Anfrage zur Löschung personenbezogener Daten.",
+      "examples": {
+        "de": "Das Löschersuchen muss anhand der geltenden rechtlichen Voraussetzungen geprüft werden.",
+        "en": "The erasure request must be assessed against the applicable legal conditions.",
+        "el": "Το αίτημα διαγραφής πρέπει να αξιολογείται βάσει των ισχυουσών νομικών προϋποθέσεων."
+      },
+      "phrase": {
+        "de": "Löschersuchen prüfen",
+        "en": "assess an erasure request",
+        "el": "αξιολογώ αίτημα διαγραφής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Recht auf Löschung ist nicht absolut. Art. 17 Abs. 3 DSGVO enthält Ausnahmen, beispielsweise bei bestimmten rechtlichen Verpflichtungen.",
+      "exercise_de": "„Wir müssen prüfen, ob die personenbezogenen Daten gelöscht werden müssen oder weiterhin aufbewahrt werden dürfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-597",
+      "number": 597,
+      "day": 199,
+      "date": "2026-07-18",
+      "topic": "Recht auf Löschung",
+      "de": "die Löschpflicht",
+      "en": "obligation to erase personal data",
+      "el": "υποχρέωση διαγραφής δεδομένων",
+      "meaning_de": "Eine rechtliche Verpflichtung zur Löschung personenbezogener Daten, wenn die entsprechenden Voraussetzungen vorliegen.",
+      "examples": {
+        "de": "Eine Löschpflicht kann entstehen, wenn personenbezogene Daten für den ursprünglichen Zweck nicht mehr erforderlich sind und kein weiterer zulässiger Grund für ihre Speicherung besteht.",
+        "en": "An obligation to erase personal data may arise when the data is no longer necessary for its original purpose and no other lawful reason for retention applies.",
+        "el": "Υποχρέωση διαγραφής δεδομένων μπορεί να προκύψει όταν τα δεδομένα δεν είναι πλέον απαραίτητα για τον αρχικό σκοπό και δεν υπάρχει άλλος νόμιμος λόγος διατήρησής τους."
+      },
+      "phrase": {
+        "de": "Löschpflicht erfüllen",
+        "en": "comply with an erasure obligation",
+        "el": "συμμορφώνομαι με υποχρέωση διαγραφής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Recht auf Löschung ist nicht absolut. Art. 17 Abs. 3 DSGVO enthält Ausnahmen, beispielsweise bei bestimmten rechtlichen Verpflichtungen.",
+      "exercise_de": "„Wir müssen prüfen, ob die personenbezogenen Daten gelöscht werden müssen oder weiterhin aufbewahrt werden dürfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-598",
+      "number": 598,
+      "day": 200,
+      "date": "2026-07-19",
+      "topic": "Einschränkung der Verarbeitung",
+      "de": "das Recht auf Einschränkung der Verarbeitung",
+      "en": "right to restriction of processing",
+      "el": "δικαίωμα περιορισμού της επεξεργασίας",
+      "meaning_de": "Das Recht, unter bestimmten Voraussetzungen die Verarbeitung personenbezogener Daten einzuschränken.",
+      "examples": {
+        "de": "Die betroffene Person kann unter bestimmten Voraussetzungen ihr Recht auf Einschränkung der Verarbeitung ausüben.",
+        "en": "The data subject may exercise the right to restriction of processing under certain conditions.",
+        "el": "Το υποκείμενο των δεδομένων μπορεί να ασκήσει το δικαίωμα περιορισμού της επεξεργασίας υπό ορισμένες προϋποθέσεις."
+      },
+      "phrase": {
+        "de": "Verarbeitung einschränken",
+        "en": "restrict processing",
+        "el": "περιορίζω την επεξεργασία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Einschränkung der Verarbeitung ist nicht mit der Löschung identisch. Die Daten können weiterhin gespeichert bleiben, während ihre sonstige Verarbeitung begrenzt wird.",
+      "exercise_de": "„Die betroffene Person verlangt die Einschränkung der Verarbeitung, weil sie die Richtigkeit der Daten bestreitet.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-599",
+      "number": 599,
+      "day": 200,
+      "date": "2026-07-19",
+      "topic": "Einschränkung der Verarbeitung",
+      "de": "die Verarbeitungssperre",
+      "en": "processing restriction / blocking of processing",
+      "el": "περιορισμός επεξεργασίας",
+      "meaning_de": "Eine technische oder organisatorische Maßnahme zur Begrenzung bestimmter Verarbeitungsvorgänge.",
+      "examples": {
+        "de": "Eine geeignete Verarbeitungssperre kann erforderlich sein, wenn die Richtigkeit der Daten bestritten wird.",
+        "en": "An appropriate processing restriction may be necessary when the accuracy of the data is contested.",
+        "el": "Ένας κατάλληλος περιορισμός επεξεργασίας μπορεί να είναι απαραίτητος όταν αμφισβητείται η ακρίβεια των δεδομένων."
+      },
+      "phrase": {
+        "de": "Verarbeitung sperren",
+        "en": "restrict processing",
+        "el": "περιορίζω την επεξεργασία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Einschränkung der Verarbeitung ist nicht mit der Löschung identisch. Die Daten können weiterhin gespeichert bleiben, während ihre sonstige Verarbeitung begrenzt wird.",
+      "exercise_de": "„Die betroffene Person verlangt die Einschränkung der Verarbeitung, weil sie die Richtigkeit der Daten bestreitet.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-600",
+      "number": 600,
+      "day": 200,
+      "date": "2026-07-19",
+      "topic": "Einschränkung der Verarbeitung",
+      "de": "die Einschränkungsanfrage",
+      "en": "restriction request",
+      "el": "αίτημα περιορισμού",
+      "meaning_de": "Eine Anfrage zur Einschränkung der Verarbeitung personenbezogener Daten.",
+      "examples": {
+        "de": "Die Einschränkungsanfrage muss entsprechend den gesetzlichen Voraussetzungen geprüft werden.",
+        "en": "The restriction request must be assessed in accordance with the legal conditions.",
+        "el": "Το αίτημα περιορισμού πρέπει να αξιολογείται σύμφωνα με τις νόμιμες προϋποθέσεις."
+      },
+      "phrase": {
+        "de": "Einschränkungsanfrage bearbeiten",
+        "en": "handle a restriction request",
+        "el": "διαχειρίζομαι αίτημα περιορισμού"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Einschränkung der Verarbeitung ist nicht mit der Löschung identisch. Die Daten können weiterhin gespeichert bleiben, während ihre sonstige Verarbeitung begrenzt wird.",
+      "exercise_de": "„Die betroffene Person verlangt die Einschränkung der Verarbeitung, weil sie die Richtigkeit der Daten bestreitet.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-601",
+      "number": 601,
+      "day": 201,
+      "date": "2026-07-20",
+      "topic": "Datenübertragbarkeit",
+      "de": "das Recht auf Datenübertragbarkeit",
+      "en": "right to data portability",
+      "el": "δικαίωμα φορητότητας των δεδομένων",
+      "meaning_de": "Das Recht, bestimmte personenbezogene Daten in einem strukturierten, gängigen und maschinenlesbaren Format zu erhalten und gegebenenfalls an einen anderen Verantwortlichen zu übermitteln.",
+      "examples": {
+        "de": "Das Recht auf Datenübertragbarkeit gilt nur unter bestimmten Voraussetzungen.",
+        "en": "The right to data portability applies only under certain conditions.",
+        "el": "Το δικαίωμα φορητότητας των δεδομένων εφαρμόζεται μόνο υπό ορισμένες προϋποθέσεις."
+      },
+      "phrase": {
+        "de": "Datenübertragbarkeit ermöglichen",
+        "en": "enable data portability",
+        "el": "επιτρέπω τη φορητότητα δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Recht auf Datenübertragbarkeit gilt nicht für jede Verarbeitung. Art. 20 DSGVO knüpft es unter anderem an bestimmte Rechtsgrundlagen und eine automatisierte Verarbeitung.",
+      "exercise_de": "„Wir müssen prüfen, ob die betroffene Person einen Anspruch auf Datenübertragbarkeit hat.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-602",
+      "number": 602,
+      "day": 201,
+      "date": "2026-07-20",
+      "topic": "Datenübertragbarkeit",
+      "de": "das maschinenlesbare Format",
+      "en": "machine-readable format",
+      "el": "μηχαναγνώσιμος μορφότυπος",
+      "meaning_de": "Ein Datenformat, das von Computersystemen automatisiert verarbeitet werden kann.",
+      "examples": {
+        "de": "Die Daten müssen gegebenenfalls in einem maschinenlesbaren Format bereitgestellt werden.",
+        "en": "The data may need to be provided in a machine-readable format.",
+        "el": "Τα δεδομένα ενδέχεται να πρέπει να παρέχονται σε μηχαναγνώσιμο μορφότυπο."
+      },
+      "phrase": {
+        "de": "maschinenlesbar bereitstellen",
+        "en": "provide in a machine-readable format",
+        "el": "παρέχω σε μηχαναγνώσιμο μορφότυπο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Recht auf Datenübertragbarkeit gilt nicht für jede Verarbeitung. Art. 20 DSGVO knüpft es unter anderem an bestimmte Rechtsgrundlagen und eine automatisierte Verarbeitung.",
+      "exercise_de": "„Wir müssen prüfen, ob die betroffene Person einen Anspruch auf Datenübertragbarkeit hat.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-603",
+      "number": 603,
+      "day": 201,
+      "date": "2026-07-20",
+      "topic": "Datenübertragbarkeit",
+      "de": "die Datenportabilität",
+      "en": "data portability",
+      "el": "φορητότητα δεδομένων",
+      "meaning_de": "Die Möglichkeit, bestimmte personenbezogene Daten zwischen Systemen oder Verantwortlichen zu übertragen.",
+      "examples": {
+        "de": "Die Datenportabilität kann den Wechsel zwischen Dienstleistern erleichtern.",
+        "en": "Data portability can make it easier to switch between service providers.",
+        "el": "Η φορητότητα δεδομένων μπορεί να διευκολύνει την αλλαγή παρόχων υπηρεσιών."
+      },
+      "phrase": {
+        "de": "Daten übertragen",
+        "en": "transfer data",
+        "el": "διαβιβάζω δεδομένα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Das Recht auf Datenübertragbarkeit gilt nicht für jede Verarbeitung. Art. 20 DSGVO knüpft es unter anderem an bestimmte Rechtsgrundlagen und eine automatisierte Verarbeitung.",
+      "exercise_de": "„Wir müssen prüfen, ob die betroffene Person einen Anspruch auf Datenübertragbarkeit hat.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-604",
+      "number": 604,
+      "day": 202,
+      "date": "2026-07-21",
+      "topic": "Widerspruchsrecht",
+      "de": "das Widerspruchsrecht",
+      "en": "right to object",
+      "el": "δικαίωμα εναντίωσης",
+      "meaning_de": "Das Recht, unter bestimmten Voraussetzungen einer Verarbeitung personenbezogener Daten zu widersprechen.",
+      "examples": {
+        "de": "Die betroffene Person kann ihr Widerspruchsrecht gemäß Art. 21 DSGVO ausüben.",
+        "en": "The data subject may exercise the right to object under Article 21 GDPR.",
+        "el": "Το υποκείμενο των δεδομένων μπορεί να ασκήσει το δικαίωμα εναντίωσης σύμφωνα με το άρθρο 21 ΓΚΠΔ."
+      },
+      "phrase": {
+        "de": "Widerspruch einlegen",
+        "en": "object to processing",
+        "el": "εναντιώνομαι στην επεξεργασία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Bei Direktwerbung kann die betroffene Person der entsprechenden Verarbeitung jederzeit widersprechen. Für andere Verarbeitungen gelten teilweise zusätzliche Voraussetzungen.",
+      "exercise_de": "„Die betroffene Person hat der Verarbeitung ihrer Daten für Direktwerbung widersprochen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-605",
+      "number": 605,
+      "day": 202,
+      "date": "2026-07-21",
+      "topic": "Widerspruchsrecht",
+      "de": "der Verarbeitungswiderspruch",
+      "en": "objection to processing",
+      "el": "εναντίωση στην επεξεργασία",
+      "meaning_de": "Eine Erklärung, mit der eine betroffene Person einer bestimmten Datenverarbeitung widerspricht.",
+      "examples": {
+        "de": "Der Verarbeitungswiderspruch muss entsprechend den geltenden Voraussetzungen geprüft werden.",
+        "en": "The objection to processing must be assessed under the applicable conditions.",
+        "el": "Η εναντίωση στην επεξεργασία πρέπει να αξιολογείται σύμφωνα με τις ισχύουσες προϋποθέσεις."
+      },
+      "phrase": {
+        "de": "Widerspruch prüfen",
+        "en": "assess an objection",
+        "el": "αξιολογώ μια εναντίωση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Bei Direktwerbung kann die betroffene Person der entsprechenden Verarbeitung jederzeit widersprechen. Für andere Verarbeitungen gelten teilweise zusätzliche Voraussetzungen.",
+      "exercise_de": "„Die betroffene Person hat der Verarbeitung ihrer Daten für Direktwerbung widersprochen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-606",
+      "number": 606,
+      "day": 202,
+      "date": "2026-07-21",
+      "topic": "Widerspruchsrecht",
+      "de": "die Direktwerbung",
+      "en": "direct marketing",
+      "el": "απευθείας εμπορική προώθηση",
+      "meaning_de": "Werbung, die sich unmittelbar an bestimmte Personen richtet.",
+      "examples": {
+        "de": "Bei Direktwerbung hat die betroffene Person ein besonderes Widerspruchsrecht.",
+        "en": "Data subjects have a specific right to object to processing for direct marketing.",
+        "el": "Τα υποκείμενα των δεδομένων έχουν ειδικό δικαίωμα εναντίωσης στην επεξεργασία για σκοπούς απευθείας εμπορικής προώθησης."
+      },
+      "phrase": {
+        "de": "Direktwerbung widersprechen",
+        "en": "object to direct marketing",
+        "el": "εναντιώνομαι στην απευθείας εμπορική προώθηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Bei Direktwerbung kann die betroffene Person der entsprechenden Verarbeitung jederzeit widersprechen. Für andere Verarbeitungen gelten teilweise zusätzliche Voraussetzungen.",
+      "exercise_de": "„Die betroffene Person hat der Verarbeitung ihrer Daten für Direktwerbung widersprochen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-607",
+      "number": 607,
+      "day": 203,
+      "date": "2026-07-22",
+      "topic": "Informationspflichten",
+      "de": "die Informationspflicht",
+      "en": "information obligation / duty to inform",
+      "el": "υποχρέωση ενημέρωσης",
+      "meaning_de": "Die Verpflichtung, betroffene Personen über bestimmte Aspekte der Verarbeitung zu informieren.",
+      "examples": {
+        "de": "Die Informationspflichten müssen bei der Erhebung personenbezogener Daten berücksichtigt werden.",
+        "en": "The duties to inform must be considered when collecting personal data.",
+        "el": "Οι υποχρεώσεις ενημέρωσης πρέπει να λαμβάνονται υπόψη κατά τη συλλογή δεδομένων προσωπικού χαρακτήρα."
+      },
+      "phrase": {
+        "de": "Informationspflichten erfüllen",
+        "en": "fulfil information obligations",
+        "el": "εκπληρώνω υποχρεώσεις ενημέρωσης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Informationspflichten unterscheiden sich unter anderem danach, ob personenbezogene Daten direkt bei der betroffenen Person oder aus anderen Quellen erhoben werden. Relevant sind Art. 13 und 14 DSGVO.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die betroffenen Personen rechtzeitig über die Datenverarbeitung informiert werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-608",
+      "number": 608,
+      "day": 203,
+      "date": "2026-07-22",
+      "topic": "Informationspflichten",
+      "de": "die Datenschutzhinweise",
+      "en": "privacy notice",
+      "el": "ενημέρωση για την προστασία δεδομένων",
+      "meaning_de": "Informationen für betroffene Personen über die Verarbeitung ihrer personenbezogenen Daten.",
+      "examples": {
+        "de": "Die Datenschutzhinweise müssen verständlich und leicht zugänglich sein.",
+        "en": "The privacy notice must be clear and easily accessible.",
+        "el": "Η ενημέρωση για την προστασία δεδομένων πρέπει να είναι σαφής και εύκολα προσβάσιμη."
+      },
+      "phrase": {
+        "de": "Datenschutzhinweise bereitstellen",
+        "en": "provide a privacy notice",
+        "el": "παρέχω ενημέρωση για την προστασία δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Informationspflichten unterscheiden sich unter anderem danach, ob personenbezogene Daten direkt bei der betroffenen Person oder aus anderen Quellen erhoben werden. Relevant sind Art. 13 und 14 DSGVO.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die betroffenen Personen rechtzeitig über die Datenverarbeitung informiert werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-609",
+      "number": 609,
+      "day": 203,
+      "date": "2026-07-22",
+      "topic": "Informationspflichten",
+      "de": "die Informationsbereitstellung",
+      "en": "provision of information",
+      "el": "παροχή πληροφοριών",
+      "meaning_de": "Die Weitergabe erforderlicher Informationen an betroffene Personen.",
+      "examples": {
+        "de": "Die Informationsbereitstellung muss rechtzeitig erfolgen.",
+        "en": "The provision of information must take place in a timely manner.",
+        "el": "Η παροχή πληροφοριών πρέπει να πραγματοποιείται εγκαίρως."
+      },
+      "phrase": {
+        "de": "Informationen bereitstellen",
+        "en": "provide information",
+        "el": "παρέχω πληροφορίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Informationspflichten unterscheiden sich unter anderem danach, ob personenbezogene Daten direkt bei der betroffenen Person oder aus anderen Quellen erhoben werden. Relevant sind Art. 13 und 14 DSGVO.",
+      "exercise_de": "„Wir müssen sicherstellen, dass die betroffenen Personen rechtzeitig über die Datenverarbeitung informiert werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-610",
+      "number": 610,
+      "day": 204,
+      "date": "2026-07-23",
+      "topic": "Verzeichnis von Verarbeitungstätigkeiten",
+      "de": "das Verzeichnis von Verarbeitungstätigkeiten",
+      "en": "record of processing activities (RoPA)",
+      "el": "αρχείο δραστηριοτήτων επεξεργασίας",
+      "meaning_de": "Eine strukturierte Dokumentation von Verarbeitungstätigkeiten nach Art. 30 DSGVO.",
+      "examples": {
+        "de": "Das Verzeichnis von Verarbeitungstätigkeiten muss die erforderlichen Informationen enthalten.",
+        "en": "The record of processing activities must contain the required information.",
+        "el": "Το αρχείο δραστηριοτήτων επεξεργασίας πρέπει να περιλαμβάνει τις απαιτούμενες πληροφορίες."
+      },
+      "phrase": {
+        "de": "Verzeichnis führen",
+        "en": "maintain a record of processing activities",
+        "el": "τηρώ αρχείο δραστηριοτήτων επεξεργασίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Art. 30 DSGVO enthält konkrete Anforderungen an das Verzeichnis. Nicht jede technische Einzelaktivität benötigt zwangsläufig einen separaten Verzeichniseintrag.",
+      "exercise_de": "„Wir müssen prüfen, ob alle relevanten Verarbeitungstätigkeiten im Verzeichnis dokumentiert sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-611",
+      "number": 611,
+      "day": 204,
+      "date": "2026-07-23",
+      "topic": "Verzeichnis von Verarbeitungstätigkeiten",
+      "de": "die Verarbeitungstätigkeit",
+      "en": "processing activity",
+      "el": "δραστηριότητα επεξεργασίας",
+      "meaning_de": "Eine bestimmte Tätigkeit oder Gruppe von Vorgängen, bei denen personenbezogene Daten verarbeitet werden.",
+      "examples": {
+        "de": "Jede relevante Verarbeitungstätigkeit muss angemessen dokumentiert werden.",
+        "en": "Each relevant processing activity must be appropriately documented.",
+        "el": "Κάθε σχετική δραστηριότητα επεξεργασίας πρέπει να τεκμηριώνεται κατάλληλα."
+      },
+      "phrase": {
+        "de": "Verarbeitungstätigkeit erfassen",
+        "en": "record a processing activity",
+        "el": "καταγράφω δραστηριότητα επεξεργασίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Art. 30 DSGVO enthält konkrete Anforderungen an das Verzeichnis. Nicht jede technische Einzelaktivität benötigt zwangsläufig einen separaten Verzeichniseintrag.",
+      "exercise_de": "„Wir müssen prüfen, ob alle relevanten Verarbeitungstätigkeiten im Verzeichnis dokumentiert sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-612",
+      "number": 612,
+      "day": 204,
+      "date": "2026-07-23",
+      "topic": "Verzeichnis von Verarbeitungstätigkeiten",
+      "de": "die Verarbeitungsbeschreibung",
+      "en": "description of processing",
+      "el": "περιγραφή επεξεργασίας",
+      "meaning_de": "Eine verständliche Darstellung einer Datenverarbeitung und ihrer wesentlichen Merkmale.",
+      "examples": {
+        "de": "Die Verarbeitungsbeschreibung muss den Zweck und die betroffenen Datenkategorien erkennen lassen.",
+        "en": "The description of processing must identify the purpose and relevant categories of data.",
+        "el": "Η περιγραφή επεξεργασίας πρέπει να προσδιορίζει τον σκοπό και τις σχετικές κατηγορίες δεδομένων."
+      },
+      "phrase": {
+        "de": "Verarbeitung beschreiben",
+        "en": "describe processing",
+        "el": "περιγράφω την επεξεργασία"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Art. 30 DSGVO enthält konkrete Anforderungen an das Verzeichnis. Nicht jede technische Einzelaktivität benötigt zwangsläufig einen separaten Verzeichniseintrag.",
+      "exercise_de": "„Wir müssen prüfen, ob alle relevanten Verarbeitungstätigkeiten im Verzeichnis dokumentiert sind.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-613",
+      "number": 613,
+      "day": 205,
+      "date": "2026-07-24",
+      "topic": "Datenschutz-Folgenabschätzung",
+      "de": "die DSFA-Erforderlichkeitsprüfung",
+      "en": "DPIA screening / DPIA necessity assessment",
+      "el": "αξιολόγηση αναγκαιότητας εκτίμησης αντικτύπου",
+      "meaning_de": "Die Prüfung, ob für eine geplante Verarbeitung eine Datenschutz-Folgenabschätzung erforderlich ist.",
+      "examples": {
+        "de": "Vor der Einführung des Systems führen wir eine DSFA-Erforderlichkeitsprüfung durch.",
+        "en": "We conduct a DPIA screening before introducing the system.",
+        "el": "Πραγματοποιούμε αξιολόγηση αναγκαιότητας εκτίμησης αντικτύπου πριν από την εισαγωγή του συστήματος."
+      },
+      "phrase": {
+        "de": "DSFA-Erforderlichkeit prüfen",
+        "en": "assess whether a DPIA is required",
+        "el": "αξιολογώ αν απαιτείται εκτίμηση αντικτύπου"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Datenschutz-Folgenabschätzung ist nicht für jede Verarbeitung verpflichtend. Maßgeblich ist insbesondere, ob die Verarbeitung voraussichtlich ein hohes Risiko für die Rechte und Freiheiten natürlicher Personen zur Folge hat.",
+      "exercise_de": "„Wir müssen vor Beginn der Verarbeitung prüfen, ob eine Datenschutz-Folgenabschätzung erforderlich ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-614",
+      "number": 614,
+      "day": 205,
+      "date": "2026-07-24",
+      "topic": "Datenschutz-Folgenabschätzung",
+      "de": "das hohe Risiko",
+      "en": "high risk",
+      "el": "υψηλός κίνδυνος",
+      "meaning_de": "Ein Risiko, das nach den relevanten Bewertungskriterien als hoch eingestuft wird.",
+      "examples": {
+        "de": "Eine Verarbeitung mit voraussichtlich hohem Risiko für die Rechte und Freiheiten natürlicher Personen kann eine DSFA erforderlich machen.",
+        "en": "Processing likely to result in a high risk to individuals' rights and freedoms may require a DPIA.",
+        "el": "Επεξεργασία που ενδέχεται να επιφέρει υψηλό κίνδυνο για τα δικαιώματα και τις ελευθερίες φυσικών προσώπων μπορεί να απαιτεί εκτίμηση αντικτύπου."
+      },
+      "phrase": {
+        "de": "hohes Risiko bewerten",
+        "en": "assess high risk",
+        "el": "αξιολογώ υψηλό κίνδυνο"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Datenschutz-Folgenabschätzung ist nicht für jede Verarbeitung verpflichtend. Maßgeblich ist insbesondere, ob die Verarbeitung voraussichtlich ein hohes Risiko für die Rechte und Freiheiten natürlicher Personen zur Folge hat.",
+      "exercise_de": "„Wir müssen vor Beginn der Verarbeitung prüfen, ob eine Datenschutz-Folgenabschätzung erforderlich ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-615",
+      "number": 615,
+      "day": 205,
+      "date": "2026-07-24",
+      "topic": "Datenschutz-Folgenabschätzung",
+      "de": "die Risikominderung für Betroffene",
+      "en": "risk mitigation for data subjects",
+      "el": "μείωση κινδύνου για τα υποκείμενα των δεδομένων",
+      "meaning_de": "Maßnahmen zur Verringerung möglicher negativer Auswirkungen auf betroffene Personen.",
+      "examples": {
+        "de": "Die DSFA muss geeignete Maßnahmen zur Risikominderung für Betroffene berücksichtigen.",
+        "en": "The DPIA must consider appropriate measures for risk mitigation for data subjects.",
+        "el": "Η εκτίμηση αντικτύπου πρέπει να λαμβάνει υπόψη κατάλληλα μέτρα μείωσης κινδύνου για τα υποκείμενα των δεδομένων."
+      },
+      "phrase": {
+        "de": "Risiken für Betroffene reduzieren",
+        "en": "reduce risks to data subjects",
+        "el": "μειώνω κινδύνους για τα υποκείμενα των δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Eine Datenschutz-Folgenabschätzung ist nicht für jede Verarbeitung verpflichtend. Maßgeblich ist insbesondere, ob die Verarbeitung voraussichtlich ein hohes Risiko für die Rechte und Freiheiten natürlicher Personen zur Folge hat.",
+      "exercise_de": "„Wir müssen vor Beginn der Verarbeitung prüfen, ob eine Datenschutz-Folgenabschätzung erforderlich ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-616",
+      "number": 616,
+      "day": 206,
+      "date": "2026-07-25",
+      "topic": "Technische und organisatorische Maßnahmen",
+      "de": "die technischen und organisatorischen Maßnahmen",
+      "en": "technical and organisational measures (TOMs)",
+      "el": "τεχνικά και οργανωτικά μέτρα",
+      "meaning_de": "Maßnahmen zum angemessenen Schutz personenbezogener Daten.",
+      "examples": {
+        "de": "Die technischen und organisatorischen Maßnahmen müssen dem jeweiligen Risiko angemessen sein.",
+        "en": "The technical and organisational measures must be appropriate to the relevant risk.",
+        "el": "Τα τεχνικά και οργανωτικά μέτρα πρέπει να είναι κατάλληλα για τον αντίστοιχο κίνδυνο."
+      },
+      "phrase": {
+        "de": "TOMs umsetzen",
+        "en": "implement technical and organisational measures",
+        "el": "εφαρμόζω τεχνικά και οργανωτικά μέτρα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Art. 32 DSGVO verlangt ein dem Risiko angemessenes Schutzniveau. Die Verordnung schreibt nicht pauschal dieselben technischen Maßnahmen für jede Verarbeitung vor.",
+      "exercise_de": "„Wir müssen geeignete technische und organisatorische Maßnahmen auswählen und ihre Wirksamkeit überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-617",
+      "number": 617,
+      "day": 206,
+      "date": "2026-07-25",
+      "topic": "Technische und organisatorische Maßnahmen",
+      "de": "das angemessene Schutzniveau",
+      "en": "appropriate level of security",
+      "el": "κατάλληλο επίπεδο ασφάλειας",
+      "meaning_de": "Ein Sicherheitsniveau, das unter Berücksichtigung der relevanten Risiken und Umstände geeignet ist.",
+      "examples": {
+        "de": "Wir müssen ein angemessenes Schutzniveau für die Verarbeitung personenbezogener Daten gewährleisten.",
+        "en": "We must ensure an appropriate level of security for the processing of personal data.",
+        "el": "Πρέπει να διασφαλίσουμε κατάλληλο επίπεδο ασφάλειας για την επεξεργασία δεδομένων προσωπικού χαρακτήρα."
+      },
+      "phrase": {
+        "de": "Schutzniveau gewährleisten",
+        "en": "ensure an appropriate level of security",
+        "el": "διασφαλίζω κατάλληλο επίπεδο ασφάλειας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Art. 32 DSGVO verlangt ein dem Risiko angemessenes Schutzniveau. Die Verordnung schreibt nicht pauschal dieselben technischen Maßnahmen für jede Verarbeitung vor.",
+      "exercise_de": "„Wir müssen geeignete technische und organisatorische Maßnahmen auswählen und ihre Wirksamkeit überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-618",
+      "number": 618,
+      "day": 206,
+      "date": "2026-07-25",
+      "topic": "Technische und organisatorische Maßnahmen",
+      "de": "die Schutzmaßnahmenbewertung",
+      "en": "assessment of protective measures",
+      "el": "αξιολόγηση μέτρων προστασίας",
+      "meaning_de": "Die Beurteilung, ob bestehende Maßnahmen geeignet und wirksam sind.",
+      "examples": {
+        "de": "Die Schutzmaßnahmenbewertung muss die Risiken für betroffene Personen berücksichtigen.",
+        "en": "The assessment of protective measures must consider the risks to data subjects.",
+        "el": "Η αξιολόγηση μέτρων προστασίας πρέπει να λαμβάνει υπόψη τους κινδύνους για τα υποκείμενα των δεδομένων."
+      },
+      "phrase": {
+        "de": "Schutzmaßnahmen bewerten",
+        "en": "assess protective measures",
+        "el": "αξιολογώ μέτρα προστασίας"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Art. 32 DSGVO verlangt ein dem Risiko angemessenes Schutzniveau. Die Verordnung schreibt nicht pauschal dieselben technischen Maßnahmen für jede Verarbeitung vor.",
+      "exercise_de": "„Wir müssen geeignete technische und organisatorische Maßnahmen auswählen und ihre Wirksamkeit überprüfen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-619",
+      "number": 619,
+      "day": 207,
+      "date": "2026-07-26",
+      "topic": "Datenschutz durch Technikgestaltung",
+      "de": "der Datenschutz durch Technikgestaltung",
+      "en": "data protection by design",
+      "el": "προστασία δεδομένων ήδη από τον σχεδιασμό",
+      "meaning_de": "Die Berücksichtigung von Datenschutzanforderungen bereits bei der Entwicklung von Systemen und Prozessen.",
+      "examples": {
+        "de": "Datenschutz durch Technikgestaltung muss bereits bei der Planung neuer Systeme berücksichtigt werden.",
+        "en": "Data protection by design must be considered when planning new systems.",
+        "el": "Η προστασία δεδομένων ήδη από τον σχεδιασμό πρέπει να λαμβάνεται υπόψη κατά τον σχεδιασμό νέων συστημάτων."
+      },
+      "phrase": {
+        "de": "Datenschutz frühzeitig integrieren",
+        "en": "integrate data protection from the outset",
+        "el": "ενσωματώνω την προστασία δεδομένων από την αρχή"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Data protection by design und by default sind unterschiedliche, miteinander verbundene Anforderungen aus Art. 25 DSGVO.",
+      "exercise_de": "„Datenschutzanforderungen müssen bereits bei der Entwicklung neuer Systeme berücksichtigt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-620",
+      "number": 620,
+      "day": 207,
+      "date": "2026-07-26",
+      "topic": "Datenschutz durch Technikgestaltung",
+      "de": "die datenschutzfreundliche Voreinstellung",
+      "en": "data protection by default",
+      "el": "προστασία δεδομένων εξ ορισμού",
+      "meaning_de": "Die Gestaltung von Standardeinstellungen, sodass grundsätzlich nur die für den jeweiligen Zweck erforderlichen personenbezogenen Daten verarbeitet werden.",
+      "examples": {
+        "de": "Datenschutzfreundliche Voreinstellungen reduzieren unnötige Datenverarbeitungen.",
+        "en": "Data protection by default reduces unnecessary processing of personal data.",
+        "el": "Η προστασία δεδομένων εξ ορισμού μειώνει την περιττή επεξεργασία δεδομένων προσωπικού χαρακτήρα."
+      },
+      "phrase": {
+        "de": "datenschutzfreundliche Einstellungen verwenden",
+        "en": "use privacy-friendly default settings",
+        "el": "χρησιμοποιώ προεπιλεγμένες ρυθμίσεις φιλικές προς την ιδιωτικότητα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Data protection by design und by default sind unterschiedliche, miteinander verbundene Anforderungen aus Art. 25 DSGVO.",
+      "exercise_de": "„Datenschutzanforderungen müssen bereits bei der Entwicklung neuer Systeme berücksichtigt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-621",
+      "number": 621,
+      "day": 207,
+      "date": "2026-07-26",
+      "topic": "Datenschutz durch Technikgestaltung",
+      "de": "die Datenschutzintegration",
+      "en": "integration of data protection",
+      "el": "ενσωμάτωση της προστασίας δεδομένων",
+      "meaning_de": "Die systematische Einbindung von Datenschutzanforderungen in Projekte und Prozesse.",
+      "examples": {
+        "de": "Eine frühzeitige Datenschutzintegration kann spätere Anpassungskosten reduzieren.",
+        "en": "Early integration of data protection can reduce the cost of later adjustments.",
+        "el": "Η έγκαιρη ενσωμάτωση της προστασίας δεδομένων μπορεί να μειώσει το κόστος μεταγενέστερων προσαρμογών."
+      },
+      "phrase": {
+        "de": "Datenschutz in Prozesse integrieren",
+        "en": "integrate data protection into processes",
+        "el": "ενσωματώνω την προστασία δεδομένων στις διαδικασίες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Data protection by design und by default sind unterschiedliche, miteinander verbundene Anforderungen aus Art. 25 DSGVO.",
+      "exercise_de": "„Datenschutzanforderungen müssen bereits bei der Entwicklung neuer Systeme berücksichtigt werden.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-622",
+      "number": 622,
+      "day": 208,
+      "date": "2026-07-27",
+      "topic": "Datenschutzverletzungen",
+      "de": "die Verletzung des Schutzes personenbezogener Daten",
+      "en": "personal data breach",
+      "el": "παραβίαση δεδομένων προσωπικού χαρακτήρα",
+      "meaning_de": "Eine Sicherheitsverletzung, die beispielsweise zur unbeabsichtigten oder unrechtmäßigen Vernichtung, zum Verlust, zur Veränderung oder zur unbefugten Offenlegung personenbezogener Daten führt.",
+      "examples": {
+        "de": "Eine versehentliche Offenlegung personenbezogener Daten kann eine Verletzung des Schutzes personenbezogener Daten darstellen.",
+        "en": "Accidental disclosure of personal data may constitute a personal data breach.",
+        "el": "Η τυχαία αποκάλυψη δεδομένων προσωπικού χαρακτήρα μπορεί να συνιστά παραβίαση δεδομένων προσωπικού χαρακτήρα."
+      },
+      "phrase": {
+        "de": "Datenschutzverletzung erkennen",
+        "en": "identify a personal data breach",
+        "el": "εντοπίζω παραβίαση δεδομένων προσωπικού χαρακτήρα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jeder Sicherheitsvorfall ist automatisch eine Datenschutzverletzung. Umgekehrt kann auch eine unbeabsichtigte Fehlversendung personenbezogener Daten eine Datenschutzverletzung darstellen.",
+      "exercise_de": "„Wir müssen prüfen, ob der Sicherheitsvorfall zu einer unbefugten Offenlegung personenbezogener Daten geführt hat.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-623",
+      "number": 623,
+      "day": 208,
+      "date": "2026-07-27",
+      "topic": "Datenschutzverletzungen",
+      "de": "die unbefugte Offenlegung",
+      "en": "unauthorized disclosure",
+      "el": "μη εξουσιοδοτημένη κοινολόγηση",
+      "meaning_de": "Die Weitergabe von Informationen an Personen, die nicht zum Empfang berechtigt sind.",
+      "examples": {
+        "de": "Eine unbefugte Offenlegung von Kundendaten muss untersucht werden.",
+        "en": "An unauthorized disclosure of customer data must be investigated.",
+        "el": "Μια μη εξουσιοδοτημένη κοινολόγηση δεδομένων πελατών πρέπει να διερευνηθεί."
+      },
+      "phrase": {
+        "de": "Daten unbefugt offenlegen",
+        "en": "disclose data without authorization",
+        "el": "κοινολογώ δεδομένα χωρίς εξουσιοδότηση"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jeder Sicherheitsvorfall ist automatisch eine Datenschutzverletzung. Umgekehrt kann auch eine unbeabsichtigte Fehlversendung personenbezogener Daten eine Datenschutzverletzung darstellen.",
+      "exercise_de": "„Wir müssen prüfen, ob der Sicherheitsvorfall zu einer unbefugten Offenlegung personenbezogener Daten geführt hat.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-624",
+      "number": 624,
+      "day": 208,
+      "date": "2026-07-27",
+      "topic": "Datenschutzverletzungen",
+      "de": "der Datenabfluss",
+      "en": "data leakage / data exfiltration",
+      "el": "διαρροή δεδομένων",
+      "meaning_de": "Das unbeabsichtigte oder unbefugte Verlassen von Daten aus einem geschützten Bereich.",
+      "examples": {
+        "de": "Ein möglicher Datenabfluss muss unverzüglich untersucht werden.",
+        "en": "A potential data leak must be investigated without undue delay.",
+        "el": "Μια πιθανή διαρροή δεδομένων πρέπει να διερευνηθεί χωρίς αδικαιολόγητη καθυστέρηση."
+      },
+      "phrase": {
+        "de": "Datenabfluss erkennen",
+        "en": "detect data leakage",
+        "el": "εντοπίζω διαρροή δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nicht jeder Sicherheitsvorfall ist automatisch eine Datenschutzverletzung. Umgekehrt kann auch eine unbeabsichtigte Fehlversendung personenbezogener Daten eine Datenschutzverletzung darstellen.",
+      "exercise_de": "„Wir müssen prüfen, ob der Sicherheitsvorfall zu einer unbefugten Offenlegung personenbezogener Daten geführt hat.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-625",
+      "number": 625,
+      "day": 209,
+      "date": "2026-07-28",
+      "topic": "Meldung von Datenschutzverletzungen",
+      "de": "die Meldung an die Aufsichtsbehörde",
+      "en": "notification to the supervisory authority",
+      "el": "γνωστοποίηση στην εποπτική αρχή",
+      "meaning_de": "Die Meldung einer Datenschutzverletzung an die zuständige Datenschutzaufsichtsbehörde, wenn die gesetzlichen Voraussetzungen erfüllt sind.",
+      "examples": {
+        "de": "Bei einer meldepflichtigen Datenschutzverletzung muss eine Meldung an die Aufsichtsbehörde erfolgen.",
+        "en": "A notification to the supervisory authority must be made when a personal data breach is notifiable.",
+        "el": "Πρέπει να πραγματοποιείται γνωστοποίηση στην εποπτική αρχή όταν μια παραβίαση δεδομένων υπόκειται σε υποχρέωση γνωστοποίησης."
+      },
+      "phrase": {
+        "de": "Datenschutzverletzung melden",
+        "en": "notify a personal data breach",
+        "el": "γνωστοποιώ παραβίαση δεδομένων προσωπικού χαρακτήρα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nach Art. 33 DSGVO muss der Verantwortliche eine meldepflichtige Datenschutzverletzung grundsätzlich unverzüglich und möglichst binnen 72 Stunden nach Bekanntwerden melden. Nicht jede Datenschutzverletzung ist meldepflichtig.",
+      "exercise_de": "„Wir müssen die Datenschutzverletzung bewerten und prüfen, ob eine Meldung an die Aufsichtsbehörde erforderlich ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-626",
+      "number": 626,
+      "day": 209,
+      "date": "2026-07-28",
+      "topic": "Meldung von Datenschutzverletzungen",
+      "de": "die Meldefrist",
+      "en": "notification deadline",
+      "el": "προθεσμία γνωστοποίησης",
+      "meaning_de": "Die gesetzlich oder intern festgelegte Frist für eine Meldung.",
+      "examples": {
+        "de": "Die Meldefrist muss bei der Bearbeitung einer Datenschutzverletzung berücksichtigt werden.",
+        "en": "The notification deadline must be considered when handling a personal data breach.",
+        "el": "Η προθεσμία γνωστοποίησης πρέπει να λαμβάνεται υπόψη κατά τη διαχείριση παραβίασης δεδομένων."
+      },
+      "phrase": {
+        "de": "Meldefrist einhalten",
+        "en": "meet the notification deadline",
+        "el": "τηρώ την προθεσμία γνωστοποίησης"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nach Art. 33 DSGVO muss der Verantwortliche eine meldepflichtige Datenschutzverletzung grundsätzlich unverzüglich und möglichst binnen 72 Stunden nach Bekanntwerden melden. Nicht jede Datenschutzverletzung ist meldepflichtig.",
+      "exercise_de": "„Wir müssen die Datenschutzverletzung bewerten und prüfen, ob eine Meldung an die Aufsichtsbehörde erforderlich ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-627",
+      "number": 627,
+      "day": 209,
+      "date": "2026-07-28",
+      "topic": "Meldung von Datenschutzverletzungen",
+      "de": "die Risikobeurteilung der Datenschutzverletzung",
+      "en": "personal data breach risk assessment",
+      "el": "αξιολόγηση κινδύνου παραβίασης δεδομένων",
+      "meaning_de": "Die Bewertung möglicher Risiken einer Datenschutzverletzung für die Rechte und Freiheiten natürlicher Personen.",
+      "examples": {
+        "de": "Die Risikobeurteilung der Datenschutzverletzung unterstützt die Entscheidung über mögliche Meldepflichten.",
+        "en": "The personal data breach risk assessment supports the decision on potential notification obligations.",
+        "el": "Η αξιολόγηση κινδύνου παραβίασης δεδομένων υποστηρίζει την απόφαση σχετικά με πιθανές υποχρεώσεις γνωστοποίησης."
+      },
+      "phrase": {
+        "de": "Risiken einer Datenschutzverletzung bewerten",
+        "en": "assess personal data breach risks",
+        "el": "αξιολογώ κινδύνους παραβίασης δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Nach Art. 33 DSGVO muss der Verantwortliche eine meldepflichtige Datenschutzverletzung grundsätzlich unverzüglich und möglichst binnen 72 Stunden nach Bekanntwerden melden. Nicht jede Datenschutzverletzung ist meldepflichtig.",
+      "exercise_de": "„Wir müssen die Datenschutzverletzung bewerten und prüfen, ob eine Meldung an die Aufsichtsbehörde erforderlich ist.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-628",
+      "number": 628,
+      "day": 210,
+      "date": "2026-07-29",
+      "topic": "Benachrichtigung betroffener Personen",
+      "de": "die Benachrichtigung der betroffenen Person",
+      "en": "communication to the data subject",
+      "el": "ανακοίνωση στο υποκείμενο των δεδομένων",
+      "meaning_de": "Die Information betroffener Personen über eine Datenschutzverletzung, wenn die entsprechenden gesetzlichen Voraussetzungen erfüllt sind.",
+      "examples": {
+        "de": "Bei einem voraussichtlich hohen Risiko kann eine Benachrichtigung der betroffenen Personen erforderlich sein.",
+        "en": "Communication to data subjects may be required where a personal data breach is likely to result in a high risk.",
+        "el": "Μπορεί να απαιτείται ανακοίνωση στα υποκείμενα των δεδομένων όταν μια παραβίαση ενδέχεται να επιφέρει υψηλό κίνδυνο."
+      },
+      "phrase": {
+        "de": "betroffene Personen benachrichtigen",
+        "en": "notify affected data subjects",
+        "el": "ενημερώνω τα επηρεαζόμενα υποκείμενα δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Meldung an die Aufsichtsbehörde nach Art. 33 DSGVO und die Benachrichtigung betroffener Personen nach Art. 34 DSGVO haben unterschiedliche Voraussetzungen.",
+      "exercise_de": "„Wir müssen prüfen, ob die betroffenen Personen über die Datenschutzverletzung informiert werden müssen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-629",
+      "number": 629,
+      "day": 210,
+      "date": "2026-07-29",
+      "topic": "Benachrichtigung betroffener Personen",
+      "de": "die Benachrichtigungspflicht",
+      "en": "obligation to communicate a personal data breach",
+      "el": "υποχρέωση ανακοίνωσης παραβίασης δεδομένων",
+      "meaning_de": "Die gesetzliche Verpflichtung, betroffene Personen unter bestimmten Voraussetzungen über eine Datenschutzverletzung zu informieren.",
+      "examples": {
+        "de": "Die Benachrichtigungspflicht muss anhand des Risikos für betroffene Personen geprüft werden.",
+        "en": "The obligation to communicate a personal data breach must be assessed based on the risk to affected individuals.",
+        "el": "Η υποχρέωση ανακοίνωσης παραβίασης δεδομένων πρέπει να αξιολογείται βάσει του κινδύνου για τα επηρεαζόμενα πρόσωπα."
+      },
+      "phrase": {
+        "de": "Benachrichtigungspflicht prüfen",
+        "en": "assess the obligation to notify data subjects",
+        "el": "αξιολογώ την υποχρέωση ενημέρωσης υποκειμένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Meldung an die Aufsichtsbehörde nach Art. 33 DSGVO und die Benachrichtigung betroffener Personen nach Art. 34 DSGVO haben unterschiedliche Voraussetzungen.",
+      "exercise_de": "„Wir müssen prüfen, ob die betroffenen Personen über die Datenschutzverletzung informiert werden müssen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-630",
+      "number": 630,
+      "day": 210,
+      "date": "2026-07-29",
+      "topic": "Benachrichtigung betroffener Personen",
+      "de": "die Folgenminderung",
+      "en": "mitigation of consequences",
+      "el": "μετριασμός συνεπειών",
+      "meaning_de": "Maßnahmen zur Verringerung der negativen Auswirkungen eines Ereignisses.",
+      "examples": {
+        "de": "Wir müssen geeignete Maßnahmen zur Folgenminderung ergreifen.",
+        "en": "We must take appropriate measures for the mitigation of consequences.",
+        "el": "Πρέπει να λάβουμε κατάλληλα μέτρα για τον μετριασμό των συνεπειών."
+      },
+      "phrase": {
+        "de": "Folgen reduzieren",
+        "en": "mitigate consequences",
+        "el": "μετριάζω τις συνέπειες"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Die Meldung an die Aufsichtsbehörde nach Art. 33 DSGVO und die Benachrichtigung betroffener Personen nach Art. 34 DSGVO haben unterschiedliche Voraussetzungen.",
+      "exercise_de": "„Wir müssen prüfen, ob die betroffenen Personen über die Datenschutzverletzung informiert werden müssen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-631",
+      "number": 631,
+      "day": 211,
+      "date": "2026-07-30",
+      "topic": "Datenschutzaufsicht",
+      "de": "die Datenschutzaufsichtsbehörde",
+      "en": "data protection supervisory authority",
+      "el": "εποπτική αρχή προστασίας δεδομένων",
+      "meaning_de": "Eine unabhängige öffentliche Stelle zur Überwachung der Anwendung des Datenschutzrechts.",
+      "examples": {
+        "de": "Die Datenschutzaufsichtsbehörde kann die Einhaltung der DSGVO überprüfen.",
+        "en": "The data protection supervisory authority may investigate compliance with the GDPR.",
+        "el": "Η εποπτική αρχή προστασίας δεδομένων μπορεί να ελέγχει τη συμμόρφωση με τον ΓΚΠΔ."
+      },
+      "phrase": {
+        "de": "mit der Aufsichtsbehörde zusammenarbeiten",
+        "en": "cooperate with the supervisory authority",
+        "el": "συνεργάζομαι με την εποπτική αρχή"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Datenschutzaufsichtsbehörden verfügen über unterschiedliche Untersuchungs-, Abhilfe- und Genehmigungsbefugnisse. Nicht jede Anfrage führt automatisch zu einer Sanktion.",
+      "exercise_de": "„Wir müssen mit der zuständigen Datenschutzaufsichtsbehörde zusammenarbeiten und angeforderte Informationen bereitstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-632",
+      "number": 632,
+      "day": 211,
+      "date": "2026-07-30",
+      "topic": "Datenschutzaufsicht",
+      "de": "die aufsichtsbehördliche Anfrage",
+      "en": "inquiry from the supervisory authority",
+      "el": "αίτημα της εποπτικής αρχής",
+      "meaning_de": "Eine Anfrage der Datenschutzaufsichtsbehörde nach Informationen oder Unterlagen.",
+      "examples": {
+        "de": "Eine aufsichtsbehördliche Anfrage muss sorgfältig und fristgerecht bearbeitet werden.",
+        "en": "An inquiry from the supervisory authority must be handled carefully and within the applicable deadline.",
+        "el": "Ένα αίτημα της εποπτικής αρχής πρέπει να αντιμετωπίζεται προσεκτικά και εντός της ισχύουσας προθεσμίας."
+      },
+      "phrase": {
+        "de": "Anfrage beantworten",
+        "en": "respond to an inquiry",
+        "el": "απαντώ σε αίτημα"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Datenschutzaufsichtsbehörden verfügen über unterschiedliche Untersuchungs-, Abhilfe- und Genehmigungsbefugnisse. Nicht jede Anfrage führt automatisch zu einer Sanktion.",
+      "exercise_de": "„Wir müssen mit der zuständigen Datenschutzaufsichtsbehörde zusammenarbeiten und angeforderte Informationen bereitstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-633",
+      "number": 633,
+      "day": 211,
+      "date": "2026-07-30",
+      "topic": "Datenschutzaufsicht",
+      "de": "die aufsichtsbehördliche Maßnahme",
+      "en": "supervisory measure",
+      "el": "μέτρο εποπτικής αρχής",
+      "meaning_de": "Eine Maßnahme, die eine Aufsichtsbehörde im Rahmen ihrer gesetzlichen Befugnisse ergreift.",
+      "examples": {
+        "de": "Eine aufsichtsbehördliche Maßnahme kann bestimmte Änderungen an der Datenverarbeitung verlangen.",
+        "en": "A supervisory measure may require specific changes to data processing activities.",
+        "el": "Ένα μέτρο εποπτικής αρχής μπορεί να απαιτεί συγκεκριμένες αλλαγές στις δραστηριότητες επεξεργασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "behördliche Maßnahme umsetzen",
+        "en": "implement a supervisory measure",
+        "el": "εφαρμόζω μέτρο εποπτικής αρχής"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Datenschutzaufsichtsbehörden verfügen über unterschiedliche Untersuchungs-, Abhilfe- und Genehmigungsbefugnisse. Nicht jede Anfrage führt automatisch zu einer Sanktion.",
+      "exercise_de": "„Wir müssen mit der zuständigen Datenschutzaufsichtsbehörde zusammenarbeiten und angeforderte Informationen bereitstellen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-634",
+      "number": 634,
+      "day": 212,
+      "date": "2026-07-31",
+      "topic": "Datenschutz-Compliance",
+      "de": "die Datenschutz-Compliance",
+      "en": "data protection compliance",
+      "el": "συμμόρφωση με τη νομοθεσία προστασίας δεδομένων",
+      "meaning_de": "Die Einhaltung der anwendbaren datenschutzrechtlichen Anforderungen.",
+      "examples": {
+        "de": "Eine wirksame Datenschutz-Compliance erfordert klare Verantwortlichkeiten und geeignete Prozesse.",
+        "en": "Effective data protection compliance requires clear responsibilities and appropriate processes.",
+        "el": "Η αποτελεσματική συμμόρφωση με τη νομοθεσία προστασίας δεδομένων απαιτεί σαφείς αρμοδιότητες και κατάλληλες διαδικασίες."
+      },
+      "phrase": {
+        "de": "Datenschutz-Compliance sicherstellen",
+        "en": "ensure data protection compliance",
+        "el": "διασφαλίζω τη συμμόρφωση με τη νομοθεσία προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein umfangreiches Datenschutzhandbuch bedeutet nicht automatisch eine hohe Datenschutzreife. Entscheidend ist, ob Anforderungen tatsächlich eingehalten und Prozesse wirksam betrieben werden.",
+      "exercise_de": "„Unser Ziel ist es, die Datenschutz-Compliance zu verbessern und die Fachbereiche bei der Umsetzung zu unterstützen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-635",
+      "number": 635,
+      "day": 212,
+      "date": "2026-07-31",
+      "topic": "Datenschutz-Compliance",
+      "de": "die Datenschutzkontrolle",
+      "en": "data protection control",
+      "el": "μέτρο ελέγχου προστασίας δεδομένων",
+      "meaning_de": "Eine Maßnahme zur Unterstützung der Einhaltung datenschutzrechtlicher Anforderungen.",
+      "examples": {
+        "de": "Die regelmäßige Überprüfung von Löschfristen ist eine mögliche Datenschutzkontrolle.",
+        "en": "Regular review of retention and deletion periods is a potential data protection control.",
+        "el": "Ο τακτικός έλεγχος των περιόδων διατήρησης και διαγραφής αποτελεί πιθανό μέτρο ελέγχου προστασίας δεδομένων."
+      },
+      "phrase": {
+        "de": "Datenschutzkontrollen überprüfen",
+        "en": "review data protection controls",
+        "el": "ελέγχω μέτρα προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein umfangreiches Datenschutzhandbuch bedeutet nicht automatisch eine hohe Datenschutzreife. Entscheidend ist, ob Anforderungen tatsächlich eingehalten und Prozesse wirksam betrieben werden.",
+      "exercise_de": "„Unser Ziel ist es, die Datenschutz-Compliance zu verbessern und die Fachbereiche bei der Umsetzung zu unterstützen.“",
+      "exercise_solution_en": null
+    },
+    {
+      "id": "VOC-2026-636",
+      "number": 636,
+      "day": 212,
+      "date": "2026-07-31",
+      "topic": "Datenschutz-Compliance",
+      "de": "die Datenschutzreife",
+      "en": "data protection maturity",
+      "el": "ωριμότητα προστασίας δεδομένων",
+      "meaning_de": "Der Entwicklungsstand der Datenschutzorganisation und ihrer Prozesse.",
+      "examples": {
+        "de": "Ein wirksames Datenschutzmanagement stellt sicher, dass personenbezogene Daten rechtmäßig verarbeitet, die Rechte betroffener Personen geschützt und Datenschutzrisiken durch geeignete technische und organisatorische Maßnahmen reduziert werden.",
+        "en": "Effective data protection management ensures that personal data is processed lawfully, data subjects' rights are protected and data protection risks are reduced through appropriate technical and organisational measures.",
+        "el": "Η αποτελεσματική διαχείριση προστασίας δεδομένων διασφαλίζει ότι τα δεδομένα προσωπικού χαρακτήρα υποβάλλονται σε νόμιμη επεξεργασία, τα δικαιώματα των υποκειμένων προστατεύονται και οι κίνδυνοι μειώνονται μέσω κατάλληλων τεχνικών και οργανωτικών μέτρων."
+      },
+      "phrase": {
+        "de": "Datenschutzreife bewerten",
+        "en": "assess data protection maturity",
+        "el": "αξιολογώ την ωριμότητα προστασίας δεδομένων"
+      },
+      "review_status": "pending_linguistic_and_subject_matter_review",
+      "issues": [
+        "exercise_solution_not_in_source"
+      ],
+      "critical_note_de": "Ein umfangreiches Datenschutzhandbuch bedeutet nicht automatisch eine hohe Datenschutzreife. Entscheidend ist, ob Anforderungen tatsächlich eingehalten und Prozesse wirksam betrieben werden.",
+      "exercise_de": "„Unser Ziel ist es, die Datenschutz-Compliance zu verbessern und die Fachbereiche bei der Umsetzung zu unterstützen.“",
+      "exercise_solution_en": null
+    }
+  ]
+}
